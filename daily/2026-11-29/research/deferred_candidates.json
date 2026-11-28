@@ -1,0 +1,33 @@
+{
+  "status": "metadata-only/unread; not ingested",
+  "items": [
+    {
+      "doi": "10.3103/s1068335626601718",
+      "title": "Deep Nanosecond Laser-Plasma Ablation of Metals and Alloys: Experimental Results and Possible Mechanisms",
+      "reason": "lower-priority materials-ablation lead; no fulltext access claim"
+    },
+    {
+      "doi": "10.1029/2026ja035509",
+      "reason": "ionospheric transport lower priority; not read"
+    },
+    {
+      "doi": "10.1029/2026gl127148",
+      "title": "Turbulence-Like Behavior in a Fragmented Current Sheet: A Particle-In-Cell Study of Magnetotail Reconnection",
+      "reason": "magnetotail PIC peripheral; not read"
+    },
+    {
+      "arxiv_id": "2611.33483",
+      "title": "Statistical analysis of crossing beam speckle fields",
+      "reason": "official metadata refreshed; fulltext not read"
+    },
+    {
+      "arxiv_id": "2611.33989",
+      "reason": "shock PIC prior lead not read"
+    },
+    {
+      "arxiv_id": "2611.24653",
+      "reason": "activation prior lead not read"
+    }
+  ],
+  "prior_retries": "82 retained unchanged; no queuewide repeat probes"
+}

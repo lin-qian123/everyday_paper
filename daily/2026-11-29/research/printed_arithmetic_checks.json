@@ -1,0 +1,24 @@
+{
+  "status": "printed-equation arithmetic only; not code or experiment reproduction",
+  "values": {
+    "eta_3mev_L10": 0.7775227235876598,
+    "eta_3mev_L50": 0.3526533973021453,
+    "J50_over_J10_3mev": 2.2678012269205805,
+    "eta_20mev_L10": 0.3452010750625349,
+    "eta_20mev_L50": 0.07399989991076505,
+    "fraction_J17_over_Jinfty": 0.591284858894016,
+    "wall_opaque": 0.92,
+    "wall_partial3mev": 0.9592,
+    "wall_partial20mev": 0.9944,
+    "ssd_solid_angle_small_angle_sr": 0.001551403779550515
+  },
+  "source_conflicts_retained": [
+    "Ioffe p17 states17cm is41% accumulation; Eq3 withLambda19 gives59%",
+    "Ioffe p12 wall partial-transmission and reduced-gain wording disagree",
+    "Ioffe p16 repeats3meV for blue20meV optimum; Fig14 resolves plotted identity",
+    "Ioffe Fig15 prose20meV vs caption82meV unresolved",
+    "Ioffe p15 eta near100% and model definition/workpoint unresolved",
+    "Luo probability formula acceptance / named reaction counts and plot a.u. require careful normalization",
+    "Luo Eq1 energy-bin weighting vs stopping-power weighting not fully specified"
+  ]
+}

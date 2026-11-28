@@ -1,0 +1,14 @@
+{
+  "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22HTSC-MAGLEV+Accelerator+for+Injection+Delivery+of+Fuel+into+the+Laser+Focus%22&rows=5&fl=title_s%2CdoiId_s%2CfileMain_s&wt=json",
+  "status": 200,
+  "bytes": 116,
+  "data": {
+    "response": {
+      "numFound": 0,
+      "start": 0,
+      "maxScore": 0.0,
+      "numFoundExact": true,
+      "docs": []
+    }
+  }
+}

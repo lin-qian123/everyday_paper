@@ -1,0 +1,19 @@
+{
+  "constructed_not_executed": true,
+  "new_candidate_doi": "10.3103/s1068335626601421",
+  "command": [
+    "/Users/yuxiangzhang/anaconda3/envs/python312/bin/python",
+    "/Volumes/PHILIPS/programs/everyday_paper/scripts/safe_pdf_download.py",
+    "--url",
+    "https://link.springer.com/content/pdf/10.3103/S1068335626601421.pdf",
+    "--url",
+    "https://link.springer.com/article/10.3103/S1068335626601421",
+    "--doi",
+    "10.3103/s1068335626601421",
+    "--output",
+    "/Volumes/PHILIPS/programs/everyday_paper/daily/2026-11-29/pdfs/koresheva-2026-maglev.pdf",
+    "--report-json",
+    "/tmp/everyday-paper-retry-command-check.json"
+  ],
+  "old_retry_objects_unchanged": true
+}

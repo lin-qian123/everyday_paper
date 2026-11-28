@@ -1,0 +1,44 @@
+{
+  "run_date": "2026-11-29",
+  "verified_at": "2026-11-28T23:05:58.636399+00:00",
+  "status": "fulltext_ingestion_and_index_validation_completed; publication verified separately via Git and automation memory",
+  "completed_before": 608,
+  "completed_after": 610,
+  "new_articles": 2,
+  "updated_existing_articles": 0,
+  "retry_before": 82,
+  "retry_after": 83,
+  "old_completed_objects_preserved": 608,
+  "old_retry_objects_preserved": 82,
+  "fulltext_versions": [
+    "arXiv2611.30439v1",
+    "arXiv2611.30086v1"
+  ],
+  "new_restricted_formal_candidate": "10.3103/s1068335626601421",
+  "pdf_count": 2,
+  "pdf_pages": 39,
+  "pdf_bytes": 4226959,
+  "source_pages_contact_reviewed": 39,
+  "retained_figures_reopened": 10,
+  "mineru_requests": 0,
+  "local_extraction_fallback": true,
+  "model_or_experiment_rerun": false,
+  "index_builder": "Indexed610papers across9categories",
+  "tests": {
+    "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q",
+    "result": "7 passed",
+    "seconds": 2.72
+  },
+  "verification": "research/verification.json",
+  "publication_authorized": true,
+  "branch": "master",
+  "push_target": "origin/master",
+  "preexisting_AGENTS_change_excluded": true,
+  "evidence_limits": [
+    "two prior deferred preprints, not new11-29 journal publications",
+    "formal HTSC title metadata and subscription page only; no abstract-only note",
+    "source PDF recoverable object/font warnings recorded; originals unchanged",
+    "reference lists structure only",
+    "no reproduction of author models, experimental acquisition, thermal engineering, shielding or clinical claims"
+  ]
+}

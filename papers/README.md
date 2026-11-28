@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：608 篇
-- 索引更新时间：2026-11-28
+- 当前入库论文：610 篇
+- 索引更新时间：2026-11-29
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-11-29 | [Bypassing the Nanoampere Limit: A Thick-Target Methodology for Ultra-Low-Energy Resonances in the $^{11}$B(p,$\alpha$)2$\alpha$ Reaction](./arxiv-2611-30439/README.md) | arXiv preprint | [10.48550/arXiv.2611.30439](https://doi.org/10.48550/arXiv.2611.30439) |
+| 2026-11-29 | [A Novel Multi-Target Approach for simultaneous enhancement of brightness, intensity, and bi-spectral performance of cold neutron sources](./arxiv-2611-30086/README.md) | arXiv preprint | [10.48550/arXiv.2611.30086](https://doi.org/10.48550/arXiv.2611.30086) |
 | 2026-11-28 | [Enhanced laser-driven ion acceleration through electromagnetic energy coupling in annular sector targets](./10-1038-s41598-026-79975-0/README.md) | Scientific Reports | [10.1038/s41598-026-79975-0](https://doi.org/10.1038/s41598-026-79975-0) |
 | 2026-11-28 | [OpenMC Modelling of Neutron Spectra in the EU DEMO HCPB Divertor and Comparison with Reference MCNP Results](./10-3390-app162311775/README.md) | Applied Sciences | [10.3390/app162311775](https://doi.org/10.3390/app162311775) |
 | 2026-11-28 | [Near- and far-field centroid-oscillation diagnostics of straight and curved discharge plasma waveguides](./10-1088-2058-6272-aea103/README.md) | Plasma Science and Technology | [10.1088/2058-6272/aea103](https://doi.org/10.1088/2058-6272/aea103) |

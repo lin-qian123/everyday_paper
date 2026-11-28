@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-11-28T23:03:38.579333+00:00",
+  "successful": [
+    {
+      "url": "https://arxiv.org/pdf/2611.30439v1",
+      "final_url": "https://arxiv.org/pdf/2611.30439v1",
+      "status": 200,
+      "mime": "application/pdf",
+      "bytes": 1172222,
+      "pdf_magic": true,
+      "saved_path": "daily/2026-11-29/pdfs/luo-2026-boron.pdf"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.30086v1",
+      "final_url": "https://arxiv.org/pdf/2611.30086v1",
+      "status": 200,
+      "mime": "application/pdf",
+      "bytes": 3054737,
+      "pdf_magic": true,
+      "saved_path": "daily/2026-11-29/pdfs/ioffe-2026-multitarget.pdf"
+    }
+  ],
+  "restricted_candidate": "10.3103/s1068335626601421",
+  "failure_evidence": "research/fulltext_access.json",
+  "mineru_requests": 0,
+  "fallback_reason": "historical HTTP401 authentication failure recorded in automation memory; not retested",
+  "main_pdf_count": 2,
+  "total_pages": 39,
+  "bytes": 4226959,
+  "original_pdf_files_gitignored": true
+}

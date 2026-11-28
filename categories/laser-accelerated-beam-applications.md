@@ -2,11 +2,13 @@
 
 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。
 
-- 当前收录：162 篇
-- 索引更新时间：2026-11-28
+- 当前收录：164 篇
+- 索引更新时间：2026-11-29
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-11-29 | [Bypassing the Nanoampere Limit: A Thick-Target Methodology for Ultra-Low-Energy Resonances in the $^{11}$B(p,$\alpha$)2$\alpha$ Reaction](../papers/arxiv-2611-30439/README.md) | arXiv preprint | [笔记](../daily/2026-11-29/notes/luo-2026-boron.md) |
+| 2026-11-29 | [A Novel Multi-Target Approach for simultaneous enhancement of brightness, intensity, and bi-spectral performance of cold neutron sources](../papers/arxiv-2611-30086/README.md) | arXiv preprint | [笔记](../daily/2026-11-29/notes/ioffe-2026-multitarget.md) |
 | 2026-11-28 | [OpenMC Modelling of Neutron Spectra in the EU DEMO HCPB Divertor and Comparison with Reference MCNP Results](../papers/10-3390-app162311775/README.md) | Applied Sciences | [笔记](../daily/2026-11-28/notes/openmc-2026-divertor.md) |
 | 2026-11-27 | [Computational assessment of 47Sc production for theranostic applications via proton and deuteron irradiation of enriched 50Ti and 49Ti targets](../papers/10-1186-s40658-026-00968-z/README.md) | EJNMMI Physics | [笔记](../daily/2026-11-27/notes/dedominicis-2026-sc47.md) |
 | 2026-11-26 | [Extremely High-Energy Bremsstrahlung in Matter](../papers/10-1103-rk4d-45t9/README.md) | Physical Review Letters | [笔记](../daily/2026-11-26/notes/arnold-2026-bremsstrahlung.md) |

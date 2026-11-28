@@ -1,0 +1,56 @@
+{
+  "checked_at": "2026-11-28T23:03:38.579333+00:00",
+  "before_completed": 608,
+  "before_retry": 82,
+  "checks": [
+    {
+      "doi": "10.48550/arXiv.2611.30439",
+      "identifier_match": false,
+      "normalized_title_match": false,
+      "source_url_or_alias_match": false,
+      "closest_titles": [
+        {
+          "doi": "10.48550/arXiv.2610.14824",
+          "title": "Multi-Objective Design of C-Shaped Targets for Energy--Divergence Control in Laser-Driven Proton Acceleration",
+          "similarity": 0.4188034188034188
+        },
+        {
+          "doi": "10.1088/1741-4326/aeb1db",
+          "title": "Optimization of room-temperature targets for laser direct-drive fusion",
+          "similarity": 0.3979591836734694
+        },
+        {
+          "doi": "10.1017/hpl.2025.10101",
+          "title": "Pushing the frontiers of light: magnetized plasma lenses and chirp tailoring for extreme intensities",
+          "similarity": 0.39111111111111113
+        }
+      ],
+      "physical_scenario_review": "distinct work: cold-target low-energy accelerator cross-section / new multi-target moderator model, not existing laser-pB or other neutron transport work"
+    },
+    {
+      "doi": "10.48550/arXiv.2611.30086",
+      "identifier_match": false,
+      "normalized_title_match": false,
+      "source_url_or_alias_match": false,
+      "closest_titles": [
+        {
+          "doi": "10.48550/arXiv.2609.22036",
+          "title": "Moderator Modeling for High Intensity Slow Positron Sources",
+          "similarity": 0.45595854922279794
+        },
+        {
+          "doi": "10.1080/00223131.2026.2742550",
+          "title": "Toward AI-Agent-Driven Particle Transport Simulations: Implementation of AI-Assisted Workflows for PHITS",
+          "similarity": 0.4050632911392405
+        },
+        {
+          "doi": "10.1103/mw87-cjg8",
+          "title": "Plasma waveguides for high-intensity laser pulses",
+          "similarity": 0.40437158469945356
+        }
+      ],
+      "physical_scenario_review": "distinct work: cold-target low-energy accelerator cross-section / new multi-target moderator model, not existing laser-pB or other neutron transport work"
+    }
+  ],
+  "old_objects_preserved": true
+}
