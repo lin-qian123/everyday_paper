@@ -1,0 +1,147 @@
+{
+  "checked_at": "2026-11-29T23:11:09.993660+00:00",
+  "arxiv_id": "2611.33483",
+  "version": "v1",
+  "source_pdf": "daily/2026-11-30/pdfs/min-roberts-2026-speckles.pdf",
+  "source_pdf_sha256": "c8eea456902b39eeff544f6eb40adc7abae77e1530de3dbf30ea8f0d96644b11",
+  "note_path": "daily/2026-11-30/notes/min-roberts-2026-speckles.md",
+  "note_sha256": "bf202234fdd27b5b38a391e75a8e7bb37834e24720f40b3325a5e6ee365dce38",
+  "reading_scope": {
+    "abstract": true,
+    "main_sections": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "appendices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "source_pages_read": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "source_pages_contact_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "figures_read_and_visually_reopened": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "tables": 0,
+    "references": "structure and selected prior-work identity only; cited studies not separately read",
+    "supplement": "no separately identified fulltext read"
+  },
+  "parser": {
+    "mineru": "main agent actual single upload-init request HTTP401 user token expired; see mineru_status.json",
+    "fallback": "pdftotext -layout + PyMuPDF page text, source-page rendering and explicit figure crops",
+    "source_pdf_rewritten": false
+  },
+  "model_boundary": "author random-light-field Monte Carlo and analytic/local saturation response, no new apparatus experiment or self-consistent PIC; author code not rerun",
+  "same_work_dedup": {
+    "single_beam_arxiv": "2607.20966",
+    "single_beam_formal_doi": "10.1103/dbsb-8lpt",
+    "status": "different work; current crossing paper cites former as reference7",
+    "raman_arxiv": "2611.33971",
+    "raman_status": "different authors/question: temporal renewal and kinetic SRS PIC vs spatial crossing/SBS saturation"
+  },
+  "printed_formula_arithmetic": {
+    "status": "independent calculation of printed leading terms, not author code reproduction or curve digitization",
+    "equations": [
+      22,
+      43,
+      47,
+      49
+    ],
+    "intensity_W_m2": 4e+19,
+    "g_m_W": 1.2e-15,
+    "seed_reflectivity": 1e-10,
+    "interaction_length_m": 0.000637,
+    "wavelength_m": 3.51e-07,
+    "f_number": 20,
+    "values": [
+      {
+        "gamma_degrees": 2.03,
+        "ell_z_m": 0.00010580825759693287,
+        "gain": 5.078796364652778,
+        "threshold_larger_root": 4.844390398861926,
+        "mean_reflectivity_leading_order": 0.2979702169711195
+      },
+      {
+        "gamma_degrees": 4.05,
+        "ell_z_m": 5.434971352332406e-05,
+        "gain": 2.608786249119555,
+        "threshold_larger_root": 9.697106651070964,
+        "mean_reflectivity_leading_order": 0.0004012268704095881
+      }
+    ],
+    "plot_comparison": "uth agrees visually; plotted left mean reflectivity approximately one third of printed Eq49 leading term at both endpoints; absolute normalization/unquantified asymptotic remainder needs author code clarification; no silent coefficient correction"
+  },
+  "other_limits": [
+    "fixed-alpha high-u asymptotic not uniform alpha->0",
+    "Figure4 low-threshold asymptotic has nonphysical nonmonotonicity and cannot be used there",
+    "effective local ellipsoid not exact gradient-ascent basin or exact basin power",
+    "Figure6 center-axis backscatter, diagonal checkerboard, fixed g, fixed speckle imprint and high-threshold saturation only",
+    "Figure8 circular-aperture approximation for square NIF apertures; different plasma/intensity inputs; lower panels percentile-clipped",
+    "no converter/neutron/isotope/clinical/shielding validation"
+  ],
+  "local_markdown_targets_validated": true,
+  "figures_provenance_path": "daily/2026-11-30/research/speckles-figures.json",
+  "primary_agent_independent_arithmetic_recheck": [
+    {
+      "degrees": 2.03,
+      "ell": 0.00010580825759693287,
+      "G": 5.078796364652778,
+      "uth": 4.8443903988619255,
+      "R": 0.2979702169711198
+    },
+    {
+      "degrees": 4.05,
+      "ell": 5.434971352332406e-05,
+      "G": 2.608786249119555,
+      "uth": 9.697106651070964,
+      "R": 0.00040122687040958823
+    }
+  ]
+}

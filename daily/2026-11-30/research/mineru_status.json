@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-11-29T23:05:13.166496+00:00",
+  "key_configured": true,
+  "api_requests": 1,
+  "http_status": 401,
+  "response": {
+    "traceId": "a30ec30f640c",
+    "msgCode": "A0211",
+    "msg": "user token expired",
+    "data": null,
+    "success": false,
+    "total": 0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "status": "printed-parameter arithmetic only; no author transport/FEL model rerun",
+  "gamma_for_250MeV_kinetic": 490.2377958897959,
+  "resonant_wavelength_nm": 66.32669503655902,
+  "gaussian_peak_current_A_for_50pC_2_12fs": 9409.016047203602,
+  "printed_Eq9_over_Eq7_square_root_derivative": 1.09,
+  "K_increment_over_8m": [
+    0.072,
+    0.304
+  ],
+  "relative_increment_over_K0": [
+    0.06605504587155962,
+    0.2788990825688073
+  ],
+  "open_points": [
+    "Eq7 to8 missing1/K0 in displayed expansion, source rendered; Eq9/10 inherit difference; code implementation unknown",
+    "R56 signed in Eq6 but absolute in4/7; coordinate convention required",
+    "13kA prose vsFig3 about9-10kA; Gaussian table estimate9.41kA is not proof of source distribution",
+    "20-25percent is taper ratio difference not FEL power error"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "status": "metadata only/unread; no download attempted; not ingested or queued as failures",
+  "items": [
+    {
+      "arxiv_id": "2611.24653",
+      "title": "The state of nuclear data for fusion activation simulations",
+      "reason": "high-value nuclear-data lead, metadata refreshed, fulltext not read this run"
+    },
+    {
+      "arxiv_id": "2611.27760",
+      "title": "Hot-Layer Ignition in High-Gain Inertial Confinement Fusion",
+      "reason": "metadata refreshed; fulltext not read this run"
+    },
+    {
+      "doi": "10.1134/s1063780x26601550",
+      "title": "On Convective Parametric Decay Instability of Inhomogeneous Plasma Excited by a Pump Wave Beam",
+      "reason": "new formal metadata only; no fulltext access claim"
+    },
+    {
+      "doi": "10.1134/s1063780x26602154",
+      "title": "Algorithm FCDI-MF for Tokamak Plasma Real-Time Shape Reconstruction",
+      "reason": "new formal metadata only; lower immediate priority"
+    }
+  ],
+  "known_retry_count_unchanged": 83,
+  "no_queuewide_probes": true
+}

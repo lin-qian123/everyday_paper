@@ -2,11 +2,12 @@
 
 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。
 
-- 当前收录：164 篇
-- 索引更新时间：2026-11-29
+- 当前收录：165 篇
+- 索引更新时间：2026-11-30
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-11-30 | [Phase synchronization recovery in decompressed LWFA electron beams for free-electron lasers via undulator tapering](../papers/10-1038-s41598-026-82516-4/README.md) | Scientific Reports | [笔记](../daily/2026-11-30/notes/teng-2026-fel.md) |
 | 2026-11-29 | [Bypassing the Nanoampere Limit: A Thick-Target Methodology for Ultra-Low-Energy Resonances in the $^{11}$B(p,$\alpha$)2$\alpha$ Reaction](../papers/arxiv-2611-30439/README.md) | arXiv preprint | [笔记](../daily/2026-11-29/notes/luo-2026-boron.md) |
 | 2026-11-29 | [A Novel Multi-Target Approach for simultaneous enhancement of brightness, intensity, and bi-spectral performance of cold neutron sources](../papers/arxiv-2611-30086/README.md) | arXiv preprint | [笔记](../daily/2026-11-29/notes/ioffe-2026-multitarget.md) |
 | 2026-11-28 | [OpenMC Modelling of Neutron Spectra in the EU DEMO HCPB Divertor and Comparison with Reference MCNP Results](../papers/10-3390-app162311775/README.md) | Applied Sciences | [笔记](../daily/2026-11-28/notes/openmc-2026-divertor.md) |

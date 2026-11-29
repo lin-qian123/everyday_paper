@@ -2,11 +2,13 @@
 
 LWFA、PWFA、wakefield、电子束品质、注入、去相位、波导与高梯度加速。
 
-- 当前收录：195 篇
-- 索引更新时间：2026-11-29
+- 当前收录：197 篇
+- 索引更新时间：2026-11-30
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-11-30 | [Phase synchronization recovery in decompressed LWFA electron beams for free-electron lasers via undulator tapering](../papers/10-1038-s41598-026-82516-4/README.md) | Scientific Reports | [笔记](../daily/2026-11-30/notes/teng-2026-fel.md) |
+| 2026-11-30 | [Statistical analysis of crossing beam speckle fields](../papers/arxiv-2611-33483/README.md) | arXiv preprint | [笔记](../daily/2026-11-30/notes/min-roberts-2026-speckles.md) |
 | 2026-11-28 | [Enhanced laser-driven ion acceleration through electromagnetic energy coupling in annular sector targets](../papers/10-1038-s41598-026-79975-0/README.md) | Scientific Reports | [笔记](../daily/2026-11-28/notes/rezaeipandari-2026-annular.md) |
 | 2026-11-28 | [Near- and far-field centroid-oscillation diagnostics of straight and curved discharge plasma waveguides](../papers/10-1088-2058-6272-aea103/README.md) | Plasma Science and Technology | [笔记](../daily/2026-11-28/notes/man-2026-waveguide.md) |
 | 2026-11-27 | [Speckle renewal, not bandwidth alone, mitigates kinetic Raman scattering at moderate bandwidth](../papers/arxiv-2611-33971/README.md) | arXiv preprint | [笔记](../daily/2026-11-27/notes/massonlaborde-2026-speckle.md) |

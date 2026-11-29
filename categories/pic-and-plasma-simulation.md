@@ -2,11 +2,12 @@
 
 PIC 算法、动理学求解、能量守恒格式、谱方法、数值稳定性与多物理耦合。
 
-- 当前收录：275 篇
-- 索引更新时间：2026-11-29
+- 当前收录：276 篇
+- 索引更新时间：2026-11-30
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-11-30 | [Phase synchronization recovery in decompressed LWFA electron beams for free-electron lasers via undulator tapering](../papers/10-1038-s41598-026-82516-4/README.md) | Scientific Reports | [笔记](../daily/2026-11-30/notes/teng-2026-fel.md) |
 | 2026-11-28 | [Enhanced laser-driven ion acceleration through electromagnetic energy coupling in annular sector targets](../papers/10-1038-s41598-026-79975-0/README.md) | Scientific Reports | [笔记](../daily/2026-11-28/notes/rezaeipandari-2026-annular.md) |
 | 2026-11-28 | [OpenMC Modelling of Neutron Spectra in the EU DEMO HCPB Divertor and Comparison with Reference MCNP Results](../papers/10-3390-app162311775/README.md) | Applied Sciences | [笔记](../daily/2026-11-28/notes/openmc-2026-divertor.md) |
 | 2026-11-27 | [Speckle renewal, not bandwidth alone, mitigates kinetic Raman scattering at moderate bandwidth](../papers/arxiv-2611-33971/README.md) | arXiv preprint | [笔记](../daily/2026-11-27/notes/massonlaborde-2026-speckle.md) |

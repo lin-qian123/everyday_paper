@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：610 篇
-- 索引更新时间：2026-11-29
+- 当前入库论文：612 篇
+- 索引更新时间：2026-11-30
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-11-30 | [Phase synchronization recovery in decompressed LWFA electron beams for free-electron lasers via undulator tapering](./10-1038-s41598-026-82516-4/README.md) | Scientific Reports | [10.1038/s41598-026-82516-4](https://doi.org/10.1038/s41598-026-82516-4) |
+| 2026-11-30 | [Statistical analysis of crossing beam speckle fields](./arxiv-2611-33483/README.md) | arXiv preprint | [10.48550/arXiv.2611.33483](https://doi.org/10.48550/arXiv.2611.33483) |
 | 2026-11-29 | [Bypassing the Nanoampere Limit: A Thick-Target Methodology for Ultra-Low-Energy Resonances in the $^{11}$B(p,$\alpha$)2$\alpha$ Reaction](./arxiv-2611-30439/README.md) | arXiv preprint | [10.48550/arXiv.2611.30439](https://doi.org/10.48550/arXiv.2611.30439) |
 | 2026-11-29 | [A Novel Multi-Target Approach for simultaneous enhancement of brightness, intensity, and bi-spectral performance of cold neutron sources](./arxiv-2611-30086/README.md) | arXiv preprint | [10.48550/arXiv.2611.30086](https://doi.org/10.48550/arXiv.2611.30086) |
 | 2026-11-28 | [Enhanced laser-driven ion acceleration through electromagnetic energy coupling in annular sector targets](./10-1038-s41598-026-79975-0/README.md) | Scientific Reports | [10.1038/s41598-026-79975-0](https://doi.org/10.1038/s41598-026-79975-0) |

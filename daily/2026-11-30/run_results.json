@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-11-30",
+  "verified_at": "2026-11-29T23:14:11.474990+00:00",
+  "status": "fulltext_ingestion_and_index_validation_completed; publication verified separately through Git and automation memory",
+  "completed_before": 610,
+  "completed_after": 612,
+  "new_articles": 2,
+  "updated_existing_articles": 1,
+  "retry_before": 83,
+  "retry_after": 83,
+  "old_completed_objects_preserved": 609,
+  "old_updated_object": "arXiv2607.20966: Crossref formal metadata and DOI alias, old PDF/scientific version retained",
+  "all_old_retry_objects_preserved": true,
+  "pdf_count": 2,
+  "pdf_pages": 32,
+  "pdf_bytes": 5187010,
+  "source_pages_contact_reviewed_across_readers": 32,
+  "primary_reopened_paper_figures": 18,
+  "primary_reopened_equation_crops": 1,
+  "mineru_requests": 1,
+  "mineru_failure": "HTTP401/A0211 user token expired",
+  "local_extraction_fallback": true,
+  "model_or_experiment_rerun": false,
+  "index_builder": "Indexed612papers across9categories",
+  "tests": {
+    "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q",
+    "result": "7 passed",
+    "seconds": 1.08
+  },
+  "verification": "research/verification.json",
+  "publication_authorized": true,
+  "branch": "master",
+  "push_target": "origin/master",
+  "preexisting_AGENTS_change_excluded": true,
+  "evidence_limits": [
+    "FEL publisher Article in Press, not finalVOR or experiment",
+    "crossing speckles arXivv1 first11-24 not11-30 journal publication",
+    "old PRE official access403/401; Crossref metadata only; old scientific note not reaudit",
+    "source printed formula/plot discrepancies retained; no author code rerun",
+    "no new converter/photonuclear/clinical/shielding validation"
+  ]
+}

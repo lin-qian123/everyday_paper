@@ -1,0 +1,584 @@
+{
+  "crossref_status": 200,
+  "crossref": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          2
+        ]
+      ],
+      "date-time": "2026-10-02T15:54:52Z",
+      "timestamp": 1790956492711,
+      "version": "4.1.0"
+    },
+    "reference-count": 27,
+    "publisher": "American Physical Society (APS)",
+    "issue": "4",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              2
+            ]
+          ],
+          "date-time": "2026-10-02T00:00:00Z",
+          "timestamp": 1790899200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://link.aps.org/licenses/aps-default-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2027,
+              10,
+              2
+            ]
+          ],
+          "date-time": "2027-10-02T00:00:00Z",
+          "timestamp": 1822435200000
+        },
+        "content-version": "am",
+        "delay-in-days": 365,
+        "URL": "https://link.aps.org/licenses/aps-default-accepted-manuscript-license"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/100006168",
+        "name": "National Nuclear Security Administration",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "DE-NA0004144"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "DE-NA0004144"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100006168",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100008091",
+        "name": "University of Rochester",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100008091",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100000015",
+        "name": "U.S. Department of Energy",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100000015",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100006227",
+        "name": "Lawrence Livermore National Laboratory",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "DE-AC52-07NA27344"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "DE-AC52-07NA27344"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100006227",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "journals.aps.org"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Phys. Rev. E"
+    ],
+    "accepted": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          10
+        ]
+      ]
+    },
+    "DOI": "10.1103/dbsb-8lpt",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          10
+        ]
+      ],
+      "date-time": "2026-09-10T17:42:23Z",
+      "timestamp": 1789062143000
+    },
+    "update-policy": "https://doi.org/10.1103/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Statistical analysis of speckle fields"
+    ],
+    "prefix": "10.1103",
+    "volume": "114",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0004-9093-0371",
+        "authenticated-orcid": true,
+        "given": "Ian D.",
+        "family": "Min-Roberts",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/0160cpw27",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "University of Alberta"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0009-2660-3727",
+        "authenticated-orcid": true,
+        "given": "Wojciech",
+        "family": "Rozmus",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/0160cpw27",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "University of Alberta"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7584-7420",
+        "authenticated-orcid": true,
+        "given": "Pierre A.",
+        "family": "Michel",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/041nk4h53",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Lawrence Livermore National Laboratory"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "16",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          2
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "dbsb-8lptCc1R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.53.1057",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc2R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.339419",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc3R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.344101",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc4R1",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1007/978-3-031-23424-8",
+        "type": "book",
+        "volume-title": "Introduction to Laser-Plasma Interactions",
+        "author": "P. Michel",
+        "year": "2023"
+      },
+      {
+        "key": "dbsb-8lptCc5R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.860545",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc6R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.873413",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc7R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevE.107.035208",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc8R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0161176",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc9R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0245656",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc10R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0240578",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc11R1",
+        "volume-title": "Random Fields and Geometry",
+        "author": "R. J. Adler",
+        "year": "2007",
+        "type": "book"
+      },
+      {
+        "key": "dbsb-8lptCc12R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2307/1427576",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc13R1",
+        "unstructured": "While Rose and DuBois   [5] did not consider this shift due to the nature of their ansatz, Garnier   [6] introduced the corresponding effective-field correction for the RPP focal-volume problem. The present formulation generalizes this correction in terms of the spectral moments of a homogeneous complex Gaussian field.",
+        "type": "other"
+      },
+      {
+        "key": "dbsb-8lptCc14R1",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1137/1.9780898718980",
+        "type": "book",
+        "volume-title": "The Geometry of Random Fields",
+        "author": "R. J. Adler",
+        "year": "2010"
+      },
+      {
+        "key": "dbsb-8lptCc15R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1364/JOSAA.559536",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc16R1",
+        "unstructured": "If the paraxial Eq.   (3) were not transformed to retarded time coordinates, the matrix Λ˚(2) would contain off-diagonal entries. However, its determinant and eigenvalues would remain unchanged, thus the statistics would remain unchanged.",
+        "type": "other"
+      },
+      {
+        "key": "dbsb-8lptCc17R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.72.2883",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc18R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.1694654",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc19R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.859155",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc20R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0332194",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc21R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.873587",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc22R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.2337791",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc23R1",
+        "volume-title": "Plasma Scattering of Electromagnetic Radiation: Theory and Measurement Techniques",
+        "author": "D. H. Froula",
+        "year": "2010",
+        "type": "book"
+      },
+      {
+        "key": "dbsb-8lptCc24R1",
+        "unstructured": "The form factor defined by Eq.   (65) differs from the standard definition of the S(k,ω) used in the book   [23] by the factor ne0.",
+        "type": "other"
+      },
+      {
+        "key": "dbsb-8lptCc25R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1017/S0263034610000418",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc26R1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1364/OE.484290",
+        "type": "journal-article"
+      },
+      {
+        "key": "dbsb-8lptCc27R1",
+        "unstructured": "Garnier multiplied his Gaussian Kac-Rice formula [  [6], Eq. (1)] by a factor of 2 because, under his convention, the covariance is halved by working with a single real Gaussian component of the underlying complex field.",
+        "type": "other"
+      }
+    ],
+    "container-title": [
+      "Physical Review E"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://link.aps.org/accepted/10.1103/dbsb-8lpt",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "unspecified"
+      },
+      {
+        "URL": "https://link.aps.org/article/10.1103/dbsb-8lpt",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "http://harvest.aps.org/v2/journals/articles/10.1103/dbsb-8lpt/fulltext",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          2
+        ]
+      ],
+      "date-time": "2026-10-02T15:16:13Z",
+      "timestamp": 1790954173000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://link.aps.org/doi/10.1103/dbsb-8lpt"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          2
+        ]
+      ]
+    },
+    "references-count": 27,
+    "journal-issue": {
+      "issue": "4",
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            10
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.1103/dbsb-8lpt",
+    "relation": {},
+    "ISSN": [
+      "2470-0045",
+      "2470-0053"
+    ],
+    "issn-type": [
+      {
+        "value": "2470-0045",
+        "type": "print"
+      },
+      {
+        "value": "2470-0053",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          2
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2026-07-17",
+        "name": "date_received",
+        "label": "Date Received",
+        "group": {
+          "name": "publication_dates",
+          "label": "Publication dates"
+        }
+      },
+      {
+        "value": "©2026 American Physical Society. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+        "name": "copyright_statement",
+        "label": "Copyright statement",
+        "group": {
+          "name": "copyright",
+          "label": "copyright"
+        }
+      },
+      {
+        "value": "2026",
+        "name": "copyright_year",
+        "label": "Copyright year",
+        "group": {
+          "name": "copyright",
+          "label": "copyright"
+        }
+      },
+      {
+        "value": "American Physical Society",
+        "name": "copyright_holder",
+        "label": "Copyright holder",
+        "group": {
+          "name": "copyright",
+          "label": "copyright"
+        }
+      }
+    ],
+    "article-number": "045202"
+  },
+  "arxiv": {
+    "url": "https://arxiv.org/abs/2607.20966",
+    "status": 200,
+    "metadata": {
+      "citation_title": [
+        "Statistical Analysis of Speckle Fields"
+      ],
+      "citation_author": [
+        "Min-Roberts, Ian D.",
+        "Rozmus, Wojciech",
+        "Michel, Pierre A."
+      ],
+      "citation_date": [
+        "2026/07/23"
+      ],
+      "citation_online_date": [
+        "2026/07/23"
+      ],
+      "citation_pdf_url": [
+        "https://arxiv.org/pdf/2607.20966"
+      ],
+      "citation_arxiv_id": [
+        "2607.20966"
+      ],
+      "citation_abstract": [
+        "Speckles, or laser hot spots, are the intensity maxima of optically smoothed laser beams that seed instabilities, making a quantitative statistical description of speckles of interest. Earlier statistical theories estimated the number of speckles above an intensity level set for optically smoothed beams produced by random phase plates, using an ansatz that relates intensity maxima to the maxima of the real and imaginary components of the underlying complex Gaussian electric field. Here, we count speckles directly from the laser intensity field, treating it as a $\\chi_2^2$ random field and imposing the local maximum conditions without a single-component ansatz. We evaluate the theory for square, circular, annular, and Gaussian aperture spectra, and include induced spatial incoherence as a temporal smoothing mechanism. Monte Carlo simulations confirm the theory and show improved accuracy relative to the earlier ansatz-based formulation. Applications include a simple SBS reflectivity model using the resulting speckle statistics, and a comparison between speckle-driven and thermal noise density-fluctuation spectra."
+      ]
+    },
+    "publication_text": null
+  },
+  "aps": {
+    "url": "https://journals.aps.org/pre/abstract/10.1103/dbsb-8lpt",
+    "status": 403,
+    "metadata": {},
+    "publication_text": "Just a moment... Enable JavaScript and cookies to continue"
+  }
+}

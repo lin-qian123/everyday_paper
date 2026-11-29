@@ -1,0 +1,12 @@
+{
+  "restored_unrelated_legacy_wrappers": [
+    "papers/10-1088-1741-4326-aebda4/README.md",
+    "papers/10-1088-2058-6272-aec41f/README.md",
+    "papers/10-1103-33h4-lf1m/README.md",
+    "papers/10-1103-bvnj-1wmg/README.md",
+    "papers/10-1103-gg1s-rxrg/README.md",
+    "papers/10-1103-p838-2l32/README.md",
+    "papers/10-1103-yp1k-gjh9/README.md"
+  ],
+  "method": "Only existing paper wrappers whose entire diff was removal of angle brackets around space-containing paths were restored byte-for-byte from HEAD. No script changes."
+}

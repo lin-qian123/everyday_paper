@@ -1,0 +1,34 @@
+{
+  "verified_at": "2026-11-29T23:15:43.857656+00:00",
+  "status": "passed",
+  "scope": "this run changed and new nonignored files; existing AGENTS excluded",
+  "run_files": 67,
+  "markdown_files": 21,
+  "json_files": 27,
+  "markdown_ast_links": 3314,
+  "distinct_local_targets": 1129,
+  "inherited_bare_space_destinations_checked": 1130,
+  "missing_targets": [],
+  "new_bare_space_destinations": [],
+  "completed_count": 612,
+  "retry_count": 83,
+  "old_completed_objects_unchanged": 609,
+  "old_in_place_update": [
+    "10.48550/arXiv.2607.20966"
+  ],
+  "old_retry_objects_unchanged": 83,
+  "nonnull_primary_dois_unique": 608,
+  "fresh_normalized_titles_unique": 612,
+  "new_doi_alias_retry_overlap": false,
+  "figure_pixel_and_sha_checks": 19,
+  "new_pdfs_hash_unchanged": true,
+  "original_AGENTS_unchanged_excluded": true,
+  "generated_wrapper_regressions_restored": 7,
+  "tests": "7 passed in1.08s; no production code changed",
+  "limitations": [
+    "bounded discovery, not exhaustive",
+    "old single-beam VOR access restricted; Crossref identity metadata only",
+    "PDFs/layout ignored local assets, not GitHub attachments",
+    "source formula/plot discrepancies recorded; no author model/experiment reproduction"
+  ]
+}

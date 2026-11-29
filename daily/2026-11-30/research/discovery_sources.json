@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-11-29T23:03:23.120250+00:00",
+  "crossref_queries": {
+    "laser-plasma": "laser plasma acceleration",
+    "qed": "strong field quantum electrodynamics",
+    "hedp": "high energy density inertial confinement fusion",
+    "pic": "particle in cell plasma simulation",
+    "ml": "machine learning plasma physics",
+    "converter": "laser electron bremsstrahlung gamma converter target",
+    "photonuclear": "photonuclear neutron isotope laser",
+    "beam-applications": "laser ion proton irradiation radiotherapy",
+    "target-diagnostics": "laser target beam diagnostics",
+    "nuclear-materials": "nuclear reaction irradiation materials"
+  },
+  "crossref_filter": "from-online-pub-date:2026-11-29,until-online-pub-date:2026-11-30,type:journal-article",
+  "rows_per_query": 40,
+  "crossref_rows": 328,
+  "crossref_unique_dois": 238,
+  "arxiv_subjects": [
+    "physics.plasm-ph",
+    "physics.acc-ph",
+    "physics.comp-ph",
+    "physics.ins-det",
+    "physics.med-ph",
+    "nucl-ex",
+    "nucl-th",
+    "hep-ph",
+    "cs.LG",
+    "physics.app-ph"
+  ],
+  "limits": "Bounded relevance-ranked discovery, not exhaustive. Online date filters may miss accepted or print-only records."
+}

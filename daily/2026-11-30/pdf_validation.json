@@ -1,0 +1,70 @@
+{
+  "checked_at": "2026-11-29T23:06:24.351140+00:00",
+  "pdfs": [
+    {
+      "path": "daily/2026-11-30/pdfs/min-roberts-2026-speckles.pdf",
+      "bytes": 3202376,
+      "sha256": "c8eea456902b39eeff544f6eb40adc7abae77e1530de3dbf30ea8f0d96644b11",
+      "magic": "%PDF-",
+      "mime": "application/pdf",
+      "pdfinfo_pages": 17,
+      "pypdf_pages": 17,
+      "pymupdf_pages": 17,
+      "per_page_text_chars": [
+        4961,
+        4316,
+        3676,
+        2781,
+        3992,
+        3337,
+        4259,
+        4402,
+        4114,
+        2480,
+        2239,
+        4846,
+        3348,
+        3048,
+        2315,
+        3443,
+        3899
+      ],
+      "pypdf_warnings": [],
+      "pdftotext_stderr": "Syntax Warning: Mismatch between font type and embedded font file\n",
+      "local_layout_text": "daily/2026-11-30/pdfs/min-roberts-2026-speckles.txt"
+    },
+    {
+      "path": "daily/2026-11-30/pdfs/teng-2026-fel.pdf",
+      "bytes": 1984634,
+      "sha256": "5d9bc1b0efcd1365e73e6e4930c5fd3ee32d84990424d239fb20690bab5718d9",
+      "magic": "%PDF-",
+      "mime": "application/pdf",
+      "pdfinfo_pages": 15,
+      "pypdf_pages": 15,
+      "pymupdf_pages": 15,
+      "per_page_text_chars": [
+        2992,
+        5089,
+        3407,
+        2121,
+        3626,
+        3719,
+        3176,
+        2082,
+        2178,
+        3432,
+        3490,
+        3485,
+        4121,
+        5148,
+        1678
+      ],
+      "pypdf_warnings": [],
+      "pdftotext_stderr": "",
+      "local_layout_text": "daily/2026-11-30/pdfs/teng-2026-fel.txt"
+    }
+  ],
+  "mineru_status": "research/mineru_status.json",
+  "extraction_method": "local pdftotext -layout/PyMuPDF and source rendering after current MinerU HTTP401 user token expired",
+  "reference_scope": "New two works fulltext; old single-beam VOR if present identity only, not scientific re-audit"
+}

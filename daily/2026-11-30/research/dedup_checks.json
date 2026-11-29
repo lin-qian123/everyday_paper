@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-11-29T23:10:49.270405+00:00",
+  "before_completed": 610,
+  "after_completed": 612,
+  "new_works": [
+    {
+      "title": "Phase synchronization recovery in decompressed LWFA electron beams for free-electron lasers via undulator tapering",
+      "doi": "10.1038/s41598-026-82516-4",
+      "doi_or_alias_hit_before": false,
+      "normalized_title_hit_before": false,
+      "physical_scenario": "new downstream FEL taper simulation; cited prior same-team NJP2026 is a distinct publication, not aliased"
+    },
+    {
+      "title": "Statistical analysis of crossing beam speckle fields",
+      "doi": "10.48550/arXiv.2611.33483",
+      "doi_or_alias_hit_before": false,
+      "normalized_title_hit_before": false,
+      "physical_scenario": "crossing two/many beams and geometry; distinct from single-beam2607.20966 and Raman33971"
+    }
+  ],
+  "existing_work_metadata_update": "arXiv2607.20966 linked in place to Crossref PRE DOI10.1103/dbsb-8lpt; no new entry or retry",
+  "old_completed_objects_byte_semantics_preserved": 609,
+  "old_updated_object": "10.48550/arXiv.2607.20966",
+  "retry_objects_unchanged": 83,
+  "identity_fields_compared": [
+    "DOI",
+    "aliases",
+    "normalized title",
+    "source URL/arXiv ID",
+    "authors",
+    "abstract and physical scenario"
+  ]
+}

@@ -1,0 +1,1146 @@
+{
+  "query_title": "Statistical analysis of crossing beam speckle fields",
+  "url": "https://api.crossref.org/works?query.title=Statistical+analysis+of+crossing+beam+speckle+fields&rows=3",
+  "status": 200,
+  "items": [
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            2
+          ]
+        ],
+        "date-time": "2026-10-02T15:54:52Z",
+        "timestamp": 1790956492711,
+        "version": "4.1.0"
+      },
+      "reference-count": 27,
+      "publisher": "American Physical Society (APS)",
+      "issue": "4",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                2
+              ]
+            ],
+            "date-time": "2026-10-02T00:00:00Z",
+            "timestamp": 1790899200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2027,
+                10,
+                2
+              ]
+            ],
+            "date-time": "2027-10-02T00:00:00Z",
+            "timestamp": 1822435200000
+          },
+          "content-version": "am",
+          "delay-in-days": 365,
+          "URL": "https://link.aps.org/licenses/aps-default-accepted-manuscript-license"
+        }
+      ],
+      "funder": [
+        {
+          "DOI": "10.13039/100006168",
+          "name": "National Nuclear Security Administration",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "DE-NA0004144"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "DE-NA0004144"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100006168",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100008091",
+          "name": "University of Rochester",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100008091",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000015",
+          "name": "U.S. Department of Energy",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100000015",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100006227",
+          "name": "Lawrence Livermore National Laboratory",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "DE-AC52-07NA27344"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "DE-AC52-07NA27344"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100006227",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "journals.aps.org"
+        ],
+        "crossmark-restriction": true
+      },
+      "short-container-title": [
+        "Phys. Rev. E"
+      ],
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            10
+          ]
+        ]
+      },
+      "DOI": "10.1103/dbsb-8lpt",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            10
+          ]
+        ],
+        "date-time": "2026-09-10T17:42:23Z",
+        "timestamp": 1789062143000
+      },
+      "update-policy": "https://doi.org/10.1103/crossmark-policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Statistical analysis of speckle fields"
+      ],
+      "prefix": "10.1103",
+      "volume": "114",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0004-9093-0371",
+          "authenticated-orcid": true,
+          "given": "Ian D.",
+          "family": "Min-Roberts",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/0160cpw27",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "University of Alberta"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-2660-3727",
+          "authenticated-orcid": true,
+          "given": "Wojciech",
+          "family": "Rozmus",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/0160cpw27",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "University of Alberta"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7584-7420",
+          "authenticated-orcid": true,
+          "given": "Pierre A.",
+          "family": "Michel",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/041nk4h53",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Lawrence Livermore National Laboratory"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "16",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            2
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "dbsb-8lptCc1R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1103/PhysRevLett.53.1057",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc2R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1063/1.339419",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc3R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1063/1.344101",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc4R1",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1007/978-3-031-23424-8",
+          "type": "book",
+          "volume-title": "Introduction to Laser-Plasma Interactions",
+          "author": "P. Michel",
+          "year": "2023"
+        },
+        {
+          "key": "dbsb-8lptCc5R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1063/1.860545",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc6R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1063/1.873413",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc7R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1103/PhysRevE.107.035208",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc8R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1063/5.0161176",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc9R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1063/5.0245656",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc10R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1063/5.0240578",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc11R1",
+          "volume-title": "Random Fields and Geometry",
+          "author": "R. J. Adler",
+          "year": "2007",
+          "type": "book"
+        },
+        {
+          "key": "dbsb-8lptCc12R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2307/1427576",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc13R1",
+          "unstructured": "While Rose and DuBois   [5] did not consider this shift due to the nature of their ansatz, Garnier   [6] introduced the corresponding effective-field correction for the RPP focal-volume problem. The present formulation generalizes this correction in terms of the spectral moments of a homogeneous complex Gaussian field.",
+          "type": "other"
+        },
+        {
+          "key": "dbsb-8lptCc14R1",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1137/1.9780898718980",
+          "type": "book",
+          "volume-title": "The Geometry of Random Fields",
+          "author": "R. J. Adler",
+          "year": "2010"
+        },
+        {
+          "key": "dbsb-8lptCc15R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1364/JOSAA.559536",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc16R1",
+          "unstructured": "If the paraxial Eq.   (3) were not transformed to retarded time coordinates, the matrix Λ˚(2) would contain off-diagonal entries. However, its determinant and eigenvalues would remain unchanged, thus the statistics would remain unchanged.",
+          "type": "other"
+        },
+        {
+          "key": "dbsb-8lptCc17R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1103/PhysRevLett.72.2883",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc18R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1063/1.1694654",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc19R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1063/1.859155",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc20R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1063/5.0332194",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc21R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1063/1.873587",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc22R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1063/1.2337791",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc23R1",
+          "volume-title": "Plasma Scattering of Electromagnetic Radiation: Theory and Measurement Techniques",
+          "author": "D. H. Froula",
+          "year": "2010",
+          "type": "book"
+        },
+        {
+          "key": "dbsb-8lptCc24R1",
+          "unstructured": "The form factor defined by Eq.   (65) differs from the standard definition of the S(k,ω) used in the book   [23] by the factor ne0.",
+          "type": "other"
+        },
+        {
+          "key": "dbsb-8lptCc25R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1017/S0263034610000418",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc26R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1364/OE.484290",
+          "type": "journal-article"
+        },
+        {
+          "key": "dbsb-8lptCc27R1",
+          "unstructured": "Garnier multiplied his Gaussian Kac-Rice formula [  [6], Eq. (1)] by a factor of 2 because, under his convention, the covariance is halved by working with a single real Gaussian component of the underlying complex field.",
+          "type": "other"
+        }
+      ],
+      "container-title": [
+        "Physical Review E"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://link.aps.org/accepted/10.1103/dbsb-8lpt",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "unspecified"
+        },
+        {
+          "URL": "https://link.aps.org/article/10.1103/dbsb-8lpt",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "http://harvest.aps.org/v2/journals/articles/10.1103/dbsb-8lpt/fulltext",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            2
+          ]
+        ],
+        "date-time": "2026-10-02T15:16:13Z",
+        "timestamp": 1790954173000
+      },
+      "score": 33.098503,
+      "resource": {
+        "primary": {
+          "URL": "https://link.aps.org/doi/10.1103/dbsb-8lpt"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            2
+          ]
+        ]
+      },
+      "references-count": 27,
+      "journal-issue": {
+        "issue": "4",
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              10
+            ]
+          ]
+        }
+      },
+      "URL": "https://doi.org/10.1103/dbsb-8lpt",
+      "ISSN": [
+        "2470-0045",
+        "2470-0053"
+      ],
+      "issn-type": [
+        {
+          "value": "2470-0045",
+          "type": "print"
+        },
+        {
+          "value": "2470-0053",
+          "type": "electronic"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            2
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "2026-07-17",
+          "name": "date_received",
+          "label": "Date Received",
+          "group": {
+            "name": "publication_dates",
+            "label": "Publication dates"
+          }
+        },
+        {
+          "value": "©2026 American Physical Society. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+          "name": "copyright_statement",
+          "label": "Copyright statement",
+          "group": {
+            "name": "copyright",
+            "label": "copyright"
+          }
+        },
+        {
+          "value": "2026",
+          "name": "copyright_year",
+          "label": "Copyright year",
+          "group": {
+            "name": "copyright",
+            "label": "copyright"
+          }
+        },
+        {
+          "value": "American Physical Society",
+          "name": "copyright_holder",
+          "label": "Copyright holder",
+          "group": {
+            "name": "copyright",
+            "label": "copyright"
+          }
+        }
+      ],
+      "article-number": "045202"
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            7
+          ]
+        ],
+        "date-time": "2026-10-07T05:01:18Z",
+        "timestamp": 1791349278913,
+        "version": "4.3.1"
+      },
+      "reference-count": 13,
+      "publisher": "SPIE",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2015,
+            8,
+            24
+          ]
+        ]
+      },
+      "DOI": "10.1117/12.2195472",
+      "type": "proceedings-article",
+      "created": {
+        "date-parts": [
+          [
+            2015,
+            8,
+            24
+          ]
+        ],
+        "date-time": "2015-08-24T03:59:41Z",
+        "timestamp": 1440388781000
+      },
+      "page": "96601B",
+      "source": "Crossref",
+      "is-referenced-by-count": 5,
+      "title": [
+        "Speckle fields polarimetry: statistical analysis and polarization singularities measurements"
+      ],
+      "prefix": "10.1117",
+      "volume": "9660",
+      "author": [
+        {
+          "given": "Jan",
+          "family": "Dupont",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xavier",
+          "family": "Orlik",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "189",
+      "reference": [
+        {
+          "issue": "1605",
+          "key": "c1",
+          "first-page": "165",
+          "article-title": "Dislocations in wave trains",
+          "volume": "336",
+          "author": "Nye",
+          "year": "1974"
+        },
+        {
+          "key": "c2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1364/OE.22.024133"
+        },
+        {
+          "key": "c3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1364/OE.23.006041"
+        },
+        {
+          "key": "c4",
+          "first-page": "32",
+          "article-title": "Polarized light",
+          "author": "Goldstein",
+          "year": "2003"
+        },
+        {
+          "key": "c5",
+          "first-page": "25",
+          "article-title": "Speckle phenomena in optics. Theory and applications",
+          "author": "Goodman",
+          "year": "2006"
+        },
+        {
+          "key": "c6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/0305-4470/11/8/009"
+        },
+        {
+          "key": "c7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1364/OL.28.001475"
+        },
+        {
+          "key": "c8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1364/JOSAB.31.000A56"
+        },
+        {
+          "key": "c9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1364/JOSAB.31.000A40"
+        },
+        {
+          "key": "c10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1103/PhysRevLett.100.203902"
+        },
+        {
+          "issue": "1847",
+          "key": "c11",
+          "first-page": "447",
+          "article-title": "Singularities in the transverse fields of electromagnetic waves. II. Observations on the electric field",
+          "volume": "414",
+          "author": "Hajnal",
+          "year": "1987"
+        },
+        {
+          "key": "c12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1364/OL.33.002572"
+        },
+        {
+          "key": "c13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1364/OE.18.015832"
+        }
+      ],
+      "event": {
+        "name": "SPECKLE 2015: VI International Conference on Speckle Metrology",
+        "location": "Guanajuato, Mexico"
+      },
+      "container-title": [
+        "SPIE Proceedings",
+        "SPECKLE 2015: VI International Conference on Speckle Metrology"
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2018,
+            9,
+            29
+          ]
+        ],
+        "date-time": "2018-09-29T03:52:44Z",
+        "timestamp": 1538193164000
+      },
+      "score": 27.76245,
+      "resource": {
+        "primary": {
+          "URL": "http://proceedings.spiedigitallibrary.org/proceeding.aspx?doi=10.1117/12.2195472"
+        }
+      },
+      "editor": [
+        {
+          "given": "Fernando",
+          "family": "Mendoza Santoyo",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "editor"
+            }
+          ]
+        },
+        {
+          "given": "Eugenio R.",
+          "family": "Mendez",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "editor"
+            }
+          ]
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            8,
+            24
+          ]
+        ]
+      },
+      "references-count": 13,
+      "URL": "https://doi.org/10.1117/12.2195472",
+      "ISSN": [
+        "0277-786X"
+      ],
+      "issn-type": [
+        {
+          "value": "0277-786X",
+          "type": "print"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2015,
+            8,
+            24
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            3
+          ]
+        ],
+        "date-time": "2025-09-03T10:59:23Z",
+        "timestamp": 1756897163892
+      },
+      "reference-count": 15,
+      "publisher": "Optica Publishing Group",
+      "issue": "5",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1985-05-01T00:00:00Z",
+            "timestamp": 483753600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.1364/OA_License_v1#VOR"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                1985,
+                5,
+                1
+              ]
+            ],
+            "date-time": "1985-05-01T00:00:00Z",
+            "timestamp": 483753600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://opg.optica.org/policies/opg-tdm-policy.json"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "J. Opt. Soc. Am. A"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            1985,
+            5,
+            1
+          ]
+        ]
+      },
+      "DOI": "10.1364/josaa.2.000657",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2008,
+            11,
+            5
+          ]
+        ],
+        "date-time": "2008-11-05T23:17:54Z",
+        "timestamp": 1225927074000
+      },
+      "page": "657",
+      "source": "Crossref",
+      "is-referenced-by-count": 32,
+      "title": [
+        "Statistical analysis of one-beam subjective laser-speckle interferometry"
+      ],
+      "prefix": "10.1364",
+      "volume": "2",
+      "author": [
+        {
+          "given": "D. W.",
+          "family": "Li",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "J. B.",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "F. P.",
+          "family": "Chiang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "member": "285",
+      "published-online": {
+        "date-parts": [
+          [
+            1985,
+            5,
+            1
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "josaa-2-5-657-R1",
+          "doi-asserted-by": "crossref",
+          "first-page": "101",
+          "DOI": "10.1080/713818071",
+          "volume": "15",
+          "author": "Burch",
+          "year": "1968",
+          "journal-title": "Opt. Acta"
+        },
+        {
+          "key": "josaa-2-5-657-R2",
+          "doi-asserted-by": "crossref",
+          "first-page": "253",
+          "DOI": "10.1080/713818559",
+          "volume": "19",
+          "author": "Archbold",
+          "year": "1972",
+          "journal-title": "Opt. Acta"
+        },
+        {
+          "key": "josaa-2-5-657-R3",
+          "doi-asserted-by": "crossref",
+          "first-page": "2205",
+          "DOI": "10.1364/AO.15.002205",
+          "volume": "15",
+          "author": "Khetan",
+          "year": "1976",
+          "journal-title": "Appl. Opt."
+        },
+        {
+          "key": "josaa-2-5-657-R4",
+          "first-page": "27",
+          "volume": "3",
+          "author": "Chiang",
+          "year": "1978",
+          "journal-title": "Solid Mech. Archives"
+        },
+        {
+          "key": "josaa-2-5-657-R5",
+          "first-page": "379",
+          "volume": "21",
+          "author": "Chiang",
+          "year": "1982",
+          "journal-title": "Opt. Eng."
+        },
+        {
+          "key": "josaa-2-5-657-R6",
+          "doi-asserted-by": "crossref",
+          "first-page": "247",
+          "DOI": "10.1364/JOSA.55.000247",
+          "volume": "55",
+          "author": "Goldfischer",
+          "year": "1965",
+          "journal-title": "J. Opt. Soc. Am."
+        },
+        {
+          "key": "josaa-2-5-657-R7",
+          "doi-asserted-by": "crossref",
+          "first-page": "761",
+          "DOI": "10.1080/713818245",
+          "volume": "17",
+          "author": "Dainty",
+          "year": "1970",
+          "journal-title": "Opt. Acta"
+        },
+        {
+          "key": "josaa-2-5-657-R8",
+          "doi-asserted-by": "crossref",
+          "first-page": "1359",
+          "DOI": "10.1080/713820454",
+          "volume": "28",
+          "author": "Yamaguchi",
+          "year": "1981",
+          "journal-title": "Opt. Acta"
+        },
+        {
+          "key": "josaa-2-5-657-R9",
+          "doi-asserted-by": "crossref",
+          "first-page": "81",
+          "DOI": "10.1364/JOSAA.1.000081",
+          "volume": "1",
+          "author": "Yamaguchi",
+          "year": "1984",
+          "journal-title": "J. Opt. Soc. Am. A"
+        },
+        {
+          "key": "josaa-2-5-657-R10",
+          "doi-asserted-by": "crossref",
+          "first-page": "845",
+          "DOI": "10.1364/JOSAA.1.000845",
+          "volume": "1",
+          "author": "Chen",
+          "year": "1984",
+          "journal-title": "J. Opt. Soc. Am. A"
+        },
+        {
+          "key": "josaa-2-5-657-R11",
+          "doi-asserted-by": "crossref",
+          "first-page": "1742",
+          "DOI": "10.1364/JOSA.68.001742",
+          "volume": "68",
+          "author": "Pedretti",
+          "year": "1978",
+          "journal-title": "J. Opt. Soc. Am."
+        },
+        {
+          "key": "josaa-2-5-657-R12",
+          "doi-asserted-by": "crossref",
+          "first-page": "207",
+          "DOI": "10.1016/0030-3992(80)90121-8",
+          "volume": "12",
+          "author": "Kaufmann",
+          "year": "1980",
+          "journal-title": "Opt. Laser Technol."
+        },
+        {
+          "key": "josaa-2-5-657-R13",
+          "doi-asserted-by": "crossref",
+          "first-page": "579",
+          "DOI": "10.1088/0022-3735/13/5/027",
+          "volume": "13",
+          "author": "Kaufman",
+          "year": "1980",
+          "journal-title": "J. Phys. E"
+        },
+        {
+          "key": "josaa-2-5-657-R14",
+          "doi-asserted-by": "crossref",
+          "first-page": "2191",
+          "DOI": "10.1364/AO.19.002191",
+          "volume": "19",
+          "author": "Ineichen",
+          "year": "1980",
+          "journal-title": "Appl. Opt."
+        },
+        {
+          "key": "josaa-2-5-657-R15",
+          "doi-asserted-by": "crossref",
+          "first-page": "181",
+          "DOI": "10.1007/BF02327597",
+          "volume": "20",
+          "author": "Parks",
+          "year": "1980",
+          "journal-title": "Exp. Mech."
+        }
+      ],
+      "container-title": [
+        "Journal of the Optical Society of America A"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://www.osapublishing.org/viewmedia.cfm?URI=josaa-2-5-657&seq=0",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2024,
+            7,
+            18
+          ]
+        ],
+        "date-time": "2024-07-18T20:34:53Z",
+        "timestamp": 1721334893000
+      },
+      "score": 27.507296,
+      "resource": {
+        "primary": {
+          "URL": "https://opg.optica.org/abstract.cfm?URI=josaa-2-5-657"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            1985,
+            5,
+            1
+          ]
+        ]
+      },
+      "references-count": 15,
+      "journal-issue": {
+        "issue": "5",
+        "published-online": {
+          "date-parts": [
+            [
+              1985
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              1985
+            ]
+          ]
+        }
+      },
+      "URL": "https://doi.org/10.1364/josaa.2.000657",
+      "ISSN": [
+        "1084-7529",
+        "1520-8532"
+      ],
+      "issn-type": [
+        {
+          "value": "1084-7529",
+          "type": "print"
+        },
+        {
+          "value": "1520-8532",
+          "type": "electronic"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1985,
+            5,
+            1
+          ]
+        ]
+      }
+    }
+  ]
+}

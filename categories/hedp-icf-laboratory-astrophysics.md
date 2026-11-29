@@ -2,11 +2,12 @@
 
 HEDP、惯性约束聚变、冲击、辐射输运、等离子体不稳定性与实验室天体物理。
 
-- 当前收录：151 篇
-- 索引更新时间：2026-11-29
+- 当前收录：152 篇
+- 索引更新时间：2026-11-30
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-11-30 | [Statistical analysis of crossing beam speckle fields](../papers/arxiv-2611-33483/README.md) | arXiv preprint | [笔记](../daily/2026-11-30/notes/min-roberts-2026-speckles.md) |
 | 2026-11-27 | [Speckle renewal, not bandwidth alone, mitigates kinetic Raman scattering at moderate bandwidth](../papers/arxiv-2611-33971/README.md) | arXiv preprint | [笔记](../daily/2026-11-27/notes/massonlaborde-2026-speckle.md) |
 | 2026-11-27 | [Plasma transport by carrier electrons: Nernst advection beyond the heat-flow analogy due to kinetic stress](../papers/arxiv-2611-34766/README.md) | arXiv preprint | [笔记](../daily/2026-11-27/notes/walsh-2026-nernst.md) |
 | 2026-11-26 | [Long wave infrared laser platform for plasma studies relevant to inertial fusion](../papers/10-3389-fphy-2026-1969078/README.md) | Frontiers in Physics | [笔记](../daily/2026-11-26/notes/pogorelsky-2026-lwir.md) |
