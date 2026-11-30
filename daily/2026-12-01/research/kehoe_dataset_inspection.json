@@ -1,0 +1,116 @@
+{
+  "doi": "10.17034/34808991.v1",
+  "files": [
+    {
+      "name": "Epoch zip.zip",
+      "url": "https://ndownloader.figshare.com/files/70738041",
+      "http": 200,
+      "bytes": 30044,
+      "sha256": "cae707e3eebcb845c990d667fe92e227dbf2ef25646ef676ebc6318b7e3f4d7a",
+      "md5_verified": true,
+      "files": [
+        "EPOCH/",
+        "EPOCH/5PW/",
+        "EPOCH/10PW/",
+        "EPOCH/1PW/",
+        "EPOCH/0.3PW/",
+        "EPOCH/7PW/",
+        "EPOCH/3PW/",
+        "EPOCH/Heating/",
+        "EPOCH/5PW/Optimal.deck",
+        "EPOCH/5PW/CP-UT.deck",
+        "EPOCH/10PW/Optimal.deck",
+        "EPOCH/10PW/CP-UT.deck",
+        "EPOCH/1PW/Optimal_3D.deck",
+        "EPOCH/1PW/Optimal_2D.deck",
+        "EPOCH/1PW/CP-UT.deck",
+        "EPOCH/0.3PW/Optimal.deck",
+        "EPOCH/0.3PW/CP-UT.deck",
+        "EPOCH/7PW/Optimal.deck",
+        "EPOCH/7PW/CP-UT.deck",
+        "EPOCH/3PW/Optimal.deck",
+        "EPOCH/3PW/CP-UT.deck",
+        "EPOCH/Heating/Heating.deck"
+      ]
+    },
+    {
+      "name": "Python zip.zip",
+      "url": "https://ndownloader.figshare.com/files/70738044",
+      "http": 200,
+      "bytes": 9792,
+      "sha256": "487fc6ba9aa26a55fb249b299204b445b85f27c228dd6719fc42aafd609a9b12",
+      "md5_verified": true,
+      "files": [
+        "Python/",
+        "Python/ModelFitting.py",
+        "Python/VelTime.py",
+        "Python/SpectraComparison.py",
+        "Python/ProtonDensityEField.py",
+        "Python/Scaling_I.py"
+      ]
+    },
+    {
+      "name": "README.txt",
+      "url": "https://ndownloader.figshare.com/files/70738047",
+      "http": 200,
+      "bytes": 19721,
+      "sha256": "b4f6c2ef623a14f9bcc736ea7cdfd3d1c93416a4a3551ca8a13fcb4d3f077263",
+      "md5_verified": true
+    }
+  ],
+  "scope": "archives checked and listing inspected; selected figure scripts and README statically inspected, not executed; full simulation outputs not provided by this archive",
+  "static_excerpts": {
+    "VelTime.py": {
+      "sha256": "116fea634c3ce9c361a9247f1e926d09b1cd17f3f528747c91a545a8c7f1fe58",
+      "ranges": [
+        {
+          "start": 94,
+          "end": 104,
+          "text": "    y_args = np.argwhere(abs(y) <= 0.5)\n    eden_grid = np.array(data.Derived_Number_Density_electron.data) / den_crit\n    pden_grid = np.array(data.Derived_Number_Density_proton.data) / den_crit\n    cden_grid = np.array(data.Derived_Number_Density_carbon.data) / den_crit\n    eden_line.append(np.reshape(np.mean(eden_grid[:, y_args], axis=1), x.shape))\n    pden_line.append(np.reshape(np.mean(pden_grid[:, y_args], axis=1), x.shape))\n    cden_line.append(np.reshape(np.mean(cden_grid[:, y_args], axis=1), x.shape))\n    ekbar = np.array(data.Derived_Average_Particle_Energy_electron.data) / 1.602e-13  # Convert to MeV\n    gamma = 1 + (ekbar / 0.511)  # Convert to gamma factor\n    gamma_line.append(np.reshape(np.mean(gamma[:, y_args], axis=1), x.shape))\n    px = np.array(data.Particles_Px_subset_filter_proton.data)"
+        },
+        {
+          "start": 164,
+          "end": 169,
+          "text": "rho = ((e_density) * me * den_crit) + (p_density * mp * den_crit) + (c_density * (12*mp) * den_crit)\nvr_hb = v_hb(rho, Intensity[1])\n\nv_f = v_las(e_density2, a0[1])\n\nt = np.argwhere(MovingAverage(e_density2/g_factor, 3)[6:-10]<1)[0][0] + 5"
+        }
+      ]
+    },
+    "SpectraComparison.py": {
+      "sha256": "b81446ab0e256637bb8d199c8cd79fa76fa4970c0b0f72911118a58f6e67c262",
+      "ranges": [
+        {
+          "start": 14,
+          "end": 41,
+          "text": "def EnergyDist(data):\n    px = data.Particles_Px_subset_particles_proton.data[:]\n    py = data.Particles_Py_subset_particles_proton.data[:]\n    pz = data.Particles_Pz_subset_particles_proton.data[:]\n    weights = data.Particles_Weight_subset_particles_proton.data[:]\n    P = np.sqrt(px**2 + py**2 + pz**2)\n    eng = (np.sqrt((938.272*1.6e-13)**2 + (P**2*3e8**2))-(938.272*1.6e-13)) /1.6e-13 # in MeV/nucleon\n    infargs = np.isinf(eng)\n    eng = eng[~infargs]\n    weights = weights[~infargs]\n    eng_edges = np.linspace(np.nanmin(eng), np.nanmax(eng), 501)\n    de = eng_edges[1] - eng_edges[0]\n    eng_grid = (eng_edges[:-1] + eng_edges[1:]) / 2\n    spec, _ = np.histogram(eng, bins=eng_grid.shape[0], weights=weights, range=(eng_grid[0], eng_grid[-1]))\n    spec = spec / de  # convert to counts per MeV\n    return spec, eng_grid\n\ntimestep = 83\nsim = sh.getData(f'../EPOCH/1PW/2D/{timestep:04d}.sdf')\none_2D_IS_flux = np.array(sim.dist_fn_spectra_proton.data) * 1e-6 # correct for missing third dimension in particle binning\none_2D_IS_eng = np.array(sim.dist_fn_spectra_proton.grid.data)[0, :] / 1.6E-13 # in MeV\none_2D_IS_ang = np.array(sim.dist_fn_xy_energy_proton.data) * 1e-6 # correct for missing third dimension in particle binning\nangles = np.array(sim.dist_fn_xy_energy_proton.grid.data[0])\n\ntimestep = 38\nsim = sh.getData(f'../EPOCH/1PW/3D/{timestep:04d}.sdf')\none_3D_IS_flux, one_3D_IS_eng = EnergyDist(sim)\n"
+        }
+      ]
+    },
+    "Optimal_3D.deck": {
+      "sha256": "609b09350b80d4c55db9305f860cbd45578ba75fc2d132f7e940b416fa375ca0",
+      "ranges": [
+        {
+          "start": 1,
+          "end": 38,
+          "text": "begin:constant\n  peta = 1/femto\n  massProton = 1836.0\n  w_conv = 2 * sqrt(loge(2)) # conversion factor for Gaussians: fwhm = w * conv\n\n  lambda0=800.0 *nano\n  peak_power = 1 *peta\n  fwhm_I = 3.5 * micron\n  tau_fwhm_I = 40 * femto\n  peak_intensity = (peak_power * 0.4) / (pi * (3.5e-4/2)^2)\n  angle = 0\n\n  omega= 2.0*pi*c/lambda0\n  cycle = lambda0/c\n  den_crit = critical(omega)\n\n  d_x = 10*nano\n  d_y = 50*nano\n  xMax = 30.0 *micron\n  xMin = -5*micron\n  yMax = 7.5 *micron\n  yMin = -7.5 *micron\n  n_x = (xMax-xMin)/d_x\n  n_y = (yMax-yMin)/d_y\n\n  electron_density = 13.093782098882505*den_crit\n  target_thickness = 1.1021463079031464 *micron\n  RSL = 7.763695279223601 *micron\n  FSL = 1 *micron\n  temp = 0\n \n  x_spot = abs(xMin) # Distance from x_min to spot\n  y_len = 15.0 *micron\n  npart_ion = 5\n  npart_electron = npart_ion * 2\n\n  carbon_density =   electron_density / 7\n  proton_density =   electron_density / 7"
+        }
+      ]
+    },
+    "kehoe-dataset-README.txt": {
+      "sha256": "b4f6c2ef623a14f9bcc736ea7cdfd3d1c93416a4a3551ca8a13fcb4d3f077263",
+      "ranges": [
+        {
+          "start": 130,
+          "end": 135,
+          "text": "- 10PW/Optimal.deck\n- Heating/Heating.deck\n\nSimulation description:\nThe 2D and 3D simulations were performed with EPOCH. The target in each simulation consists of a CH plasma. In the Ion Surfing mechanism (input decks named 'Optimal.deck') consist of proton and carbon species of equal density and a particles-per-cell (PPC) value, PPC=25 and are fully neutralised by an equal charge electron plasma using PPC=175. The optimal density profile parameters are set in each input file, respective of laser power. In the CP-UT scheme (input decks named 'CP-UT.deck') a 200 nc, ultrathin, CH plasma (modelling an unperturbed plastic foil), PPC=400 for ion species and PPC=2,800 for electron species was used with thicknesses of 5, 60, 105, 130, 160 and 190 nm, with respect to increasing laser power. For the heating simulation, a 100 nm, flat plastic foil is irradiated by a 2.0 ps full-width-at-half-maximum (FWHM), 1.0 × 1017 W/cm2 laser pulse, incident on the front surface and has ionisation and collisions accounted for.\n"
+        }
+      ]
+    }
+  },
+  "findings": [
+    "VelTime.py uses electron density normalized to nc divided by mean-energy gamma; printed main-text gamma*ne<1 disagrees with script",
+    "2D spectra multiplied by 1e-6, so quoted particles/MeV adopt an implicit 1um third-dimension convention",
+    "3D deck has n0=13.093782nc, ls=1.102146um, RSL=7.763695um, dx10nm/dy=dz50nm, ions5PPC/electrons10PPC; not identical Table I 1PW optimum",
+    "3D deck peak_intensity=(peak_power*0.4)/(pi*(3.5e-4/2)^2); mapping to quoted power/laser energy not closed locally",
+    "Dataset README heating100nm/2ps/1e17Wcm2 differs main190nm/2.5ps/8e17Wcm2. No outputs or simulations rerun."
+  ]
+}

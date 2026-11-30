@@ -2,11 +2,14 @@
 
 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。
 
-- 当前收录：165 篇
-- 索引更新时间：2026-11-30
+- 当前收录：168 篇
+- 索引更新时间：2026-12-01
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-01 | [Synchronized laser-driven ion acceleration in a tailored density profile](../papers/10-1103-79kq-8mpn/README.md) | Physical Review E | [笔记](../daily/2026-12-01/notes/kehoe-2026-synchronized.md) |
+| 2026-12-01 | [Fractional velocity particles and momentum halos in high-intensity beam linacs](../papers/10-1103-znzk-8ryz/README.md) | Physical Review Accelerators and Beams | [笔记](../daily/2026-12-01/notes/takayama-2026-halos.md) |
+| 2026-12-01 | [Accurate PIC Simulation of Ion Optics using p-Adaptation on Tetrahedral Meshes](../papers/arxiv-2611-37576/README.md) | arXiv preprint | [笔记](../daily/2026-12-01/notes/ellenberger-2026-pic-optics.md) |
 | 2026-11-30 | [Phase synchronization recovery in decompressed LWFA electron beams for free-electron lasers via undulator tapering](../papers/10-1038-s41598-026-82516-4/README.md) | Scientific Reports | [笔记](../daily/2026-11-30/notes/teng-2026-fel.md) |
 | 2026-11-29 | [Bypassing the Nanoampere Limit: A Thick-Target Methodology for Ultra-Low-Energy Resonances in the $^{11}$B(p,$\alpha$)2$\alpha$ Reaction](../papers/arxiv-2611-30439/README.md) | arXiv preprint | [笔记](../daily/2026-11-29/notes/luo-2026-boron.md) |
 | 2026-11-29 | [A Novel Multi-Target Approach for simultaneous enhancement of brightness, intensity, and bi-spectral performance of cold neutron sources](../papers/arxiv-2611-30086/README.md) | arXiv preprint | [笔记](../daily/2026-11-29/notes/ioffe-2026-multitarget.md) |

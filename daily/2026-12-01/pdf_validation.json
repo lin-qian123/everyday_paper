@@ -1,0 +1,83 @@
+{
+  "checked_at": "2026-11-30T23:01:02.515737+00:00",
+  "pdfs": [
+    {
+      "path": "daily/2026-12-01/pdfs/ellenberger-2026-pic-optics.pdf",
+      "bytes": 1421592,
+      "sha256": "002bc0fd8e605c8e2663c0918e18a72f8b54952a9f6d3bec031f73dedfa6e093",
+      "magic": "%PDF-",
+      "mime": "application/pdf",
+      "pdfinfo_pages": 8,
+      "pypdf_pages": 8,
+      "pymupdf_pages": 8,
+      "per_page_text_chars": [
+        2491,
+        3350,
+        1804,
+        2008,
+        2256,
+        2570,
+        2528,
+        2229
+      ],
+      "pypdf_warnings": "",
+      "pdftotext_stderr": "Syntax Warning: Mismatch between font type and embedded font file\n",
+      "local_layout_text": "daily/2026-12-01/pdfs/ellenberger-2026-pic-optics.txt"
+    },
+    {
+      "path": "daily/2026-12-01/pdfs/kehoe-2026-synchronized.pdf",
+      "bytes": 930137,
+      "sha256": "fb85c6fa9aa13c2d89a03a53b7c4cc82b844fb9c63607cb98d9fef90d941a931",
+      "magic": "%PDF-",
+      "mime": "application/pdf",
+      "pdfinfo_pages": 7,
+      "pypdf_pages": 7,
+      "pymupdf_pages": 7,
+      "per_page_text_chars": [
+        5264,
+        5962,
+        5891,
+        3863,
+        6169,
+        6626,
+        1509
+      ],
+      "pypdf_warnings": "",
+      "pdftotext_stderr": "",
+      "local_layout_text": "daily/2026-12-01/pdfs/kehoe-2026-synchronized.txt"
+    },
+    {
+      "path": "daily/2026-12-01/pdfs/takayama-2026-halos.pdf",
+      "bytes": 2291150,
+      "sha256": "280c268e03284a7f1d04c50c34b48054a9bd6545ae3b1a0f61579ef2287696bb",
+      "magic": "%PDF-",
+      "mime": "application/pdf",
+      "pdfinfo_pages": 12,
+      "pypdf_pages": 12,
+      "pymupdf_pages": 12,
+      "per_page_text_chars": [
+        4693,
+        5911,
+        1764,
+        4500,
+        3270,
+        2796,
+        4208,
+        1166,
+        5421,
+        2735,
+        3132,
+        4097
+      ],
+      "pypdf_warnings": "",
+      "pdftotext_stderr": "",
+      "local_layout_text": "daily/2026-12-01/pdfs/takayama-2026-halos.txt"
+    }
+  ],
+  "mineru": {
+    "requests_this_run": 0,
+    "last_known_status": "2026-11-30 actual request HTTP401 A0211 user token expired; no new credential evidence, not retested"
+  },
+  "extraction_method": "local pdftotext-layout/PyMuPDF and original page rendering fallback",
+  "review_scope": "source text and figure review recorded separately; no author code or experiment rerun"
+}

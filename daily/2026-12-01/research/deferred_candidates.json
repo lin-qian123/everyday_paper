@@ -1,0 +1,31 @@
+{
+  "status": "metadata only/unread, no PDF attempt and not failed-download retries",
+  "items": [
+    {
+      "arxiv_id": "2611.24653",
+      "reason": "prior activation nuclear-data report, v2metadata refreshed only"
+    },
+    {
+      "arxiv_id": "2611.27760",
+      "reason": "prior ICF hot-layer v1metadata refreshed only"
+    },
+    {
+      "arxiv_id": "2611.35663",
+      "reason": "fresh simulation RL multivariable tokamak control, metadata only"
+    },
+    {
+      "arxiv_id": "2611.36156",
+      "reason": "fresh edge-turbulence ML framework, metadata only"
+    },
+    {
+      "arxiv_id": "2611.36107",
+      "reason": "fresh184W(n,2n gamma) cross-section experiment lead, not read"
+    }
+  ],
+  "formal_metadata_only": [
+    "10.3390/app162311897",
+    "10.1364/oe.614621",
+    "10.1103/xscl-p49p"
+  ],
+  "no_inference_of_exhaustiveness": true
+}

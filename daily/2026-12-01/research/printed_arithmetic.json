@@ -1,0 +1,31 @@
+{
+  "pic_runtime": {
+    "uniform_p4_hours": 15,
+    "adapted_hours": 5,
+    "remaining_fraction": 0.3333333333333333,
+    "reduction_fraction": 0.6666666666666667,
+    "speedup": 3.0,
+    "paper_claim": "about33% runtime reduction; inconsistent with printed hours"
+  },
+  "oxygen_speed_m_s": {
+    "5": 7765.522042844788,
+    "5000": 245567.3687563319,
+    "20000": 491134.7375126638
+  },
+  "kehoe_cutoff_ratios": {
+    "0.3PW": 1.3650793650793651,
+    "1PW": 1.7245283018867925,
+    "3PW": 2.579654510556622,
+    "5PW": 2.2534142640364188,
+    "7PW": 2.8435462842242503,
+    "10PW": 2.5186074429771907
+  },
+  "halo_sync_degrees": {
+    "1": 20.0,
+    "2": 4.905067023103817,
+    "3": 2.1778922803669207,
+    "4": 1.2248627145129476,
+    "5": 0.7838768824513169
+  },
+  "scope": "arithmetic of published values only; not a model or experimental reproduction"
+}

@@ -1,0 +1,796 @@
+[
+  {
+    "reference-count": 50,
+    "publisher": "American Physical Society (APS)",
+    "issue": "5",
+    "short-container-title": [
+      "Phys. Rev. E"
+    ],
+    "accepted": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          22
+        ]
+      ]
+    },
+    "abstract": "<jats:p>\n                    Overcoming current limitations on laser-driven ion energies requires the development of advanced acceleration mechanisms with enhanced efficiency. Here, we present particle-in-cell simulations of a hybrid ion acceleration scheme based on optically tailored plasma density profiles. Ions are initially preaccelerated in a near-critical density plasma slab via hole-boring radiation pressure acceleration, before being self-injected into an electrostatic field, copropagating with the driving laser pulse, in a relativistically underdense rear-surface density gradient. This phase matched configuration enables sustained ion acceleration over an extended plasma length. Using Bayesian optimization, we tailor the density profile for a fixed laser power, achieving\n                    <a:math xmlns:a=\"http://www.w3.org/1998/Math/MathML\">\n                      <a:mrow>\n                        <a:mn>2</a:mn>\n                        <a:mspace width=\"0.16em\"/>\n                        <a:mi>GeV</a:mi>\n                      </a:mrow>\n                    </a:math>\n                    maximum proton energies with currently achievable laser parameters. Compared with laser acceleration from ultrathin foils, the maximum proton energy exhibits a markedly steeper scaling with laser intensity, highlighting the potential of target density tailoring for next-generation laser-driven ion sources.\n                  </jats:p>",
+    "DOI": "10.1103/79kq-8mpn",
+    "type": "journal-article",
+    "update-policy": "https://doi.org/10.1103/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Synchronized laser-driven ion acceleration in a tailored density profile"
+    ],
+    "prefix": "10.1103",
+    "volume": "114",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0002-8399-8234",
+        "authenticated-orcid": true,
+        "given": "N.",
+        "family": "Kehoe",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/00hswnk62",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Queen's University Belfast"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1044-1534",
+        "authenticated-orcid": true,
+        "given": "A.",
+        "family": "McIlvenny",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/00hswnk62",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Queen's University Belfast"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1835-2544",
+        "authenticated-orcid": true,
+        "given": "A.",
+        "family": "Macchi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/02dp3a879",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "National Institute of Optics"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/04zaypm56",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "National Research Council"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/03ad39j10",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Universitá di Pisa"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "T.",
+        "family": "Hodge",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "AWE plc"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9165-0073",
+        "authenticated-orcid": true,
+        "given": "M.",
+        "family": "Borghesi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/00hswnk62",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Queen's University Belfast"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "16",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review E"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://link.aps.org/article/10.1103/79kq-8mpn",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "http://harvest.aps.org/v2/journals/articles/10.1103/79kq-8mpn/fulltext",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "score": 6.526696,
+    "resource": {
+      "primary": {
+        "URL": "https://link.aps.org/doi/10.1103/79kq-8mpn"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "references-count": 50,
+    "journal-issue": {
+      "issue": "5",
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            11
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.1103/79kq-8mpn",
+    "ISSN": [
+      "2470-0045",
+      "2470-0053"
+    ],
+    "issn-type": [
+      {
+        "value": "2470-0045",
+        "type": "print"
+      },
+      {
+        "value": "2470-0053",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "article-number": "L053205"
+  },
+  {
+    "reference-count": 23,
+    "publisher": "American Physical Society (APS)",
+    "issue": "11",
+    "short-container-title": [
+      "Phys. Rev. Accel. Beams"
+    ],
+    "accepted": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          9
+        ]
+      ]
+    },
+    "abstract": "<jats:p>\n                    In this study, we present a generalized theoretical framework for fractional velocity particles (FVPs) in rf linacs. The framework describes a hierarchy of FVPs with\n                    <a:math xmlns:a=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <a:mrow>\n                        <a:mi>v</a:mi>\n                        <a:mo>/</a:mo>\n                        <a:msub>\n                          <a:mrow>\n                            <a:mi>v</a:mi>\n                          </a:mrow>\n                          <a:mrow>\n                            <a:mn>0</a:mn>\n                          </a:mrow>\n                        </a:msub>\n                        <a:mo>=</a:mo>\n                        <a:mn>1</a:mn>\n                        <a:mo>/</a:mo>\n                        <a:mo>ℓ</a:mo>\n                        <a:mtext> </a:mtext>\n                        <a:mo stretchy=\"false\">(</a:mo>\n                        <a:mo>ℓ</a:mo>\n                        <a:mo>=</a:mo>\n                        <a:mn>2</a:mn>\n                        <a:mo>,</a:mo>\n                        <a:mn>3</a:mn>\n                        <a:mo>,</a:mo>\n                        <a:mn>4</a:mn>\n                        <a:mo>,</a:mo>\n                        <a:mo>…</a:mo>\n                        <a:mo stretchy=\"false\">)</a:mo>\n                      </a:mrow>\n                    </a:math>\n                    , and the underlying mechanism responsible for their long-term acceleration and momentum halo formation is systematically elucidated. These particles are produced at the early stage of acceleration and continue to be accelerated by their own rf buckets (called the fractional rf buckets hereafter) along with the leading velocity particles that are captured by the leading rf bucket. This characteristic can be explained as a basic feature of a kind of nonlinear mapping describing the longitudinal beam dynamics of rf linacs without losing its essential properties. The stability of these halo particles in the transverse direction is analyzed assuming a typical solenoid guiding system. Some of the momentum halos are shown to survive for a long time in the beamline. These results strongly suggest the necessity of momentum collimators in lower-energy regions for extremely high-intensity linacs such as the International Fusion Materials Irradiation Facility Demo Oriented NEutron Source (DONES) or a 1 A single-cell cavity linac for nuclear waste transmutation.\n                  </jats:p>",
+    "DOI": "10.1103/znzk-8ryz",
+    "type": "journal-article",
+    "update-policy": "https://doi.org/10.1103/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Fractional velocity particles and momentum halos in high-intensity beam linacs"
+    ],
+    "prefix": "10.1103",
+    "volume": "29",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-9159-7580",
+        "authenticated-orcid": true,
+        "given": "Ken",
+        "family": "Takayama",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/01g5y5k24",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "High Energy Accelerator Research Organization (KEK)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2898-7401",
+        "authenticated-orcid": true,
+        "given": "Kouki",
+        "family": "Hirosawa",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/020rbyg91",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "National Institutes for Quantum Science and Technology (QST),"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "16",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Accelerators and Beams"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://link.aps.org/article/10.1103/znzk-8ryz",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "http://harvest.aps.org/v2/journals/articles/10.1103/znzk-8ryz/fulltext",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "score": 6.7744694,
+    "resource": {
+      "primary": {
+        "URL": "https://link.aps.org/doi/10.1103/znzk-8ryz"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "references-count": 23,
+    "journal-issue": {
+      "issue": "11",
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            11
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.1103/znzk-8ryz",
+    "ISSN": [
+      "2469-9888"
+    ],
+    "issn-type": [
+      {
+        "value": "2469-9888",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "article-number": "113201"
+  },
+  {
+    "reference-count": 33,
+    "publisher": "IOP Publishing",
+    "issue": "11",
+    "short-container-title": [
+      "Plasma Phys. Control. Fusion"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          1
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Electron scattering offers a promising approach for directly characterizing the focal parameters of ultrashort high-intensity laser pulses. Nevertheless, a robust quantitative correlation between the quality of the scattered electrons and the laser parameters has yet to be established. Here we study the scaling laws of electron scattering driven by a relativistic Gaussian laser both with ponderomotive theory and multiparametric test-particle simulations. It is shown that the electron exhibits three typical kinds of scattering trajectories under different ratios of\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:mi>c</mml:mi>\n                          <mml:msub>\n                            <mml:mi>τ</mml:mi>\n                            <mml:mn>0</mml:mn>\n                          </mml:msub>\n                          <mml:mrow>\n                            <mml:mo>/</mml:mo>\n                          </mml:mrow>\n                          <mml:msub>\n                            <mml:mi>w</mml:mi>\n                            <mml:mn>0</mml:mn>\n                          </mml:msub>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    , each associated with a distinct scaling relation. The electron scattering angle\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:msub>\n                            <mml:mi>θ</mml:mi>\n                            <mml:mrow>\n                              <mml:mi mathvariant=\"normal\">c</mml:mi>\n                            </mml:mrow>\n                          </mml:msub>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    dependence on three laser parameters, i.e. peak amplitude\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:msub>\n                            <mml:mi>a</mml:mi>\n                            <mml:mn>0</mml:mn>\n                          </mml:msub>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    , spot size\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:msub>\n                            <mml:mi>w</mml:mi>\n                            <mml:mn>0</mml:mn>\n                          </mml:msub>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    , and pulse duration\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:msub>\n                            <mml:mi>τ</mml:mi>\n                            <mml:mn>0</mml:mn>\n                          </mml:msub>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    , thus degenerates to a dependence on only two parameters,\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:msub>\n                            <mml:mi>a</mml:mi>\n                            <mml:mn>0</mml:mn>\n                          </mml:msub>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    and\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:mi>c</mml:mi>\n                          <mml:msub>\n                            <mml:mi>τ</mml:mi>\n                            <mml:mn>0</mml:mn>\n                          </mml:msub>\n                          <mml:mrow>\n                            <mml:mo>/</mml:mo>\n                          </mml:mrow>\n                          <mml:msub>\n                            <mml:mi>w</mml:mi>\n                            <mml:mn>0</mml:mn>\n                          </mml:msub>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    . These theoretic predictions are confirmed by the multiparametric test-particle simulations. Based on theoretically derived formulas combined with numerical fitting, a robust scaling relation of the electron scattering angle with respect to three critical laser focal parameters is obtained. This scaling relation is validated by comparing with previous experiment results and it is shown to be applicable over a wide range of laser parameters. This scaling relation can provide a sound theoretical basis for electron scattering to characterize laser focal parameters at full power.\n                  </jats:p>",
+    "DOI": "10.1088/1361-6587/aebb60",
+    "type": "journal-article",
+    "page": "115027",
+    "update-policy": "https://doi.org/10.1088/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Scaling laws of laser ponderomotive electron acceleration for characterizing ultra-intense laser focal parameters"
+    ],
+    "prefix": "10.1088",
+    "volume": "68",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-8952-2822",
+        "authenticated-orcid": true,
+        "given": "Z M",
+        "family": "Zhang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "National Key Laboratory of Plasma Physics"
+          },
+          {
+            "name": "Laser Fusion Research Center"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "conceptualization",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "methodology",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "software",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "validation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "visualization",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-original-draft",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "given": "T Y",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "National Key Laboratory of Plasma Physics"
+          },
+          {
+            "name": "Laser Fusion Research Center"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "data-curation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "software",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "validation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "visualization",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "given": "Y X",
+        "family": "He",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "National Key Laboratory of Plasma Physics"
+          },
+          {
+            "name": "Laser Fusion Research Center"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "software",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "validation",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "given": "J X",
+        "family": "Wen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "National Key Laboratory of Plasma Physics"
+          },
+          {
+            "name": "Laser Fusion Research Center"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "data-curation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "validation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "visualization",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2343-6590",
+        "authenticated-orcid": true,
+        "given": "Y",
+        "family": "Yang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "National Key Laboratory of Plasma Physics"
+          },
+          {
+            "name": "Laser Fusion Research Center"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "visualization",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "given": "W M",
+        "family": "Zhou",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "National Key Laboratory of Plasma Physics"
+          },
+          {
+            "name": "Laser Fusion Research Center"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "conceptualization",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "funding-acquisition",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "project-administration",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "supervision",
+            "vocabulary": "credit"
+          }
+        ]
+      }
+    ],
+    "member": "266",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "container-title": [
+      "Plasma Physics and Controlled Fusion"
+    ],
+    "link": [
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aebb60",
+        "content-type": "text/html",
+        "content-version": "am",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aebb60/pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aebb60",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aebb60/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aebb60/pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aebb60/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aebb60/pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "similarity-checking"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aebb60/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "score": 6.243356,
+    "resource": {
+      "primary": {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aebb60"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          1
+        ]
+      ]
+    },
+    "references-count": 33,
+    "journal-issue": {
+      "issue": "11",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            30
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            1
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.1088/1361-6587/aebb60",
+    "ISSN": [
+      "0741-3335",
+      "1361-6587"
+    ],
+    "issn-type": [
+      {
+        "value": "0741-3335",
+        "type": "print"
+      },
+      {
+        "value": "1361-6587",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          1
+        ]
+      ]
+    }
+  }
+]

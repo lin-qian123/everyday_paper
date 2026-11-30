@@ -1,10 +1,13 @@
 # 论文总索引
 
-- 当前入库论文：612 篇
-- 索引更新时间：2026-11-30
+- 当前入库论文：615 篇
+- 索引更新时间：2026-12-01
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-01 | [Synchronized laser-driven ion acceleration in a tailored density profile](./10-1103-79kq-8mpn/README.md) | Physical Review E | [10.1103/79kq-8mpn](https://doi.org/10.1103/79kq-8mpn) |
+| 2026-12-01 | [Fractional velocity particles and momentum halos in high-intensity beam linacs](./10-1103-znzk-8ryz/README.md) | Physical Review Accelerators and Beams | [10.1103/znzk-8ryz](https://doi.org/10.1103/znzk-8ryz) |
+| 2026-12-01 | [Accurate PIC Simulation of Ion Optics using p-Adaptation on Tetrahedral Meshes](./arxiv-2611-37576/README.md) | arXiv preprint | [10.48550/arXiv.2611.37576](https://doi.org/10.48550/arXiv.2611.37576) |
 | 2026-11-30 | [Phase synchronization recovery in decompressed LWFA electron beams for free-electron lasers via undulator tapering](./10-1038-s41598-026-82516-4/README.md) | Scientific Reports | [10.1038/s41598-026-82516-4](https://doi.org/10.1038/s41598-026-82516-4) |
 | 2026-11-30 | [Statistical analysis of crossing beam speckle fields](./arxiv-2611-33483/README.md) | arXiv preprint | [10.48550/arXiv.2611.33483](https://doi.org/10.48550/arXiv.2611.33483) |
 | 2026-11-29 | [Bypassing the Nanoampere Limit: A Thick-Target Methodology for Ultra-Low-Energy Resonances in the $^{11}$B(p,$\alpha$)2$\alpha$ Reaction](./arxiv-2611-30439/README.md) | arXiv preprint | [10.48550/arXiv.2611.30439](https://doi.org/10.48550/arXiv.2611.30439) |

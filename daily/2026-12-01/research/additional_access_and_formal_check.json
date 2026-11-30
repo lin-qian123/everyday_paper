@@ -1,0 +1,260 @@
+{
+  "dataset": {
+    "url": "https://api.figshare.com/v2/articles/34808991",
+    "http": 200,
+    "bytes": 12161,
+    "data": {
+      "id": 34808991,
+      "title": "Dataset for \"Synchronised laser-driven ion acceleration in a tailored density profile\"",
+      "doi": "10.17034/34808991.v1",
+      "files": [
+        {
+          "id": 70738041,
+          "name": "Epoch zip.zip",
+          "size": 30044,
+          "is_link_only": false,
+          "download_url": "https://ndownloader.figshare.com/files/70738041",
+          "supplied_md5": "9a821180d53022662f3a44e859e0b6e6",
+          "computed_md5": "9a821180d53022662f3a44e859e0b6e6",
+          "mimetype": "application/zip"
+        },
+        {
+          "id": 70738044,
+          "name": "Python zip.zip",
+          "size": 9792,
+          "is_link_only": false,
+          "download_url": "https://ndownloader.figshare.com/files/70738044",
+          "supplied_md5": "9a4caba1a376938f96fad8403f8aeb31",
+          "computed_md5": "9a4caba1a376938f96fad8403f8aeb31",
+          "mimetype": "application/zip"
+        },
+        {
+          "id": 70738047,
+          "name": "README.txt",
+          "size": 19721,
+          "is_link_only": false,
+          "download_url": "https://ndownloader.figshare.com/files/70738047",
+          "supplied_md5": "961ddaec5b33ab1048844e2d4e4d652e",
+          "computed_md5": "961ddaec5b33ab1048844e2d4e4d652e",
+          "mimetype": "text/plain"
+        }
+      ],
+      "url_public_html": "https://orr.qub.ac.uk/articles/dataset/Dataset_for_Synchronised_laser-driven_ion_acceleration_in_a_tailored_density_profile_/34808991",
+      "description": "<p dir=\"ltr\">Dataset for \"Synchronised laser-driven ion acceleration in a tailored density profile\".</p><p dir=\"ltr\">This simulation study demonstrates through particle-in-cell simulations a hybrid ion acceleration scheme based on optically tailored plasma density profiles. Ions are initially pre-accelerated in a near-critical density plasma slab via hole-boring Radiation Pressure Acceleration, before being self-injected into an electrostatic field, co-propagating with the driving laser pulse, in a relativistically underdense rear-surface density gradient. This phase matched configuration enables sustained ion acceleration over an extended plasma length. Using Bayesian Optimisation, we tailor the density profile for a fixed laser power, achieving 2 GeV maximum proton energies with currently achievable laser parameters. Compared with laser acceleration from ultrathin foils, the maximum proton energy exhibits a markedly steeper scaling with laser intensity, highlighting the potential of target density tailoring for next-generation laser-driven ion sources.</p><p dir=\"ltr\">Simulations were performed on the ARCHER2 cluster using the particle-in-cell code EPOCH. EPOCH is available from the Warwick Plasma GitHub repository. Two- and three-dimensional simulations were investigated and each input deck is supplied for each laser power sampled in the paper and for both, the proposed acceleration scheme and a benchmark acceleration scheme utilising a circular polarised laser pulse irradiating an ultrathin target.</p><p dir=\"ltr\">Accompanying python scripts are included which, once simulations are completed, recreate each figure (Figure 1-5) in the published paper.</p><p dir=\"ltr\">We acknowledge support from EPSRC through grants EP/P010059/1 and EP/X035336/1 (Plasma HPC). The EPOCH code used in this work was in part funded by the UK EPSRC grants EP/G054950/1, EP/G056803/1, EP/G055165/1, EP/ M022463/1 and EP/P02212X/1. N.K. acknowledges support from AWE.</p><p dir=\"ltr\">UK Ministry of Defence © Crown owned copyright 2026/AWE</p><p dir=\"ltr\">Authors of dataset: <a href=\"https://orcid.org/0009-0002-8399-8234\" target=\"_blank\" rel=\"noreferrer\">Noel Kehoe</a> (creator), <a href=\"https://orcid.org/0000-0001-9165-0073\" target=\"_blank\" rel=\"noreferrer\">Marco Borghesi</a> (owner), Tom Hodge (owner), <a href=\"https://orcid.org/0000-0002-1835-2544\" target=\"_blank\" rel=\"noreferrer\">Andrea Macchi</a> (contributor) & <a href=\"https://orcid.org/0000-0002-1044-1534\" target=\"_blank\" rel=\"noreferrer\">Aodhan McIlvenny</a> (contributor).</p>",
+      "published_date": "2026-10-27T17:18:06Z"
+    }
+  },
+  "preprint_formal": {
+    "url": "https://api.crossref.org/works?query.title=Accurate%20PIC%20Simulation%20of%20Ion%20Optics%20using%20p-Adaptation%20on%20Tetrahedral%20Meshes&rows=3",
+    "http": 200,
+    "bytes": 9005,
+    "items": [
+      {
+        "title": [
+          "Wind Field Simulation using Adaptive Tetrahedral Meshes"
+        ],
+        "author": [
+          {
+            "given": "R.",
+            "family": "Montenegro",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "G.",
+            "family": "Montero",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "J.M.",
+            "family": "Escobar",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "E.",
+            "family": "Rodríguez",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "J.M.",
+            "family": "González-Yuste",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "DOI": "10.4203/csets.13.8",
+        "published": null,
+        "container-title": [
+          "Computational Science, Engineering &amp; Technology Series",
+          "Innovation in Civil and Structural Engineering Computing"
+        ],
+        "score": 33.171127
+      },
+      {
+        "title": [
+          "PIC simulation of ion thruster optics with Kr propellant"
+        ],
+        "author": [
+          {
+            "given": "陈茂林",
+            "family": "Chen Maolin",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "夏广庆",
+            "family": "Xia Guangqing",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "邹存祚",
+            "family": "Zou Cunzuo",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "毛根旺",
+            "family": "Mao Genwang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "DOI": "10.3788/hplpb20152707.74005",
+        "published": {
+          "date-parts": [
+            [
+              2015
+            ]
+          ]
+        },
+        "container-title": [
+          "High Power Laser and Particle Beams"
+        ],
+        "score": 32.277428
+      },
+      {
+        "title": [
+          "Dynamic adaptation for deforming tetrahedral meshes"
+        ],
+        "author": [
+          {
+            "given": "Timothy",
+            "family": "Baker",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Princeton Univ., NJ"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Peter",
+            "family": "Cavallo",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Combustion Research and Flow Technology, Inc., Dublin, PA"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "DOI": "10.2514/6.1999-3253",
+        "published": {
+          "date-parts": [
+            [
+              1999,
+              8,
+              22
+            ]
+          ]
+        },
+        "container-title": [
+          "14th Computational Fluid Dynamics Conference"
+        ],
+        "score": 31.995558
+      }
+    ]
+  },
+  "iop_status": {
+    "url": "https://iopscience.iop.org/article/10.1088/1361-6587/aebb60",
+    "http": 200,
+    "bytes": 187441,
+    "access_statements": [
+      "als Journals list Browse more than 100 science journal titles Subject collections Read the very best research published in IOP journals Publishing partners Partner organisations and publications Open access IOP Publishing open access policy guide IOP Conference Series Read open ",
+      "acterizing ultra-intense laser focal parameters Z M Zhang * , T Y Li , Y X He , J X Wen , Y Yang and W M Zhou Published 30 November 2026 • © 2026 IOP Publishing Ltd. All rights, including for text and data mining, AI training, and similar technologies, are reserved. Plasma Physi",
+      "o this Journal Permissions Get permission to re-use this article Share this article Article information Dates Received 22 June 2026 Revised 8 October 2026 Accepted 29 October 2026 Published 30 November 2026 Peer review information Method : Single Anonymous Revisions: 1 Screened",
+      "article acceptance. Access this article The computer you are using is not registered by an institution with a subscription to this article. Please choose",
+      "            one of the options below. Login IOPscience login Purchase from Article Galaxy CCC RightFind Purchase this article from our trusted document delivery partners. Rent from Make a recommendation To gain access to this content, please complete the Recommendation"
+    ]
+  }
+}

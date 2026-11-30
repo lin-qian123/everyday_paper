@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-11-30T22:58:22.628944+00:00",
+  "crossref_queries": {
+    "laser-plasma": "laser plasma acceleration",
+    "qed": "strong field quantum electrodynamics",
+    "hedp": "high energy density inertial confinement fusion",
+    "pic": "particle in cell plasma simulation",
+    "ml": "machine learning plasma physics",
+    "converter": "laser electron bremsstrahlung gamma converter target",
+    "photonuclear": "photonuclear neutron isotope laser",
+    "beam-applications": "laser ion proton irradiation radiotherapy",
+    "target-diagnostics": "laser target beam diagnostics",
+    "nuclear-materials": "nuclear reaction irradiation materials"
+  },
+  "crossref_filter": "from-online-pub-date:2026-11-30,until-online-pub-date:2026-12-01,type:journal-article",
+  "rows_per_query": 40,
+  "crossref_rows": 400,
+  "crossref_unique_dois": 318,
+  "arxiv_subjects": [
+    "physics.plasm-ph",
+    "physics.acc-ph",
+    "physics.comp-ph",
+    "physics.ins-det",
+    "physics.med-ph",
+    "nucl-ex",
+    "nucl-th",
+    "hep-ph",
+    "cs.LG",
+    "physics.app-ph"
+  ],
+  "limits": "Bounded relevance-ranked discovery, not exhaustive. Online date filters may miss accepted or print-only records.",
+  "arxiv_rows": 934,
+  "arxiv_unique_ids": 886,
+  "arxiv_checked_at": "2026-11-30T23:00:40.691402+00:00",
+  "arxiv_parsing": "All new, cross-list, replacement dl groups; per-group announced count checked. Direct HTTP snapshots supersede cached web-tool Thursday page."
+}

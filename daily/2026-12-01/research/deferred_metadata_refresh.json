@@ -1,0 +1,32 @@
+[
+  {
+    "arxiv_id": "2611.27760",
+    "http": 200,
+    "metadata": {
+      "citation_title": "Hot-Layer Ignition in High-Gain Inertial Confinement Fusion",
+      "citation_author": "Canaud, B.",
+      "citation_date": "2026/11/20",
+      "citation_online_date": "2026/11/20",
+      "citation_pdf_url": "https://arxiv.org/pdf/2611.27760",
+      "citation_arxiv_id": "2611.27760",
+      "citation_abstract": "Ignition of the shocked deuterium tritium shell is identified during the thermonuclear combustion of very high-gain targets in inertial confinement fusion (ICF). This mechanism is due to the local energy deposition of the fusion alphas created in this shocked shell, independently of hot-spot ignition, and generates sufficient energy to fully recompress the hot spot. A new analytical criterion for the ignition of the hot layer is presented. A simple three zone model, based on the thick layer hot-spot model, reproduces this mechanism, which breaks down into successive stages: ignition of the hot spot, compression of the shocked shell, ignition of the shocked shell, and subsequent recompression of the hot spot. 1D numerical simulations highlight the onset of this hot layer ignition thereby satisfying the analytical ignition criterion. It is shown that this mechanism amplifies the energy released by the combustion of the target by approximately 50 %."
+    },
+    "history": "Submission history From: Benoit Canaud [ view email ] [v1] Fri, 20 Nov 2026 15:47:14 UTC (566 KB)",
+    "abstract": "Abstract: Ignition of the shocked deuterium tritium shell is identified during the thermonuclear combustion of very high-gain targets in inertial confinement fusion (ICF). This mechanism is due to the local energy deposition of the fusion alphas created in this shocked shell, independently of hot-spot ignition, and generates sufficient energy to fully recompress the hot spot. A new analytical criterion for the ignition of the hot layer is presented. A simple three zone model, based on the thick layer hot-spot model, reproduces this mechanism, which breaks down into successive stages: ignition of the hot spot, compression of the shocked shell, ignition of the shocked shell, and subsequent recompression of the hot spot. 1D numerical simulations highlight the onset of this hot layer ignition thereby satisfying the analytical ignition criterion. It is shown that this mechanism amplifies the energy released by the combustion of the target by approximately 50 %."
+  },
+  {
+    "arxiv_id": "2611.24653",
+    "http": 200,
+    "metadata": {
+      "citation_title": "The state of nuclear data for fusion activation simulations",
+      "citation_author": "Shimwell, Jonathan",
+      "citation_date": "2026/11/18",
+      "citation_online_date": "2026/11/21",
+      "citation_pdf_url": "https://arxiv.org/pdf/2611.24653",
+      "citation_arxiv_id": "2611.24653",
+      "citation_abstract": "This report compares decay-heat calculations made with four nuclear data libraries, TENDL-2025, ENDF/B-VIII.1, JEFF-4.0 and JENDL-5, against the JAEA FNS decay-heat benchmark. The main comparison uses the 2000 campaign, in which 73 foils were irradiated for five minutes in a mostly 14 MeV neutron field and their decay heat was measured for about an hour. The 1996 seven-hour campaign, with 29 foils and cooling times of up to 400 days, is compared separately and is not included in the rankings. Over the 69 elemental foils solved by all four libraries, the median deviation from the measurement (the mean absolute C/E deviation of each foil) is JENDL-5 17 percent, TENDL-2025 19 percent, JEFF-4.0 22 percent and ENDF/B-VIII.1 44 percent. No library is best everywhere: JENDL-5 on 24, JEFF-4.0 on 18, TENDL-2025 on 17 and ENDF/B-VIII.1 on 10 of the foils. For each element the report breaks the heat down by product and lists the nuclear data on which the libraries differ, and the final sections propose measurements, including enriched-isotope irradiations, that would resolve the largest differences."
+    },
+    "history": "Submission history From: Jonathan Shimwell [ view email ] [v1] Wed, 18 Nov 2026 15:56:08 UTC (8,806 KB) [v2] Sat, 21 Nov 2026 07:48:57 UTC (8,806 KB)",
+    "abstract": "Abstract: This report compares decay-heat calculations made with four nuclear data libraries, TENDL-2025, ENDF/B-VIII.1, JEFF-4.0 and JENDL-5, against the JAEA FNS decay-heat benchmark. The main comparison uses the 2000 campaign, in which 73 foils were irradiated for five minutes in a mostly 14 MeV neutron field and their decay heat was measured for about an hour. The 1996 seven-hour campaign, with 29 foils and cooling times of up to 400 days, is compared separately and is not included in the rankings. Over the 69 elemental foils solved by all four libraries, the median deviation from the measurement (the mean absolute C/E deviation of each foil) is JENDL-5 17 percent, TENDL-2025 19 percent, JEFF-4.0 22 percent and ENDF/B-VIII.1 44 percent. No library is best everywhere: JENDL-5 on 24, JEFF-4.0 on 18, TENDL-2025 on 17 and ENDF/B-VIII.1 on 10 of the foils. For each element the report breaks the heat down by product and lists the nuclear data on which the libraries differ, and the final sections propose measurements, including enriched-isotope irradiations, that would resolve the largest differences."
+  }
+]

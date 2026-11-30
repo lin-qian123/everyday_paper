@@ -1,0 +1,82 @@
+{
+  "checked_at": "2026-11-30T23:11:54.150017+00:00",
+  "attempted_main_works": 4,
+  "validated_pdfs": 3,
+  "failed_main_works": 1,
+  "pdf_bytes": 4642879,
+  "pdf_pages": 27,
+  "requests": [
+    {
+      "key": "kehoe-2026-synchronized",
+      "url": "https://harvest.aps.org/v2/journals/articles/10.1103/79kq-8mpn/fulltext",
+      "final_url": "https://harvest.aps.org/v2/journals/articles/10.1103/79kq-8mpn/fulltext",
+      "http": 200,
+      "mime": "application/pdf",
+      "bytes": 930137,
+      "pdf_magic": true,
+      "checked_at": "2026-11-30T23:00:18.495654+00:00",
+      "path": "daily/2026-12-01/pdfs/kehoe-2026-synchronized.pdf",
+      "sha256": "fb85c6fa9aa13c2d89a03a53b7c4cc82b844fb9c63607cb98d9fef90d941a931"
+    },
+    {
+      "key": "takayama-2026-halos",
+      "url": "https://harvest.aps.org/v2/journals/articles/10.1103/znzk-8ryz/fulltext",
+      "final_url": "https://harvest.aps.org/v2/journals/articles/10.1103/znzk-8ryz/fulltext",
+      "http": 200,
+      "mime": "application/pdf",
+      "bytes": 2291150,
+      "pdf_magic": true,
+      "checked_at": "2026-11-30T23:00:18.416591+00:00",
+      "path": "daily/2026-12-01/pdfs/takayama-2026-halos.pdf",
+      "sha256": "280c268e03284a7f1d04c50c34b48054a9bd6545ae3b1a0f61579ef2287696bb"
+    },
+    {
+      "key": "zhang-2026-ponderomotive",
+      "url": "https://iopscience.iop.org/article/10.1088/1361-6587/aebb60/pdf",
+      "final_url": "https://iopscience.iop.org/article/10.1088/1361-6587/aebb60/pdf",
+      "http": 200,
+      "mime": "text/html;charset=UTF-8",
+      "bytes": 187478,
+      "pdf_magic": false,
+      "checked_at": "2026-11-30T23:00:17.352608+00:00",
+      "title": "Scaling laws of laser ponderomotive electron acceleration for characterizing ultra-intense laser focal parameters - IOPscience",
+      "metadata": {
+        "citation_journal_title": "Plasma Physics and Controlled Fusion",
+        "citation_journal_abbrev": "Plasma Phys. Control. Fusion",
+        "citation_issn": "0741-3335",
+        "citation_publisher": "IOP Publishing",
+        "citation_author": "W M Zhou",
+        "citation_author_institution": "Laser Fusion Research Center, Mianyang 621900, People’s Republic of China",
+        "citation_author_orcid": "http://orcid.org/0000-0002-2343-6590",
+        "citation_title": "Scaling laws of laser ponderomotive electron acceleration for characterizing ultra-intense laser focal parameters",
+        "citation_online_date": "2026/11/30",
+        "citation_volume": "68",
+        "citation_issue": "11",
+        "citation_firstpage": "115027",
+        "citation_doi": "10.1088/1361-6587/aebb60",
+        "citation_abstract_html_url": "https://iopscience.iop.org/article/10.1088/1361-6587/aebb60/meta",
+        "citation_pdf_url": "https://iopscience.iop.org/article/10.1088/1361-6587/aebb60/pdf",
+        "citation_xml_url": "https://iopscience.iop.org/article/10.1088/1361-6587/aebb60/xml",
+        "citation_fulltext_html_url": "https://iopscience.iop.org/article/10.1088/1361-6587/aebb60",
+        "citation_language": "en",
+        "citation_reference": "citation_title=Short Pulse Laser Interactions With Matter: an Introduction; citation_author=Gibbon P; citation_publisher=World Scientific; citation_publication_date=2005;"
+      },
+      "body_excerpt": "Scaling laws of laser ponderomotive electron acceleration for characterizing ultra-intense laser focal parameters - IOPscience Skip to content IOP Science home Accessibility Help Search Search all IOPscience content Search Article Lookup Journals Journals list Browse more than 100 science journal titles Subject collections Read the very best research published in IOP journals Publishing partners Partner organisations and publications Open access IOP Publishing open access policy guide IOP Conference Series Read open access proceedings from science conferences worldwide Books Publishing Support Login IOPscience login / Sign Up Plasma Physics and Controlled Fusion Purpose-led Publishing is a coalition of three not-for-profit publishers in the field of physical sciences: AIP Publishing, the American Physical Society and IOP Publishing. Together, as publishers that will always put purpose above profit, we have defined a set of industry standards that underpin high-quality, ethical scholarly communications. We are proudly declaring that science is our only shareholder. Paper Scaling laws of laser ponderomotive electron acceleration for characterizing ultra-intense laser focal parameters"
+    },
+    {
+      "key": "ellenberger-2026-pic-optics",
+      "url": "https://arxiv.org/pdf/2611.37576v1",
+      "final_url": "https://arxiv.org/pdf/2611.37576v1",
+      "http": 200,
+      "mime": "application/pdf",
+      "bytes": 1421592,
+      "pdf_magic": true,
+      "checked_at": "2026-11-30T23:00:17.826133+00:00",
+      "path": "daily/2026-12-01/pdfs/ellenberger-2026-pic-optics.pdf",
+      "sha256": "002bc0fd8e605c8e2663c0918e18a72f8b54952a9f6d3bec031f73dedfa6e093"
+    }
+  ],
+  "supplement": "research/supplement_access.json",
+  "pdf_validation": "pdf_validation.json",
+  "pdf_and_layout_local_git_ignored": true
+}

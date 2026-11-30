@@ -1,0 +1,73 @@
+{
+  "baseline_works": 612,
+  "after_works": 615,
+  "old_completed_objects_unchanged": 612,
+  "checks": [
+    "primary DOI/DOI aliases",
+    "fresh normalized titles",
+    "arXiv identifiers and official version URLs",
+    "authors/abstracts/physical scenario"
+  ],
+  "new_entries": [
+    {
+      "doi": "10.1103/79kq-8mpn",
+      "title": "Synchronized laser-driven ion acceleration in a tailored density profile"
+    },
+    {
+      "doi": "10.1103/znzk-8ryz",
+      "title": "Fractional velocity particles and momentum halos in high-intensity beam linacs"
+    },
+    {
+      "doi": "10.48550/arXiv.2611.37576",
+      "title": "Accurate PIC Simulation of Ion Optics using p-Adaptation on Tetrahedral Meshes"
+    }
+  ],
+  "same_work_resolution": {
+    "doi": "10.1103/79kq-8mpn",
+    "old_title": "Synchronized laser-driven ion surfing acceleration in a tailored density profile",
+    "new_title": "Synchronized laser-driven ion acceleration in a tailored density profile",
+    "reason": "identical DOI and authors/same density-tailoring HB+sweeping simulations; old accepted-only retry now final VOR, one work"
+  },
+  "physical_scenarios": [
+    "Kehoe is laser-driven CH acceleration with BO; distinct from old general ion beam and slow-light works",
+    "Takayama is RF-linac fractional buckets and simplified solenoid theory, not same work as Kehoe laser-front synchronization",
+    "Ellenberger O- electrostatic deceleration unit is distinct from cited PICLas p-adaptive solver method2604.00782 and existing beam transport studies"
+  ],
+  "retry_before": 83,
+  "retry_after": 83,
+  "old_retry_objects_unchanged": 82,
+  "recovered_original_record": {
+    "doi": "10.1103/79kq-8mpn",
+    "title": "Synchronized laser-driven ion surfing acceleration in a tailored density profile",
+    "source_url": "https://doi.org/10.1103/79kq-8mpn",
+    "publication_date": "2026-10-22",
+    "journal": "Physical Review E",
+    "topic": "激光离子加速与密度靶设计",
+    "run_date": "2026-10-23",
+    "status": "download_failed",
+    "attempted_at": "2026-10-23T07:14:16.705112+08:00",
+    "last_retry_at": null,
+    "retry_count": 0,
+    "failure_count": 1,
+    "source_family": "aps",
+    "last_failure_class": "http_404_and_html_verification",
+    "stderr": "Official APS harvest fulltext returned HTTP 404 via proxy and direct; journals.aps.org/pre/pdf returned HTTP 403 Just a moment HTML via both modes. No PDF ingested. Exact-title/bounded author-title arXiv and primary web search did not verify a matching author manuscript.",
+    "evidence_path": "daily/2026-10-23/research/surf-fallback.json"
+  },
+  "new_retry": "10.1088/1361-6587/aebb60",
+  "new_retry_build_cmd_validated_not_executed": [
+    "/Users/yuxiangzhang/anaconda3/envs/python312/bin/python",
+    "/Volumes/PHILIPS/programs/everyday_paper/scripts/safe_pdf_download.py",
+    "--url",
+    "https://iopscience.iop.org/article/10.1088/1361-6587/aebb60/pdf",
+    "--url",
+    "https://iopscience.iop.org/article/10.1088/1361-6587/aebb60",
+    "--doi",
+    "10.1088/1361-6587/aebb60",
+    "--output",
+    "/Volumes/PHILIPS/programs/everyday_paper/daily/2026-12-01/pdfs/zhang-2026-ponderomotive.pdf",
+    "--report-json",
+    "/tmp/everyday-paper-ponderomotive-retry.json"
+  ],
+  "no_queuewide_probes": true
+}
