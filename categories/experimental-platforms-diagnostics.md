@@ -2,11 +2,13 @@
 
 高功率激光平台、靶设计、光学元件、诊断、重复频率、束线与实验工程问题。
 
-- 当前收录：223 篇
-- 索引更新时间：2026-12-01
+- 当前收录：225 篇
+- 索引更新时间：2026-12-02
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-02 | [Characterization of conformable borated copper shield in thermal and fast neutron fields](../papers/10-3389-fnuen-2026-1990209/README.md) | Frontiers in Nuclear Engineering | [笔记](../daily/2026-12-02/notes/poon-2026-shield.md) |
+| 2026-12-02 | [Physics-Informed Neural Networks with Adaptive Kernel Correction for Solving Ill-Posed Fredholm Equations](../papers/arxiv-2611-38198/README.md) | arXiv preprint | [笔记](../daily/2026-12-02/notes/kozhevnikov-2026-pinn.md) |
 | 2026-11-29 | [Bypassing the Nanoampere Limit: A Thick-Target Methodology for Ultra-Low-Energy Resonances in the $^{11}$B(p,$\alpha$)2$\alpha$ Reaction](../papers/arxiv-2611-30439/README.md) | arXiv preprint | [笔记](../daily/2026-11-29/notes/luo-2026-boron.md) |
 | 2026-11-29 | [A Novel Multi-Target Approach for simultaneous enhancement of brightness, intensity, and bi-spectral performance of cold neutron sources](../papers/arxiv-2611-30086/README.md) | arXiv preprint | [笔记](../daily/2026-11-29/notes/ioffe-2026-multitarget.md) |
 | 2026-11-28 | [Enhanced laser-driven ion acceleration through electromagnetic energy coupling in annular sector targets](../papers/10-1038-s41598-026-79975-0/README.md) | Scientific Reports | [笔记](../daily/2026-11-28/notes/rezaeipandari-2026-annular.md) |

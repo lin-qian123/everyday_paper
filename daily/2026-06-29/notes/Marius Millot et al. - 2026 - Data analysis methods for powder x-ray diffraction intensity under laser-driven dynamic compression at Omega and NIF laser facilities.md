@@ -31,3 +31,8 @@
 ## 5. 后续行动项
 - 可补充到“实验平台、靶设计与诊断”和“HEDP/ICF/实验室天体”分类。
 - 后续如果仓库整理 HEDP 诊断工具链，可把 PXRDIP、TARDIS、原位参考和热阻尼校正列为关键术语。
+
+
+## 2026-12-02：接收登记关联，保留原全文来源
+
+Crossref新增同题、同四作者的[APS Open Science DOI 10.1103/84xg-k36b](https://doi.org/10.1103/84xg-k36b)，接收日及online字段均为2026-12-01；登记只有am许可、无卷号/文章号，未核实最终VOR发表日。官方accepted页面HTTP403、harvest全文HTTP404；[本轮访问与身份记录](../../2026-12-02/research/existing_work_metadata.json)。本轮仅核对题名/作者/摘要身份并关联DOI，**未取得或重读新接收稿/最终版，也未重新审计上文科学结论**。原arXiv主DOI、2026-06-22首投日期和本地PDF保持，SHA-256为 `8369f3ac6ad7c93d200a12ffc34cd4ac4f9e50ebb39fc53b895c5368869fda76`。不增加论文计数或重复全文重试。

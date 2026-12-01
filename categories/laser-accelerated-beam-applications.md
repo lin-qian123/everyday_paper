@@ -2,11 +2,13 @@
 
 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。
 
-- 当前收录：168 篇
-- 索引更新时间：2026-12-01
+- 当前收录：170 篇
+- 索引更新时间：2026-12-02
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-02 | [Characterization of conformable borated copper shield in thermal and fast neutron fields](../papers/10-3389-fnuen-2026-1990209/README.md) | Frontiers in Nuclear Engineering | [笔记](../daily/2026-12-02/notes/poon-2026-shield.md) |
+| 2026-12-02 | [Physics-Informed Neural Networks with Adaptive Kernel Correction for Solving Ill-Posed Fredholm Equations](../papers/arxiv-2611-38198/README.md) | arXiv preprint | [笔记](../daily/2026-12-02/notes/kozhevnikov-2026-pinn.md) |
 | 2026-12-01 | [Synchronized laser-driven ion acceleration in a tailored density profile](../papers/10-1103-79kq-8mpn/README.md) | Physical Review E | [笔记](../daily/2026-12-01/notes/kehoe-2026-synchronized.md) |
 | 2026-12-01 | [Fractional velocity particles and momentum halos in high-intensity beam linacs](../papers/10-1103-znzk-8ryz/README.md) | Physical Review Accelerators and Beams | [笔记](../daily/2026-12-01/notes/takayama-2026-halos.md) |
 | 2026-12-01 | [Accurate PIC Simulation of Ion Optics using p-Adaptation on Tetrahedral Meshes](../papers/arxiv-2611-37576/README.md) | arXiv preprint | [笔记](../daily/2026-12-01/notes/ellenberger-2026-pic-optics.md) |

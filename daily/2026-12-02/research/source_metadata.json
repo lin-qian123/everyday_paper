@@ -1,0 +1,150 @@
+{
+  "poon-page": [
+    {
+      "name": "citation_volume",
+      "content": "5"
+    },
+    {
+      "name": "citation_journal_title",
+      "content": "Frontiers in Nuclear Engineering"
+    },
+    {
+      "name": "citation_publisher",
+      "content": "Frontiers"
+    },
+    {
+      "name": "citation_journal_abbrev",
+      "content": "Front. Nucl. Eng."
+    },
+    {
+      "name": "citation_issn",
+      "content": "2813-3412"
+    },
+    {
+      "name": "citation_doi",
+      "content": "10.3389/fnuen.2026.1990209"
+    },
+    {
+      "name": "citation_firstpage",
+      "content": "1990209"
+    },
+    {
+      "name": "citation_language",
+      "content": "English"
+    },
+    {
+      "name": "citation_title",
+      "content": "Characterization of conformable borated copper shield in thermal and fast neutron fields"
+    },
+    {
+      "name": "citation_keywords",
+      "content": "neutron shielding; displacement damage; gamma putty; gamma shielding; MCNP; neutron putty; PUR-1 reactor; total ionizing dose"
+    },
+    {
+      "name": "citation_abstract",
+      "content": "Boron-doped polymers are widely studied for neutron attenuation; however, conformable, putty-based shields have little published characterization, and none across different neutron spectra. This work characterizes a copper- and boron-loaded hydrogenous putty in two Purdue University facilities: the PUR-1 research reactor (a thermal spectrum) and an AmBe source in a graphite subcritical pile (a fast spectrum). The radiation fields were characterized with activation foils unfolded with SAND-II, TLD-600/700 pairs, and MCNP6.3; the unfolded spectra agreed with MCNP in both facilities. In PUR-1, 1 cm of putty reduced the thermal neutron flux by about an order of magnitude, but the photon dose increased by about 15%, as neutron capture in copper made the shield a net photon source. In the pile, 3.81 cm of putty reduced the fast flux by about 28% but increased the thermal flux by approximately 10%: the shield moderated more neutrons than its boron could absorb. The putty attenuated low-energy photons but was largely transparent to high-energy gamma rays. Using the benchmarked MCNP model, alternative high-density dopants and boron enrichment are evaluated for broader-spectrum shielding."
+    },
+    {
+      "name": "citation_article_type",
+      "content": "Methods"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "https://www.frontiersin.org/journals/nuclear-engineering/articles/10.3389/fnuen.2026.1990209/pdf"
+    },
+    {
+      "name": "citation_xml_url",
+      "content": "https://www.frontiersin.org/journals/nuclear-engineering/articles/10.3389/fnuen.2026.1990209/xml"
+    },
+    {
+      "name": "citation_fulltext_world_readable",
+      "content": "yes"
+    },
+    {
+      "name": "citation_online_date",
+      "content": "2026/11/19"
+    },
+    {
+      "name": "citation_publication_date",
+      "content": "2026/12/01"
+    },
+    {
+      "name": "citation_author",
+      "content": "Poon, N. "
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "Purdue University, United States"
+    },
+    {
+      "name": "citation_author",
+      "content": "Niichel, M. "
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "Purdue University, United States"
+    },
+    {
+      "name": "citation_author",
+      "content": "Bermel, P. "
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "Purdue University, United States"
+    },
+    {
+      "name": "citation_author",
+      "content": "Chatzidakis, S. "
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "Purdue University, United States"
+    }
+  ],
+  "kozhevnikov-page": [
+    {
+      "name": "citation_title",
+      "content": "Physics-Informed Neural Networks with Adaptive Kernel Correction for Solving Ill-Posed Fredholm Equations"
+    },
+    {
+      "name": "citation_author",
+      "content": "Kozhevnikov, Vasily Yu."
+    },
+    {
+      "name": "citation_author",
+      "content": "Tarasenko, Victor F."
+    },
+    {
+      "name": "citation_author",
+      "content": "Kozyrev, Andrey V."
+    },
+    {
+      "name": "citation_author",
+      "content": "Baksht, Evgenii Kh."
+    },
+    {
+      "name": "citation_author",
+      "content": "Igumnov, Vladislav S."
+    },
+    {
+      "name": "citation_date",
+      "content": "2026/11/27"
+    },
+    {
+      "name": "citation_online_date",
+      "content": "2026/11/27"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "https://arxiv.org/pdf/2611.38198"
+    },
+    {
+      "name": "citation_arxiv_id",
+      "content": "2611.38198"
+    },
+    {
+      "name": "citation_abstract",
+      "content": "In this paper, we propose a robust, mesh-free deep learning framework based on physics-informed neural networks (PINNs) to solve the full inverse problem governed by the Fredholm integral equation of the first kind. The proposed architecture consists of two jointly trained neural networks: one parameterizes the continuous energy spectrum using Fourier features, and the second network adaptively corrects the uncertainty in the empirical integral kernel (e.g., the Tabata-Ito formula for electron-beam attenuation). The method evaluates the Fredholm integral operator directly within a differentiable framework using Gauss-Legendre quadrature, eliminating the need for experimental data interpolation. We rigorously validate the method on synthetic multi-peak spectra, demonstrating high structural stability and accurate peak recovery even under 10 % random noise and significant data sparsification. We also apply the framework to experimental attenuation data from a nanosecond vacuum diode, revealing complex multi-peak spectral features and anomalous high-energy electrons. The proposed methodology provides a powerful, uncertainty-aware diagnostic tool for indirect charged-particle beam spectroscopy and for solving other ill-posed measurement problems."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "checked_at": "2026-12-01T23:04:48.316834+00:00",
+  "pdfs": [
+    {
+      "path": "daily/2026-12-02/pdfs/kozhevnikov-2026-pinn.pdf",
+      "bytes": 3872298,
+      "sha256": "3e6a095aea45b14bfdf916dad040a740a5159cbe970de23837d1ced73fd6e314",
+      "magic": "%PDF-",
+      "mime": "application/pdf",
+      "pdfinfo_pages": 19,
+      "pypdf_pages": 19,
+      "pymupdf_pages": 19,
+      "per_page_text_chars": [
+        2186,
+        4018,
+        3634,
+        3898,
+        3717,
+        3216,
+        3458,
+        2073,
+        3317,
+        273,
+        3702,
+        3855,
+        910,
+        2682,
+        2607,
+        2188,
+        3469,
+        2924,
+        2227
+      ],
+      "pdftotext_stderr": "Syntax Warning: Mismatch between font type and embedded font file\n",
+      "pypdf_warnings": "",
+      "local_layout_text": "daily/2026-12-02/pdfs/kozhevnikov-2026-pinn.txt"
+    },
+    {
+      "path": "daily/2026-12-02/pdfs/poon-2026-shield.pdf",
+      "bytes": 4306624,
+      "sha256": "0772e27307a6d790f6ec65787784aac5b9716a3da45981df5d9b9937cb500516",
+      "magic": "%PDF-",
+      "mime": "application/pdf",
+      "pdfinfo_pages": 14,
+      "pypdf_pages": 14,
+      "pymupdf_pages": 14,
+      "per_page_text_chars": [
+        4514,
+        5200,
+        4927,
+        2347,
+        2613,
+        3479,
+        3529,
+        3162,
+        2169,
+        3450,
+        3343,
+        4130,
+        6447,
+        1494
+      ],
+      "pdftotext_stderr": "",
+      "pypdf_warnings": "",
+      "local_layout_text": "daily/2026-12-02/pdfs/poon-2026-shield.txt"
+    }
+  ],
+  "mineru": {
+    "requests_this_run": 0,
+    "last_known_status": "2026-11-30 HTTP401/A0211 expired token; not retested without new credential evidence"
+  },
+  "extraction_method": "local pdftotext-layout, PyMuPDF, original-page rendering fallback",
+  "review_scope": "visual review logged separately; no author code or experiment rerun"
+}

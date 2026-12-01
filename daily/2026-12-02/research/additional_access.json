@@ -1,0 +1,469 @@
+[
+  {
+    "key": "submicron-harvest",
+    "url": "https://harvest.aps.org/v2/journals/articles/10.1103/3dkl-vphp/fulltext",
+    "http": 401,
+    "final_url": "https://harvest.aps.org/v2/journals/articles/10.1103/3dkl-vphp/fulltext",
+    "mime": "application/json",
+    "bytes": 57,
+    "pdf_magic": false,
+    "checked_at": "2026-12-01T23:04:46.212193+00:00"
+  },
+  {
+    "key": "submicron-page",
+    "url": "https://journals.aps.org/pre/abstract/10.1103/3dkl-vphp",
+    "http": 403,
+    "final_url": "https://journals.aps.org/pre/abstract/10.1103/3dkl-vphp",
+    "mime": "text/html",
+    "bytes": 174052,
+    "pdf_magic": false,
+    "checked_at": "2026-12-01T23:04:48.079122+00:00",
+    "metadata": [],
+    "page_dates": []
+  },
+  {
+    "key": "xray-hal",
+    "url": "https://api.archives-ouvertes.fr/search/?q=title_t:%22High-performance%20x-ray%20generation%20enhanced%20by%20self-generated%20magnetic%20field%20via%20two%20laser%20pulses%20interacting%20with%20a%20variable-density%20target%22&fl=title_s,doiId_s,fileMain_s&rows=5&wt=json",
+    "http": 200,
+    "final_url": "https://api.archives-ouvertes.fr/search/?q=title_t:%22High-performance%20x-ray%20generation%20enhanced%20by%20self-generated%20magnetic%20field%20via%20two%20laser%20pulses%20interacting%20with%20a%20variable-density%20target%22&fl=title_s,doiId_s,fileMain_s&rows=5&wt=json",
+    "mime": "application/json; charset=utf-8",
+    "bytes": 116,
+    "pdf_magic": false,
+    "checked_at": "2026-12-01T23:04:49.819978+00:00",
+    "response": {
+      "response": {
+        "numFound": 0,
+        "start": 0,
+        "maxScore": 0.0,
+        "numFoundExact": true,
+        "docs": []
+      }
+    }
+  },
+  {
+    "key": "pinn-formal-title-top3",
+    "http": 200,
+    "query": "Physics-Informed Neural Networks with Adaptive Kernel Correction for Solving Ill-Posed Fredholm Equations",
+    "items": [
+      {
+        "DOI": "10.33993/jnaat521-1305",
+        "title": [
+          "Solving ill-posed Helmholtz problems with physics-informed neural networks"
+        ],
+        "author": [
+          {
+            "given": "Mihai",
+            "family": "Nechita",
+            "ORCID": "https://orcid.org/0000-0002-6448-912X",
+            "sequence": "first"
+          }
+        ],
+        "container-title": [
+          "Journal of Numerical Analysis and Approximation Theory"
+        ],
+        "short-container-title": [
+          "J. Numer. Anal. Approx. Theory"
+        ],
+        "publisher": "Academia Romana Filiala Cluj",
+        "published-online": {
+          "date-parts": [
+            [
+              2023,
+              7,
+              10
+            ]
+          ]
+        },
+        "published": {
+          "date-parts": [
+            [
+              2023,
+              7,
+              10
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2023,
+              7,
+              10
+            ]
+          ]
+        },
+        "created": {
+          "date-parts": [
+            [
+              2023,
+              7,
+              10
+            ]
+          ],
+          "date-time": "2023-07-10T12:24:36Z",
+          "timestamp": 1688991876000
+        },
+        "volume": "52",
+        "issue": "1",
+        "URL": "https://doi.org/10.33993/jnaat521-1305",
+        "resource": {
+          "primary": {
+            "URL": "https://ictp.acad.ro/jnaat/journal/article/view/1305"
+          }
+        },
+        "link": [
+          {
+            "URL": "https://ictp.acad.ro/jnaat/journal/article/download/1305/1228",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://ictp.acad.ro/jnaat/journal/article/download/1305/1228",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2023,
+                  7,
+                  10
+                ]
+              ],
+              "date-time": "2023-07-10T00:00:00Z",
+              "timestamp": 1688947200000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0"
+          }
+        ],
+        "abstract": "<jats:p>We consider the unique continuation (data assimilation) problem for the Helmholtz equation and study its numerical approximation based on physics-informed neural networks (PINNs). Exploiting the conditional stability of the problem, we first give a bound on the generalization error of PINNs. We then present numerical experiments in 2d for different frequencies and for geometric configurations with different stability bounds for the continuation problem. The results show that vanilla PINNs provide good approximations even for noisy data in configurations with robust stability (both low and moderate frequencies), but may struggle otherwise. This indicates that more sophisticated techniques are needed to obtain PINNs that are frequency-robust for inverse problems subject to the Helmholtz equation.</jats:p>",
+        "type": "journal-article",
+        "source": "Crossref",
+        "score": 52.295444
+      },
+      {
+        "DOI": "10.1016/j.neunet.2024.106098",
+        "title": [
+          "Physics-informed kernel function neural networks for solving partial differential equations"
+        ],
+        "author": [
+          {
+            "given": "Zhuojia",
+            "family": "Fu",
+            "sequence": "first"
+          },
+          {
+            "given": "Wenzhi",
+            "family": "Xu",
+            "sequence": "additional"
+          },
+          {
+            "given": "Shuainan",
+            "family": "Liu",
+            "sequence": "additional"
+          }
+        ],
+        "container-title": [
+          "Neural Networks"
+        ],
+        "short-container-title": [
+          "Neural Networks"
+        ],
+        "publisher": "Elsevier BV",
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              4
+            ]
+          ]
+        },
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              4
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              4
+            ]
+          ]
+        },
+        "created": {
+          "date-parts": [
+            [
+              2024,
+              1,
+              2
+            ]
+          ],
+          "date-time": "2024-01-02T11:52:32Z",
+          "timestamp": 1704196352000
+        },
+        "volume": "172",
+        "article-number": "106098",
+        "URL": "https://doi.org/10.1016/j.neunet.2024.106098",
+        "resource": {
+          "primary": {
+            "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0893608024000042"
+          }
+        },
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0893608024000042?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0893608024000042?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  4,
+                  1
+                ]
+              ],
+              "date-time": "2024-04-01T00:00:00Z",
+              "timestamp": 1711929600000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  4,
+                  1
+                ]
+              ],
+              "date-time": "2024-04-01T00:00:00Z",
+              "timestamp": 1711929600000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/legal/tdmrep-license"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  4,
+                  1
+                ]
+              ],
+              "date-time": "2024-04-01T00:00:00Z",
+              "timestamp": 1711929600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-017"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  4,
+                  1
+                ]
+              ],
+              "date-time": "2024-04-01T00:00:00Z",
+              "timestamp": 1711929600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-037"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  4,
+                  1
+                ]
+              ],
+              "date-time": "2024-04-01T00:00:00Z",
+              "timestamp": 1711929600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-012"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  4,
+                  1
+                ]
+              ],
+              "date-time": "2024-04-01T00:00:00Z",
+              "timestamp": 1711929600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-029"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  4,
+                  1
+                ]
+              ],
+              "date-time": "2024-04-01T00:00:00Z",
+              "timestamp": 1711929600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-004"
+          }
+        ],
+        "type": "journal-article",
+        "source": "Crossref",
+        "score": 46.792976,
+        "assertion": [
+          {
+            "value": "Elsevier",
+            "name": "publisher",
+            "label": "This article is maintained by"
+          },
+          {
+            "value": "Physics-informed kernel function neural networks for solving partial differential equations",
+            "name": "articletitle",
+            "label": "Article Title"
+          },
+          {
+            "value": "Neural Networks",
+            "name": "journaltitle",
+            "label": "Journal Title"
+          },
+          {
+            "value": "https://doi.org/10.1016/j.neunet.2024.106098",
+            "name": "articlelink",
+            "label": "CrossRef DOI link to publisher maintained version"
+          },
+          {
+            "value": "article",
+            "name": "content_type",
+            "label": "Content Type"
+          },
+          {
+            "value": "© 2024 Elsevier Ltd. All rights reserved.",
+            "name": "copyright",
+            "label": "Copyright"
+          }
+        ]
+      },
+      {
+        "DOI": "10.54254/2753-8818/2025.20346",
+        "title": [
+          "Solving Differential Equations with Physics-Informed Neural Networks"
+        ],
+        "author": [
+          {
+            "given": "Chenghao",
+            "family": "Dong",
+            "sequence": "first"
+          }
+        ],
+        "container-title": [
+          "Theoretical and Natural Science"
+        ],
+        "short-container-title": [
+          "TNS"
+        ],
+        "publisher": "EWA Publishing",
+        "published-online": {
+          "date-parts": [
+            [
+              2025,
+              1,
+              15
+            ]
+          ]
+        },
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              1,
+              15
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2025,
+              1,
+              15
+            ]
+          ]
+        },
+        "created": {
+          "date-parts": [
+            [
+              2025,
+              1,
+              15
+            ]
+          ],
+          "date-time": "2025-01-15T05:04:31Z",
+          "timestamp": 1736917471000
+        },
+        "volume": "87",
+        "issue": "1",
+        "URL": "https://doi.org/10.54254/2753-8818/2025.20346",
+        "resource": {
+          "primary": {
+            "URL": "https://tns.ewapub.com/article/view/20346"
+          }
+        },
+        "abstract": "<jats:p>Solving differential equations is an extensive topic in various fields, such as fluid mechanics and mathematical finance. The recent resurgence in deep neural networks has opened up a brand new track for numerically solving these equations, with the potential to better deal with nonlinear problems and overcome the curse of dimensionality. The Physics-Informed Neural Network (PINN) is one of the fundamental attempts to solve differential equations using deep learning techniques. This paper aims to briefly review the application of PINNs and their variants in solving differential equations through a few simple examples, and to provide practitioners interested in this direction with a quick introduction to the relevant topic</jats:p>",
+        "type": "journal-article",
+        "source": "Crossref",
+        "score": 43.69684
+      }
+    ]
+  },
+  {
+    "key": "ni-article-page",
+    "url": "https://doi.org/10.1063/5.0344679",
+    "final_url": "https://pubs.aip.org/pop/article/33/12/123301/3409427/High-performance-x-ray-generation-enhanced-by-self",
+    "http": 403,
+    "mime": "text/html",
+    "bytes": 5748,
+    "pdf_magic": false,
+    "evidence": "Existing response from initial source check; no new request"
+  }
+]

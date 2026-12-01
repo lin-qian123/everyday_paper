@@ -1696,7 +1696,25 @@
     "pdf_path": "daily/2026-06-29/pdfs/Marius Millot et al. - 2026 - Data analysis methods for powder x-ray diffraction intensity under laser-driven dynamic compression at Omega and NIF laser facilities.pdf",
     "note_path": "daily/2026-06-29/notes/Marius Millot et al. - 2026 - Data analysis methods for powder x-ray diffraction intensity under laser-driven dynamic compression at Omega and NIF laser facilities.md",
     "processed_date": "2026-06-29",
-    "normalized_title": "data analysis methods for powder x ray diffraction intensity under laser driven dynamic compression at omega and nif laser facilities"
+    "normalized_title": "data analysis methods for powder x ray diffraction intensity under laser driven dynamic compression at omega and nif laser facilities",
+    "doi_aliases": [
+      "10.1103/84xg-k36b"
+    ],
+    "arxiv_id": "2606.23602",
+    "metadata_updated_date": "2026-12-02",
+    "fulltext_version": "previously ingested arXiv v1; existing PDF unchanged, no scientific reread in this run",
+    "formal_publication_metadata": {
+      "doi": "10.1103/84xg-k36b",
+      "journal": "APS Open Science",
+      "acceptance_date": "2026-12-01",
+      "publication_date": null,
+      "crossref_online_date": "2026-12-01",
+      "status": "Crossref acceptance registration, am license, no volume or article number; final VOR publication not verified",
+      "source": "Exact title and four authors match official arXiv metadata and existing work; APS accepted page403, harvest404",
+      "evidence_path": "daily/2026-12-02/research/existing_work_metadata.json",
+      "crossref_evidence_path": "daily/2026-12-02/research/crossref_discovery.json",
+      "access_boundary": "No newly acquired/read accepted manuscript or VOR; old arXiv PDF and scientific note retained"
+    }
   },
   {
     "title": "Plasma Flow Generation and Particle Acceleration from Expanding Magnetic Bubbles",
@@ -10749,5 +10767,69 @@
     "note_path": "daily/2026-12-01/notes/ellenberger-2026-pic-optics.md",
     "pdf_sha256": "002bc0fd8e605c8e2663c0918e18a72f8b54952a9f6d3bec031f73dedfa6e093",
     "processed_date": "2026-12-01"
+  },
+  {
+    "title": "Characterization of conformable borated copper shield in thermal and fast neutron fields",
+    "normalized_title": "characterization of conformable borated copper shield in thermal and fast neutron fields",
+    "doi": "10.3389/fnuen.2026.1990209",
+    "authors": [
+      "N. Poon",
+      "M. Niichel",
+      "P. Bermel",
+      "S. Chatzidakis"
+    ],
+    "journal": "Frontiers in Nuclear Engineering",
+    "volume": "5",
+    "article_number": "1990209",
+    "acceptance_date": "2026-11-19",
+    "publication_date": "2026-12-01",
+    "publication_date_type": "Publisher PDF PUBLISHED and citation_publication_date; citation_online_date incorrectly repeats acceptance date",
+    "source_url": "https://www.frontiersin.org/journals/nuclear-engineering/articles/10.3389/fnuen.2026.1990209/full",
+    "pdf_url": "https://www.frontiersin.org/journals/nuclear-engineering/articles/10.3389/fnuen.2026.1990209/pdf",
+    "publication_status": "published version of record",
+    "fulltext_version": "publisher final VOR,14 pages",
+    "categories": [
+      "laser-accelerated-beam-applications",
+      "experimental-platforms-diagnostics"
+    ],
+    "pdf_path": "daily/2026-12-02/pdfs/poon-2026-shield.pdf",
+    "note_path": "daily/2026-12-02/notes/poon-2026-shield.md",
+    "pdf_sha256": "0772e27307a6d790f6ec65787784aac5b9716a3da45981df5d9b9937cb500516",
+    "processed_date": "2026-12-02"
+  },
+  {
+    "title": "Physics-Informed Neural Networks with Adaptive Kernel Correction for Solving Ill-Posed Fredholm Equations",
+    "normalized_title": "physics informed neural networks with adaptive kernel correction for solving ill posed fredholm equations",
+    "doi": "10.48550/arXiv.2611.38198",
+    "arxiv_id": "2611.38198",
+    "arxiv_version": "v1",
+    "authors": [
+      "Kozhevnikov, Vasily Yu.",
+      "Tarasenko, Victor F.",
+      "Kozyrev, Andrey V.",
+      "Baksht, Evgenii Kh.",
+      "Igumnov, Vladislav S."
+    ],
+    "journal": "arXiv preprint",
+    "publication_date": "2026-11-27",
+    "publication_date_type": "official arXiv v1 submission; announced2026-12-01, also PDF internal date",
+    "source_url": "https://arxiv.org/abs/2611.38198v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.38198v1",
+    "publication_status": "preprint; official metadata and Crossref title top3 did not verify same-work formal publication",
+    "fulltext_version": "official arXiv v1,19 pages",
+    "categories": [
+      "ai-ml-plasma-physics",
+      "experimental-platforms-diagnostics",
+      "laser-accelerated-beam-applications"
+    ],
+    "pdf_path": "daily/2026-12-02/pdfs/kozhevnikov-2026-pinn.pdf",
+    "note_path": "daily/2026-12-02/notes/kozhevnikov-2026-pinn.md",
+    "pdf_sha256": "3e6a095aea45b14bfdf916dad040a740a5159cbe970de23837d1ced73fd6e314",
+    "related_arxiv_ids": [
+      "2608.11628",
+      "2609.34350"
+    ],
+    "evidence_boundary": "Method followup; dual-network approach and vacuum diode evidence overlap prior papers, not independent experimental replication",
+    "processed_date": "2026-12-02"
   }
 ]

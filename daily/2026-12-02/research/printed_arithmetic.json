@@ -1,0 +1,26 @@
+{
+  "method": "Scalar arithmetic on printed tables/ratios only; no model or experimental rerun",
+  "poon": {
+    "photon_PUR1_ratio": 1.1535353535353534,
+    "neutron_PUR1_ratio": 0.06778115501519758,
+    "shielded_neutron_significance_sigma": 1.1736842105263159,
+    "pile_photon_position2_vs_position1": 0.20431654676258992,
+    "pile_neutron_position2_vs_position1": 1.6313799621928164,
+    "pile_fast_mcnp_putty_vs_sameposition_air": 0.71875,
+    "pile_fast_reduction": 0.28125,
+    "pile_1MeV_equivalent_position_ratio": 0.14146341463414633,
+    "table_irradiation_days": 15.74074074074074,
+    "photon_mcnp_discrepancy_PUR1": 1.8603603603603605,
+    "photon_mcnp_discrepancy_pile": 63.75
+  },
+  "pinn": {
+    "high_peak_keV_over_voltage_kV": 1.75,
+    "joint_inverse_scaling_degeneracy": "f -> c*f and K_total -> K_total/c leaves integral unchanged; penalty can choose a solution but not prove identifiability",
+    "open_printed_definitions": [
+      "Fig2 thickness0..0.5 labeledum versus kernel x in cm",
+      "Table1 spectrum accuracy versus prose attenuation-point metric",
+      "half-width not explicitly defined",
+      "3ns here versus2ns in earlier related note"
+    ]
+  }
+}

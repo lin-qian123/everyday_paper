@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：615 篇
-- 索引更新时间：2026-12-01
+- 当前入库论文：617 篇
+- 索引更新时间：2026-12-02
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-02 | [Characterization of conformable borated copper shield in thermal and fast neutron fields](./10-3389-fnuen-2026-1990209/README.md) | Frontiers in Nuclear Engineering | [10.3389/fnuen.2026.1990209](https://doi.org/10.3389/fnuen.2026.1990209) |
+| 2026-12-02 | [Physics-Informed Neural Networks with Adaptive Kernel Correction for Solving Ill-Posed Fredholm Equations](./arxiv-2611-38198/README.md) | arXiv preprint | [10.48550/arXiv.2611.38198](https://doi.org/10.48550/arXiv.2611.38198) |
 | 2026-12-01 | [Synchronized laser-driven ion acceleration in a tailored density profile](./10-1103-79kq-8mpn/README.md) | Physical Review E | [10.1103/79kq-8mpn](https://doi.org/10.1103/79kq-8mpn) |
 | 2026-12-01 | [Fractional velocity particles and momentum halos in high-intensity beam linacs](./10-1103-znzk-8ryz/README.md) | Physical Review Accelerators and Beams | [10.1103/znzk-8ryz](https://doi.org/10.1103/znzk-8ryz) |
 | 2026-12-01 | [Accurate PIC Simulation of Ion Optics using p-Adaptation on Tetrahedral Meshes](./arxiv-2611-37576/README.md) | arXiv preprint | [10.48550/arXiv.2611.37576](https://doi.org/10.48550/arXiv.2611.37576) |

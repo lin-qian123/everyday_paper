@@ -1,0 +1,39 @@
+{
+  "checked_at": "2026-12-01T23:16:41.007375+00:00",
+  "status": "passed",
+  "run_files": 52,
+  "markdown_files": 21,
+  "json_files": 19,
+  "markdown_ast_links_checked": 3353,
+  "distinct_local_destinations": 1134,
+  "missing_local_links": [],
+  "new_filenames_ascii_without_spaces": true,
+  "old_completed_objects_unchanged": 614,
+  "old_retry_objects_unchanged": 82,
+  "unique_normalized_titles": 617,
+  "unique_nonnull_primary_dois": 613,
+  "primary_and_alias_identifiers_unique_across_works": true,
+  "no_new_ledger_retry_overlap": true,
+  "legacy_overlap_retained": {
+    "doi": "10.1016/j.jcp.2026.114707",
+    "reason": "Pre-existing catalog metadata has pdf_path null; queue remains necessary, not a duplicate verified-fulltext work",
+    "unchanged_from_baseline": true
+  },
+  "pdf_count": 2,
+  "pages": 33,
+  "figure_pixel_and_sha_checks": 12,
+  "all_latest_arxiv_group_counts_match": true,
+  "new_retry_command_constructed_not_executed": true,
+  "tests": {
+    "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q",
+    "result": "7 passed",
+    "seconds": 2.58
+  },
+  "index_builder": "Indexed617papers across9categories",
+  "preexisting_AGENTS_sha256": "34e18320c8191458fa513b47c4d55f6fc9c63da79e6b02f22d201ce5dfbb8e8d",
+  "preexisting_AGENTS_unchanged": true,
+  "unrelated_generated_pages_restored": 7,
+  "git_diff_check": "passed",
+  "visual_review": "33 source pages via contact renders; 12 final retained original figure crops explicitly viewed, Fig2/Fig6 top-clipping fixed and final crops reopened",
+  "publication": "authorized; staged and committed hashes checked separately before push"
+}

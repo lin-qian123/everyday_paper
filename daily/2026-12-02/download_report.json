@@ -1,0 +1,49 @@
+{
+  "checked_at": "2026-12-01T23:10:52.335494+00:00",
+  "attempted_new_main_works": 3,
+  "validated_pdfs": 2,
+  "failed_new_main_works": 1,
+  "pdf_pages": 33,
+  "pdf_bytes": 8178922,
+  "requests": [
+    {
+      "key": "ni-2026-xray",
+      "url": "https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/5.0344679/21212119/123301_1_5.0344679.pdf",
+      "final_url": "https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/5.0344679/21212119/123301_1_5.0344679.pdf",
+      "http": 403,
+      "mime": "text/html; charset=UTF-8",
+      "bytes": 5696,
+      "pdf_magic": false,
+      "checked_at": "2026-12-01T23:03:43.187196+00:00"
+    },
+    {
+      "key": "poon-2026-shield",
+      "url": "https://www.frontiersin.org/journals/nuclear-engineering/articles/10.3389/fnuen.2026.1990209/pdf",
+      "final_url": "https://www.frontiersin.org/journals/nuclear-engineering/articles/10.3389/fnuen.2026.1990209/pdf",
+      "http": 200,
+      "mime": "application/pdf",
+      "bytes": 4306624,
+      "pdf_magic": true,
+      "checked_at": "2026-12-01T23:03:46.467940+00:00",
+      "path": "daily/2026-12-02/pdfs/poon-2026-shield.pdf",
+      "sha256": "0772e27307a6d790f6ec65787784aac5b9716a3da45981df5d9b9937cb500516"
+    },
+    {
+      "key": "kozhevnikov-2026-pinn",
+      "url": "https://arxiv.org/pdf/2611.38198v1",
+      "final_url": "https://arxiv.org/pdf/2611.38198v1",
+      "http": 200,
+      "mime": "application/pdf",
+      "bytes": 3872298,
+      "pdf_magic": true,
+      "checked_at": "2026-12-01T23:03:45.135487+00:00",
+      "path": "daily/2026-12-02/pdfs/kozhevnikov-2026-pinn.pdf",
+      "sha256": "3e6a095aea45b14bfdf916dad040a740a5159cbe970de23837d1ced73fd6e314"
+    }
+  ],
+  "pdf_validation": "pdf_validation.json",
+  "existing_work_metadata": "research/existing_work_metadata.json",
+  "existing_retry_recheck": "research/additional_access.json",
+  "pdf_and_layout_local_git_ignored": true,
+  "supplement": "No separate scientific supplement obtained; publisher data availability is not a dataset inspection"
+}

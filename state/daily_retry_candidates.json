@@ -1126,25 +1126,26 @@
       "Nikolai N. Demchenko",
       "Sergey Yu. Gus’kov"
     ],
-    "source_url": "https://journals.aps.org/pre/accepted/10.1103/3dkl-vphp",
+    "source_url": "https://journals.aps.org/pre/abstract/10.1103/3dkl-vphp",
     "acceptance_date": "2026-11-05",
-    "publication_date": null,
-    "publication_date_type": "accepted_date_not_vor_publication",
+    "publication_date": "2026-12-01",
+    "publication_date_type": "Crossref published-online with VOR license and PRE114(6); official page unavailable, date not independently confirmed",
     "journal": "Physical Review E",
     "topic": "薄膜激光相互作用PIC与流体比较",
     "run_date": "2026-11-06",
     "status": "retry_fulltext_required_no_abstract_only_note",
     "attempted_at": "2026-11-06T07:12:31.173149+08:00",
     "retry_count": 1,
-    "failure_count": 2,
+    "failure_count": 3,
     "source_family": "aps",
-    "last_failure_class": "accepted_fulltext_not_retrieved_ordinary403_harvest404",
+    "last_failure_class": "published_fulltext_not_retrieved_article403_harvest401",
     "stderr": "APS accepted page identifies acceptance date, not VOR publication; ordinary PDF HTTP403 verification; official harvest fulltext HTTP404 not found. No matching lawful fulltext verified in bounded exact-title search.",
     "evidence_path": "daily/2026-11-06/download_report.json",
     "output_pdf": "daily/2026-11-06/pdfs/Bukharskii et al. - 2026 - Submicron films at moderate intensity.pdf",
-    "last_rechecked_at": "2026-11-10T07:14:24.738331+08:00",
-    "latest_retry_evidence_path": "daily/2026-11-10/research/retry-checks.json",
-    "latest_retry_result": "official APS harvest HTTP404 application/json, 52 bytes; no full text"
+    "last_rechecked_at": "2026-12-01T23:10:52.335494+00:00",
+    "latest_retry_evidence_path": "daily/2026-12-02/research/additional_access.json",
+    "latest_retry_result": "New Crossref VOR metadata; official article403 and harvest401 application/json57B; no PDF obtained",
+    "pdf_hint_url": "https://journals.aps.org/pre/pdf/10.1103/3dkl-vphp"
   },
   {
     "doi": "10.1103/9szm-dgtr",
@@ -1898,5 +1899,33 @@
     "failure_count": 1,
     "attempted_at": "2026-11-30T23:10:52.466509+00:00",
     "evidence_path": "daily/2026-12-01/research/fulltext_access.json"
+  },
+  {
+    "doi": "10.1063/5.0344679",
+    "title": "High-performance x-ray generation enhanced by self-generated magnetic field via two laser pulses interacting with a variable-density target",
+    "authors": [
+      "Hui Ni",
+      "Sixin Wu",
+      "Jiaxing Wen",
+      "Zongqing Zhao"
+    ],
+    "journal": "Physics of Plasmas",
+    "publication_date": "2026-12-01",
+    "publication_date_type": "Crossref published-online/VOR registration; publisher page403, date not independently verified",
+    "source_url": "https://doi.org/10.1063/5.0344679",
+    "pdf_hint_url": "https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/5.0344679/21212119/123301_1_5.0344679.pdf",
+    "pdf_candidates": [
+      "https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/5.0344679/21212119/123301_1_5.0344679.pdf"
+    ],
+    "output_pdf": "daily/2026-12-02/pdfs/ni-2026-xray.pdf",
+    "source_family": "aip",
+    "status": "download_failed",
+    "last_failure_class": "publisher_pdf_403_html",
+    "stderr": "Crossref official linked PDF HTTP403 text/html5696B, no PDF signature; article403. HAL exact-title top5 numFound0 and bounded web exact-title query no verified same-work author PDF. No abstract-only note.",
+    "run_date": "2026-12-02",
+    "failure_count": 1,
+    "attempted_at": "2026-12-01T23:10:52.335494+00:00",
+    "evidence_path": "daily/2026-12-02/research/fulltext_access.json",
+    "additional_evidence_path": "daily/2026-12-02/research/additional_access.json"
   }
 ]

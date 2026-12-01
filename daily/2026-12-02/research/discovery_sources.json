@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-12-01T23:02:49.873500+00:00",
+  "crossref_queries": {
+    "laser-plasma": "laser plasma acceleration",
+    "qed": "strong field quantum electrodynamics",
+    "hedp": "high energy density inertial confinement fusion",
+    "pic": "particle in cell plasma simulation",
+    "ml": "machine learning plasma physics",
+    "converter": "laser electron bremsstrahlung gamma converter target",
+    "photonuclear": "photonuclear neutron isotope laser",
+    "beam-applications": "laser ion proton irradiation radiotherapy",
+    "target-diagnostics": "laser target beam diagnostics",
+    "nuclear-materials": "nuclear reaction irradiation materials"
+  },
+  "crossref_filter": "from-online-pub-date:2026-12-01,until-online-pub-date:2026-12-02,type:journal-article",
+  "rows_per_query": 40,
+  "crossref_rows": 400,
+  "crossref_unique_dois": 327,
+  "arxiv_subjects": [
+    "physics.plasm-ph",
+    "physics.acc-ph",
+    "physics.comp-ph",
+    "physics.ins-det",
+    "physics.med-ph",
+    "nucl-ex",
+    "nucl-th",
+    "hep-ph",
+    "cs.LG",
+    "physics.app-ph"
+  ],
+  "arxiv_rows": 1194,
+  "arxiv_unique_ids": 1144,
+  "limits": "Bounded top40 relevance per Crossref query and all latest arXiv new/cross/replacement groups; not exhaustive; metadata is not fulltext review.",
+  "arxiv_parsing": "All enclosing dl h3 new/cross/replacement headings; every parsed count equals announced total. Initial off-by-one heading label corrected before final snapshot."
+}

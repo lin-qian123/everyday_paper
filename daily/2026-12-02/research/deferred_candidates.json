@@ -1,0 +1,27 @@
+{
+  "status": "Metadata-only unread leads, no PDF attempt and not failed-download retries",
+  "formal_items": [
+    {
+      "doi": "10.1063/5.0339399",
+      "title": "Onset of radiation pressure acceleration in ultrahigh-contrast laser–plasma interactions",
+      "reason": "ALEPH RPA experimental lead, metadata only this run"
+    },
+    {
+      "doi": "10.1088/1361-6560/aec530",
+      "title": "<i>In silico</i>\n                    feasibility and robustness evaluation of a single-spot proton Bragg peak FLASH platform for small-animal irradiation using a generalised 3D-printed bolus",
+      "reason": "in-silico proton FLASH bolus lead, unread"
+    }
+  ],
+  "arxiv_ids": [
+    "2611.39037",
+    "2611.41817",
+    "2611.41488",
+    "2611.39335"
+  ],
+  "older_unread_leads_not_reprobed": [
+    "2611.24653",
+    "2611.27760",
+    "2611.36107"
+  ],
+  "limits": "Selection bounded; no global novelty or completeness claim"
+}
