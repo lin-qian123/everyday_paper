@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-12-02T23:06:19.587496+00:00",
+  "crossref_queries": {
+    "laser-plasma": "laser plasma acceleration",
+    "qed": "strong field quantum electrodynamics",
+    "hedp": "high energy density inertial confinement fusion",
+    "pic": "particle in cell plasma simulation",
+    "ml": "machine learning plasma physics",
+    "converter": "laser electron bremsstrahlung gamma converter target",
+    "photonuclear": "photonuclear neutron isotope laser",
+    "beam-applications": "laser ion proton irradiation radiotherapy",
+    "target-diagnostics": "laser target beam diagnostics",
+    "nuclear-materials": "nuclear reaction irradiation materials"
+  },
+  "crossref_filter": "from-online-pub-date:2026-12-02,until-online-pub-date:2026-12-03,type:journal-article",
+  "rows_per_query": 40,
+  "crossref_rows": 400,
+  "crossref_unique_dois": 322,
+  "arxiv_subjects": [
+    "physics.plasm-ph",
+    "physics.acc-ph",
+    "physics.comp-ph",
+    "physics.ins-det",
+    "physics.med-ph",
+    "nucl-ex",
+    "nucl-th",
+    "hep-ph",
+    "cs.LG",
+    "physics.app-ph"
+  ],
+  "arxiv_rows": 755,
+  "arxiv_unique_ids": 711,
+  "limits": "Bounded top40 relevance per formal query and latest arXiv new/cross/replacement groups; nonexhaustive. Metadata is not fulltext review.",
+  "arxiv_abstract_parser": "dd p.mathjax; all755 abstracts enriched, matched every saved ID; all enclosing dl group counts verified",
+  "crossref_rate_limits": "4 of10 queries initially429, recovered200 on bounded second request"
+}

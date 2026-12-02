@@ -1,0 +1,15 @@
+[
+  {
+    "kind": "paper_repository_README",
+    "content": "# Entity – Hardware-agnostic Particle-in-Cell Code for Plasma Astrophysics\n## III: Higher-order shape functions & generalized field stencils\n\nIn this repository you will find all scripts, pgens, and parameter files to reproduce the figures presented in Böss et al. (2026, submitted) and [Böss et al. (2026b)](https://ui.adsabs.harvard.edu/abs/2026arXiv260515260B/abstract).\n\nThe scripts require Julia >= 1.10 to be installed. I reccomend using v1.12.\n\nTo initialize the dependencies run `julia build.jl`.\n\nThis will install all packages.\n\nYou can get all plots by running from the main repository directory: `julia scripts/Fig01.jl`.\nIf you use an interactive session just ignore the warnings about redefinition of global variables.\nIf you use an interactive session just ignore the warnings about redefinition of global variables.\n"
+  },
+  {
+    "kind": "paper_repository_main_commit",
+    "content": {
+      "sha": "542eb8191cd6c394d923e69d936c936a52015513",
+      "html_url": "https://github.com/LudwigBoess/2605.15260/commit/542eb8191cd6c394d923e69d936c936a52015513",
+      "commit": "bugfix",
+      "commit_date": "2026-10-27T21:55:19Z"
+    }
+  }
+]

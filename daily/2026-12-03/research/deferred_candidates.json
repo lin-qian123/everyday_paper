@@ -1,0 +1,49 @@
+[
+  {
+    "arxiv_id": "2612.01243",
+    "title": "Charge-conserving and implicit X-dispersionless Maxwell solvers for particle-in-cell simulations of laser--plasma interaction",
+    "abstract": "The rhombi-in-plane (RIP) Maxwell solver for particle-in-cell simulations propagates electromagnetic waves along one selected axis without numerical dispersion. We show that the RIP step can be written as a set of discrete Maxwell equations in which only the longitudinal fields that couple the transverse field components remain to be chosen, and that every such choice, used consistently by both propagation directions, conserves the discrete Gauss law exactly. This yields two new variants of the solver. An explicit variant makes the original solver charge-conserving with standard charge-conserving current deposition. An implicit variant conserves a discrete field energy exactly, is unconditionally stable and keeps the dispersion-free axis; it removes the time-step restriction of the explicit solver on fine transverse grids at the cost of one linear solve per step, which reduces to tridiagonal systems. Both variants extend to quasi-cylindrical geometry with any number of azimuthal modes and a charge-conserving deposition per mode. We further show that a charge-conserving current filter must smooth all current components in the same way as the charge density to keep relativistically drifting plasmas stable. With this filter, the implicit variant shows no numerical Cherenkov growth in streaming-plasma tests on fine transverse grids. In laser-wakefield benchmarks the solvers agree with the quasi-cylindrical pseudo-spectral code FBPIC, and the implicit variant remains stable with up to 16 azimuthal modes. The dispersion-free axis also makes the method attractive for high-harmonic generation at overdense targets.",
+    "authors": "Alexander Pukhov , Thomas C. Wilson",
+    "group": "New submissions (showing 12 of 12 entries)",
+    "source_url": "https://arxiv.org/abs/2612.01243",
+    "status": "metadata only, fulltext not downloaded/read in this run",
+    "next_action": "Verify formal relationship and acquire/read fulltext before ingestion"
+  },
+  {
+    "arxiv_id": "2612.01832",
+    "title": "A versatile laser-wakefield-accelerator beamline driven by a PW-class laser system",
+    "abstract": "Advances in the development of compact terawatt and petawatt laser systems have led to significant results in the area of laser wakefield accelerators (LWFAs) and their potential applications. We present the design and commissioning experimental results of the ePW, a new LWFA beamline operating as an international user facility at the ELI ALPS Research Institute in Szeged, Hungary. Driven by the high-power HF-PW laser system, the ePW has demonstrated its capability of generating highly relativistic electron beams having a maximum energy, beam charge and divergence angle of $\\approx$ 350 mega-electron volt (MeV), 7 pico-Coulomb (pC) and 5 milliradian (mrad), respectively, during its first commissioning phase. Housed within a two-meter thick radiation-shielded target area, the facility is engineered for future 10 Hz operation, a capability that will enable high-throughput applications. The ePW instrument is designed for versatile experimental configurations having two separate vacuum chambers for focusing-optic and gas target for supporting complex experiments, and is equipped with a comprehensive suite of electron beam monitors and plasma diagnostics. Complementary to the experimental effort, we have developed a new particle-in-cell simulation framework, called EXP-PIC which can incorporate Gaussian and Laguerre-Gaussian laser profiles fitted to the experimental measurements. This article details the instrument architecture, theoretical basis, simulation methodology, and presents the first electron beam acceleration results obtained from the ePW beamline.",
+    "authors": "Ahmed Ali Jasim Ajam , Sk Rakeeb , Zsolt Lécz , Szilárd Majorosi , Adam Hughes , Dániel Papp , Tamás Lucza , Mikhail Kalashnikov , Nóra Csernus-Lukács , Viktor Pajer , Levente Lehotai , János Bohus , Árpád Mohácsi , Arnold P. Farkas , Balázs Erdőhelyi , Szabolcs Horváth , Kristóf Nacsa , Zulfikar Najmudin , Roland S. Nagymihály , Christos Kamperidis , Nasr A. M. Hafz",
+    "group": "Cross submissions (showing 2 of 2 entries)",
+    "source_url": "https://arxiv.org/abs/2612.01832",
+    "status": "metadata only, fulltext not downloaded/read in this run",
+    "next_action": "Verify formal relationship and acquire/read fulltext before ingestion"
+  },
+  {
+    "arxiv_id": "2612.00815",
+    "title": "Benchmarking Neural Moment Closures for Landau Damping across Physical Conditions",
+    "abstract": "Neural moment closures model kinetic effects without explicitly evolving the velocity distribution, but their ability to generalize across physical conditions remains unclear. We introduce a benchmark for the one-dimensional Vlasov--Poisson system, built from a dataset of 326 kinetic simulation cases covering variations in perturbation amplitude, wavenumber, spatial mode composition, and background velocity distribution. The benchmark provides common low-order inputs and evaluation metrics for separate tests of prediction within the single-mode Maxwellian family and transfer to different physical conditions. The proposed Analytic-Residual Memory Closure (ARMC) combines the Hammett--Perkins response with a learned correction based on Fourier features and continuous-time memory. Physical fields and memory evolve jointly, and their predicted states at the end of each training window initialize the next. On the 32 core test cases completed by both ARMC and the history-based closure of Burles et al., ARMC achieves a $21.4\\%$ reduction in median full-trajectory field-energy $\\log_{10}$-RMSE. ARMC completes all 36 core and 28 extension trajectories to $T=80$, whereas some baselines fail to complete the full test set. In paired training studies, carrying predicted physical fields and memory between windows lowers full-trajectory field-energy error. Fixed-weight interventions examine the roles of memory and the learned correction, as well as sensitivity to the integration step size. Both the benchmark dataset and source code will be released at this https URL",
+    "authors": "Xinxu Du , Xiao Wang , Yangyi Fan , Chengyue Zhao , Wentan Yan , Ge Wang , Jin Tang",
+    "group": "New submissions (showing 12 of 12 entries)",
+    "source_url": "https://arxiv.org/abs/2612.00815",
+    "status": "metadata only, fulltext not downloaded/read in this run",
+    "next_action": "Verify formal relationship and acquire/read fulltext before ingestion"
+  },
+  {
+    "arxiv_id": "2612.00400",
+    "title": "High-yield design options for a next-generation indirect-drive inertial confinement fusion facility",
+    "abstract": "Indirect drive on a future 10 MJ, 351 nm laser facility would deliver high fusion yields well above those demonstrated on the National Ignition Facility (NIF). The predictions for performance depend on the available fuel mass, and also on how much risk is acceptable in the extrapolation. Starting from current NIF ignition-class implosions, we compare two design paths: hydro-scaling the three-shock 1.05 mm inner radius high-density carbon (HDC) ignition platform to 1.9 mm, and a larger (3.0 mm) plastic (CH) capsule freed from the hydro-scale constraint. The hydro-scaled HDC branch preserves NIF-like implosion dynamics, produces 144 MJ of yield, and increases the generalized Lawson margin by about a factor of 2.0 over the 2.2 MJ NIF experiment that produced 5.2 MJ of fusion energy and target gain near 2.4. Thickening the deuterium--tritium ice above the strict hydro-scale value raises the predicted yield further, but sacrifices hot-spot margin for yield. This path can reach 320 MJ of yield before its no-alpha $\\mathrm{EP}^2$ falls below the NIF reference conditions. The CH branch uses a larger, cooler hohlraum and assembles up to $4.4\\times$ the fuel mass of the hydro-scaled HDC point. A representative design gives 600 MJ in 1D simulations at 2.8 MJ absorbed energy, 353 km\\,s$^{-1}$ implosion velocity, and fuel adiabat 2.2. Larger capsules beyond hydro-scaling depart from tested physics, igniting at lower velocities and with longer scaled coast times. This work shows how picket strength, peak power, capsule scale, and fuel thickness can push the physics into a more conservative space.",
+    "authors": "C. R. Weber , D. S. Clark , S. Davidovits , B. Z. Djordjevic , D. E. Hinkel , T. M. Johnson , A. L. Kritcher , O. L. Landen",
+    "group": "New submissions (showing 12 of 12 entries)",
+    "source_url": "https://arxiv.org/abs/2612.00400",
+    "status": "metadata only, fulltext not downloaded/read in this run",
+    "next_action": "Verify formal relationship and acquire/read fulltext before ingestion"
+  },
+  {
+    "doi": "10.1088/1674-1137/aec942",
+    "title": "Angular differential cross sections for neutron-induced proton production on carbon at neutron energies from 21.4 to 76.0 MeV",
+    "source_url": "https://iopscience.iop.org/article/10.1088/1674-1137/aec942",
+    "status": "fresh accepted-manuscript metadata only; no PDF access attempted, not retry",
+    "next_action": "Verify version and acquire fulltext; evaluate neutron-carbon secondary-proton angular response"
+  }
+]

@@ -1,0 +1,120 @@
+{
+  "https://arxiv.org/abs/2612.01243": {
+    "http": 200,
+    "citation_meta": {
+      "citation_title": [
+        "Charge-conserving and implicit X-dispersionless Maxwell solvers for particle-in-cell simulations of laser--plasma interaction"
+      ],
+      "citation_author": [
+        "Pukhov, Alexander",
+        "Wilson, Thomas C."
+      ],
+      "citation_date": [
+        "2026/12/01"
+      ],
+      "citation_online_date": [
+        "2026/12/01"
+      ],
+      "citation_pdf_url": [
+        "https://arxiv.org/pdf/2612.01243"
+      ],
+      "citation_arxiv_id": [
+        "2612.01243"
+      ],
+      "citation_abstract": [
+        "The rhombi-in-plane (RIP) Maxwell solver for particle-in-cell simulations propagates electromagnetic waves along one selected axis without numerical dispersion. We show that the RIP step can be written as a set of discrete Maxwell equations in which only the longitudinal fields that couple the transverse field components remain to be chosen, and that every such choice, used consistently by both propagation directions, conserves the discrete Gauss law exactly. This yields two new variants of the solver. An explicit variant makes the original solver charge-conserving with standard charge-conserving current deposition. An implicit variant conserves a discrete field energy exactly, is unconditionally stable and keeps the dispersion-free axis; it removes the time-step restriction of the explicit solver on fine transverse grids at the cost of one linear solve per step, which reduces to tridiagonal systems. Both variants extend to quasi-cylindrical geometry with any number of azimuthal modes and a charge-conserving deposition per mode. We further show that a charge-conserving current filter must smooth all current components in the same way as the charge density to keep relativistically drifting plasmas stable. With this filter, the implicit variant shows no numerical Cherenkov growth in streaming-plasma tests on fine transverse grids. In laser-wakefield benchmarks the solvers agree with the quasi-cylindrical pseudo-spectral code FBPIC, and the implicit variant remains stable with up to 16 azimuthal modes. The dispersion-free axis also makes the method attractive for high-harmonic generation at overdense targets."
+      ]
+    },
+    "submission_history": "Submission history From: Alexander Pukhov [ view email ] [v1] Tue, 1 Dec 2026 08:13:40 UTC (148 KB)"
+  },
+  "https://arxiv.org/abs/2605.15260": {
+    "http": 200,
+    "citation_meta": {
+      "citation_title": [
+        "Entity -- Hardware-agnostic Particle-in-Cell Code for Plasma Astrophysics. III: Higher-order shape functions & generalized field stencils"
+      ],
+      "citation_author": [
+        "Böss, Ludwig M.",
+        "Vanthieghem, Arno",
+        "Hakobyan, Hayk",
+        "Gorbunov, Evgeny A.",
+        "Caprioli, Damiano"
+      ],
+      "citation_date": [
+        "2026/05/14"
+      ],
+      "citation_online_date": [
+        "2026/05/14"
+      ],
+      "citation_pdf_url": [
+        "https://arxiv.org/pdf/2605.15260"
+      ],
+      "citation_arxiv_id": [
+        "2605.15260"
+      ],
+      "citation_abstract": [
+        "Modern particle-in-cell (PIC) codes have become an integral tool in plasma astrophysics. As most plasma phenomena grow from initially small instabilities, it is important to ensure PIC codes can suppress noise and ensure that any growing instability is indeed physical. Therefore, we introduce our efforts to implement higher-order methods for the current deposit and field interpolation as well as generalized field stencils for the field solver in the PIC code \\texttt{Entity}. Our updated current deposit scheme allows for up to $11^\\mathrm{th}$-order accurate interpolation, while the generalized stencils for the field solver can be tuned to suppress numerical dispersion. We perform extensive tests to ensure high accuracy of the implemented schemes for charge conservation, stabilization against numerical heating, improved energy conservation, and suppression of numerical Cherenkov effects. To supply a benchmark on performance impact, we demonstrate the scaling of the higher-order current deposit and discuss the possible performance balance between higher-order interpolation, numerical resolution, and the inclusion of additional current filtering."
+      ]
+    },
+    "submission_history": "Submission history From: Ludwig Böss [ view email ] [v1] Thu, 14 May 2026 18:00:00 UTC (18,851 KB)"
+  },
+  "https://arxiv.org/abs/2607.07979": {
+    "http": 200,
+    "citation_meta": {
+      "citation_title": [
+        "TeV Electron Beams from Plasma Acceleration via Regenerative Cascading"
+      ],
+      "citation_author": [
+        "Zhang, Chaojie",
+        "Joshi, Chan"
+      ],
+      "citation_date": [
+        "2026/07/08"
+      ],
+      "citation_online_date": [
+        "2026/07/08"
+      ],
+      "citation_pdf_url": [
+        "https://arxiv.org/pdf/2607.07979"
+      ],
+      "citation_arxiv_id": [
+        "2607.07979"
+      ],
+      "citation_abstract": [
+        "Plasma accelerators sustain gradients orders of magnitude higher than conventional radiofrequency machines, but most proposed paths to TeV energies still require tens of stages, each demanding sub-micrometer alignment, femtosecond synchronization, and precise matching of the accelerating trailing bunch. Here we introduce plasma wakefield acceleration via regenerative cascading, in which each stage self-injects a fresh trailing electron bunch and the accelerated trailing bunch becomes the driver for the next stage. This approach has several advantages: energy multiplication instead of addition; automatic alignment, synchronization, and matching of the trailing bunch to the wake; and trailing bunch brightness reset in each stage. Particle-in-cell simulations show the generation of a 1.1 TeV electron beam with ~0.3% rms energy spread and 0.12 nC charge from a two-stage, sub-kilometer plasma accelerator driven by a 45 GeV, 100 nC beam. The low energy spread is achieved via dynamic beam loading in the evolving wake of the post-depletion driver that acts as a built-in energy dechirper."
+      ]
+    },
+    "submission_history": "Submission history From: Chaojie Zhang [ view email ] [v1] Wed, 8 Jul 2026 23:10:20 UTC (1,434 KB)"
+  },
+  "https://arxiv.org/abs/2608.08464": {
+    "http": 200,
+    "citation_meta": {
+      "citation_title": [
+        "Effect of Strong Field Space-time Features on Vacuum Pair"
+      ],
+      "citation_author": [
+        "An, B.",
+        "Lin, N. S.",
+        "Li, C. K.",
+        "Jiang, M.",
+        "Li, Y. J."
+      ],
+      "citation_date": [
+        "2026/08/09"
+      ],
+      "citation_online_date": [
+        "2026/08/09"
+      ],
+      "citation_pdf_url": [
+        "https://arxiv.org/pdf/2608.08464"
+      ],
+      "citation_arxiv_id": [
+        "2608.08464"
+      ],
+      "citation_abstract": [
+        "The relativistic dynamics of bound states across inertial reference frames are investigated using the computational quantum field theory (CQFT). The results reveal that the spatiotemporal properties of bound states within a given potential well are strictly frame-dependent. Crucially, this spatiotemporal modulation of the external field enables a reduction in the laser intensity threshold required for vacuum electron-positron pair creation. Analytical and numerical calculations demonstrate that this threshold reduction originates from the Lorentz transformation of the four-momentum, which reshapes the vacuum excitation pathways in phase space. By developing CQFT, we establish a comprehensive framework in which relativistic effects intrinsically govern the quantum vacuum decay process"
+      ]
+    },
+    "submission_history": "Submission history From: Bang An [ view email ] [v1] Sun, 9 Aug 2026 04:15:01 UTC (875 KB)"
+  }
+}

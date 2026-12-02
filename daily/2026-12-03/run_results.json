@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-03",
+  "verified_at": "2026-12-02T23:18:13.375713+00:00",
+  "status": "fulltext ingestion and metadata maintenance; evidence in research/verification.json",
+  "completed_before": 617,
+  "completed_after": 619,
+  "new_articles": 2,
+  "formal_final_vors": 2,
+  "preprints": 0,
+  "updated_existing_completed_articles": 1,
+  "old_completed_objects_preserved": 616,
+  "retry_before": 84,
+  "retry_after": 84,
+  "all_retry_objects_preserved": 84,
+  "no_queuewide_probes": true,
+  "pdf_count": 2,
+  "pdf_pages": 31,
+  "pdf_bytes": 22507835,
+  "source_pages_visually_reviewed": 31,
+  "retained_original_figure_table_crops_reviewed": 12,
+  "mineru_requests": 0,
+  "mineru_last_known_failure": "2026-11-30 HTTP401/A0211, not retested",
+  "local_extraction_fallback": true,
+  "author_model_or_experiment_rerun": false,
+  "index_builder": "Indexed619papers across9categories",
+  "tests": {
+    "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q",
+    "result": "7 passed",
+    "seconds": 84.44
+  },
+  "publication_authorized": true,
+  "branch": "master",
+  "push_target": "origin/master",
+  "preexisting_AGENTS_change_excluded": true,
+  "evidence_limits": [
+    "QED same field asymptotic pair number versus frame dependent spectrum; four-potential gamma notation and printed FWHM discrepancies unresolved",
+    "Entity conserved global quantities/low heating do not establish high-k physical accuracy; filter dissipation and hardware dependent costs retained",
+    "Existing TeV work receives acceptance DOI alias only; final VOR/publication date unverified",
+    "No new converter/photonuclear/isotope/clinical/shielding end-to-end validation"
+  ],
+  "index_rebuild_preservation": "research/index_rebuild_preservation.json"
+}

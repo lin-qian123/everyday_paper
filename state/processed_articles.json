@@ -2150,7 +2150,24 @@
     "source_url": "https://arxiv.org/abs/2607.07979",
     "pdf_path": "daily/2026-07-11/pdfs/Chaojie Zhang and Chan Joshi - 2026 - TeV Electron Beams from Plasma Acceleration.pdf",
     "note_path": "daily/2026-07-11/notes/Chaojie Zhang and Chan Joshi - 2026 - TeV Electron Beams from Plasma Acceleration.md",
-    "normalized_title": "tev electron beams from plasma acceleration via regenerative cascading"
+    "normalized_title": "tev electron beams from plasma acceleration via regenerative cascading",
+    "doi_aliases": [
+      "10.1103/h8zp-n81h"
+    ],
+    "arxiv_id": "2607.07979",
+    "metadata_updated_date": "2026-12-03",
+    "fulltext_version": "previously ingested arXiv v1; existing PDF and scientific note not reread in this run",
+    "formal_publication_metadata": {
+      "doi": "10.1103/h8zp-n81h",
+      "journal": "Physical Review E",
+      "acceptance_date": "2026-12-02",
+      "publication_date": null,
+      "crossref_online_date": "2026-12-02",
+      "status": "Crossref accepted and online dates identical; am license and no volume/article number; final VOR publication not verified",
+      "source": "Exact normalized title and both authors match official arXiv metadata and existing work; official APS403, harvest404",
+      "evidence_path": "daily/2026-12-03/research/existing_work_metadata.json",
+      "access_boundary": "No newly acquired or read accepted manuscript/VOR; existing arXiv source and science provenance retained"
+    }
   },
   {
     "title": "Filamentation Suppression and Efficiency Enhancement in Backward Raman Amplification via Structured Plasma",
@@ -10831,5 +10848,73 @@
     ],
     "evidence_boundary": "Method followup; dual-network approach and vacuum diode evidence overlap prior papers, not independent experimental replication",
     "processed_date": "2026-12-02"
+  },
+  {
+    "title": "Effect of strong field space-time features on vacuum pair creation",
+    "normalized_title": "effect of strong field space time features on vacuum pair creation",
+    "doi": "10.1140/epjc/s10052-026-16685-x",
+    "doi_aliases": [
+      "10.48550/arXiv.2608.08464"
+    ],
+    "arxiv_id": "2608.08464",
+    "authors": [
+      "B. An",
+      "N. S. Lin",
+      "C. K. Li",
+      "M. Jiang",
+      "Y. J. Li"
+    ],
+    "journal": "The European Physical Journal C",
+    "volume": "86",
+    "article_number": "1410",
+    "acceptance_date": "2026-11-08",
+    "publication_date": "2026-12-02",
+    "publication_date_type": "Publisher PDF footer Published online02December2026 and official online metadata",
+    "source_url": "https://link.springer.com/article/10.1140/epjc/s10052-026-16685-x",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1140/epjc/s10052-026-16685-x.pdf",
+    "publication_status": "published version of record",
+    "fulltext_version": "publisher final VOR,10 pages",
+    "categories": [
+      "strong-field-qed-radiation",
+      "pic-and-plasma-simulation"
+    ],
+    "pdf_path": "daily/2026-12-03/pdfs/an-2026-pair.pdf",
+    "note_path": "daily/2026-12-03/notes/an-2026-pair.md",
+    "pdf_sha256": "fdb354a910b12c84709e4e232ae234bd583a32df414a4555c049c9ede9e25b19",
+    "processed_date": "2026-12-03"
+  },
+  {
+    "title": "Entity–Hardware-agnostic Particle-in-Cell Code for Plasma Astrophysics. III. Higher-order Shape Functions and Generalized Field Stencils",
+    "normalized_title": "entity hardware agnostic particle in cell code for plasma astrophysics iii higher order shape functions and generalized field stencils",
+    "doi": "10.3847/1538-4357/aebf59",
+    "doi_aliases": [
+      "10.48550/arXiv.2605.15260"
+    ],
+    "arxiv_id": "2605.15260",
+    "authors": [
+      "Ludwig M. Böss",
+      "Arno Vanthieghem",
+      "Hayk Hakobyan",
+      "Evgeny A. Gorbunov",
+      "Damiano Caprioli"
+    ],
+    "journal": "The Astrophysical Journal",
+    "volume": "1013",
+    "article_number": "36",
+    "acceptance_date": "2026-10-22",
+    "publication_date": "2026-12-02",
+    "publication_date_type": "Publisher PDF and official online metadata; Entity issue cover date separately 2026-12-10",
+    "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aebf59",
+    "pdf_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aebf59/pdf",
+    "publication_status": "published version of record",
+    "fulltext_version": "publisher final VOR,21 pages",
+    "categories": [
+      "pic-and-plasma-simulation"
+    ],
+    "pdf_path": "daily/2026-12-03/pdfs/boss-2026-entity.pdf",
+    "note_path": "daily/2026-12-03/notes/boss-2026-entity.md",
+    "pdf_sha256": "f1a4e71355e0f86c8c9064bff3a55bc4a39c1f7134d1879ba95bb9cf2dec0d1f",
+    "processed_date": "2026-12-03",
+    "issue_cover_date": "2026-12-10"
   }
 ]

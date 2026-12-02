@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：617 篇
-- 索引更新时间：2026-12-02
+- 当前入库论文：619 篇
+- 索引更新时间：2026-12-03
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-03 | [Effect of strong field space-time features on vacuum pair creation](./10-1140-epjc-s10052-026-16685-x/README.md) | The European Physical Journal C | [10.1140/epjc/s10052-026-16685-x](https://doi.org/10.1140/epjc/s10052-026-16685-x) |
+| 2026-12-03 | [Entity–Hardware-agnostic Particle-in-Cell Code for Plasma Astrophysics. III. Higher-order Shape Functions and Generalized Field Stencils](./10-3847-1538-4357-aebf59/README.md) | The Astrophysical Journal | [10.3847/1538-4357/aebf59](https://doi.org/10.3847/1538-4357/aebf59) |
 | 2026-12-02 | [Characterization of conformable borated copper shield in thermal and fast neutron fields](./10-3389-fnuen-2026-1990209/README.md) | Frontiers in Nuclear Engineering | [10.3389/fnuen.2026.1990209](https://doi.org/10.3389/fnuen.2026.1990209) |
 | 2026-12-02 | [Physics-Informed Neural Networks with Adaptive Kernel Correction for Solving Ill-Posed Fredholm Equations](./arxiv-2611-38198/README.md) | arXiv preprint | [10.48550/arXiv.2611.38198](https://doi.org/10.48550/arXiv.2611.38198) |
 | 2026-12-01 | [Synchronized laser-driven ion acceleration in a tailored density profile](./10-1103-79kq-8mpn/README.md) | Physical Review E | [10.1103/79kq-8mpn](https://doi.org/10.1103/79kq-8mpn) |

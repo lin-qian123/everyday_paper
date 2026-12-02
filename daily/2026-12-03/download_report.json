@@ -1,0 +1,95 @@
+{
+  "sources": [
+    {
+      "key": "an-2026-pair",
+      "url": "https://link.springer.com/content/pdf/10.1140/epjc/s10052-026-16685-x.pdf",
+      "final_url": "https://link.springer.com/content/pdf/10.1140/epjc/s10052-026-16685-x.pdf",
+      "http": 200,
+      "mime": "application/pdf",
+      "bytes": 633642,
+      "pdf_magic": true,
+      "path": "daily/2026-12-03/pdfs/an-2026-pair.pdf",
+      "sha256": "fdb354a910b12c84709e4e232ae234bd583a32df414a4555c049c9ede9e25b19"
+    },
+    {
+      "key": "boss-2026-entity",
+      "url": "https://iopscience.iop.org/article/10.3847/1538-4357/aebf59/pdf",
+      "final_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aebf59/pdf",
+      "http": 200,
+      "mime": "application/pdf;charset=UTF-8",
+      "bytes": 21874193,
+      "pdf_magic": true,
+      "path": "daily/2026-12-03/pdfs/boss-2026-entity.pdf",
+      "sha256": "f1a4e71355e0f86c8c9064bff3a55bc4a39c1f7134d1879ba95bb9cf2dec0d1f"
+    },
+    {
+      "key": "zhang-existing",
+      "url": "https://harvest.aps.org/v2/journals/articles/10.1103/h8zp-n81h/fulltext",
+      "final_url": "https://harvest.aps.org/v2/journals/articles/10.1103/h8zp-n81h/fulltext",
+      "http": 404,
+      "mime": "application/json",
+      "bytes": 52,
+      "pdf_magic": false
+    }
+  ],
+  "validated_pdfs": [
+    {
+      "path": "daily/2026-12-03/pdfs/an-2026-pair.pdf",
+      "bytes": 633642,
+      "sha256": "fdb354a910b12c84709e4e232ae234bd583a32df414a4555c049c9ede9e25b19",
+      "magic": "%PDF-",
+      "file_mime": "application/pdf",
+      "pymupdf_pages": 10,
+      "pypdf_pages": 10,
+      "pdfinfo": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        Acrobat Distiller 20.0 (Windows); modified using iText® 5.5.13.4 ©2000-2024 iText Group NV (SPRINGER SBM; licensed version)\nCreationDate:    Tue Dec  1 15:41:46 2026 CST\nModDate:         Wed Dec  2 15:18:56 2026 CST\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       595.276 x 790.866 pts\nPage rot:        0\nFile size:       633642 bytes\nOptimized:       no\nPDF version:     1.4\n",
+      "per_page_text_chars": [
+        4416,
+        4880,
+        4202,
+        3570,
+        2847,
+        5303,
+        1973,
+        5380,
+        6902,
+        857
+      ]
+    },
+    {
+      "path": "daily/2026-12-03/pdfs/boss-2026-entity.pdf",
+      "bytes": 21874193,
+      "sha256": "f1a4e71355e0f86c8c9064bff3a55bc4a39c1f7134d1879ba95bb9cf2dec0d1f",
+      "magic": "%PDF-",
+      "file_mime": "application/pdf",
+      "pymupdf_pages": 21,
+      "pypdf_pages": 21,
+      "pdfinfo": "Title:           Entity–Hardware-agnostic Particle-in-Cell Code for Plasma Astrophysics. III. Higher-order Shape Functions and Generalized Field Stencils\nSubject:         The Astrophysical Journal, 1013(2026) . doi:10.3847/1538-4357/aebf59\nKeywords:        \nAuthor:          Ludwig M. Böss\nCreator:         IOPP\nCreationDate:    Mon Nov 30 21:15:10 2026 CST\nModDate:         Mon Nov 30 21:15:36 2026 CST\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            AcroForm\nJavaScript:      no\nPages:           21\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       21874193 bytes\nOptimized:       no\nPDF version:     1.7\n",
+      "per_page_text_chars": [
+        6089,
+        6523,
+        4669,
+        4444,
+        4728,
+        4893,
+        5808,
+        5129,
+        4667,
+        5720,
+        4935,
+        5503,
+        4227,
+        4607,
+        2782,
+        4928,
+        2196,
+        5380,
+        6107,
+        2465,
+        6650
+      ]
+    }
+  ],
+  "validation": "Magic,MIME,SHA256,pdfinfo,pypdf,PyMuPDF and nonempty per-page text; original bytes preserved",
+  "local_pdf_policy": "PDF and layout text saved locally under daily date, Git ignored by existing repository policy",
+  "extraction": "pdftotext -layout; source pages and final figure crops viewed; MinerU no request due prior confirmed expired token"
+}

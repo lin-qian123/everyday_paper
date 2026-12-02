@@ -1,0 +1,110 @@
+[
+  {
+    "url": "https://journals.aps.org/pre/abstract/10.1103/h8zp-n81h",
+    "final_url": "https://journals.aps.org/pre/abstract/10.1103/h8zp-n81h",
+    "http": 403,
+    "bytes": 174052,
+    "mime": "text/html",
+    "citation_meta": {},
+    "supplement_links": []
+  },
+  {
+    "url": "https://link.springer.com/article/10.1140/epjc/s10052-026-16685-x",
+    "final_url": "https://link.springer.com/article/10.1140/epjc/s10052-026-16685-x",
+    "http": 200,
+    "bytes": 405321,
+    "mime": "text/html; charset=utf-8",
+    "citation_meta": {
+      "citation_pdf_url": "https://link.springer.com/content/pdf/10.1140/epjc/s10052-026-16685-x.pdf",
+      "citation_fulltext_html_url": "https://link.springer.com/article/10.1140/epjc/s10052-026-16685-x",
+      "citation_journal_title": "The European Physical Journal C",
+      "citation_journal_abbrev": "Eur. Phys. J. C",
+      "citation_publisher": "Springer Berlin Heidelberg",
+      "citation_issn": "1434-6052",
+      "citation_title": "Effect of strong field space-time features on vacuum pair creation",
+      "citation_volume": "86",
+      "citation_issue": "12",
+      "citation_publication_date": "2026/12",
+      "citation_online_date": "2026/12/02",
+      "citation_firstpage": "1410",
+      "citation_lastpage": "",
+      "citation_article_type": "Regular Article - Theoretical Physics",
+      "citation_fulltext_world_readable": "",
+      "citation_language": "en",
+      "citation_doi": "10.1140/epjc/s10052-026-16685-x",
+      "citation_springer_api_url": "http://api.springer.com/xmldata/jats?q=doi:10.1140/epjc/s10052-026-16685-x&api_key=",
+      "citation_reference": "citation_journal_title=Chin. Phys. B; citation_title=Transition signatures for electron–positron pair creation in space–time inhomogeneous electric field; citation_author=CK Li, XX Zhou, Q Chen, B An, YJ Li, NS Lin, Y Wan; citation_volume=35; citation_publication_date=2026; citation_doi=10.1088/1674-1056/ae311e; citation_id=CR44",
+      "citation_author": "Li, Y. J.",
+      "citation_author_email": "lyj@aphy.iphy.ac.cn",
+      "citation_author_institution": "School of Science, China University of Mining and Technology, Beijing, China",
+      "citation_cover_date": "2026/12/01"
+    },
+    "supplement_links": []
+  },
+  {
+    "url": "https://iopscience.iop.org/article/10.3847/1538-4357/aebf59",
+    "final_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aebf59",
+    "http": 200,
+    "bytes": 442983,
+    "mime": "text/html;charset=UTF-8",
+    "citation_meta": {
+      "citation_journal_title": "The Astrophysical Journal",
+      "citation_journal_abbrev": "ApJ",
+      "citation_issn": "0004-637X",
+      "citation_publisher": "IOP Publishing",
+      "citation_author": "Damiano Caprioli",
+      "citation_author_institution": "Department of Astronomy and Astrophysics, The University of Chicago, William Eckhart Research Center, 5640 S. Ellis Avenue, Chicago, IL 60637, USA; lboess@uchicago.edu",
+      "citation_author_orcid": "http://orcid.org/0000-0003-0939-8775",
+      "citation_title": "Entity–Hardware-agnostic Particle-in-Cell Code for Plasma Astrophysics. III. Higher-order Shape Functions and Generalized Field Stencils",
+      "citation_online_date": "2026/12/02",
+      "citation_volume": "1013",
+      "citation_issue": "1",
+      "citation_firstpage": "36",
+      "citation_doi": "10.3847/1538-4357/aebf59",
+      "citation_abstract_html_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aebf59/meta",
+      "citation_pdf_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aebf59/pdf",
+      "citation_xml_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aebf59/xml",
+      "citation_fulltext_html_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aebf59",
+      "citation_language": "en",
+      "citation_fulltext_world_readable": "",
+      "citation_reference": "citation_journal_title=ApJ; citation_author=Zhou M.; citation_author=Zhdankin V.; citation_author=Kunz M. W.; citation_author=Loureiro N. F.; citation_author=Uzdensky D. A.; citation_volume=960; citation_publication_date=2024; citation_firstpage=12; citation_doi=10.3847/1538-4357/ad0b0f;"
+    },
+    "supplement_links": [
+      {
+        "text": "10.5281/zenodo.23708611",
+        "url": "https://doi.org/10.5281/zenodo.23708611"
+      },
+      {
+        "text": "https://github.com/LudwigBoess/2605.15260",
+        "url": "https://github.com/LudwigBoess/2605.15260"
+      }
+    ]
+  },
+  {
+    "url": "https://api.zenodo.org/records/23708611",
+    "error": "HTTPSConnectionPool(host='api.zenodo.org', port=443): Max retries exceeded with url: /records/23708611 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))"
+  },
+  {
+    "url": "https://zenodo.org/api/records/23708611",
+    "http": 200,
+    "final_url": "https://zenodo.org/api/records/23708611",
+    "mime": "application/json",
+    "bytes": 4133,
+    "metadata": {
+      "title": "LudwigBoess/2605.15260: v1.0",
+      "publication_date": "2026-10-27",
+      "doi": "10.5281/zenodo.23708611",
+      "version": "v1.0"
+    },
+    "files": [
+      {
+        "key": "LudwigBoess/2605.15260-v1.0.zip",
+        "size": 22447597,
+        "checksum": "md5:5f187bb24c9a7ec7bb0d0adb0ab1fe58",
+        "links": {
+          "self": "https://zenodo.org/api/records/23708611/files/LudwigBoess/2605.15260-v1.0.zip/content"
+        }
+      }
+    ]
+  }
+]
