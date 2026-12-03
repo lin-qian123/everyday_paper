@@ -1,0 +1,50 @@
+{
+  "pokornik-2026-hotspot": {
+    "doi": "10.1103/sfc1-sc68",
+    "success": true,
+    "path": "daily/2026-12-04/pdfs/pokornik-2026-hotspot.pdf",
+    "sha256": "95d773d5dfd04a76b347d984d667fd5a798b351b1603b2fb72eda4f6d6985e7e",
+    "attempts": [
+      {
+        "url": "https://journals.aps.org/prxintelligence/pdf/10.1103/sfc1-sc68",
+        "final_url": "https://journals.aps.org/prxintelligence/pdf/10.1103/sfc1-sc68",
+        "http": 403,
+        "content_type": "text/html",
+        "bytes": 174073,
+        "pdf_magic": false
+      },
+      {
+        "url": "https://harvest.aps.org/v2/journals/articles/10.1103/sfc1-sc68/fulltext",
+        "final_url": "https://harvest.aps.org/v2/journals/articles/10.1103/sfc1-sc68/fulltext",
+        "http": 200,
+        "content_type": "application/pdf",
+        "bytes": 2332160,
+        "pdf_magic": true
+      }
+    ]
+  },
+  "reali-2026-neutron": {
+    "doi": "10.1103/k2ht-nnz6",
+    "success": true,
+    "path": "daily/2026-12-04/pdfs/reali-2026-neutron.pdf",
+    "sha256": "668b587f7a5cf1b86925b20e7dc41c9aae84e5fa98f7772e3a3ec2071f27eceb",
+    "attempts": [
+      {
+        "url": "https://journals.aps.org/prxenergy/pdf/10.1103/k2ht-nnz6",
+        "final_url": "https://journals.aps.org/prxenergy/pdf/10.1103/k2ht-nnz6",
+        "http": 403,
+        "content_type": "text/html",
+        "bytes": 174055,
+        "pdf_magic": false
+      },
+      {
+        "url": "https://harvest.aps.org/v2/journals/articles/10.1103/k2ht-nnz6/fulltext",
+        "final_url": "https://harvest.aps.org/v2/journals/articles/10.1103/k2ht-nnz6/fulltext",
+        "http": 200,
+        "content_type": "application/pdf",
+        "bytes": 8253456,
+        "pdf_magic": true
+      }
+    ]
+  }
+}

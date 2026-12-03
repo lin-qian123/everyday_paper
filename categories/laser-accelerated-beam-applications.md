@@ -2,11 +2,12 @@
 
 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。
 
-- 当前收录：170 篇
-- 索引更新时间：2026-12-03
+- 当前收录：171 篇
+- 索引更新时间：2026-12-04
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-04 | [Full Tokamak Device Model for Nonlinear Effects of Fusion Neutron Irradiation](../papers/10-1103-k2ht-nnz6/README.md) | PRX Energy | [笔记](../daily/2026-12-04/notes/reali-2026-neutron.md) |
 | 2026-12-02 | [Characterization of conformable borated copper shield in thermal and fast neutron fields](../papers/10-3389-fnuen-2026-1990209/README.md) | Frontiers in Nuclear Engineering | [笔记](../daily/2026-12-02/notes/poon-2026-shield.md) |
 | 2026-12-02 | [Physics-Informed Neural Networks with Adaptive Kernel Correction for Solving Ill-Posed Fredholm Equations](../papers/arxiv-2611-38198/README.md) | arXiv preprint | [笔记](../daily/2026-12-02/notes/kozhevnikov-2026-pinn.md) |
 | 2026-12-01 | [Synchronized laser-driven ion acceleration in a tailored density profile](../papers/10-1103-79kq-8mpn/README.md) | Physical Review E | [笔记](../daily/2026-12-01/notes/kehoe-2026-synchronized.md) |

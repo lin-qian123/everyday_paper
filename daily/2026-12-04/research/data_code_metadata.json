@@ -1,0 +1,53 @@
+[
+  {
+    "url": "https://api.github.com/repos/ukaea/fusion-product-sampling",
+    "http": 200,
+    "full_name": "ukaea/fusion-product-sampling",
+    "description": "Tools for Monte Carlo sampling of fusion alpha particles and neutrons for use in simulations e.g. neutronics / alpha wall loading via LOCUST. ",
+    "default_branch": "master",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "record_id": 1159042030,
+    "metadata": {},
+    "files": [],
+    "scope": "API metadata only; repository code/data archives not downloaded or executed"
+  },
+  {
+    "url": "https://zenodo.org/api/records/23391158",
+    "http": 200,
+    "full_name": null,
+    "description": null,
+    "default_branch": null,
+    "license": null,
+    "record_id": 23391158,
+    "metadata": {
+      "title": "Supporting data for publication \"Full tokamak device model for nonlinear effects of fusion neutron irradiation\" by L. Reali et al., PRX Energy, https://doi.org/10.1103/k2ht-nnz6",
+      "doi": "10.5281/zenodo.23391158",
+      "publication_date": "2026-10-14",
+      "description": "<p>Data supporting article \"Full tokamak device model for non-linear effects of fusion neutron irradiation\" by L. Reali et al. (2026), PRX Energy. https://doi.org/10.1103/k2ht-nnz6</p>\n<p>Please cite the PRX-E article if you use or find these data useful.</p>\n<p>&nbsp;</p>\n<p>Files are contained in folders:</p>\n<p>&nbsp;</p>\n<p><span class=\"Apple-converted-space\">&nbsp; &nbsp; &nbsp; &nbsp; </span>- Atomistic_simulations:</p>\n<p><span class=\"Apple-converted-space\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span>swellingMDmodel.zip:</p>\n<p><span class=\"Apple-converted-space\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span>neutron spectra, PKA spectra, dose increments, swelling arrays.</p>\n<p><span class=\"Apple-converted-space\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span>There is a jupyter notebook to hopefully help explain the various files</p>\n<p><span class=\"Apple-converted-space\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span>dumpfiles.zip:</p>\n<p><span class=\"Apple-converted-space\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span>raw LAMMPS dumpfiles, 5 FeCrNi, 5 copper. In the filename, S is the spectum and R is the repetition with same spectrum (1 to 5).</p>\n<p><span class=\"Apple-converted-space\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span>files were taken at random</p>\n<p>&nbsp;</p>\n<p><span class=\"Apple-converted-space\">&nbsp; &nbsp; &nbsp; &nbsp; </span>- FEM:</p>\n<p><span class=\"Apple-converted-space\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span>csv files that give key quantities for each element in the model. There is a jupyter notebook that plots some of them.</p>\n<p><span class=\"Apple-converted-space\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span>doserate_Q1: dose rate for the normal-sized MAST-U, divided by material (steel, copper, graphite)</p>\n<p><span class=\"Apple-converted-space\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span>Values are 3 coordinates of the centroid of the elements, volume in m, dose rate in dpa/s</p>\n<p><span class=\"Apple-converted-space\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span>*_MASTU_graphitediv.csv: solid mechanics results for the normal-sized MAST-U, divided by material.</p>\n<p><span class=\"Apple-converted-space\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span>Values are element volume [m3], eigenstrain_xx [-], hydrostatic stress [Pa], von Mises stress [Pa]</p>\n<p><span class=\"Apple-converted-space\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span>steel_MASTU-big_*.csv: data for the time evolution of stress in the steel material of the scaled-up MAST-U with tungsten divertor.</p>\n<p><span class=\"Apple-converted-space\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span>Files are labelled by time (unirradiated, 1 day, 1 month, 1 year)</p>\n<p><span class=\"Apple-converted-space\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span>One file gives volume [m3 and element ID, the others give the hydrostatic stress [Pa] and the von Mises stress [Pa]</p>"
+    },
+    "files": [
+      {
+        "key": "FEM.zip",
+        "size": 6010201527,
+        "checksum": "md5:1af5144d1cd5415e08238aa798022f52"
+      },
+      {
+        "key": "README",
+        "size": 1468,
+        "checksum": "md5:22b5bd97f7a58db91a0b12e3ecf885d8"
+      },
+      {
+        "key": "Atomistic_simulations.zip",
+        "size": 1148235043,
+        "checksum": "md5:0d2058255e5e9ba3e1b1db6a11466e24"
+      }
+    ],
+    "scope": "API metadata only; repository code/data archives not downloaded or executed"
+  }
+]

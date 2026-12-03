@@ -1,0 +1,68 @@
+[
+  {
+    "arxiv_id": "2612.03815",
+    "title": "Implementation of spin- and polarisation-resolved QED processes in the particle-in-cell code EPOCH",
+    "abstract": "We describe a spin and polarisation package for the open-source particle-in-cell (PIC) code EPOCH. Spin and polarisation change how leptons radiate and how photons create pairs in intense laser fields, and they are the observables of proposed sources of polarised electron, positron, and $\\gamma$-ray beams and of tests of vacuum birefringence. Leptons carry their rest-frame spin vector and photons their Stokes vector. Spins precess according to the Thomas--Bargmann--Michel--Telegdi (T-BMT) equation with the field-dependent anomalous magnetic moment, and nonlinear Compton scattering (NCS) and nonlinear Breit--Wheeler (NBW) pair production use fully spin- and polarisation-resolved rates in the locally constant crossed-field approximation. The package also includes polarised linear Breit--Wheeler (LBW) pair production, vacuum birefringence, and, to our knowledge for the first time in a PIC code, polarised Bethe--Heitler (BH) pair production and bremsstrahlung. For every process, the evolution of particles that do not undergo an event follows from a single density-matrix equation; this results in the quantum no-event evolution. Each part is validated against theory, experiment, or other codes. T-BMT spin precession is second-order accurate in the time step in prescribed fields; the Sokolov--Ternov equilibrium polarisation and relaxation time agree with theory to $0.1\\%$ and $1\\%$ for $\\chi=0.1$--$3$; the photon polarisation agrees with the synchrotron limit and with the Monte Carlo code Ptarmigan; the polarised linear Breit--Wheeler cross-sections agree with theory within $1.7\\%$; vacuum birefringence follows the one-loop result to $2\\times10^{-3}$ per photon in a focused three-dimensional pulse; and the Bethe--Heitler helicity transfer agrees with the Olsen--Maximon theory to $10^{-3}$ and with the KEK-ATF measurement of positron polarisation.",
+    "authors": "Zheyuan Chen , Diana Gorlova , Chris Ridgers",
+    "group": "New submissions (showing 14 of 14 entries)",
+    "source_url": "https://arxiv.org/abs/2612.03815",
+    "status": "metadata and abstract only; fulltext not acquired/read; not a download-failure retry",
+    "next_action": "Check formal version, identity and fulltext before ingestion"
+  },
+  {
+    "arxiv_id": "2612.03750",
+    "title": "Acceleration and Heating of Ions by Superposition of Counter Propagating Circularly Polarized Laser Pulses in Relativistically Transparent Overdense Unmagnetized Plasma",
+    "abstract": "The transmission characteristics of circularly polarized (CP) laser pulses in overdense plasma have been investigated using fully relativistic particle-in-cell (PIC) simulations. A well-established analytical model reveals that CP electromagnetic waves can transmit through overdense plasma within a restricted range of laser intensity and frequency, which has been confirmed by detailed one-dimensional (1D3V) PIC simulations. This apparent transparency of overdense plasma to electromagnetic waves has been utilized to devise a mechanism for ion heating and energization. A comprehensive theoretical analysis, supplemented by PIC simulations, demonstrates that a standing wave is formed by the superposition of two counter-propagating CP waves inside an overdense, unmagnetized plasma. The associated ponderomotive force generates a longitudinal electrostatic field of appreciable amplitude, providing a channel for energy transfer from the laser to the ions. The simulations describe the nonlinear evolution of this longitudinal standing wave during the interaction of laser pulses with a slab of high-density plasma, and the subsequent ion acceleration and heating. Ponderomotive response of the laser pulses, followed by the longitudinal charge-separation field sustained by the standing wave, drives two ion streams that converge at the slab center which results in localized ion heating. Particle-resolved work integrals confirm that the longitudinal electric field accounts for the full ion energy gain. Counter-propagating CP pulses can thus heat and energize ions in an unmagnetized overdense plasma via relativistic self-induced transparency. This efficient method of ion energization can be a suitable mechanism for laboratory laser plasma heating and acceleration.",
+    "authors": "Priyank Bhardwaj , Mithun Karmakar , L K Saini",
+    "group": "New submissions (showing 14 of 14 entries)",
+    "source_url": "https://arxiv.org/abs/2612.03750",
+    "status": "metadata and abstract only; fulltext not acquired/read; not a download-failure retry",
+    "next_action": "Check formal version, identity and fulltext before ingestion"
+  },
+  {
+    "arxiv_id": "2612.03705",
+    "title": "Identification of Critical Slippage Effects on Laser-Plasma-Accelerator Driven Free-Electron Lasers",
+    "abstract": "Laser-plasma-accelerators are now being used in free-electron lasers. However, the ultra-short electron bunches may lead to rapid slippage of the light ahead of the electrons thereby limiting amplification. We consider a recent experiment where the short bunch length did indeed limit amplification. Simulations reproduce the slippage and the data. However, modulated electrons which have been left behind bunch ballistically as they propagate further. This acts as an optical klystron where the first section of the undulator acts as the modulator and the remainder of the undulator is the radiator.",
+    "authors": "A.H. Lumpkin , H.P. Freund",
+    "group": "New submissions (showing 4 of 4 entries)",
+    "source_url": "https://arxiv.org/abs/2612.03705",
+    "status": "metadata and abstract only; fulltext not acquired/read; not a download-failure retry",
+    "next_action": "Check formal version, identity and fulltext before ingestion"
+  },
+  {
+    "arxiv_id": "2612.02494",
+    "title": "Coherent tunable microwave emission from a laser plasma channel driven by beats of two CO2 laser beams",
+    "abstract": "A phase-locked, tunable source of coherent microwave radiation based on optical mixing of two CO2 laser beams in a plasma produced by a femtosecond laser pulse is considered. It is shown that in a small plasma the field of polarization charges strongly suppresses the response. In a long plasma channel oriented along the bisector of the beams the driven current is a traveling wave with a phase velocity close to the speed of light, its self-fields almost cancel, and the channel radiates as a traveling-wave antenna into a forward cone whose angle can be controlled by the crossing angle of the beams. Tilting the channel relative to the bisector by a fraction of a milliradian noticeably changes the phase velocity of the beat (ponderomotive) force along the channel and the radiated power. If the tilt makes the beat force move along the channel slower than light, the power decreases; if it makes it move faster than light, a tilt of a few milliradians increases the power owing to Cherenkov phase matching along the channel. Refraction of the CO2 laser beams on the channel itself limits the effective linear electron density and, together with the kinetics of air plasma in the laser field, determines the achievable microwave power. A hollow plasma channel, frequency tuning and the use of the detected signal for plasma diagnostics are discussed. Although the conversion efficiency is very low, the emission, unlike that of conventional broadband THz sources based on femtosecond filaments, is a single narrow spectral line in the 1-300 GHz range whose frequency and phase are set externally by the lasers or by an RF synthesizer, so that it can be tuned and chirped electronically and detected coherently; it is generated at a remote location in air defined by the beams, without antennas or electrodes.",
+    "authors": "M.N.Shneider",
+    "group": "New submissions (showing 14 of 14 entries)",
+    "source_url": "https://arxiv.org/abs/2612.02494",
+    "status": "metadata and abstract only; fulltext not acquired/read; not a download-failure retry",
+    "next_action": "Check formal version, identity and fulltext before ingestion"
+  },
+  {
+    "arxiv_id": "2612.03922",
+    "title": "A Multifidelity Monte Carlo Framework for Estimating Expectations of Photon Dose Functionals Under Uncertainty",
+    "abstract": "Assessing photon radiotherapy plans under uncertain delivery requires estimates of expected target irradiation, target coverage and dose to sensitive organs. These quantities are functionals of a spatial dose field, and nonlinear coverage statistics must be evaluated for each physical input. Repeated high-fidelity Monte Carlo transport calculations can make this expectation-estimation problem expensive. We combine them with correlated, less costly collapsed cone convolution--superposition calculations through an independently piloted multifidelity estimator. The pilot learns a control coefficient and selects the sampling allocation, while additional collapsed cone observations estimate the control expectation. An exact conditional variance decomposition accounts jointly for the learned coefficient and allocation; averaging over the pilot gives the unconditional variance. Independent estimation samples also provide an unbiased variance estimator. Paired clinical dose-engine responses demonstrate substantial gains in estimation efficiency for target and organ-at-risk summaries, including nonlinear dose-volume measures. Numerical benchmarks with exact reference expectations connect these gains to the finite cost of learning the sampling design. The results show how inexpensive clinical dose calculations can support more precise Monte Carlo-based uncertainty assessment with explicit variance accounting.",
+    "authors": "Catharine H. Clark , Dániel K. Hajnal , Mohammad Hussein , Ana Lourenço , Tristan Pryer",
+    "group": "Cross submissions (showing 2 of 2 entries)",
+    "source_url": "https://arxiv.org/abs/2612.03922",
+    "status": "metadata and abstract only; fulltext not acquired/read; not a download-failure retry",
+    "next_action": "Check formal version, identity and fulltext before ingestion"
+  },
+  {
+    "doi": "10.1103/d1dv-wvhp",
+    "title": "Potential physical misinterpretation in finite difference simulations of ultrafast electron-light interactions",
+    "source_url": "https://doi.org/10.1103/d1dv-wvhp",
+    "status": "metadata only, fulltext not attempted/read; not download-failure retry",
+    "version_boundary": "am registration only; final publication not verified",
+    "next_action": "Verify actual publication status and fulltext before creating notes"
+  },
+  {
+    "doi": "10.1088/1741-4326/aec9dd",
+    "title": "Effects of D/T mixture ratio on implosion and burn dynamics in fast ignition DT fusion",
+    "source_url": "https://doi.org/10.1088/1741-4326/aec9dd",
+    "status": "metadata only, fulltext not attempted/read; not download-failure retry",
+    "version_boundary": "am registration only; final publication not verified",
+    "next_action": "Verify actual publication status and fulltext before creating notes"
+  }
+]

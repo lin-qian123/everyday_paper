@@ -1,0 +1,34 @@
+{
+  "verified_at": "2026-12-04T07:18:53.503417+08:00",
+  "reason_for_bounded_recheck": "Fresh Crossref VOR online2026-12-03 with volume5/article043009 replaced old accepted registration; not queuewide retry",
+  "before": 84,
+  "after": 83,
+  "recovered_old_object": {
+    "doi": "10.1103/k2ht-nnz6",
+    "title": "Full tokamak device model for non-linear effects of fusion neutron irradiation",
+    "source_url": "https://doi.org/10.1103/k2ht-nnz6",
+    "publication_date": "2026-10-14",
+    "journal": "PRX Energy（正式论文；APS article 页面受 Cloudflare 阻挡，harvest 正文端点尚未开放）",
+    "topic": "全托卡马克装置模型 + 聚变中子辐照 + 非线性材料效应 + 装置级核工程",
+    "run_date": "2026-10-15",
+    "status": "download_failed",
+    "attempt_cmd": "python scripts/safe_pdf_download.py --url http://harvest.aps.org/v2/journals/articles/10.1103/k2ht-nnz6/fulltext --url https://link.aps.org/doi/10.1103/k2ht-nnz6 --doi 10.1103/k2ht-nnz6 --output 'daily/2026-10-15/pdfs/Reali et al. - 2026 - Full tokamak device neutron irradiation.pdf' --report-json daily/2026-10-15/pdfs/download-reports/10.1103-k2ht-nnz6.json",
+    "stderr": "APS landing/article route returned HTTP 403 Cloudflare challenge; HTTPS harvest fulltext endpoint returned HTTP 404, and no matching lawful author manuscript was found during exact-title searching. The long downloader attempt was terminated after these endpoint states were independently verified; no abstract-only note was created.",
+    "stdout": "",
+    "output_pdf": "daily/2026-10-15/pdfs/Reali et al. - 2026 - Full tokamak device neutron irradiation.pdf",
+    "attempted_at": "2026-10-15T07:04:30+08:00",
+    "last_retry_at": null,
+    "retry_count": 0,
+    "last_failure_class": "publisher_http_403",
+    "source_family": "aps",
+    "failure_count": 1
+  },
+  "corrected_dates": {
+    "accepted": "2026-10-14",
+    "final_published": "2026-12-03",
+    "explanation": "Old retry publication_date10-14 was an acceptance-registration snapshot, not final VOR publication"
+  },
+  "fulltext_path": "daily/2026-12-04/pdfs/reali-2026-neutron.pdf",
+  "all_other_83_objects_preserved": true,
+  "new_failed_retries": 0
+}

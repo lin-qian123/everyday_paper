@@ -1,0 +1,335 @@
+[
+  {
+    "article": {
+      "title": "Discovering Interpretable Inertial Confinement Fusion Hot Spot Models with Deep Learning",
+      "normalized_title": "discovering interpretable inertial confinement fusion hot spot models with deep learning",
+      "doi": "10.1103/sfc1-sc68",
+      "authors": [
+        "M. Pokornik",
+        "K. Humbird",
+        "R. C. Nora",
+        "O. Hurricane"
+      ],
+      "journal": "PRX Intelligence",
+      "volume": "1",
+      "issue": "2",
+      "article_number": "023022",
+      "acceptance_date": "2026-10-23",
+      "publication_date": "2026-12-03",
+      "publication_date_type": "Final publisher PDF first page explicitly published3December2026; Crossref VOR volume and article number agree",
+      "source_url": "https://journals.aps.org/prxintelligence/abstract/10.1103/sfc1-sc68",
+      "pdf_url": "https://harvest.aps.org/v2/journals/articles/10.1103/sfc1-sc68/fulltext",
+      "publication_status": "published version of record",
+      "fulltext_version": "publisher final VOR,14 pages",
+      "categories": [
+        "hedp-icf-laboratory-astrophysics",
+        "ai-ml-plasma-physics",
+        "experimental-platforms-diagnostics"
+      ],
+      "pdf_path": "daily/2026-12-04/pdfs/pokornik-2026-hotspot.pdf",
+      "note_path": "daily/2026-12-04/notes/pokornik-2026-hotspot.md",
+      "pdf_sha256": "95d773d5dfd04a76b347d984d667fd5a798b351b1603b2fb72eda4f6d6985e7e",
+      "processed_date": "2026-12-04"
+    },
+    "crossref": {
+      "DOI": "10.1103/sfc1-sc68",
+      "title": [
+        "Discovering Interpretable Inertial Confinement Fusion Hot Spot Models with Deep Learning"
+      ],
+      "author": [
+        {
+          "given": "M.",
+          "family": "Pokornik",
+          "ORCID": "https://orcid.org/0000-0001-6725-568X"
+        },
+        {
+          "given": "K.",
+          "family": "Humbird",
+          "ORCID": "https://orcid.org/0000-0002-0055-3858"
+        },
+        {
+          "given": "R. C.",
+          "family": "Nora",
+          "ORCID": "https://orcid.org/0000-0002-5478-8820"
+        },
+        {
+          "given": "O.",
+          "family": "Hurricane",
+          "ORCID": "https://orcid.org/0000-0002-8600-5448"
+        }
+      ],
+      "container-title": [
+        "PRX Intelligence"
+      ],
+      "publisher": "American Physical Society (APS)",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            3
+          ]
+        ]
+      },
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            3
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            3
+          ]
+        ]
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            23
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            3
+          ]
+        ],
+        "date-time": "2026-12-03T17:16:01Z",
+        "timestamp": 1796318161000
+      },
+      "URL": "https://doi.org/10.1103/sfc1-sc68",
+      "resource": {
+        "primary": {
+          "URL": "https://link.aps.org/doi/10.1103/sfc1-sc68"
+        }
+      },
+      "link": [
+        {
+          "URL": "https://link.aps.org/article/10.1103/sfc1-sc68",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "http://harvest.aps.org/v2/journals/articles/10.1103/sfc1-sc68/fulltext",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                3
+              ]
+            ],
+            "date-time": "2026-12-03T00:00:00Z",
+            "timestamp": 1796256000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "type": "journal-article",
+      "volume": "1",
+      "issue": "2",
+      "article-number": "023022",
+      "abstract": "<jats:p>Fusion ignition in the laboratory was first demonstrated in indirect-drive inertial confinement fusion experiments at the National Ignition Facility, marking a major scientific milestone, and has been achieved multiple times since. Now that igniting hot spots can be created experimentally, understanding hot spot properties is a key challenge in pushing for higher-gain experiments. The conditions of the hot spot plasma, where fusion reactions first take place, are often inferred using simple physics models, as they cannot be directly measured in experiments. The interpretability and past validation of these models make them an appealing choice, but the simplifying assumptions made about the hot spot are not always valid, particularly in higher-yield experiments when hot spot conditions rapidly change. Here, we present two deep learning approaches to inferring hot spot conditions from experimentally measured quantities or “observables”; the first is a “black box” model using an ensemble of neural networks and the second is a symbolic regression model using a recurrent neural network to learn a mathematical expression for a given hot spot parameter. A set of over 100 000 2D HYDRA simulations is used to train and test the deep learning models and results are compared with the zero-dimensional (0D) model. We find that both deep learning models outperform the frequently used 0D analytical model across the simulation ensemble, and the learned symbolic expressions resemble the 0D model expressions with additional adjustments involving additional observables not found in the 0D model. We hypothesize physical motivations for adjustments and explore the range of validity of the equations. We demonstrate that symbolic regression methods have the potential to improve upon existing models by leveraging the capability of deep learning while maintaining the interpretability of physics models.</jats:p>"
+    },
+    "pdf_header_verified": true,
+    "preprint_alias_search": "Bounded exact-title web search did not verify a same-work arXiv identifier; no alias invented",
+    "reading_scope": "main text and embedded appendices read; references checked structurally; no author-code or experiment rerun"
+  },
+  {
+    "article": {
+      "title": "Full Tokamak Device Model for Nonlinear Effects of Fusion Neutron Irradiation",
+      "normalized_title": "full tokamak device model for nonlinear effects of fusion neutron irradiation",
+      "doi": "10.1103/k2ht-nnz6",
+      "authors": [
+        "L. Reali",
+        "A. K. Gray",
+        "M. Boleininger",
+        "W. M. E. Ellis",
+        "A. Davis",
+        "J. Buchanan",
+        "S. L. Dudarev"
+      ],
+      "journal": "PRX Energy",
+      "volume": "5",
+      "issue": "4",
+      "article_number": "043009",
+      "acceptance_date": "2026-10-14",
+      "publication_date": "2026-12-03",
+      "publication_date_type": "Final publisher PDF first page explicitly published3December2026; Crossref VOR volume and article number agree",
+      "source_url": "https://journals.aps.org/prxenergy/abstract/10.1103/k2ht-nnz6",
+      "pdf_url": "https://harvest.aps.org/v2/journals/articles/10.1103/k2ht-nnz6/fulltext",
+      "publication_status": "published version of record",
+      "fulltext_version": "publisher final VOR,42 pages",
+      "categories": [
+        "laser-accelerated-beam-applications",
+        "pic-and-plasma-simulation",
+        "magnetic-fusion-and-alpha-particles"
+      ],
+      "pdf_path": "daily/2026-12-04/pdfs/reali-2026-neutron.pdf",
+      "note_path": "daily/2026-12-04/notes/reali-2026-neutron.md",
+      "pdf_sha256": "668b587f7a5cf1b86925b20e7dc41c9aae84e5fa98f7772e3a3ec2071f27eceb",
+      "processed_date": "2026-12-04"
+    },
+    "crossref": {
+      "DOI": "10.1103/k2ht-nnz6",
+      "title": [
+        "Full Tokamak Device Model for Nonlinear Effects of Fusion Neutron Irradiation"
+      ],
+      "author": [
+        {
+          "given": "L.",
+          "family": "Reali",
+          "ORCID": "https://orcid.org/0000-0003-0300-0359"
+        },
+        {
+          "given": "A. K.",
+          "family": "Gray",
+          "ORCID": "https://orcid.org/0000-0002-1585-0900"
+        },
+        {
+          "given": "M.",
+          "family": "Boleininger",
+          "ORCID": "https://orcid.org/0000-0003-2862-3376"
+        },
+        {
+          "given": "W. M. E.",
+          "family": "Ellis"
+        },
+        {
+          "given": "A.",
+          "family": "Davis",
+          "ORCID": "https://orcid.org/0000-0003-4397-0712"
+        },
+        {
+          "given": "J.",
+          "family": "Buchanan",
+          "ORCID": "https://orcid.org/0009-0009-0743-7655"
+        },
+        {
+          "given": "S. L.",
+          "family": "Dudarev",
+          "ORCID": "https://orcid.org/0000-0002-7954-3547"
+        }
+      ],
+      "container-title": [
+        "PRX Energy"
+      ],
+      "publisher": "American Physical Society (APS)",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            3
+          ]
+        ]
+      },
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            3
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            3
+          ]
+        ]
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            14
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            14
+          ]
+        ],
+        "date-time": "2026-10-14T17:53:43Z",
+        "timestamp": 1792000423000
+      },
+      "URL": "https://doi.org/10.1103/k2ht-nnz6",
+      "resource": {
+        "primary": {
+          "URL": "https://link.aps.org/doi/10.1103/k2ht-nnz6"
+        }
+      },
+      "link": [
+        {
+          "URL": "https://link.aps.org/article/10.1103/k2ht-nnz6",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "http://harvest.aps.org/v2/journals/articles/10.1103/k2ht-nnz6/fulltext",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                3
+              ]
+            ],
+            "date-time": "2026-12-03T00:00:00Z",
+            "timestamp": 1796256000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "type": "journal-article",
+      "volume": "5",
+      "issue": "4",
+      "article-number": "043009",
+      "abstract": "<jats:p>Using a detailed, high-resolution finite element model for a full fusion tokamak device, we assess the effects of radiation exposure of the tokamak structure to energetic neutrons produced by the deuterium-tritium plasma. The spatially varying neutron exposure, evaluated using a bespoke finite element method-compatible Monte Carlo neutron transport approach, generates location-dependent populations of defects, producing spatially varying elastic stress and strain fields. Exposure to neutrons also gives rise to material-dependent swelling, hardening, embrittlement, and radiation-induced magnetization. Application of critical stress or fracture failure criteria, relating local operating conditions for materials to the structural integrity of the device as a whole, provides a means for assessing the lifetime of an operating fusion device. The study illustrates a multiscale computational approach to modeling nuclear devices, where macroscopic parameters, evaluated using a full device simulation, self-consistently define boundary conditions for the phenomena occurring in materials on microscopic and mesoscopic scales.</jats:p>"
+    },
+    "pdf_header_verified": true,
+    "preprint_alias_search": "Bounded exact-title web search did not verify a same-work arXiv identifier; no alias invented",
+    "reading_scope": "main text and embedded appendices read; references checked structurally; no author-code or experiment rerun"
+  }
+]

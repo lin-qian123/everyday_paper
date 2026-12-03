@@ -1,0 +1,28 @@
+{
+  "scope": "Re-evaluated printed formula at printed means only; not Monte Carlo uncertainty sampling or author model rerun",
+  "pressure": [
+    {
+      "shot": "N210207",
+      "P0D_Gbar": 287,
+      "T_keV": 5.7,
+      "DSR_fraction": 0.0302,
+      "SR_formula_at_printed_means_Gbar": 266.0056089395359
+    },
+    {
+      "shot": "N210808",
+      "P0D_Gbar": 571,
+      "T_keV": 10.9,
+      "DSR_fraction": 0.0287,
+      "SR_formula_at_printed_means_Gbar": 512.5219678336596
+    },
+    {
+      "shot": "N221204",
+      "P0D_Gbar": 692,
+      "T_keV": 13.07,
+      "DSR_fraction": 0.0283,
+      "SR_formula_at_printed_means_Gbar": 616.6853072942276
+    }
+  ],
+  "N250222_SR_vs_postshot_relative_difference": -0.16115702479338842,
+  "DT_source_normalization_note": "Reali5/500MW corresponds17.6MeV totalDT energy per reaction, not14.1MeV neutron kinetic power"
+}

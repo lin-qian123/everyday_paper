@@ -1,0 +1,79 @@
+[
+  {
+    "doi": "10.1103/sfc1-sc68",
+    "normalized_title": "discovering interpretable inertial confinement fusion hot spot models with deep learning",
+    "exact_completed_matches": [],
+    "nearest_completed_titles": [
+      {
+        "doi": "10.1103/9l4n-mnz6",
+        "title": "Resolution-Robust Machine Learning Heat Flux Closure for Inertial Confinement Fusion Plasmas",
+        "similarity": 0.4889
+      },
+      {
+        "doi": "10.48550/arXiv.2610.11603",
+        "title": "Imaging ablator-fuel mix of hot spot in inertial confinement fusion via resonant X-ray absorption using an X-ray free electron laser",
+        "similarity": 0.4455
+      },
+      {
+        "doi": "10.1103/wb14-xvj2",
+        "title": "Controlling external injection in laser-plasma accelerators with terahertz frequency bunch manipulation",
+        "similarity": 0.4398
+      },
+      {
+        "doi": "10.48550/arXiv.2610.33561",
+        "title": "Accelerating high-fidelity gyrokinetic fusion simulations with iGENE",
+        "similarity": 0.4359
+      }
+    ],
+    "retry_matches": []
+  },
+  {
+    "doi": "10.1103/k2ht-nnz6",
+    "normalized_title": "full tokamak device model for nonlinear effects of fusion neutron irradiation",
+    "exact_completed_matches": [],
+    "nearest_completed_titles": [
+      {
+        "doi": "10.1088/1741-4326/aebda4",
+        "title": "A Fully Electromagnetic Hybrid PIC-Fluid Model for Predictive Fusion Neutron Yield in Dense Plasma Focus",
+        "similarity": 0.5083
+      },
+      {
+        "doi": "10.48550/arXiv.2608.30455",
+        "title": "Magnetizing nonlinear plasma wakefields for positron acceleration",
+        "similarity": 0.493
+      },
+      {
+        "doi": "10.48550/arXiv.2608.23466",
+        "title": "Helical jets driven by a ring of laser irradiation",
+        "similarity": 0.4882
+      },
+      {
+        "doi": "10.48550/arXiv.2608.11058",
+        "title": "Machine-learning surrogate models for nonlinear energetic-particle transport predictions in ITER",
+        "similarity": 0.474
+      }
+    ],
+    "retry_matches": [
+      {
+        "doi": "10.1103/k2ht-nnz6",
+        "title": "Full tokamak device model for non-linear effects of fusion neutron irradiation",
+        "source_url": "https://doi.org/10.1103/k2ht-nnz6",
+        "publication_date": "2026-10-14",
+        "journal": "PRX Energy（正式论文；APS article 页面受 Cloudflare 阻挡，harvest 正文端点尚未开放）",
+        "topic": "全托卡马克装置模型 + 聚变中子辐照 + 非线性材料效应 + 装置级核工程",
+        "run_date": "2026-10-15",
+        "status": "download_failed",
+        "attempt_cmd": "python scripts/safe_pdf_download.py --url http://harvest.aps.org/v2/journals/articles/10.1103/k2ht-nnz6/fulltext --url https://link.aps.org/doi/10.1103/k2ht-nnz6 --doi 10.1103/k2ht-nnz6 --output 'daily/2026-10-15/pdfs/Reali et al. - 2026 - Full tokamak device neutron irradiation.pdf' --report-json daily/2026-10-15/pdfs/download-reports/10.1103-k2ht-nnz6.json",
+        "stderr": "APS landing/article route returned HTTP 403 Cloudflare challenge; HTTPS harvest fulltext endpoint returned HTTP 404, and no matching lawful author manuscript was found during exact-title searching. The long downloader attempt was terminated after these endpoint states were independently verified; no abstract-only note was created.",
+        "stdout": "",
+        "output_pdf": "daily/2026-10-15/pdfs/Reali et al. - 2026 - Full tokamak device neutron irradiation.pdf",
+        "attempted_at": "2026-10-15T07:04:30+08:00",
+        "last_retry_at": null,
+        "retry_count": 0,
+        "last_failure_class": "publisher_http_403",
+        "source_family": "aps",
+        "failure_count": 1
+      }
+    ]
+  }
+]

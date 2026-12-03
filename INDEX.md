@@ -16,19 +16,21 @@
 | 分类 | 篇数 | 说明 |
 | --- | ---: | --- |
 | [激光等离子体与束流加速](./categories/laser-plasma-acceleration.md) | 199 | LWFA、PWFA、wakefield、电子束品质、注入、去相位、波导与高梯度加速。 |
-| [激光加速电子/离子束应用](./categories/laser-accelerated-beam-applications.md) | 170 | 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。 |
+| [激光加速电子/离子束应用](./categories/laser-accelerated-beam-applications.md) | 171 | 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。 |
 | [强场 QED 与辐射反作用](./categories/strong-field-qed-radiation.md) | 84 | 强场量子效应、辐射反作用、非线性 Compton、pair production 与极端场实验。 |
-| [高能量密度物理、ICF 与实验室天体](./categories/hedp-icf-laboratory-astrophysics.md) | 152 | HEDP、惯性约束聚变、冲击、辐射输运、等离子体不稳定性与实验室天体物理。 |
-| [PIC、动理学与数值模拟](./categories/pic-and-plasma-simulation.md) | 280 | PIC 算法、动理学求解、能量守恒格式、谱方法、数值稳定性与多物理耦合。 |
-| [机器学习与等离子体物理](./categories/ai-ml-plasma-physics.md) | 105 | 代理模型、Bayesian optimization、神经算子、数据驱动诊断与物理约束机器学习。 |
-| [磁约束聚变与 alpha 粒子](./categories/magnetic-fusion-and-alpha-particles.md) | 68 | stellarator、tokamak、runaway electron、alpha-particle confinement 与聚变装置优化。 |
-| [实验平台、靶设计与诊断](./categories/experimental-platforms-diagnostics.md) | 225 | 高功率激光平台、靶设计、光学元件、诊断、重复频率、束线与实验工程问题。 |
+| [高能量密度物理、ICF 与实验室天体](./categories/hedp-icf-laboratory-astrophysics.md) | 153 | HEDP、惯性约束聚变、冲击、辐射输运、等离子体不稳定性与实验室天体物理。 |
+| [PIC、动理学与数值模拟](./categories/pic-and-plasma-simulation.md) | 281 | PIC 算法、动理学求解、能量守恒格式、谱方法、数值稳定性与多物理耦合。 |
+| [机器学习与等离子体物理](./categories/ai-ml-plasma-physics.md) | 106 | 代理模型、Bayesian optimization、神经算子、数据驱动诊断与物理约束机器学习。 |
+| [磁约束聚变与 alpha 粒子](./categories/magnetic-fusion-and-alpha-particles.md) | 69 | stellarator、tokamak、runaway electron、alpha-particle confinement 与聚变装置优化。 |
+| [实验平台、靶设计与诊断](./categories/experimental-platforms-diagnostics.md) | 226 | 高功率激光平台、靶设计、光学元件、诊断、重复频率、束线与实验工程问题。 |
 | [综合等离子体与交叉方法](./categories/general-plasma-and-methods.md) | 124 | 未被关键词强匹配到单一主题、但仍属于本仓库关注范围的论文。 |
 
 ## 最新入库
 
 | 入库日期 | 论文 | 分类 |
 | --- | --- | --- |
+| 2026-12-04 | [Discovering Interpretable Inertial Confinement Fusion Hot Spot Models with Deep Learning](./papers/10-1103-sfc1-sc68/README.md) | 高能量密度物理、ICF 与实验室天体、机器学习与等离子体物理、实验平台、靶设计与诊断 |
+| 2026-12-04 | [Full Tokamak Device Model for Nonlinear Effects of Fusion Neutron Irradiation](./papers/10-1103-k2ht-nnz6/README.md) | 激光加速电子/离子束应用、PIC、动理学与数值模拟、磁约束聚变与 alpha 粒子 |
 | 2026-12-03 | [Effect of strong field space-time features on vacuum pair creation](./papers/10-1140-epjc-s10052-026-16685-x/README.md) | 强场 QED 与辐射反作用、PIC、动理学与数值模拟 |
 | 2026-12-03 | [Entity–Hardware-agnostic Particle-in-Cell Code for Plasma Astrophysics. III. Higher-order Shape Functions and Generalized Field Stencils](./papers/10-3847-1538-4357-aebf59/README.md) | PIC、动理学与数值模拟 |
 | 2026-12-02 | [Characterization of conformable borated copper shield in thermal and fast neutron fields](./papers/10-3389-fnuen-2026-1990209/README.md) | 激光加速电子/离子束应用、实验平台、靶设计与诊断 |
@@ -39,7 +41,5 @@
 | 2026-11-30 | [Phase synchronization recovery in decompressed LWFA electron beams for free-electron lasers via undulator tapering](./papers/10-1038-s41598-026-82516-4/README.md) | 激光等离子体与束流加速、激光加速电子/离子束应用、PIC、动理学与数值模拟 |
 | 2026-11-30 | [Statistical analysis of crossing beam speckle fields](./papers/arxiv-2611-33483/README.md) | 高能量密度物理、ICF 与实验室天体、激光等离子体与束流加速 |
 | 2026-11-29 | [Bypassing the Nanoampere Limit: A Thick-Target Methodology for Ultra-Low-Energy Resonances in the $^{11}$B(p,$\alpha$)2$\alpha$ Reaction](./papers/arxiv-2611-30439/README.md) | 激光加速电子/离子束应用、实验平台、靶设计与诊断 |
-| 2026-11-29 | [A Novel Multi-Target Approach for simultaneous enhancement of brightness, intensity, and bi-spectral performance of cold neutron sources](./papers/arxiv-2611-30086/README.md) | 激光加速电子/离子束应用、实验平台、靶设计与诊断 |
-| 2026-11-28 | [Enhanced laser-driven ion acceleration through electromagnetic energy coupling in annular sector targets](./papers/10-1038-s41598-026-79975-0/README.md) | 激光等离子体与束流加速、PIC、动理学与数值模拟、实验平台、靶设计与诊断 |
 
-_自动生成时间：2026-12-03_
+_自动生成时间：2026-12-04_
