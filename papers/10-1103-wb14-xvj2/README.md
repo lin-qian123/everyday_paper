@@ -3,13 +3,13 @@
 ## 基本信息
 
 - 分类：[激光等离子体与束流加速](../../categories/laser-plasma-acceleration.md), [激光加速电子/离子束应用](../../categories/laser-accelerated-beam-applications.md), [PIC、动理学与数值模拟](../../categories/pic-and-plasma-simulation.md)
-- 期刊/平台：Physical Review Research (formal publication; local full text: corresponding arXiv:2604.16059v1 author preprint, not VOR)
-- 发表日期：2026-10-09
+- 期刊/平台：Physical Review Research
+- 发表日期：2026-12-04
 - 入库日期：2026-10-12
 - DOI：[10.1103/wb14-xvj2](https://doi.org/10.1103/wb14-xvj2)
 - 来源：[https://doi.org/10.1103/wb14-xvj2](https://doi.org/10.1103/wb14-xvj2)
-- 中文笔记：[打开笔记](../../daily/2026-10-12/notes/Amini et al. - 2026 - THz-controlled external injection for LWFA.md)
-- 本地 PDF：[本地路径](../../daily/2026-10-12/pdfs/Amini et al. - 2026 - THz-controlled external injection for LWFA.pdf)
+- 中文笔记：[打开笔记](<../../daily/2026-10-12/notes/Amini et al. - 2026 - THz-controlled external injection for LWFA.md>)
+- 本地 PDF：[本地路径](../../daily/2026-12-05/pdfs/amini-2026-thz-vor.pdf)
 
 ## 索引说明
 

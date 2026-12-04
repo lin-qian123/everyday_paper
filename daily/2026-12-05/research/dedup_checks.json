@@ -1,0 +1,52 @@
+[
+  {
+    "doi": "10.1103/p6rk-st6c",
+    "normalized_title": "beam intensity and quality predictions for laser accelerated ions after capture and transport",
+    "exact_completed_doi_or_alias_matches": [],
+    "exact_normalized_title_matches": [],
+    "nearest_completed_titles": [
+      {
+        "doi": "10.1017/hpl.2026.10131",
+        "title": "Enhanced p11B fusion and alpha particle production from laser-irradiated nanowire arrays",
+        "similarity": 0.4972
+      },
+      {
+        "doi": "10.48550/arXiv.2611.27857",
+        "title": "Feasibility study of two-stage direct laser acceleration of electrons",
+        "similarity": 0.4938
+      },
+      {
+        "doi": "10.1103/yw76-d6kh",
+        "title": "Plasma Flow Generation and Particle Acceleration from Expanding Magnetic Bubbles",
+        "similarity": 0.4624
+      }
+    ],
+    "retry_matches": [],
+    "identity_judgement": "Distinct work from completed ledger; formal source read. Ion arXiv2605.09574 is same work/alias, not a second paper."
+  },
+  {
+    "doi": "10.1007/s10967-026-11335-8",
+    "normalized_title": "electron accelerator microtron mt25 as a suitable source for photon activation analysis",
+    "exact_completed_doi_or_alias_matches": [],
+    "exact_normalized_title_matches": [],
+    "nearest_completed_titles": [
+      {
+        "doi": "10.48550/arXiv.2607.08464",
+        "title": "Photon Acceleration in Magnetized Plasma: A Mechanism for Fast Radio Bursts",
+        "similarity": 0.4845
+      },
+      {
+        "doi": "10.1038/s41598-026-81462-5",
+        "title": "Antimuon acceleration via electron driven coherent transition radiation",
+        "similarity": 0.481
+      },
+      {
+        "doi": "10.1017/hpl.2026.10210",
+        "title": "Laser-Driven Multi-GeV Muon Sources: Production and Applications",
+        "similarity": 0.4533
+      }
+    ],
+    "retry_matches": [],
+    "identity_judgement": "Distinct facility review; historical application papers not counted as new experiments."
+  }
+]

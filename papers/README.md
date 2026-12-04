@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：621 篇
-- 索引更新时间：2026-12-04
+- 当前入库论文：623 篇
+- 索引更新时间：2026-12-05
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-05 | [Beam intensity and quality predictions for laser-accelerated ions after capture and transport](./10-1103-p6rk-st6c/README.md) | Physical Review Accelerators and Beams | [10.1103/p6rk-st6c](https://doi.org/10.1103/p6rk-st6c) |
+| 2026-12-05 | [Electron accelerator Microtron MT25 as a suitable source for photon activation analysis](./10-1007-s10967-026-11335-8/README.md) | Journal of Radioanalytical and Nuclear Chemistry | [10.1007/s10967-026-11335-8](https://doi.org/10.1007/s10967-026-11335-8) |
 | 2026-12-04 | [Discovering Interpretable Inertial Confinement Fusion Hot Spot Models with Deep Learning](./10-1103-sfc1-sc68/README.md) | PRX Intelligence | [10.1103/sfc1-sc68](https://doi.org/10.1103/sfc1-sc68) |
 | 2026-12-04 | [Full Tokamak Device Model for Nonlinear Effects of Fusion Neutron Irradiation](./10-1103-k2ht-nnz6/README.md) | PRX Energy | [10.1103/k2ht-nnz6](https://doi.org/10.1103/k2ht-nnz6) |
 | 2026-12-03 | [Effect of strong field space-time features on vacuum pair creation](./10-1140-epjc-s10052-026-16685-x/README.md) | The European Physical Journal C | [10.1140/epjc/s10052-026-16685-x](https://doi.org/10.1140/epjc/s10052-026-16685-x) |
@@ -190,7 +192,7 @@
 | 2026-10-13 | [Implementation and verification of a new free boundary module for Resistive Wall Modes simulations with the nonlinear 3D full MHD code SpeCyl](./arxiv-2610-13428/README.md) | arXiv preprint | [10.48550/arXiv.2610.13428](https://doi.org/10.48550/arXiv.2610.13428) |
 | 2026-10-13 | [Global optimization of beam profiles for suppressing the bump-on-tail instability](./arxiv-2610-13391/README.md) | arXiv preprint | [10.48550/arXiv.2610.13391](https://doi.org/10.48550/arXiv.2610.13391) |
 | 2026-10-13 | [Impact of ab initio E1 strength on neutron capture rates along the nickel isotopic chain](./arxiv-2610-13868/README.md) | arXiv preprint | [10.48550/arXiv.2610.13868](https://doi.org/10.48550/arXiv.2610.13868) |
-| 2026-10-12 | [Controlling external injection in laser-plasma accelerators with terahertz frequency bunch manipulation](./10-1103-wb14-xvj2/README.md) | Physical Review Research (formal publication; local full text: corresponding arXiv:2604.16059v1 author preprint, not VOR) | [10.1103/wb14-xvj2](https://doi.org/10.1103/wb14-xvj2) |
+| 2026-10-12 | [Controlling external injection in laser-plasma accelerators with terahertz frequency bunch manipulation](./10-1103-wb14-xvj2/README.md) | Physical Review Research | [10.1103/wb14-xvj2](https://doi.org/10.1103/wb14-xvj2) |
 | 2026-10-12 | [Compressional heating above 1 keV on the LM26 magnetized target fusion machine](./arxiv-2610-11890/README.md) | arXiv preprint | [10.48550/arXiv.2610.11890](https://doi.org/10.48550/arXiv.2610.11890) |
 | 2026-10-12 | [Thomson Scattering Measurement of 1 keV Electron Temperature on Lawson Machine 26](./arxiv-2610-11769/README.md) | arXiv preprint | [10.48550/arXiv.2610.11769](https://doi.org/10.48550/arXiv.2610.11769) |
 | 2026-10-12 | [Imaging ablator-fuel mix of hot spot in inertial confinement fusion via resonant X-ray absorption using an X-ray free electron laser](./arxiv-2610-11603/README.md) | arXiv preprint | [10.48550/arXiv.2610.11603](https://doi.org/10.48550/arXiv.2610.11603) |

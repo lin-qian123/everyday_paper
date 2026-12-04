@@ -1,0 +1,66 @@
+{
+  "run_date": "2026-12-05",
+  "checked_at": "2026-12-05T07:09:17.641718+08:00",
+  "crossref": {
+    "date_filter": "2026-12-04..2026-12-05 online",
+    "themes": 10,
+    "rows_per_query": 40,
+    "rows": 400,
+    "unique_dois": 346,
+    "http_attempts": {
+      "laser-plasma": [
+        429,
+        200
+      ],
+      "qed": [
+        429,
+        200
+      ],
+      "hedp": [
+        200
+      ],
+      "pic": [
+        200
+      ],
+      "ml": [
+        429,
+        200
+      ],
+      "converter": [
+        200
+      ],
+      "photonuclear": [
+        200
+      ],
+      "beam-applications": [
+        200
+      ],
+      "target-diagnostics": [
+        200
+      ],
+      "nuclear-materials": [
+        200
+      ]
+    }
+  },
+  "arxiv": {
+    "categories": 10,
+    "headings": {
+      "physics.plasm-ph": "Showing new listings for Friday, 4 December 2026",
+      "physics.acc-ph": "Showing new listings for Friday, 4 December 2026",
+      "physics.comp-ph": "Showing new listings for Friday, 4 December 2026",
+      "physics.ins-det": "Showing new listings for Friday, 4 December 2026",
+      "physics.med-ph": "Showing new listings for Friday, 4 December 2026",
+      "nucl-ex": "Showing new listings for Friday, 4 December 2026",
+      "nucl-th": "Showing new listings for Friday, 4 December 2026",
+      "hep-ph": "Showing new listings for Friday, 4 December 2026",
+      "cs.LG": "Showing new listings for Friday, 4 December 2026",
+      "physics.app-ph": "Showing new listings for Friday, 4 December 2026"
+    },
+    "rows": 557,
+    "unique_ids": 533,
+    "nonempty_abstracts": 557,
+    "all_groups_match": true
+  },
+  "limits": "Bounded relevance-ranked Crossref top40 and arXiv current new/cross/replacement; nonexhaustive; most entries metadata/abstract only; no queuewide probes"
+}

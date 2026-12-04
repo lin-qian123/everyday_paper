@@ -2,11 +2,12 @@
 
 LWFA、PWFA、wakefield、电子束品质、注入、去相位、波导与高梯度加速。
 
-- 当前收录：199 篇
-- 索引更新时间：2026-12-04
+- 当前收录：200 篇
+- 索引更新时间：2026-12-05
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-05 | [Beam intensity and quality predictions for laser-accelerated ions after capture and transport](../papers/10-1103-p6rk-st6c/README.md) | Physical Review Accelerators and Beams | [笔记](../daily/2026-12-05/notes/dewitt-2026-ion-transport.md) |
 | 2026-12-01 | [Synchronized laser-driven ion acceleration in a tailored density profile](../papers/10-1103-79kq-8mpn/README.md) | Physical Review E | [笔记](../daily/2026-12-01/notes/kehoe-2026-synchronized.md) |
 | 2026-12-01 | [Fractional velocity particles and momentum halos in high-intensity beam linacs](../papers/10-1103-znzk-8ryz/README.md) | Physical Review Accelerators and Beams | [笔记](../daily/2026-12-01/notes/takayama-2026-halos.md) |
 | 2026-11-30 | [Phase synchronization recovery in decompressed LWFA electron beams for free-electron lasers via undulator tapering](../papers/10-1038-s41598-026-82516-4/README.md) | Scientific Reports | [笔记](../daily/2026-11-30/notes/teng-2026-fel.md) |
@@ -69,7 +70,7 @@ LWFA、PWFA、wakefield、电子束品质、注入、去相位、波导与高梯
 | 2026-10-15 | [Learn the Dynamics, Enforce the Physics: Generative Latent Operators for High-Dimensional Beam Evolution](../papers/arxiv-2610-14537/README.md) | arXiv preprint | [笔记](../daily/2026-10-15/notes/Zou et al. - 2026 - GLOBE beam evolution.md) |
 | 2026-10-14 | [Two-color dual-oscillator infrared free-electron laser](../papers/10-1103-b27b-9gg1/README.md) | Physical Review Accelerators and Beams (formal CC BY VOR) | [笔记](../daily/2026-10-14/notes/Schollkopf et al. - 2026 - Two-color dual-oscillator infrared FEL.md) |
 | 2026-10-13 | [Global optimization of beam profiles for suppressing the bump-on-tail instability](../papers/arxiv-2610-13391/README.md) | arXiv preprint | [笔记](../daily/2026-10-13/notes/Mignelli and Einkemmer - 2026 - Optimized beam profiles for bump-on-tail suppression.md) |
-| 2026-10-12 | [Controlling external injection in laser-plasma accelerators with terahertz frequency bunch manipulation](../papers/10-1103-wb14-xvj2/README.md) | Physical Review Research (formal publication; local full text: corresponding arXiv:2604.16059v1 author preprint, not VOR) | [笔记](../daily/2026-10-12/notes/Amini et al. - 2026 - THz-controlled external injection for LWFA.md) |
+| 2026-10-12 | [Controlling external injection in laser-plasma accelerators with terahertz frequency bunch manipulation](../papers/10-1103-wb14-xvj2/README.md) | Physical Review Research | [笔记](../daily/2026-10-12/notes/Amini et al. - 2026 - THz-controlled external injection for LWFA.md) |
 | 2026-10-08 | [Experimental Demonstration of Beam-Driven Wakefield Acceleration in Laser-Plasma Filament](../papers/10-1103-qjd9-p6dy/README.md) | Physical Review E | [笔记](../daily/2026-10-08/notes/Galletti et al. - 2026 - Beam-driven acceleration in laser-plasma filament.md) |
 | 2026-10-08 | [Evolution of transversely asymmetric electron beams in hollow plasma channels](../papers/10-1103-13fz-y5wy/README.md) | Physical Review Accelerators and Beams (formal version of record) | [笔记](../daily/2026-10-08/notes/Ding et al. - 2026 - Asymmetric beams in hollow plasma channels.md) |
 | 2026-10-07 | [Effect of transition layer on wakefield in plasma waveguide](../papers/arxiv-2610-06396/README.md) | arXiv preprint | [笔记](../daily/2026-10-07/notes/Markov et al. - 2026 - Transition layer in plasma waveguide wakefield.md) |

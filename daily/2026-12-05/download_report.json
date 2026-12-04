@@ -1,0 +1,69 @@
+{
+  "run_date": "2026-12-05",
+  "new_fulltext_successes": [
+    {
+      "key": "p6rk",
+      "url": "https://harvest.aps.org/v2/journals/articles/10.1103/p6rk-st6c/fulltext",
+      "http": 200,
+      "final_url": "https://harvest.aps.org/v2/journals/articles/10.1103/p6rk-st6c/fulltext",
+      "mime": "application/pdf",
+      "bytes": 1578522,
+      "magic_pdf": true,
+      "sha256": "119ab4cfdca96211a427b586feb4a2100bb578e6496c9d8ae1f88bc4a8558691",
+      "pdf_path": "daily/2026-12-05/pdfs/p6rk-2026.pdf"
+    },
+    {
+      "key": "microtron",
+      "url": "https://link.springer.com/content/pdf/10.1007/s10967-026-11335-8.pdf",
+      "http": 200,
+      "final_url": "https://link.springer.com/content/pdf/10.1007/s10967-026-11335-8.pdf",
+      "mime": "application/pdf",
+      "bytes": 1162341,
+      "magic_pdf": true,
+      "sha256": "6ba2f2aca1374a23044770c2fe567081c269c644e7356d53896a1faa65215189",
+      "pdf_path": "daily/2026-12-05/pdfs/microtron-2026.pdf"
+    }
+  ],
+  "failed_routes_recovered": [
+    "p6rk APS403 recovered by harvest200"
+  ],
+  "unrecovered_candidate": {
+    "doi": "10.1103/qnp8-g1zm",
+    "title": "Characterization of the angular distribution of hot electrons generated in direct-drive inertial confinement fusion implosions",
+    "authors": [
+      "M. Y. Song",
+      "R. L. Wen",
+      "S. Z. Zhang",
+      "W. Wang",
+      "P. P. Wang",
+      "X. Wang",
+      "Y. Q. Gu",
+      "R. Ramis",
+      "A. R. Piriz",
+      "M. Temporal"
+    ],
+    "journal": "Physical Review E",
+    "publication_date": "2026-12-04",
+    "publication_date_type": "Crossref current published-online/VOR registration; official web search still shows accepted18November; final publication date not independently verified from PDF",
+    "acceptance_date": "2026-11-18",
+    "source_url": "https://journals.aps.org/pre/abstract/10.1103/qnp8-g1zm",
+    "pdf_hint_url": "https://journals.aps.org/pre/pdf/10.1103/qnp8-g1zm",
+    "pdf_candidates": [
+      "https://journals.aps.org/pre/pdf/10.1103/qnp8-g1zm",
+      "https://harvest.aps.org/v2/journals/articles/10.1103/qnp8-g1zm/fulltext"
+    ],
+    "output_pdf": "daily/2026-12-05/pdfs/song-2026-hot-electron.pdf",
+    "source_family": "other",
+    "status": "download_failed",
+    "last_failure_class": "publisher_pdf_403_and_harvest_401",
+    "stderr": "Official PDF403 text/html173662B; harvest401 application/json57B. HAL exact-title top5 numFound0; bounded exact-title web search did not verify same-work author fulltext. No abstract-only note.",
+    "run_date": "2026-12-05",
+    "failure_count": 1,
+    "attempted_at": "2026-12-05T07:09:17.641718+08:00",
+    "evidence_path": "daily/2026-12-05/research/fulltext_access.json",
+    "additional_evidence_path": "daily/2026-12-05/research/additional_access.json"
+  },
+  "version_maintenance": "research/version_maintenance.json",
+  "pdf_validation": "pdf_validation.json",
+  "pdfs_local_gitignored": true
+}

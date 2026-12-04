@@ -1,0 +1,415 @@
+[
+  {
+    "article": {
+      "title": "Beam intensity and quality predictions for laser-accelerated ions after capture and transport",
+      "normalized_title": "beam intensity and quality predictions for laser accelerated ions after capture and transport",
+      "doi": "10.1103/p6rk-st6c",
+      "authors": [
+        "Daniel C. E. Dewitt",
+        "Oliver Boine-Frankenheim",
+        "Abel Blažević"
+      ],
+      "journal": "Physical Review Accelerators and Beams",
+      "acceptance_date": "2026-10-23",
+      "publication_date": "2026-12-04",
+      "publication_date_type": "Final publisher PDF and publisher metadata explicitly Published4December2026",
+      "source_url": "https://doi.org/10.1103/p6rk-st6c",
+      "pdf_url": "https://harvest.aps.org/v2/journals/articles/10.1103/p6rk-st6c/fulltext",
+      "publication_status": "published version of record",
+      "fulltext_version": "publisher final VOR,15 pages",
+      "categories": [
+        "laser-plasma-acceleration",
+        "laser-accelerated-beam-applications",
+        "pic-and-plasma-simulation"
+      ],
+      "pdf_path": "daily/2026-12-05/pdfs/p6rk-2026.pdf",
+      "note_path": "daily/2026-12-05/notes/dewitt-2026-ion-transport.md",
+      "pdf_sha256": "119ab4cfdca96211a427b586feb4a2100bb578e6496c9d8ae1f88bc4a8558691",
+      "processed_date": "2026-12-05",
+      "volume": "29",
+      "issue": "12",
+      "article_number": "123601",
+      "doi_aliases": [
+        "10.48550/arXiv.2605.09574"
+      ],
+      "arxiv_id": "2605.09574",
+      "arxiv_first_submitted": "2026-05-10"
+    },
+    "crossref": {
+      "DOI": "10.1103/p6rk-st6c",
+      "title": [
+        "Beam intensity and quality predictions for laser-accelerated ions after capture and transport"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0002-9798-8715",
+          "authenticated-orcid": true,
+          "given": "Daniel C. E.",
+          "family": "Dewitt",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/05n911h24",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Technische Universität Darmstadt"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3225-078X",
+          "authenticated-orcid": true,
+          "given": "Oliver",
+          "family": "Boine-Frankenheim",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/05n911h24",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Technische Universität Darmstadt"
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/02k8cbn47",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "GSI Helmholtzzentrum für Schwerionenforschung"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6431-3493",
+          "authenticated-orcid": true,
+          "given": "Abel",
+          "family": "Blažević",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/02k8cbn47",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "GSI Helmholtzzentrum für Schwerionenforschung"
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/02rzw6h69",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Helmholtz-Institut Jena"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Physical Review Accelerators and Beams"
+      ],
+      "publisher": "American Physical Society (APS)",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            23
+          ]
+        ],
+        "date-time": "2026-10-23T18:37:36Z",
+        "timestamp": 1792780656000
+      },
+      "URL": "https://doi.org/10.1103/p6rk-st6c",
+      "resource": {
+        "primary": {
+          "URL": "https://link.aps.org/doi/10.1103/p6rk-st6c"
+        }
+      },
+      "link": [
+        {
+          "URL": "https://link.aps.org/article/10.1103/p6rk-st6c",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "http://harvest.aps.org/v2/journals/articles/10.1103/p6rk-st6c/fulltext",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                4
+              ]
+            ],
+            "date-time": "2026-12-04T00:00:00Z",
+            "timestamp": 1796342400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "volume": "29",
+      "issue": "12",
+      "article-number": "123601",
+      "abstract": "<jats:p>Laser-plasma acceleration produces ultrashort, high-brightness ion beams reaching tens of MeV, yet their large divergence and broad energy spread require dedicated capture elements for beam transport. Using laser-accelerated protons from the GSI PHELIX laser to the LIGHT beamline as a reference, we developed a framework to optimize and assess such combined capture and transport systems, with emphasis on injection into conventional accelerators. In addition to our numerical analysis, we derive scaling laws linking transmission and chromatic emittance growth to the initial half-opening angle, showing that the present performance is primarily divergence-limited. We also estimate and predict the longitudinal bunch quality and quantify the divergence reduction needed to approach injector-relevant intensities.</jats:p>",
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            23
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "article": {
+      "title": "Electron accelerator Microtron MT25 as a suitable source for photon activation analysis",
+      "normalized_title": "electron accelerator microtron mt25 as a suitable source for photon activation analysis",
+      "doi": "10.1007/s10967-026-11335-8",
+      "authors": [
+        "Václav Olšanský",
+        "David Chvátil",
+        "Ivana Krausová"
+      ],
+      "journal": "Journal of Radioanalytical and Nuclear Chemistry",
+      "acceptance_date": "2026-11-17",
+      "publication_date": "2026-12-04",
+      "publication_date_type": "Final publisher PDF and publisher metadata explicitly Published4December2026",
+      "source_url": "https://doi.org/10.1007/s10967-026-11335-8",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10967-026-11335-8.pdf",
+      "publication_status": "published version of record",
+      "fulltext_version": "publisher final VOR,6 pages",
+      "categories": [
+        "laser-accelerated-beam-applications",
+        "experimental-platforms-diagnostics"
+      ],
+      "pdf_path": "daily/2026-12-05/pdfs/microtron-2026.pdf",
+      "note_path": "daily/2026-12-05/notes/olsansky-2026-microtron-paa.md",
+      "pdf_sha256": "6ba2f2aca1374a23044770c2fe567081c269c644e7356d53896a1faa65215189",
+      "processed_date": "2026-12-05",
+      "article_type": "ReviewPaper per publisher dc.type; no new datasets generated or analyzed"
+    },
+    "crossref": {
+      "DOI": "10.1007/s10967-026-11335-8",
+      "title": [
+        "Electron accelerator Microtron MT25 as a suitable source for photon activation analysis"
+      ],
+      "author": [
+        {
+          "given": "Václav",
+          "family": "Olšanský",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "corresponding-author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "David",
+          "family": "Chvátil",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Ivana",
+          "family": "Krausová",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Journal of Radioanalytical and Nuclear Chemistry"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ],
+        "date-time": "2026-12-04T09:24:01Z",
+        "timestamp": 1796376241000
+      },
+      "URL": "https://doi.org/10.1007/s10967-026-11335-8",
+      "resource": {
+        "primary": {
+          "URL": "https://link.springer.com/article/10.1007/s10967-026-11335-8"
+        }
+      },
+      "link": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s10967-026-11335-8.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/article/10.1007/s10967-026-11335-8",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/s10967-026-11335-8.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                4
+              ]
+            ],
+            "date-time": "2026-12-04T00:00:00Z",
+            "timestamp": 1796342400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                4
+              ]
+            ],
+            "date-time": "2026-12-04T00:00:00Z",
+            "timestamp": 1796342400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    The Microtron MT25 is a circular electron accelerator generating monoenergetic electron beams with adjustable energies between 6–25 MeV, with a typical mean beam current of up to 15 μA. Photon activation analysis (PAA) uses the high-energy bremsstrahlung from MT25 to induce photonuclear reactions above characteristic energy thresholds. Increasing electron beam energy narrows the bremsstrahlung emission cone and enhances the flux of high-energy photons capable of triggering (\n                    <jats:italic>γ</jats:italic>\n                    ,n), and (\n                    <jats:italic>γ</jats:italic>\n                    ,p) reactions. This makes the MT25 an effective irradiation source, particularly for samples of units to hundreds of grams due to the strong penetration of high-energy photons. PAA enables the determination of a wide range of elements in various types of materials.\n                  </jats:p>"
+    }
+  }
+]

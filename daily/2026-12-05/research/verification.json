@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-12-05T07:12:21.118259+08:00",
+  "status": "passed",
+  "scope": "all changed/new run files excluding original AGENTS edit",
+  "audited_files_before_this_report": 66,
+  "markdown_files": 23,
+  "json_files": 22,
+  "local_link_occurrences": 2776,
+  "unique_local_destinations": 1167,
+  "missing_local_links": [],
+  "state_checks": "maintenance_checks.json",
+  "figure_manifest_count": 21,
+  "all_retained_crops_referenced": true,
+  "pdf_sha_checks": 3,
+  "git_diff_check": "passed",
+  "staging_and_publication": "After this report, compare exact working/staged/committed blobs and verify live remote parity",
+  "tests": "7 passed in3.96s; no code changed"
+}

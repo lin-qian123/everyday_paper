@@ -1,0 +1,79 @@
+{
+  "url": "https://api.datacite.org/dois/10.48328/tudatalib-2372",
+  "http": 200,
+  "metadata": {
+    "doi": "10.48328/tudatalib-2372",
+    "url": "https://tudatalib.ulb.tu-darmstadt.de/handle/tudatalib/5604",
+    "titles": [
+      {
+        "title": "Beam intensity and quality predictions for laser-accelerated ions after capture and transport - Code and data archive"
+      }
+    ],
+    "creators": [
+      {
+        "name": "Dewitt, Daniel Christian Eduard",
+        "nameType": "Personal",
+        "givenName": "Daniel Christian Eduard",
+        "familyName": "Dewitt",
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0009-0002-9798-8715",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ],
+        "affiliation": []
+      },
+      {
+        "name": "Technische Universität Darmstadt",
+        "nameType": "Organizational",
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://ror.org",
+            "nameIdentifier": "https://ror.org/05n911h24",
+            "nameIdentifierScheme": "ROR"
+          }
+        ],
+        "affiliation": []
+      }
+    ],
+    "dates": [
+      {
+        "date": "2026-09-25",
+        "dateType": "Accepted"
+      },
+      {
+        "date": "2026-05-10",
+        "dateType": "Created"
+      },
+      {
+        "date": "2026-09-25",
+        "dateType": "Issued"
+      }
+    ],
+    "publisher": "Technische Universität Darmstadt",
+    "version": null,
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsSupplementTo",
+        "relatedIdentifier": "arXiv:2605.09574",
+        "relatedIdentifierType": "arXiv"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "Description This dataset provides simulation inputs and Python code supporting the manuscript “Beam intensity and quality predictions for laser-accelerated ions after capture and transport” (https://arxiv.org/abs/2605.09574). It enables optimization of the reference solenoid-based beamline used to capture and transport protons produced by target-normal sheath acceleration (TNSA). The optimization combines particle tracking with the ASTRA simulation program and a genetic algorithm implemented using PyGAD. It varies solenoid currents, radio-frequency cavity phase, and element separations to maximize the fraction of particles reaching the beamline exit within a specified energy window around the reference energy. The deposit includes the beamline model and optimization code, example input particle distributions, magnetic and electric field profiles, an ASTRA input file, and an explanatory Jupyter notebook. The reference particle distribution covers 11.4 MeV ±5%; a reduced distribution centered at 11 MeV is provided for computationally inexpensive tests. Use requires a Python environment with lume-astra (https://christophermayes.github.io/lume-astra/), PyGAD, and the additional dependencies listed in the accompanying README. The ASTRA executable must be obtained separately and is not included in this deposit. File descriptions and execution instructions are also provided in the README.",
+        "descriptionType": "Abstract"
+      }
+    ]
+  }
+}

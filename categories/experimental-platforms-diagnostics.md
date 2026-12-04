@@ -2,11 +2,12 @@
 
 高功率激光平台、靶设计、光学元件、诊断、重复频率、束线与实验工程问题。
 
-- 当前收录：226 篇
-- 索引更新时间：2026-12-04
+- 当前收录：227 篇
+- 索引更新时间：2026-12-05
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-05 | [Electron accelerator Microtron MT25 as a suitable source for photon activation analysis](../papers/10-1007-s10967-026-11335-8/README.md) | Journal of Radioanalytical and Nuclear Chemistry | [笔记](../daily/2026-12-05/notes/olsansky-2026-microtron-paa.md) |
 | 2026-12-04 | [Discovering Interpretable Inertial Confinement Fusion Hot Spot Models with Deep Learning](../papers/10-1103-sfc1-sc68/README.md) | PRX Intelligence | [笔记](../daily/2026-12-04/notes/pokornik-2026-hotspot.md) |
 | 2026-12-02 | [Characterization of conformable borated copper shield in thermal and fast neutron fields](../papers/10-3389-fnuen-2026-1990209/README.md) | Frontiers in Nuclear Engineering | [笔记](../daily/2026-12-02/notes/poon-2026-shield.md) |
 | 2026-12-02 | [Physics-Informed Neural Networks with Adaptive Kernel Correction for Solving Ill-Posed Fredholm Equations](../papers/arxiv-2611-38198/README.md) | arXiv preprint | [笔记](../daily/2026-12-02/notes/kozhevnikov-2026-pinn.md) |

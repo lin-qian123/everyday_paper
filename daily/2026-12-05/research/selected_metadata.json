@@ -1,0 +1,2191 @@
+{
+  "10.1103/p6rk-st6c": {
+    "DOI": "10.1103/p6rk-st6c",
+    "title": [
+      "Beam intensity and quality predictions for laser-accelerated ions after capture and transport"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0002-9798-8715",
+        "authenticated-orcid": true,
+        "given": "Daniel C. E.",
+        "family": "Dewitt",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/05n911h24",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Technische Universität Darmstadt"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3225-078X",
+        "authenticated-orcid": true,
+        "given": "Oliver",
+        "family": "Boine-Frankenheim",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/05n911h24",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Technische Universität Darmstadt"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/02k8cbn47",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "GSI Helmholtzzentrum für Schwerionenforschung"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6431-3493",
+        "authenticated-orcid": true,
+        "given": "Abel",
+        "family": "Blažević",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/02k8cbn47",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "GSI Helmholtzzentrum für Schwerionenforschung"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/02rzw6h69",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Helmholtz-Institut Jena"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Physical Review Accelerators and Beams"
+    ],
+    "publisher": "American Physical Society (APS)",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          23
+        ]
+      ],
+      "date-time": "2026-10-23T18:37:36Z",
+      "timestamp": 1792780656000
+    },
+    "URL": "https://doi.org/10.1103/p6rk-st6c",
+    "resource": {
+      "primary": {
+        "URL": "https://link.aps.org/doi/10.1103/p6rk-st6c"
+      }
+    },
+    "link": [
+      {
+        "URL": "https://link.aps.org/article/10.1103/p6rk-st6c",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "http://harvest.aps.org/v2/journals/articles/10.1103/p6rk-st6c/fulltext",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              4
+            ]
+          ],
+          "date-time": "2026-12-04T00:00:00Z",
+          "timestamp": 1796342400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "volume": "29",
+    "issue": "12",
+    "article-number": "123601",
+    "abstract": "<jats:p>Laser-plasma acceleration produces ultrashort, high-brightness ion beams reaching tens of MeV, yet their large divergence and broad energy spread require dedicated capture elements for beam transport. Using laser-accelerated protons from the GSI PHELIX laser to the LIGHT beamline as a reference, we developed a framework to optimize and assess such combined capture and transport systems, with emphasis on injection into conventional accelerators. In addition to our numerical analysis, we derive scaling laws linking transmission and chromatic emittance growth to the initial half-opening angle, showing that the present performance is primarily divergence-limited. We also estimate and predict the longitudinal bunch quality and quantify the divergence reduction needed to approach injector-relevant intensities.</jats:p>",
+    "accepted": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          23
+        ]
+      ]
+    }
+  },
+  "10.1103/qnp8-g1zm": {
+    "DOI": "10.1103/qnp8-g1zm",
+    "title": [
+      "Characterization of the angular distribution of hot electrons generated in direct-drive inertial confinement fusion implosions"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0009-0151-6002",
+        "authenticated-orcid": true,
+        "given": "M. Y.",
+        "family": "Song",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Shanghai Institute of Laser Plasma"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "R. L.",
+        "family": "Wen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Shanghai Institute of Laser Plasma"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0009-6513-1427",
+        "authenticated-orcid": true,
+        "given": "S. Z.",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Shanghai Institute of Laser Plasma"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2814-0174",
+        "authenticated-orcid": true,
+        "given": "W.",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Shanghai Institute of Laser Plasma"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "P. P.",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Shanghai Institute of Laser Plasma"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "X.",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Shanghai Institute of Laser Plasma"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Y. Q.",
+        "family": "Gu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Shanghai Institute of Laser Plasma"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0827-8635",
+        "authenticated-orcid": true,
+        "given": "R.",
+        "family": "Ramis",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/03n6nwv02",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Universidad Politécnica de Madrid"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4626-2148",
+        "authenticated-orcid": true,
+        "given": "A. R.",
+        "family": "Piriz",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/05r78ng12",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Universidad de Castilla-La Mancha"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7290-4602",
+        "authenticated-orcid": true,
+        "given": "M.",
+        "family": "Temporal",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Shanghai Institute of Laser Plasma"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Physical Review E"
+    ],
+    "publisher": "American Physical Society (APS)",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          18
+        ]
+      ],
+      "date-time": "2026-11-18T16:01:06Z",
+      "timestamp": 1795017666000
+    },
+    "URL": "https://doi.org/10.1103/qnp8-g1zm",
+    "resource": {
+      "primary": {
+        "URL": "https://link.aps.org/doi/10.1103/qnp8-g1zm"
+      }
+    },
+    "link": [
+      {
+        "URL": "https://link.aps.org/article/10.1103/qnp8-g1zm",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "http://harvest.aps.org/v2/journals/articles/10.1103/qnp8-g1zm/fulltext",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              4
+            ]
+          ],
+          "date-time": "2026-12-04T00:00:00Z",
+          "timestamp": 1796342400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://link.aps.org/licenses/aps-default-license"
+      }
+    ],
+    "volume": "114",
+    "issue": "6",
+    "article-number": "065202",
+    "accepted": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          18
+        ]
+      ]
+    }
+  },
+  "10.1007/s10967-026-11335-8": {
+    "DOI": "10.1007/s10967-026-11335-8",
+    "title": [
+      "Electron accelerator Microtron MT25 as a suitable source for photon activation analysis"
+    ],
+    "author": [
+      {
+        "given": "Václav",
+        "family": "Olšanský",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          },
+          {
+            "role": "corresponding-author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "David",
+        "family": "Chvátil",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Ivana",
+        "family": "Krausová",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Journal of Radioanalytical and Nuclear Chemistry"
+    ],
+    "publisher": "Springer Science and Business Media LLC",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ],
+      "date-time": "2026-12-04T09:24:01Z",
+      "timestamp": 1796376241000
+    },
+    "URL": "https://doi.org/10.1007/s10967-026-11335-8",
+    "resource": {
+      "primary": {
+        "URL": "https://link.springer.com/article/10.1007/s10967-026-11335-8"
+      }
+    },
+    "link": [
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1007/s10967-026-11335-8.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/article/10.1007/s10967-026-11335-8",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1007/s10967-026-11335-8.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              4
+            ]
+          ],
+          "date-time": "2026-12-04T00:00:00Z",
+          "timestamp": 1796342400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              4
+            ]
+          ],
+          "date-time": "2026-12-04T00:00:00Z",
+          "timestamp": 1796342400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    The Microtron MT25 is a circular electron accelerator generating monoenergetic electron beams with adjustable energies between 6–25 MeV, with a typical mean beam current of up to 15 μA. Photon activation analysis (PAA) uses the high-energy bremsstrahlung from MT25 to induce photonuclear reactions above characteristic energy thresholds. Increasing electron beam energy narrows the bremsstrahlung emission cone and enhances the flux of high-energy photons capable of triggering (\n                    <jats:italic>γ</jats:italic>\n                    ,n), and (\n                    <jats:italic>γ</jats:italic>\n                    ,p) reactions. This makes the MT25 an effective irradiation source, particularly for samples of units to hundreds of grams due to the strong penetration of high-energy photons. PAA enables the determination of a wide range of elements in various types of materials.\n                  </jats:p>"
+  },
+  "10.1103/34t3-dj1q": {
+    "DOI": "10.1103/34t3-dj1q",
+    "title": [
+      "Magnetic field generation by light springs through refraction on helical plasma waves"
+    ],
+    "author": [
+      {
+        "given": "Jérémy La",
+        "family": "Porte",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andrew",
+        "family": "Longman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Eugene",
+        "family": "Kur",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Danny",
+        "family": "Attiyah",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Caterina",
+        "family": "Riconda",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Anna",
+        "family": "Grassi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Physical Review Research"
+    ],
+    "publisher": "American Physical Society (APS)",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ],
+      "date-time": "2026-12-04T17:30:42Z",
+      "timestamp": 1796405442000
+    },
+    "URL": "https://doi.org/10.1103/34t3-dj1q",
+    "resource": {
+      "primary": {
+        "URL": "https://link.aps.org/doi/10.1103/34t3-dj1q"
+      }
+    },
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              4
+            ]
+          ],
+          "date-time": "2026-12-04T00:00:00Z",
+          "timestamp": 1796342400000
+        },
+        "content-version": "am",
+        "delay-in-days": 0,
+        "URL": "https://link.aps.org/licenses/aps-default-license"
+      }
+    ],
+    "accepted": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    }
+  },
+  "10.1088/1361-6587/aec326": {
+    "DOI": "10.1088/1361-6587/aec326",
+    "title": [
+      "Outcomes of activation measurements and analyses of ITER materials during JET DTE3 operations"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-3539-9587",
+        "authenticated-orcid": true,
+        "given": "L W",
+        "family": "Packer",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Culham Campus"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "conceptualization",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "data-curation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "methodology",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "project-administration",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-original-draft",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2810-4229",
+        "authenticated-orcid": false,
+        "given": "P",
+        "family": "Batistoni",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Italian National Agency for New Technologies, Energy and Sustainable Economic Development"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "conceptualization",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "project-administration",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9754-4239",
+        "authenticated-orcid": false,
+        "given": "S C",
+        "family": "Bradnam",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Culham Campus"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "data-curation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "methodology",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "software",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9979-3025",
+        "authenticated-orcid": true,
+        "given": "M",
+        "family": "Fabbri",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Fusion for Energy (F4E)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2800-0040",
+        "authenticated-orcid": true,
+        "given": "N",
+        "family": "Fonnesu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Italian National Agency for New Technologies, Energy and Sustainable Economic Development"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8935-1744",
+        "authenticated-orcid": false,
+        "given": "M R",
+        "family": "Gilbert",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Culham Campus"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0001-5091-8878",
+        "authenticated-orcid": false,
+        "given": "Z",
+        "family": "Ghani",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Culham Campus"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9064-2247",
+        "authenticated-orcid": true,
+        "given": "M",
+        "family": "Gorley",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Culham Campus"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "resources",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3630-5637",
+        "authenticated-orcid": true,
+        "given": "C L",
+        "family": "Grove",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Culham Campus"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "conceptualization",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "data-curation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "methodology",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "given": "A",
+        "family": "Harte",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Culham Campus"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "resources",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "given": "L",
+        "family": "Jones",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Culham Campus"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2213-1960",
+        "authenticated-orcid": false,
+        "given": "R",
+        "family": "Kierepko",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Fusion for Energy (F4E)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2176-8305",
+        "authenticated-orcid": false,
+        "given": "E",
+        "family": "Łaszyńska",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "AGH University of Krakow"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9677-1373",
+        "authenticated-orcid": false,
+        "given": "I",
+        "family": "Lengar",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Jožef Stefan Institute"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6973-9717",
+        "authenticated-orcid": true,
+        "given": "X",
+        "family": "Litaudon",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "EUROfusion—Programme Management Unit, Culham Campus"
+          },
+          {
+            "name": "CEA, IRFM"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "project-administration",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "resources",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "supervision",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1888-2921",
+        "authenticated-orcid": false,
+        "given": "S",
+        "family": "Loreti",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Italian National Agency for New Technologies, Energy and Sustainable Economic Development"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9430-1386",
+        "authenticated-orcid": false,
+        "given": "J W",
+        "family": "Mietelski",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Fusion for Energy (F4E)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4238-149X",
+        "authenticated-orcid": true,
+        "given": "M I",
+        "family": "Savva",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Nuclear and Radiological Sciences, Technology"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2259-8288",
+        "authenticated-orcid": true,
+        "given": "C R",
+        "family": "Shand",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Culham Campus"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1765-0993",
+        "authenticated-orcid": true,
+        "given": "I E",
+        "family": "Stamatelatos",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Nuclear and Radiological Sciences, Technology"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "given": "A N",
+        "family": "Turner",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Culham Campus"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9755-4637",
+        "authenticated-orcid": false,
+        "given": "T",
+        "family": "Vasilopoulou",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Nuclear and Radiological Sciences, Technology"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7972-1676",
+        "authenticated-orcid": false,
+        "given": "R",
+        "family": "Villari",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Italian National Agency for New Technologies, Energy and Sustainable Economic Development"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "supervision",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9598-3139",
+        "authenticated-orcid": false,
+        "given": "A",
+        "family": "Wójcik-Gargula",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Fusion for Energy (F4E)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0004-8024-3439",
+        "authenticated-orcid": true,
+        "given": "J",
+        "family": "Włodarczyk",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Plasma Physics and Laser Microfusion"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "name": "JET Contributors",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Plasma Physics and Controlled Fusion"
+    ],
+    "publisher": "IOP Publishing",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          17
+        ]
+      ],
+      "date-time": "2026-11-17T22:52:38Z",
+      "timestamp": 1794955958000
+    },
+    "URL": "https://doi.org/10.1088/1361-6587/aec326",
+    "resource": {
+      "primary": {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec326"
+      }
+    },
+    "link": [
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec326",
+        "content-type": "text/html",
+        "content-version": "am",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec326/pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec326",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec326/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec326/pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec326/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec326/pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "similarity-checking"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec326/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              4
+            ]
+          ],
+          "date-time": "2026-12-04T00:00:00Z",
+          "timestamp": 1796342400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 3,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              4
+            ]
+          ],
+          "date-time": "2026-12-04T00:00:00Z",
+          "timestamp": 1796342400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 3,
+        "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+      }
+    ],
+    "volume": "68",
+    "issue": "12",
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    The 2023 Joint European Torus (JET) deuterium–tritium (D–T) experimental campaign (DTE3) achieved record fusion energy output (69 MJ), providing a unique 14.1 MeV neutron environment for irradiation studies. A range of ITER material samples were exposed in a long-term irradiation station (LTIS) within the JET nuclear environment to neutron fluxes up to\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:mn>2</mml:mn>\n                          <mml:mo>×</mml:mo>\n                          <mml:msup>\n                            <mml:mn>10</mml:mn>\n                            <mml:mrow>\n                              <mml:mn>13</mml:mn>\n                            </mml:mrow>\n                          </mml:msup>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    n cm\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:msup>\n                            <mml:mrow/>\n                            <mml:mrow>\n                              <mml:mo>−</mml:mo>\n                              <mml:mn>2</mml:mn>\n                            </mml:mrow>\n                          </mml:msup>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    s\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:msup>\n                            <mml:mrow/>\n                            <mml:mrow>\n                              <mml:mo>−</mml:mo>\n                              <mml:mn>1</mml:mn>\n                            </mml:mrow>\n                          </mml:msup>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    , reaching a total neutron fluence of\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:mn>7</mml:mn>\n                          <mml:mo>×</mml:mo>\n                          <mml:msup>\n                            <mml:mn>10</mml:mn>\n                            <mml:mrow>\n                              <mml:mn>15</mml:mn>\n                            </mml:mrow>\n                          </mml:msup>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    n cm\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:msup>\n                            <mml:mrow/>\n                            <mml:mrow>\n                              <mml:mo>−</mml:mo>\n                              <mml:mn>2</mml:mn>\n                            </mml:mrow>\n                          </mml:msup>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    , the highest achieved in a tokamak. Post-irradiation analysis using high-resolution gamma spectrometry across five laboratories, with results from four laboratories presented here, identified a range of neutron-induced activation products present in these samples, which were quantitatively compared with neutronics simulation predictions. Complementary neutron fluence measurements with metallic dosimetry foils located in the LTIS enabled validation of the simulation approach via MCNP and FISPACT-II codes. The DTE3 campaign results, combined with those obtained from prior D–T campaigns, provide a highly valuable dataset for ITER and other D–T machines, supporting the validation of predictive nuclear modelling tools towards sustained high power D–T operations.\n                  </jats:p>"
+  },
+  "10.1103/wb14-xvj2": {
+    "DOI": "10.1103/wb14-xvj2",
+    "title": [
+      "Controlling external injection in laser-plasma accelerators with terahertz frequency bunch manipulation"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-1718-9623",
+        "authenticated-orcid": true,
+        "given": "Aras",
+        "family": "Amini",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/02a5smf05",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Cockcroft Institute"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/0089bg420",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Sci-Tech Daresbury"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/027m9bs27",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "University of Manchester"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8651-9994",
+        "authenticated-orcid": true,
+        "given": "Lewis R.",
+        "family": "Reid",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/02a5smf05",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Cockcroft Institute"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/0089bg420",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Sci-Tech Daresbury"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/0089bg420",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Sci-Tech Daresbury"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3510-6721",
+        "authenticated-orcid": true,
+        "given": "James K.",
+        "family": "Jones",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/02a5smf05",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Cockcroft Institute"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/0089bg420",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Sci-Tech Daresbury"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/0089bg420",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Sci-Tech Daresbury"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5246-7476",
+        "authenticated-orcid": true,
+        "given": "Morgan T.",
+        "family": "Hibberd",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/02a5smf05",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Cockcroft Institute"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/0089bg420",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Sci-Tech Daresbury"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/027m9bs27",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "University of Manchester"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3882-1272",
+        "authenticated-orcid": true,
+        "given": "Laura",
+        "family": "Corner",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/02a5smf05",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Cockcroft Institute"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/0089bg420",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Sci-Tech Daresbury"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/04xs57h96",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "University of Liverpool"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6234-9943",
+        "authenticated-orcid": true,
+        "given": "Darren M.",
+        "family": "Graham",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/02a5smf05",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Cockcroft Institute"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/0089bg420",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Sci-Tech Daresbury"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/027m9bs27",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "University of Manchester"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7213-580X",
+        "authenticated-orcid": true,
+        "given": "Steven P.",
+        "family": "Jamison",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/02a5smf05",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Cockcroft Institute"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/0089bg420",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Sci-Tech Daresbury"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/04f2nsd36",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Lancaster University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8288-1216",
+        "authenticated-orcid": true,
+        "given": "Graeme",
+        "family": "Burt",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/02a5smf05",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Cockcroft Institute"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/0089bg420",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Sci-Tech Daresbury"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/04f2nsd36",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Lancaster University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8033-1923",
+        "authenticated-orcid": true,
+        "given": "Robert B.",
+        "family": "Appleby",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/02a5smf05",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Cockcroft Institute"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/0089bg420",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Sci-Tech Daresbury"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/027m9bs27",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "University of Manchester"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Physical Review Research"
+    ],
+    "publisher": "American Physical Society (APS)",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          9
+        ]
+      ],
+      "date-time": "2026-10-09T17:31:31Z",
+      "timestamp": 1791567091000
+    },
+    "URL": "https://doi.org/10.1103/wb14-xvj2",
+    "resource": {
+      "primary": {
+        "URL": "https://link.aps.org/doi/10.1103/wb14-xvj2"
+      }
+    },
+    "link": [
+      {
+        "URL": "https://link.aps.org/article/10.1103/wb14-xvj2",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "http://harvest.aps.org/v2/journals/articles/10.1103/wb14-xvj2/fulltext",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              4
+            ]
+          ],
+          "date-time": "2026-12-04T00:00:00Z",
+          "timestamp": 1796342400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "volume": "8",
+    "issue": "4",
+    "article-number": "043227",
+    "abstract": "<jats:p>Laser-plasma wakefield acceleration (LWFA) offers ultrahigh accelerating gradients in compact setups, but the complex nonlinear nature of the process makes it challenging to generate high-quality beams. Injection of electron bunches from an external source into a plasma accelerator provides a promising route to improved performance; however, electron bunches from conventional radio-frequency-based injectors suffer from nonlinear compression and laser-beam asynchrony, leading to energy jitter and emittance growth. We present a concept of terahertz-controlled electron bunches for external injection into LWFA. This terahertz frequency approach provides temporal locking between the electron beam and the drive laser, and enables the compression of high-quality beams to sub-10 fs durations before injection into the LWFA. Numerical simulations demonstrate that GeV-scale acceleration with excellent beam quality and stability—energy jitter and energy spread around 0.2%—can be achieved using this method. This concept opens new opportunities for stable, multistage laser-driven accelerators and supports the development of next-generation applications such as free-electron lasers, plasma-based colliders, and direct injection into storage rings.</jats:p>",
+    "accepted": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          9
+        ]
+      ]
+    },
+    "relation": {
+      "has-preprint": [
+        {
+          "id-type": "doi",
+          "id": "10.48550/arXiv.2604.16059",
+          "asserted-by": "subject"
+        }
+      ]
+    }
+  }
+}

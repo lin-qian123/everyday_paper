@@ -1,0 +1,33 @@
+[
+  {
+    "key": "thz_final",
+    "url": "https://harvest.aps.org/v2/journals/articles/10.1103/wb14-xvj2/fulltext",
+    "http": 200,
+    "mime": "application/pdf",
+    "bytes": 2652251,
+    "pdf_magic": true
+  },
+  {
+    "key": "o15_iaea",
+    "url": "https://nds.iaea.org/relnsd/v0/data?fields=ground_states&nuclides=15o",
+    "http": 200,
+    "mime": "text/csv;charset=ISO-8859-1",
+    "bytes": 758,
+    "pdf_magic": false,
+    "body": "z,n,symbol,radius,unc_r,abundance,unc_a,energy_shift,energy,unc_e,ripl_shift,jp,half_life,operator_hl,unc_hl,unit_hl,half_life_sec,unc_hls,decay_1,decay_1_%,unc_1,decay_2,decay_2_%,unc_2,decay_3,decay_3_%,unc_3,isospin,magnetic_dipole,unc_md,electric_quadrupole,unc_eq,qbm,unc_qb,qbm_n,unc_qbmn,qa,unc_qa,qec,unc_qec,sn,unc_sn,sp,unc_sp,binding,unc_ba,atomic_mass,unc_am,massexcess,unc_me,me_systematics,discovery,ENSDFpublicationcut-off,ENSDFauthors,Extraction_date\n8,7,O,,,,,,0,,,1/2-,122.24,,16,s,122.24,0.16,EC+B+,100,,,,,,,,1/2,0.71908,0.00012,,,-13711.13,14.0086,-37180.0986,41.1217,-10218.6907,0.4938,2754.184,0.49,13223.4770,0.4908,7296.7657,0.4902,7463.6915,0.0327,15003065.636,0.526,2855.622,0.490,N,1934,1-Jul-1990,F. AJZENBERG-SELOVE,2026-12-04\n\n"
+  },
+  {
+    "ion_arxiv_history": "Submission history From: Daniel Dewitt [ view email ] [v1] Sun, 10 May 2026 14:37:52 UTC (5,665 KB)",
+    "abstract": "Abstract: Laser-plasma acceleration produces ultrashort, high-brightness ion beams reaching tens of MeV, yet their large divergence and broad energy spread require dedicated capture elements for beam transport. Using laser-accelerated protons from the GSI PHELIX laser to the LIGHT beamline as a reference, we developed a framework to optimize and assess such combined capture and transport systems, with emphasis on injection into conventional accelerators. In addition to our numerical analysis we derive scaling laws linking transmission and chromatic emittance growth to the initial half-opening angle, showing that the present performance is primarily divergence-limited. We also estimate and predict the longitudinal bunch quality and quantify the divergence reduction needed to approach injector-relevant intensities."
+  },
+  {
+    "key": "o15_tunl_web",
+    "url": "https://nucldata.tunl.duke.edu/nucldata/GroundStatedecays/15O.shtml",
+    "access": "web open full page,40-42",
+    "evaluation_label": "Recommended value July2020",
+    "half_life_s": 122.29,
+    "uncertainty_s": 0.07,
+    "page_last_modified": "2021-06-24",
+    "scope": "ground-state half-life only; not full nuclear-data reevaluation"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "key": "qnp8_hal",
+    "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22Characterization+of+the+angular+distribution+of+hot+electrons+generated+in+direct-drive+inertial+confinement+fusion+implosions%22&rows=5&wt=json&fl=title_s%2CdoiId_s%2CfileMain_s%2Curi_s",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 116,
+    "response": {
+      "response": {
+        "numFound": 0,
+        "start": 0,
+        "maxScore": 0.0,
+        "numFoundExact": true,
+        "docs": []
+      }
+    }
+  },
+  {
+    "key": "microtron_page",
+    "url": "https://link.springer.com/article/10.1007/s10967-026-11335-8",
+    "http": 200,
+    "mime": "text/html; charset=utf-8",
+    "bytes": 313870
+  },
+  {
+    "key": "ion_arxiv",
+    "url": "https://arxiv.org/abs/2605.09574",
+    "http": 200,
+    "mime": "text/html; charset=utf-8",
+    "bytes": 39689
+  }
+]

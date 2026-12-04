@@ -1,9 +1,11 @@
 # 每日论文索引 - 2026-10-12
 
+> **2026-12-05接续更正：**Amini论文10-09是接收日，12-04才正式发表；最终VOR已恢复，原10-12笔记仍为作者v1分析，未重审最终版科学内容。历史计数/运行事实保留，见[维护记录](../2026-12-05/research/version_maintenance.json)。
+
 ## 今日概览
 
 - 运行日期：2026-10-12
-- 新增论文数：6（1 篇 2026-10-09 正式出版记录，对应作者预印本全文；5 篇 2026-10-08 官方 arXiv 预印本）。
+- 新增论文数：6（1 篇当时登记为10-09出版、现纠正为10-09接收的正式记录，对应作者预印本全文；5 篇 2026-10-08 官方 arXiv 预印本）。
 - 最新性：官方 arXiv 目标分类最新高相关投稿日期为 2026-10-08；Crossref 对 2026-10-09 至 10-12 做 15 组由宽到窄的主题/标题查询。安装的多来源搜索层对 3 个定向查询返回 0 条，故转用官方 arXiv、Crossref、APS 与 IOP。
 - 主题：THz 锁时外注入 LWFA、LM26 磁化靶聚变压缩加热与 Thomson 诊断、XFEL 共振 ICF 混合诊断、PIC 偏振中子，以及面向 Vlasov/漂移动力学的 Lagrangian PINN。
 - 去重：按 DOI/arXiv、规范化标题、430 条完成台账、28 条重试队列、来源 URL、正式版—预印本关系、摘要和物理场景检查；LM26 两文共享 LMC-12 炮次但分别报告装置结果和诊断实现，未伪装成独立复现实验。
@@ -16,7 +18,7 @@
 ### 1. Controlling external injection in laser-plasma accelerators with terahertz frequency bunch manipulation
 
 - 标识符：[DOI: 10.1103/wb14-xvj2](https://doi.org/10.1103/wb14-xvj2)
-- 发表：2026-10-09，*Physical Review Research* 正式记录；全文核读使用对应 [arXiv:2604.16059v1](https://arxiv.org/abs/2604.16059) 作者预印本，不冒充 APS VOR
+- 日期更正：2026-10-09接收、2026-12-04正式发表；10-12全文核读使用对应 [arXiv:2604.16059v1](https://arxiv.org/abs/2604.16059) 作者预印本，不冒充 APS VOR
 - 中文笔记：[Amini et al. - 2026 - THz-controlled external injection for LWFA.md](notes/Amini%20et%20al.%20-%202026%20-%20THz-controlled%20external%20injection%20for%20LWFA.md)
 - 来源影响力分：9/10；专业相似度分：10/10
 - 推荐理由：把太赫兹锁时、束团压缩、横向匹配和 FBPIC 等离子体段连成逐发束质稳定性链。

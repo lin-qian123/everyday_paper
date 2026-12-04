@@ -1,0 +1,57 @@
+[
+  {
+    "key": "p6rk",
+    "url": "https://journals.aps.org/prab/pdf/10.1103/p6rk-st6c",
+    "http": 403,
+    "final_url": "https://journals.aps.org/prab/pdf/10.1103/p6rk-st6c",
+    "mime": "text/html",
+    "bytes": 173667,
+    "magic_pdf": false,
+    "sha256": "439c5347c60b8352ed91ea98436855cb79a637c78b96082dec1e22ac657134f8",
+    "pdf_path": null
+  },
+  {
+    "key": "p6rk",
+    "url": "https://harvest.aps.org/v2/journals/articles/10.1103/p6rk-st6c/fulltext",
+    "http": 200,
+    "final_url": "https://harvest.aps.org/v2/journals/articles/10.1103/p6rk-st6c/fulltext",
+    "mime": "application/pdf",
+    "bytes": 1578522,
+    "magic_pdf": true,
+    "sha256": "119ab4cfdca96211a427b586feb4a2100bb578e6496c9d8ae1f88bc4a8558691",
+    "pdf_path": "daily/2026-12-05/pdfs/p6rk-2026.pdf"
+  },
+  {
+    "key": "qnp8",
+    "url": "https://journals.aps.org/pre/pdf/10.1103/qnp8-g1zm",
+    "http": 403,
+    "final_url": "https://journals.aps.org/pre/pdf/10.1103/qnp8-g1zm",
+    "mime": "text/html",
+    "bytes": 173662,
+    "magic_pdf": false,
+    "sha256": "8991fad2dcf51756da921b48d32ea2013f01765468e4c0d444abef0c4461fc99",
+    "pdf_path": null
+  },
+  {
+    "key": "qnp8",
+    "url": "https://harvest.aps.org/v2/journals/articles/10.1103/qnp8-g1zm/fulltext",
+    "http": 401,
+    "final_url": "https://harvest.aps.org/v2/journals/articles/10.1103/qnp8-g1zm/fulltext",
+    "mime": "application/json",
+    "bytes": 57,
+    "magic_pdf": false,
+    "sha256": "737f8cfc970f33dcea34e3163ba0975113eeb14322967c60378c5b173e11c24a",
+    "pdf_path": null
+  },
+  {
+    "key": "microtron",
+    "url": "https://link.springer.com/content/pdf/10.1007/s10967-026-11335-8.pdf",
+    "http": 200,
+    "final_url": "https://link.springer.com/content/pdf/10.1007/s10967-026-11335-8.pdf",
+    "mime": "application/pdf",
+    "bytes": 1162341,
+    "magic_pdf": true,
+    "sha256": "6ba2f2aca1374a23044770c2fe567081c269c644e7356d53896a1faa65215189",
+    "pdf_path": "daily/2026-12-05/pdfs/microtron-2026.pdf"
+  }
+]

@@ -2,11 +2,13 @@
 
 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。
 
-- 当前收录：171 篇
-- 索引更新时间：2026-12-04
+- 当前收录：173 篇
+- 索引更新时间：2026-12-05
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-05 | [Beam intensity and quality predictions for laser-accelerated ions after capture and transport](../papers/10-1103-p6rk-st6c/README.md) | Physical Review Accelerators and Beams | [笔记](../daily/2026-12-05/notes/dewitt-2026-ion-transport.md) |
+| 2026-12-05 | [Electron accelerator Microtron MT25 as a suitable source for photon activation analysis](../papers/10-1007-s10967-026-11335-8/README.md) | Journal of Radioanalytical and Nuclear Chemistry | [笔记](../daily/2026-12-05/notes/olsansky-2026-microtron-paa.md) |
 | 2026-12-04 | [Full Tokamak Device Model for Nonlinear Effects of Fusion Neutron Irradiation](../papers/10-1103-k2ht-nnz6/README.md) | PRX Energy | [笔记](../daily/2026-12-04/notes/reali-2026-neutron.md) |
 | 2026-12-02 | [Characterization of conformable borated copper shield in thermal and fast neutron fields](../papers/10-3389-fnuen-2026-1990209/README.md) | Frontiers in Nuclear Engineering | [笔记](../daily/2026-12-02/notes/poon-2026-shield.md) |
 | 2026-12-02 | [Physics-Informed Neural Networks with Adaptive Kernel Correction for Solving Ill-Posed Fredholm Equations](../papers/arxiv-2611-38198/README.md) | arXiv preprint | [笔记](../daily/2026-12-02/notes/kozhevnikov-2026-pinn.md) |
@@ -76,7 +78,7 @@
 | 2026-10-14 | [Pulse-Shape Discrimination with Machine Learning for CZT Detectors at DAΦNE Beam Test Facility](../papers/10-3390-condmat11040038/README.md) | Condensed Matter (formal CC BY VOR) | [笔记](../daily/2026-10-14/notes/Manti et al. - 2026 - ML pulse-shape discrimination for CZT.md) |
 | 2026-10-13 | [Generating cylindrical vector gamma rays via beam-target interactions: toward structured light at high energies](../papers/10-1364-optica-612330/README.md) | Optica (formal publication; local full text: corresponding arXiv:2508.16220v1 author preprint, not VOR) | [笔记](../daily/2026-10-13/notes/Cao et al. - 2026 - Cylindrical vector gamma rays.md) |
 | 2026-10-13 | [Impact of ab initio E1 strength on neutron capture rates along the nickel isotopic chain](../papers/arxiv-2610-13868/README.md) | arXiv preprint | [笔记](../daily/2026-10-13/notes/Bonaiti and Sobczyk - 2026 - Ab initio E1 neutron capture rates.md) |
-| 2026-10-12 | [Controlling external injection in laser-plasma accelerators with terahertz frequency bunch manipulation](../papers/10-1103-wb14-xvj2/README.md) | Physical Review Research (formal publication; local full text: corresponding arXiv:2604.16059v1 author preprint, not VOR) | [笔记](../daily/2026-10-12/notes/Amini et al. - 2026 - THz-controlled external injection for LWFA.md) |
+| 2026-10-12 | [Controlling external injection in laser-plasma accelerators with terahertz frequency bunch manipulation](../papers/10-1103-wb14-xvj2/README.md) | Physical Review Research | [笔记](../daily/2026-10-12/notes/Amini et al. - 2026 - THz-controlled external injection for LWFA.md) |
 | 2026-10-12 | [Beam filamentation instability drives deuterium-tritium fusion with polarized neutron emission](../papers/arxiv-2610-11061/README.md) | arXiv preprint | [笔记](../daily/2026-10-12/notes/Qiu et al. - 2026 - Beam filamentation driven DT fusion.md) |
 | 2026-10-09 | [Omnidirectional Radiation Detector with Perpendicular Dual Silicon Photomultiplier Readout - Directional Sensitivity and Machine Learning Source Positioning](../papers/arxiv-2610-08195/README.md) | arXiv preprint | [笔记](../daily/2026-10-09/notes/Kozuljevic et al. - 2026 - Omnidirectional gamma detector with ML positioning.md) |
 | 2026-10-09 | [A Differentiable Surrogate for Loss-Dominated Ion Beam Transport](../papers/arxiv-2610-08877/README.md) | arXiv preprint | [笔记](../daily/2026-10-09/notes/Munoz-Arias et al. - 2026 - Differentiable ion beam transport surrogate.md) |
