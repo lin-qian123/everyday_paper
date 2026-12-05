@@ -1943,5 +1943,30 @@
     "attempted_at": "2026-12-05T07:09:17.641718+08:00",
     "evidence_path": "daily/2026-12-05/research/fulltext_access.json",
     "additional_evidence_path": "daily/2026-12-05/research/additional_access.json"
+  },
+  {
+    "doi": "10.1088/1748-0221/21/12/t12003",
+    "title": "A GPU-based 3D particle-in-cell code for high-current electron beam dynamics",
+    "authors": [
+      "Gopi Krishna",
+      "Puneet Jain",
+      "Asavari Dhavale"
+    ],
+    "journal": "Journal of Instrumentation",
+    "publication_date": "2026-12-04",
+    "publication_date_type": "Official publisher HTML explicitly Published4December2026; volume21 issue12 T12003; print issue date12-01 not online date",
+    "acceptance_date": "2026-11-15",
+    "source_url": "https://iopscience.iop.org/article/10.1088/1748-0221/21/12/T12003",
+    "pdf_hint_url": "https://iopscience.iop.org/article/10.1088/1748-0221/21/12/T12003/pdf",
+    "output_pdf": "daily/2026-12-06/pdfs/gpu-2026.pdf",
+    "source_family": "iop",
+    "status": "download_failed",
+    "last_failure_class": "publisher_subscription_html_instead_of_pdf",
+    "stderr": "Official PDF URL HTTP200 text/html149096B, no %PDF signature; response explicitly says computer not registered with a subscription. HAL exact-title top5 numFound0; bounded exact-title web search did not verify a same-work author PDF. No abstract-only note.",
+    "run_date": "2026-12-06",
+    "failure_count": 1,
+    "attempted_at": "2026-12-06T07:08:44.245113+08:00",
+    "evidence_path": "daily/2026-12-06/research/fulltext_access.json",
+    "additional_evidence_path": "daily/2026-12-06/research/gpu_author_search.json"
   }
 ]

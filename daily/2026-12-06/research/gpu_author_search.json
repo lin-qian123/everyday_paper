@@ -1,0 +1,13 @@
+{
+  "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22A+GPU-based+3D+particle-in-cell+code+for+high-current+electron+beam+dynamics%22&fl=title_s%2CdoiId_s%2Curi_s%2CfileMain_s&rows=5&wt=json",
+  "http": 200,
+  "body": {
+    "response": {
+      "numFound": 0,
+      "start": 0,
+      "maxScore": 0.0,
+      "numFoundExact": true,
+      "docs": []
+    }
+  }
+}

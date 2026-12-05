@@ -1,0 +1,22 @@
+[
+  {
+    "name": "irma",
+    "url": "https://www.nature.com/articles/s41524-026-02399-x_reference.pdf",
+    "http": 200,
+    "final_url": "https://www.nature.com/articles/s41524-026-02399-x_reference.pdf",
+    "content_type": "application/pdf",
+    "bytes": 3510366,
+    "pdf_signature": true,
+    "sha256": "d688e0d4a13a7efd534ece0e1a4d18680ebc1795619f13c10da7dc5001292cda"
+  },
+  {
+    "name": "irma-supp",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41524-026-02399-x/MediaObjects/41524_2026_2399_MOESM1_ESM.pdf",
+    "http": 200,
+    "final_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41524-026-02399-x/MediaObjects/41524_2026_2399_MOESM1_ESM.pdf",
+    "content_type": "application/pdf",
+    "bytes": 13959978,
+    "pdf_signature": true,
+    "sha256": "c5d95f6cac52776055ad997e2c30f6b61b146a4b6fa863e4ca2832d4b089ffd8"
+  }
+]

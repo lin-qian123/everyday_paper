@@ -1,0 +1,83 @@
+{
+  "files": [
+    {
+      "path": "daily/2026-12-06/pdfs/irma-2026.pdf",
+      "bytes": 3510366,
+      "sha256": "d688e0d4a13a7efd534ece0e1a4d18680ebc1795619f13c10da7dc5001292cda",
+      "magic": "%PDF-",
+      "mime": "application/pdf",
+      "pymupdf_pages": 19,
+      "pypdf_pages": 19,
+      "pdfinfo_pages": 19,
+      "page_text_characters": [
+        4296,
+        8571,
+        5921,
+        7885,
+        8153,
+        4477,
+        1955,
+        7750,
+        1854,
+        6190,
+        6145,
+        3358,
+        5851,
+        8012,
+        8683,
+        7627,
+        8077,
+        6631,
+        1311
+      ],
+      "version": "publisher Article in Press"
+    },
+    {
+      "path": "daily/2026-12-06/pdfs/irma-supp-2026.pdf",
+      "bytes": 13959978,
+      "sha256": "c5d95f6cac52776055ad997e2c30f6b61b146a4b6fa863e4ca2832d4b089ffd8",
+      "magic": "%PDF-",
+      "mime": "application/pdf",
+      "pymupdf_pages": 28,
+      "pypdf_pages": 28,
+      "pdfinfo_pages": 28,
+      "page_text_characters": [
+        807,
+        862,
+        856,
+        891,
+        745,
+        1437,
+        624,
+        615,
+        1121,
+        741,
+        896,
+        1361,
+        1176,
+        699,
+        1354,
+        1179,
+        1350,
+        1031,
+        1355,
+        791,
+        4152,
+        4006,
+        1186,
+        4170,
+        3979,
+        3713,
+        3091,
+        443
+      ],
+      "version": "publisher-linked scientific supplementary PDF"
+    }
+  ],
+  "mineru": {
+    "requests_this_run": 0,
+    "last_known_actual_failure": "2026-11-30 HTTP401 A0211 user token expired; not retested",
+    "fallback": "pdftotext -layout, pypdf, PyMuPDF render and visual review"
+  },
+  "author_code_or_experiment_rerun": false
+}

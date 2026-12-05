@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-12-06T07:13:24.390907+08:00",
+  "status": "passed",
+  "scope": "All current run files including generated indexes; original AGENTS excluded",
+  "audited_files_before_this_report": 55,
+  "markdown_files": 18,
+  "json_files": 20,
+  "local_link_occurrences": 2762,
+  "unique_local_destinations": 1155,
+  "missing_local_links": [],
+  "state_checks": {
+    "completed": 624,
+    "retry": 85,
+    "all_623_old_completed_objects_unchanged": true,
+    "all_84_old_retry_objects_unchanged": true,
+    "fresh_NFKC_normalized_titles_unique": true,
+    "crosswork_primary_and_alias_dois_unique": true,
+    "AGENTS_original_sha256_preserved": "34e18320c8191458fa513b47c4d55f6fc9c63da79e6b02f22d201ce5dfbb8e8d",
+    "new_retry_build_cmd_checked_without_execution": true
+  },
+  "figure_manifest_count": 17,
+  "all_retained_crops_referenced": true,
+  "all_retained_crops_sha_match": true,
+  "all_final_crops_visually_reviewed": true,
+  "corrections": "Initial fig1 and supplemental table heading top clips fixed and final reopened; table4 trailing text removed",
+  "repository_tests": "7 passed in1.50s",
+  "pdf_files_local_gitignored": true,
+  "author_program_or_experiment_run": false
+}

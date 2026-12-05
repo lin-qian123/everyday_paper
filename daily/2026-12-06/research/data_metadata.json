@@ -1,0 +1,175 @@
+{
+  "url": "https://zenodo.org/api/records/21609588",
+  "http": 200,
+  "metadata_only": true,
+  "archive_downloaded": false,
+  "id": 23265306,
+  "doi": "10.5281/zenodo.23265306",
+  "created": "2026-10-15T14:52:34.189558+00:00",
+  "modified": "2026-10-15T14:52:34.805038+00:00",
+  "metadata": {
+    "title": "Data for: IRMA: thermal neutron scattering data and instrument spectra from first principles and machine-learned potentials",
+    "doi": "10.5281/zenodo.23265306",
+    "publication_date": "2026-10-15",
+    "description": "Figure data, the scripts that draw every figure from these data, generated ENDF-6 thermal scattering evaluations with their IRMA input decks, and NCrystal material-data files for the article \"IRMA: thermal neutron scattering data and instrument spectra from first principles and machine-learned potentials\" (submitted to npj Computational Materials). Layout and per-file provenance are documented in README.md and the per-folder README files inside the archives; SHA256SUMS covers every file. Version 2 follows the revised article; README.md lists what changed. The VENUS transmission measurements are not included; they are available from the corresponding author on reasonable request. Code: https://github.com/ramic-k/IRMA",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Ramic, Kemal",
+        "affiliation": "Oak Ridge National Laboratory"
+      },
+      {
+        "name": "Al-Qasir, Iyad",
+        "affiliation": "Oak Ridge National Laboratory"
+      },
+      {
+        "name": "Chapman, Chris W.",
+        "affiliation": "Oak Ridge National Laboratory"
+      },
+      {
+        "name": "Brown, Jesse M.",
+        "affiliation": "Oak Ridge National Laboratory"
+      },
+      {
+        "name": "Arbanas, Goran",
+        "affiliation": "Oak Ridge National Laboratory"
+      },
+      {
+        "name": "Leal, Luiz C.",
+        "affiliation": "Oak Ridge National Laboratory"
+      },
+      {
+        "name": "Hartanto, Donny",
+        "affiliation": "Oak Ridge National Laboratory"
+      },
+      {
+        "name": "Bilheux, Hassina Z.",
+        "affiliation": "Oak Ridge National Laboratory"
+      },
+      {
+        "name": "Bilheux, Jean-Christophe",
+        "affiliation": "Oak Ridge National Laboratory"
+      },
+      {
+        "name": "Tang, Shimin",
+        "affiliation": "Oak Ridge National Laboratory"
+      },
+      {
+        "name": "Abernathy, Douglas L.",
+        "affiliation": "Oak Ridge National Laboratory"
+      },
+      {
+        "name": "Granroth, Garrett E.",
+        "affiliation": "Oak Ridge National Laboratory"
+      },
+      {
+        "name": "Daemen, Luke L.",
+        "affiliation": "Oak Ridge National Laboratory and University of California, Riverside"
+      },
+      {
+        "name": "Longo Martins, Murillo",
+        "affiliation": "Oak Ridge National Laboratory"
+      },
+      {
+        "name": "Cheng, Yongqiang",
+        "affiliation": "Oak Ridge National Laboratory"
+      },
+      {
+        "name": "Yahne, Kevin C.",
+        "affiliation": "Oak Ridge National Laboratory"
+      },
+      {
+        "name": "Skorpenske, Harley D.",
+        "affiliation": "Oak Ridge National Laboratory"
+      },
+      {
+        "name": "Senanayake, Manjula",
+        "affiliation": "Oak Ridge National Laboratory"
+      }
+    ],
+    "keywords": [
+      "thermal scattering law",
+      "ENDF-6",
+      "inelastic neutron scattering",
+      "NCrystal",
+      "machine-learned interatomic potentials"
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "21609588"
+          }
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "key": "LICENSE",
+      "size": 272,
+      "checksum": "md5:36cb2edcb7f3d0ef2447609908201f59",
+      "links": {
+        "self": "https://zenodo.org/api/records/23265306/files/LICENSE/content"
+      }
+    },
+    {
+      "key": "evaluations.zip",
+      "size": 45982156,
+      "checksum": "md5:264b4fac1abbef9b8e29867196bface7",
+      "links": {
+        "self": "https://zenodo.org/api/records/23265306/files/evaluations.zip/content"
+      }
+    },
+    {
+      "key": "ncrystal_files.zip",
+      "size": 91399129,
+      "checksum": "md5:652cc83a97903ae92744283c21a4d56a",
+      "links": {
+        "self": "https://zenodo.org/api/records/23265306/files/ncrystal_files.zip/content"
+      }
+    },
+    {
+      "key": "README.md",
+      "size": 3355,
+      "checksum": "md5:7685c05289d14bfb8d8aedd03e580307",
+      "links": {
+        "self": "https://zenodo.org/api/records/23265306/files/README.md/content"
+      }
+    },
+    {
+      "key": "figure_data.zip",
+      "size": 341207617,
+      "checksum": "md5:69801e0330c70f85773cfab5645c19e3",
+      "links": {
+        "self": "https://zenodo.org/api/records/23265306/files/figure_data.zip/content"
+      }
+    },
+    {
+      "key": "SHA256SUMS",
+      "size": 51018,
+      "checksum": "md5:ae87293f3683ce92f1255bcc921f3079",
+      "links": {
+        "self": "https://zenodo.org/api/records/23265306/files/SHA256SUMS/content"
+      }
+    },
+    {
+      "key": "figure_scripts.zip",
+      "size": 51491,
+      "checksum": "md5:ba4db97db781fd236108a896e22ccc1a",
+      "links": {
+        "self": "https://zenodo.org/api/records/23265306/files/figure_scripts.zip/content"
+      }
+    }
+  ]
+}

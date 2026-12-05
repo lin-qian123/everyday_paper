@@ -1,0 +1,22 @@
+[
+  {
+    "name": "irma",
+    "url": "https://www.nature.com/articles/s41524-026-02399-x.pdf",
+    "http": 200,
+    "final_url": "https://www.nature.com/articles/s41524-026-02399-x",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 262211,
+    "pdf_signature": false,
+    "sha256": "3e198cf6bd759790c07b5928f870fd45f2cbfbc016ad5d9a3b2a979a8bac427c"
+  },
+  {
+    "name": "gpu",
+    "url": "https://iopscience.iop.org/article/10.1088/1748-0221/21/12/T12003/pdf",
+    "http": 200,
+    "final_url": "https://iopscience.iop.org/article/10.1088/1748-0221/21/12/T12003/pdf",
+    "content_type": "text/html;charset=UTF-8",
+    "bytes": 149096,
+    "pdf_signature": false,
+    "sha256": "7582b880f9b7082bbc4dc6eb6e2d0827caff93d25aab60254b0f5d386dfa34b0"
+  }
+]

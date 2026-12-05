@@ -1,0 +1,835 @@
+{
+  "10.1038/s41524-026-02399-x": {
+    "DOI": "10.1038/s41524-026-02399-x",
+    "title": [
+      "IRMA: thermal neutron scattering data and instrument spectra from first principles and machine-learned potentials"
+    ],
+    "author": [
+      {
+        "given": "Kemal",
+        "family": "Ramić",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          },
+          {
+            "role": "corresponding-author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Iyad",
+        "family": "Al-Qasir",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0000-0777-3004",
+        "authenticated-orcid": false,
+        "given": "Shinsuke",
+        "family": "Nakayama",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9222-0075",
+        "authenticated-orcid": false,
+        "given": "Chris W.",
+        "family": "Chapman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Jesse M.",
+        "family": "Brown",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Goran",
+        "family": "Arbanas",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Luiz C.",
+        "family": "Leal",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Klaus H.",
+        "family": "Guber",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9554-1111",
+        "authenticated-orcid": false,
+        "given": "Donny",
+        "family": "Hartanto",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Ragai",
+        "family": "Altamimi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8574-2449",
+        "authenticated-orcid": false,
+        "given": "Hassina Z.",
+        "family": "Bilheux",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Jean-Christophe",
+        "family": "Bilheux",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Shimin",
+        "family": "Tang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3533-003X",
+        "authenticated-orcid": false,
+        "given": "Douglas L.",
+        "family": "Abernathy",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7583-8778",
+        "authenticated-orcid": false,
+        "given": "Garrett E.",
+        "family": "Granroth",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Luke L.",
+        "family": "Daemen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Murillo Longo",
+        "family": "Martins",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Yongqiang",
+        "family": "Cheng",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Matthew B.",
+        "family": "Stone",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Kevin C.",
+        "family": "Yahne",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Harley D.",
+        "family": "Skorpenske",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Manjula",
+        "family": "Senanayake",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "npj Computational Materials"
+    ],
+    "publisher": "Springer Science and Business Media LLC",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "date-time": "2026-12-05T07:02:56Z",
+      "timestamp": 1796454176000
+    },
+    "URL": "https://doi.org/10.1038/s41524-026-02399-x",
+    "resource": {
+      "primary": {
+        "URL": "https://www.nature.com/articles/s41524-026-02399-x"
+      }
+    },
+    "link": [
+      {
+        "URL": "https://www.nature.com/articles/s41524-026-02399-x",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              5
+            ]
+          ],
+          "date-time": "2026-12-05T00:00:00Z",
+          "timestamp": 1796428800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              5
+            ]
+          ],
+          "date-time": "2026-12-05T00:00:00Z",
+          "timestamp": 1796428800000
+        },
+        "content-version": "am",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+      }
+    ],
+    "type": "journal-article"
+  },
+  "10.1088/1748-0221/21/12/t12003": {
+    "DOI": "10.1088/1748-0221/21/12/t12003",
+    "title": [
+      "A GPU-based 3D particle-in-cell code for high-current electron beam dynamics"
+    ],
+    "author": [
+      {
+        "given": "Gopi",
+        "family": "Krishna",
+        "ORCID": "https://orcid.org/0009-0001-8511-8272"
+      },
+      {
+        "given": "Puneet",
+        "family": "Jain",
+        "ORCID": "https://orcid.org/0000-0002-8162-7758"
+      },
+      {
+        "given": "Asavari",
+        "family": "Dhavale"
+      }
+    ],
+    "container-title": [
+      "Journal of Instrumentation"
+    ],
+    "publisher": "IOP Publishing",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ],
+      "date-time": "2026-12-04T16:47:56Z",
+      "timestamp": 1796402876000
+    },
+    "URL": "https://doi.org/10.1088/1748-0221/21/12/t12003",
+    "resource": {
+      "primary": {
+        "URL": "https://iopscience.iop.org/article/10.1088/1748-0221/21/12/T12003"
+      }
+    },
+    "link": [
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1748-0221/21/12/T12003",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1748-0221/21/12/T12003/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1748-0221/21/12/T12003/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1748-0221/21/12/T12003/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              4
+            ]
+          ],
+          "date-time": "2026-12-04T00:00:00Z",
+          "timestamp": 1796342400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 3,
+        "URL": "https://publishingsupport.iopscience.iop.org/iop-standard/v1"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              4
+            ]
+          ],
+          "date-time": "2026-12-04T00:00:00Z",
+          "timestamp": 1796342400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 3,
+        "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+      }
+    ],
+    "volume": "21",
+    "issue": "12",
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We present a GPU-accelerated three-dimensional\n  particle-in-cell code for high-current beam transport in which the\n  grounded cylindrical beam pipe is represented directly, through a\n  Shortley-Weller boundary-adapted stencil on a Cartesian mesh. The\n  fast solvers used in most accelerator particle-in-cell codes assume\n  free space or a rectangular domain, so they cannot impose the\n  electrostatic boundary condition on a curved conductor. Yet a\n  displaced or longitudinally non-uniform beam sees the wall as a\n  boundary condition on its own space-charge field. The Poisson system\n  is solved by red-black successive over-relaxation, with the\n  relaxation factor derived from the mesh spectral radius rather than\n  tuned, which reduces the sweep count by at least a factor of 46\n  relative to Jacobi iteration. The integrator and the field solver\n  are verified against closed-form solutions, the potential converging\n  at second order under mesh refinement, and the solenoid model\n  against an independent COMSOL calculation. The boundary treatment\n  itself is tested against the analytic image field of a displaced\n  beam in a grounded cylinder, which it reproduces to better than\n  0.7 %. The coupled code is then benchmarked against ASTRA 4.0,\n  both codes being given the same particle file and the same field map\n  so that differences from independent sampling are avoided. They\n  agree to 0.56 % in rms beam size and 0.76 % in normalised\n  rms emittance, falling to 0.36 % and 0.62 % when the mesh is\n  refined by a factor of two, and the present code requires 159.1 s\n  against 342 s, a factor of 2.15. Repeating the benchmark for\n  pipe radii from 16 to 90 mm quantifies the effect of the\n  wall. The rms size of the centred benchmark beam depends only weakly\n  on the pipe radius, but the wall screens the longitudinal field:\n  widening the pipe from 30 to 90 mm raises the energy spread by\n  10 % and reduces its rms relative difference from the free-space\n  ASTRA result over the transit to 0.3 %. For a beam displaced by\n  4 to 16 mm, moving only the wall from 30 to 60 mm shifts\n  the centroid by 0.04 to 0.22 mm, following the image-charge\n  law.  Applied to a 50 keV, 1 A bunch through a magnetically\n  shielded solenoid, the code transmits the full beam and delivers a\n  2.15 mm waist at the exit plane with a normalised rms emittance\n  of 31.5 mm·mrad, a growth of 4.8 %.</jats:p>"
+  },
+  "10.1093/rpd/ncag138": {
+    "DOI": "10.1093/rpd/ncag138",
+    "title": [
+      "A threshold-calibrated random forest framework with rule gating for anomaly classification in nuclear-facility gamma dose-rate monitoring data"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0006-4352-1529",
+        "authenticated-orcid": false,
+        "given": "Jinbo",
+        "family": "Niu",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "China Institute for Radiation Protection , No. 102, Xuefu Street, Taiyuan City, Shanxi Province 030006,",
+            "place": [
+              "China"
+            ]
+          },
+          {
+            "name": "Shanxi Key Laboratory for Radiation Safety and Protection , No. 102, Xuefu Street, Taiyuan City, Shanxi Province 030006,",
+            "place": [
+              "China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chuan",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Nuclear Power Operations Research Institute , No. 1177, Shibo Avenue, Pudong New Area, Shanghai 200120,",
+            "place": [
+              "China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Liye",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "China Institute for Radiation Protection , No. 102, Xuefu Street, Taiyuan City, Shanxi Province 030006,",
+            "place": [
+              "China"
+            ]
+          },
+          {
+            "name": "Shanxi Key Laboratory for Radiation Safety and Protection , No. 102, Xuefu Street, Taiyuan City, Shanxi Province 030006,",
+            "place": [
+              "China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yuan",
+        "family": "Zhao",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "China Institute for Radiation Protection , No. 102, Xuefu Street, Taiyuan City, Shanxi Province 030006,",
+            "place": [
+              "China"
+            ]
+          },
+          {
+            "name": "Shanxi Key Laboratory for Radiation Safety and Protection , No. 102, Xuefu Street, Taiyuan City, Shanxi Province 030006,",
+            "place": [
+              "China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Qinjian",
+        "family": "Cao",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "China Institute for Radiation Protection , No. 102, Xuefu Street, Taiyuan City, Shanxi Province 030006,",
+            "place": [
+              "China"
+            ]
+          },
+          {
+            "name": "Shanxi Key Laboratory for Radiation Safety and Protection , No. 102, Xuefu Street, Taiyuan City, Shanxi Province 030006,",
+            "place": [
+              "China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hua",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "China Institute for Radiation Protection , No. 102, Xuefu Street, Taiyuan City, Shanxi Province 030006,",
+            "place": [
+              "China"
+            ]
+          },
+          {
+            "name": "Shanxi Key Laboratory for Radiation Safety and Protection , No. 102, Xuefu Street, Taiyuan City, Shanxi Province 030006,",
+            "place": [
+              "China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chenghe",
+        "family": "Jin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "China Institute for Radiation Protection , No. 102, Xuefu Street, Taiyuan City, Shanxi Province 030006,",
+            "place": [
+              "China"
+            ]
+          },
+          {
+            "name": "Shanxi Key Laboratory for Radiation Safety and Protection , No. 102, Xuefu Street, Taiyuan City, Shanxi Province 030006,",
+            "place": [
+              "China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yu",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "China Institute for Radiation Protection , No. 102, Xuefu Street, Taiyuan City, Shanxi Province 030006,",
+            "place": [
+              "China"
+            ]
+          },
+          {
+            "name": "Shanxi Key Laboratory for Radiation Safety and Protection , No. 102, Xuefu Street, Taiyuan City, Shanxi Province 030006,",
+            "place": [
+              "China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Peitao",
+        "family": "Song",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "China Institute for Radiation Protection , No. 102, Xuefu Street, Taiyuan City, Shanxi Province 030006,",
+            "place": [
+              "China"
+            ]
+          },
+          {
+            "name": "Shanxi Key Laboratory for Radiation Safety and Protection , No. 102, Xuefu Street, Taiyuan City, Shanxi Province 030006,",
+            "place": [
+              "China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Radiation Protection Dosimetry"
+    ],
+    "publisher": "Oxford University Press (OUP)",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          12
+        ]
+      ],
+      "date-time": "2026-11-12T12:57:48Z",
+      "timestamp": 1794488268000
+    },
+    "URL": "https://doi.org/10.1093/rpd/ncag138",
+    "resource": {
+      "primary": {
+        "URL": "https://academic.oup.com/rpd/advance-article/doi/10.1093/rpd/ncag138/9191235"
+      }
+    },
+    "link": [
+      {
+        "URL": "https://academic.oup.com/rpd/advance-article-pdf/doi/10.1093/rpd/ncag138/74496122/ncag138.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://academic.oup.com/rpd/advance-article-pdf/doi/10.1093/rpd/ncag138/74496122/ncag138.pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              5
+            ]
+          ],
+          "date-time": "2026-12-05T00:00:00Z",
+          "timestamp": 1796428800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://academic.oup.com/pages/standard-publication-reuse-rights"
+      }
+    ],
+    "article-number": "ncag138",
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Gamma dose-rate monitoring instruments used inside nuclear facilities may exhibit anomalous signals associated with short-term variations in the radiation field, changes in operating conditions, communication failures, and instrument faults. To enable the automatic identification and classification of different types of anomalous signals, this study employs a method combining a class-threshold-calibrated random forest with rule-based gating, and performs model training and experimental validation using both field-measured and simulated data. The results show that the model achieves a window-level Macro-F1 of 97.89% and an event-level F1 of 93.84%. On fully held-out real-world field intervals, the accuracy, Macro-F1, and weighted F1 reach 94.6%, 94.7%, and 94.9%, respectively. These results indicate that the proposed method can accurately identify and distinguish different anomalous patterns in gamma dose-rate monitoring signals, providing effective support for the automated analysis of radiation monitoring data and operator review in nuclear facilities.</jats:p>",
+    "type": "journal-article"
+  }
+}

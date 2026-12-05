@@ -2,11 +2,12 @@
 
 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。
 
-- 当前收录：173 篇
-- 索引更新时间：2026-12-05
+- 当前收录：174 篇
+- 索引更新时间：2026-12-06
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-06 | [IRMA: thermal neutron scattering data and instrument spectra from first principles and machine-learned potentials](../papers/10-1038-s41524-026-02399-x/README.md) | npj Computational Materials | [笔记](../daily/2026-12-06/notes/ramic-2026-irma.md) |
 | 2026-12-05 | [Beam intensity and quality predictions for laser-accelerated ions after capture and transport](../papers/10-1103-p6rk-st6c/README.md) | Physical Review Accelerators and Beams | [笔记](../daily/2026-12-05/notes/dewitt-2026-ion-transport.md) |
 | 2026-12-05 | [Electron accelerator Microtron MT25 as a suitable source for photon activation analysis](../papers/10-1007-s10967-026-11335-8/README.md) | Journal of Radioanalytical and Nuclear Chemistry | [笔记](../daily/2026-12-05/notes/olsansky-2026-microtron-paa.md) |
 | 2026-12-04 | [Full Tokamak Device Model for Nonlinear Effects of Fusion Neutron Irradiation](../papers/10-1103-k2ht-nnz6/README.md) | PRX Energy | [笔记](../daily/2026-12-04/notes/reali-2026-neutron.md) |

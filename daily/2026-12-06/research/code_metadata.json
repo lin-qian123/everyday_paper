@@ -1,0 +1,15 @@
+{
+  "source": "GitHub connected read-only fetch",
+  "repo_url": "https://github.com/ramic-k/IRMA",
+  "default_branch": "main",
+  "branch_sha": "95d26837d4d54cd704693bf6483980045b2d5cfd",
+  "branch_date": "2026-11-26T17:47:16Z",
+  "readme_checked": true,
+  "paper_version": "1.0.0 per paper; current main is not established as the paper version",
+  "source_code_archive_downloaded": false,
+  "simulation_or_tests_run": false,
+  "notes": [
+    "README confirms three output routes and separate compiled NCrystal plugins",
+    "README is use/documentation evidence only; implementation not audited"
+  ]
+}
