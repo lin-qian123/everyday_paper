@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：624 篇
-- 索引更新时间：2026-12-06
+- 当前入库论文：626 篇
+- 索引更新时间：2026-12-07
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-07 | [Exact collision-invariant reduction and semi-analytical propagation of the full linearized Fokker-Planck operator](./arxiv-2612-04933/README.md) | arXiv preprint (not peer reviewed) | [10.48550/arXiv.2612.04933](https://doi.org/10.48550/arXiv.2612.04933) |
+| 2026-12-07 | [Implementation of spin- and polarisation-resolved QED processes in the particle-in-cell code EPOCH](./arxiv-2612-03815/README.md) | arXiv preprint (not peer reviewed) | [10.48550/arXiv.2612.03815](https://doi.org/10.48550/arXiv.2612.03815) |
 | 2026-12-06 | [IRMA: thermal neutron scattering data and instrument spectra from first principles and machine-learned potentials](./10-1038-s41524-026-02399-x/README.md) | npj Computational Materials | [10.1038/s41524-026-02399-x](https://doi.org/10.1038/s41524-026-02399-x) |
 | 2026-12-05 | [Beam intensity and quality predictions for laser-accelerated ions after capture and transport](./10-1103-p6rk-st6c/README.md) | Physical Review Accelerators and Beams | [10.1103/p6rk-st6c](https://doi.org/10.1103/p6rk-st6c) |
 | 2026-12-05 | [Electron accelerator Microtron MT25 as a suitable source for photon activation analysis](./10-1007-s10967-026-11335-8/README.md) | Journal of Radioanalytical and Nuclear Chemistry | [10.1007/s10967-026-11335-8](https://doi.org/10.1007/s10967-026-11335-8) |

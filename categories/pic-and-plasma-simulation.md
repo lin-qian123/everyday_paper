@@ -2,11 +2,13 @@
 
 PIC 算法、动理学求解、能量守恒格式、谱方法、数值稳定性与多物理耦合。
 
-- 当前收录：283 篇
-- 索引更新时间：2026-12-06
+- 当前收录：285 篇
+- 索引更新时间：2026-12-07
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-07 | [Exact collision-invariant reduction and semi-analytical propagation of the full linearized Fokker-Planck operator](../papers/arxiv-2612-04933/README.md) | arXiv preprint (not peer reviewed) | [笔记](../daily/2026-12-07/notes/wang-2026-collision-invariant.md) |
+| 2026-12-07 | [Implementation of spin- and polarisation-resolved QED processes in the particle-in-cell code EPOCH](../papers/arxiv-2612-03815/README.md) | arXiv preprint (not peer reviewed) | [笔记](../daily/2026-12-07/notes/chen-2026-epoch-qed.md) |
 | 2026-12-06 | [IRMA: thermal neutron scattering data and instrument spectra from first principles and machine-learned potentials](../papers/10-1038-s41524-026-02399-x/README.md) | npj Computational Materials | [笔记](../daily/2026-12-06/notes/ramic-2026-irma.md) |
 | 2026-12-05 | [Beam intensity and quality predictions for laser-accelerated ions after capture and transport](../papers/10-1103-p6rk-st6c/README.md) | Physical Review Accelerators and Beams | [笔记](../daily/2026-12-05/notes/dewitt-2026-ion-transport.md) |
 | 2026-12-04 | [Full Tokamak Device Model for Nonlinear Effects of Fusion Neutron Irradiation](../papers/10-1103-k2ht-nnz6/README.md) | PRX Energy | [笔记](../daily/2026-12-04/notes/reali-2026-neutron.md) |

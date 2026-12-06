@@ -11110,5 +11110,62 @@
     "supplement_pdf_path": "daily/2026-12-06/pdfs/irma-supp-2026.pdf",
     "supplement_pdf_sha256": "c5d95f6cac52776055ad997e2c30f6b61b146a4b6fa863e4ca2832d4b089ffd8",
     "processed_date": "2026-12-06"
+  },
+  {
+    "title": "Implementation of spin- and polarisation-resolved QED processes in the particle-in-cell code EPOCH",
+    "normalized_title": "implementation of spin and polarisation resolved qed processes in the particle in cell code epoch",
+    "doi": "10.48550/arXiv.2612.03815",
+    "arxiv_id": "2612.03815",
+    "arxiv_version": "v1",
+    "authors": [
+      "Zheyuan Chen",
+      "Diana Gorlova",
+      "Chris Ridgers"
+    ],
+    "journal": "arXiv preprint (not peer reviewed)",
+    "publication_date": "2026-12-02",
+    "publication_date_type": "arXiv v1 submission date, not journal publication",
+    "publication_status": "preprint; no journal reference or journal DOI on verified arXiv page",
+    "source_url": "https://arxiv.org/abs/2612.03815",
+    "pdf_url": "https://arxiv.org/pdf/2612.03815v1",
+    "fulltext_version": "official arXiv v1",
+    "categories": [
+      "strong-field-qed-radiation",
+      "pic-and-plasma-simulation",
+      "laser-accelerated-beam-applications"
+    ],
+    "pdf_path": "daily/2026-12-07/pdfs/epoch-qed-2026.pdf",
+    "note_path": "daily/2026-12-07/notes/chen-2026-epoch-qed.md",
+    "pdf_sha256": "9ca6a175666f39ddcbc27d0e4244cc3f40551b00a0bf3b5a52d5e57ba2029c81",
+    "processed_date": "2026-12-07"
+  },
+  {
+    "title": "Exact collision-invariant reduction and semi-analytical propagation of the full linearized Fokker-Planck operator",
+    "normalized_title": "exact collision invariant reduction and semi analytical propagation of the full linearized fokker planck operator",
+    "doi": "10.48550/arXiv.2612.04933",
+    "arxiv_id": "2612.04933",
+    "arxiv_version": "v1",
+    "authors": [
+      "Jian Wang",
+      "Lei Ye",
+      "Yefeng Yu",
+      "Yang Chen"
+    ],
+    "journal": "arXiv preprint (not peer reviewed)",
+    "publication_date": "2026-12-03",
+    "publication_date_type": "arXiv v1 submission date, not journal publication",
+    "publication_status": "preprint; no journal reference or journal DOI on verified arXiv page",
+    "source_url": "https://arxiv.org/abs/2612.04933",
+    "pdf_url": "https://arxiv.org/pdf/2612.04933v1",
+    "fulltext_version": "official arXiv v1",
+    "categories": [
+      "pic-and-plasma-simulation",
+      "magnetic-fusion-and-alpha-particles",
+      "general-plasma-and-methods"
+    ],
+    "pdf_path": "daily/2026-12-07/pdfs/collision-invariant-2026.pdf",
+    "note_path": "daily/2026-12-07/notes/wang-2026-collision-invariant.md",
+    "pdf_sha256": "027bf38614d56e556611f42ad138fbefeb7a990809af75b019954c4183cf9855",
+    "processed_date": "2026-12-07"
   }
 ]

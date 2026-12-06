@@ -1,0 +1,91 @@
+{
+  "checked_at": "2026-12-07T07:09:47.144350+08:00",
+  "crossref": {
+    "online_date_filter": [
+      "2026-12-06",
+      "2026-12-07"
+    ],
+    "themes": 10,
+    "limit_per_theme": 40,
+    "rows": 292,
+    "unique_dois": 190,
+    "query_status": {
+      "laser-plasma": {
+        "http": 200,
+        "attempts": [
+          200
+        ]
+      },
+      "qed": {
+        "http": 200,
+        "attempts": [
+          200
+        ]
+      },
+      "hedp": {
+        "http": 200,
+        "attempts": [
+          429,
+          200
+        ]
+      },
+      "pic": {
+        "http": 200,
+        "attempts": [
+          200
+        ]
+      },
+      "ml": {
+        "http": 200,
+        "attempts": [
+          200
+        ]
+      },
+      "converter": {
+        "http": 200,
+        "attempts": [
+          200
+        ]
+      },
+      "photonuclear": {
+        "http": 200,
+        "attempts": [
+          429,
+          200
+        ]
+      },
+      "beam-applications": {
+        "http": 200,
+        "attempts": [
+          200
+        ]
+      },
+      "target-diagnostics": {
+        "http": 200,
+        "attempts": [
+          429,
+          200
+        ]
+      },
+      "nuclear-materials": {
+        "http": 200,
+        "attempts": [
+          200
+        ]
+      }
+    }
+  },
+  "arxiv": {
+    "categories": 10,
+    "announcement_dates": [
+      "Showing new listings for Friday, 4 December 2026"
+    ],
+    "rows": 557,
+    "unique_ids": 533,
+    "nonempty_abstracts": 557,
+    "all_new_cross_replacement_group_counts_match": true
+  },
+  "scope": "Bounded, non-exhaustive metadata/abstract discovery; only selected two PDFs read, not all candidates",
+  "selection": "Latest formal-source candidates reviewed first; lower-priority structured-wave theory deferred; selected high-relevance previously unread December 2/3 preprints",
+  "queuewide_retry": false
+}

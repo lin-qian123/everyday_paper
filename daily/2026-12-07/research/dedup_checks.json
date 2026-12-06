@@ -1,0 +1,21 @@
+{
+  "completed_before": 624,
+  "retry_before": 85,
+  "selected": [
+    {
+      "title": "Implementation of spin- and polarisation-resolved QED processes in the particle-in-cell code EPOCH",
+      "doi": "10.48550/arXiv.2612.03815",
+      "same_normalized_title_or_identifier_matches": [],
+      "related_existing_work": "SPIRE 2610.14664; different authors/code implementation; EPOCH includes polarised Coulomb and linear BW processes",
+      "scope": "DOI/arxiv/source URL/fresh NFKC title/authors and model comparison"
+    },
+    {
+      "title": "Exact collision-invariant reduction and semi-analytical propagation of the full linearized Fokker-Planck operator",
+      "doi": "10.48550/arXiv.2612.04933",
+      "same_normalized_title_or_identifier_matches": [],
+      "related_existing_work": "Other kinetic/PIC methods are distinct formulations; no same-title/identifier work",
+      "scope": "DOI/arxiv/source URL/fresh NFKC title/authors and model comparison"
+    }
+  ],
+  "no_new_retry": true
+}

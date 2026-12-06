@@ -1,0 +1,52 @@
+{
+  "articles": [
+    {
+      "key": "epoch",
+      "stem": "epoch-qed",
+      "note": "chen-2026-epoch-qed",
+      "aid": "2612.03815",
+      "date": "2026-12-02",
+      "authors": [
+        "Zheyuan Chen",
+        "Diana Gorlova",
+        "Chris Ridgers"
+      ],
+      "categories": [
+        "strong-field-qed-radiation",
+        "pic-and-plasma-simulation",
+        "laser-accelerated-beam-applications"
+      ],
+      "metadata_file": "epoch_metadata.json"
+    },
+    {
+      "key": "fp",
+      "stem": "collision-invariant",
+      "note": "wang-2026-collision-invariant",
+      "aid": "2612.04933",
+      "date": "2026-12-03",
+      "authors": [
+        "Jian Wang",
+        "Lei Ye",
+        "Yefeng Yu",
+        "Yang Chen"
+      ],
+      "categories": [
+        "pic-and-plasma-simulation",
+        "magnetic-fusion-and-alpha-particles",
+        "general-plasma-and-methods"
+      ],
+      "metadata_file": "fp_metadata.json"
+    }
+  ],
+  "official_v1_history_and_pdf_title_author_identity_checked": true,
+  "journal_aliases_invented": false,
+  "arxiv_doi_registration": "Official arXiv pages provide DOI and mark DataCite registration pending; no independent DataCite registration confirmation",
+  "scientific_software_archives": "Zenodo API and GitHub repository/README/tag metadata only; no archive/code inspection or execution",
+  "mineru": {
+    "requests_this_run": 0,
+    "environment_key_present": true,
+    "last_actual_failure": "2026-11-30 HTTP401/A0211 user token expired",
+    "retested": false,
+    "fallback": "pdftotext-layout, pypdf and PyMuPDF rendered visual review"
+  }
+}

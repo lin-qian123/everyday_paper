@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-12-07T07:19:21.548395+08:00",
+  "status": "passed",
+  "scope": "All current-run tracked changes and new nonignored files; original AGENTS modification excluded",
+  "audited_file_count": 76,
+  "markdown_files": 20,
+  "json_files": 20,
+  "local_link_occurrences": 2802,
+  "unique_local_destinations": 1179,
+  "missing_local_links": [],
+  "parsed_math_nodes": 94,
+  "state_checks": {
+    "completed": 626,
+    "retry": 85,
+    "all_624_old_completed_objects_unchanged": true,
+    "retry_file_byteexact_unchanged": true,
+    "fresh_NFKC_titles_unique": true,
+    "crosswork_primary_and_alias_dois_unique": true,
+    "AGENTS_original_sha256_preserved": "34e18320c8191458fa513b47c4d55f6fc9c63da79e6b02f22d201ce5dfbb8e8d"
+  },
+  "figure_manifest_count": 36,
+  "all_retained_crops_referenced": true,
+  "all_retained_crops_sha_and_source_pixels_match": true,
+  "all_final_crops_primary_visually_reviewed": true,
+  "repository_tests": "7 passed in10.77s",
+  "pdf_files_local_gitignored": true,
+  "old_generated_page_repairs_preserved": 8,
+  "author_program_or_experiment_run": false,
+  "final_report_check": "2026-12-07T07:21:42.246980+08:00",
+  "audit_execution_note": "Original whole-tree audit completed successfully. A redundant scoped repeat was canceled; only preservation/verification report content normalized afterward and all other audited bytes rechecked."
+}
