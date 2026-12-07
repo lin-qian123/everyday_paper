@@ -2,11 +2,12 @@
 
 stellarator、tokamak、runaway electron、alpha-particle confinement 与聚变装置优化。
 
-- 当前收录：70 篇
-- 索引更新时间：2026-12-07
+- 当前收录：71 篇
+- 索引更新时间：2026-12-08
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-08 | [Deep-Learning based surrogate models for plasma exhaust simulations—SOLPS-NN](../papers/10-1088-1741-4326-aec614/README.md) | Nuclear Fusion 67 (2027) 026035 | [笔记](../daily/2026-12-08/notes/dasbach-2026-solps-nn.md) |
 | 2026-12-07 | [Exact collision-invariant reduction and semi-analytical propagation of the full linearized Fokker-Planck operator](../papers/arxiv-2612-04933/README.md) | arXiv preprint (not peer reviewed) | [笔记](../daily/2026-12-07/notes/wang-2026-collision-invariant.md) |
 | 2026-12-04 | [Full Tokamak Device Model for Nonlinear Effects of Fusion Neutron Irradiation](../papers/10-1103-k2ht-nnz6/README.md) | PRX Energy | [笔记](../daily/2026-12-04/notes/reali-2026-neutron.md) |
 | 2026-11-28 | [OpenMC Modelling of Neutron Spectra in the EU DEMO HCPB Divertor and Comparison with Reference MCNP Results](../papers/10-3390-app162311775/README.md) | Applied Sciences | [笔记](../daily/2026-11-28/notes/openmc-2026-divertor.md) |

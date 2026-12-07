@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-12-08T07:14:20.163514+08:00",
+  "successful": [
+    {
+      "doi": "10.1088/1741-4326/aec614",
+      "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec614/pdf",
+      "http": 200,
+      "mime": "application/pdf;charset=UTF-8",
+      "bytes": 6890210,
+      "sha256": "963343c1a1b0a40002eec02b6ce953d13dd08f8aa632c3ef6943886a2b86c951",
+      "path": "daily/2026-12-08/pdfs/solps-2026.pdf"
+    }
+  ],
+  "failed_fulltexts": [
+    {
+      "doi": "10.1088/1361-6587/aec0cc",
+      "failure_class": "publisher_subscription_html_instead_of_pdf",
+      "details": "Official PDF HTTP200 text/html218300B; publisher says no institutional subscription; no %PDF signature. HAL exact-title top5 numFound0; bounded web no verified same-work author PDF. No abstract-only note."
+    },
+    {
+      "doi": "10.1140/epja/s10050-026-01988-0",
+      "failure_class": "publisher_client_challenge_html_instead_of_pdf",
+      "details": "Official article and PDF URLs HTTP200 text/html3038B Client Challenge, no %PDF signature; web PDF tool also inaccessible. Article indexed publisher page identifies OA and VOR12-07, but fulltext PDF not acquired. HAL exact-title top5 numFound0; bounded title search no verified same-work author PDF. No challenge bypass or abstract-only note."
+    },
+    {
+      "doi": "10.1088/1674-1137/aecaab",
+      "failure_class": "publisher_subscription_html_instead_of_pdf",
+      "details": "Official PDF HTTP200 text/html79075B, no %PDF; page says computer not registered with subscription. Official IOP page explicitly accepted manuscript online12-07, not final VOR; partner CPC DOI path HTTP200 error404 HTML1566B. HAL exact-title top5 numFound0; bounded title search no verified same-work author PDF. No abstract-only note."
+    }
+  ],
+  "evidence": "research/fulltext_access.json",
+  "additional_evidence": "research/additional_access.json"
+}

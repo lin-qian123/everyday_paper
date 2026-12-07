@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-08T07:17:51.148463+08:00",
+  "status": "passed",
+  "scope": "All current-run changed/new nonignored artifacts; original AGENTS diff excluded",
+  "audited_file_count": 71,
+  "markdown_files": 18,
+  "json_files": 19,
+  "local_link_occurrences": 2802,
+  "unique_local_destinations": 1182,
+  "missing_local_links": [],
+  "parsed_math_nodes": 51,
+  "state_checks": {
+    "completed": 627,
+    "retry": 88,
+    "old_626_completed_objects_unchanged": true,
+    "old_85_retry_objects_unchanged": true,
+    "fresh_NFKC_titles_unique": true,
+    "crosswork_primary_alias_dois_unique": true,
+    "new_retry_command_constructor_valid": true,
+    "AGENTS_original_sha256_preserved": "34e18320c8191458fa513b47c4d55f6fc9c63da79e6b02f22d201ce5dfbb8e8d"
+  },
+  "pdf_signature_sha_pages_text_passed": true,
+  "pdf_local_gitignored": true,
+  "retained_source_crops": 34,
+  "all_final_crop_contacts_visually_reviewed": true,
+  "all_final_crops_referenced_and_source_pixels_match": true,
+  "legacy_repairs_preserved": 8,
+  "tests": "7 passed in4.12s",
+  "author_code_or_experiment_run": false
+}

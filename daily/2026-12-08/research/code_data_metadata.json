@@ -1,0 +1,156 @@
+{
+  "github": {
+    "url": "https://api.github.com/repos/sdasbach/solps-nn",
+    "http": 200,
+    "metadata": {
+      "full_name": "sdasbach/solps-nn",
+      "description": null,
+      "default_branch": "master",
+      "pushed_at": "2026-03-05T14:59:31Z",
+      "updated_at": "2026-12-05T17:26:26Z",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "html_url": "https://github.com/sdasbach/solps-nn",
+      "size": 1001
+    }
+  },
+  "readme": {
+    "url": "https://api.github.com/repos/sdasbach/solps-nn/readme",
+    "http": 200,
+    "sha": "45a5c3d97e134d882984c5cbc82c491c5e37e203",
+    "path": "README.md",
+    "text": "# SOLPS-NN - A neural network model for the tokamak SOL plasma\n\n## Requirements\nThe models have been trained and developed using the following package versions:\n```\npython 3.8.5\nnumpy 1.18.5\ntensorflow 2.3.1\nscikit-learn 0.23.2\nmatplotlib 3.3.1\n```\nThe SOLPS-NN package should work fine also with later versions of the corresponding packages, but if problems occur it is recommended to fall back to these versions\nThe SOLPS-NN package should work on all operating systems, but has only been tested on Linux.\n\n## Usage\n### Importing the module\nThe package can be imported using `import solpsnn`\nIf the package folder is not directly adjacent to the calling python script, the path to the package can be temporarily added to the PYTHONPATH inside the script:\n```\nimport sys\nsys.path.append('path/to/solps-nn')\nimport solpsnn\n```\n### Model usage\nThe package offers primarily access to the `solpsnn.Model(item='te',species=None)` class.\nThe model can predict various  2D fields on the 104x50 computational grid:\n- `item='te'` Electron temperature $\\mathrm{eV}$\n- `item='ti'` Ion temperature $\\mathrm{eV}$\n\n- `item='na',species='D0'` Deuterium neutral gas density $\\mathrm{m}^{-3}$\n- `item='na',species='D1'` Deuterium ion density $\\mathrm{m}^{-3}$\n- `item='na',species='N0'` Nitrogen neutral gas density $\\mathrm{m}^{-3}$\n- `item='na',species='N1'` Nitrogen $\\mathrm{N}^{+1}$ ion density $\\mathrm{m}^{-3}$\n- `item='na',species='N2'` Nitrogen $\\mathrm{N}^{+2}$ ion density $\\mathrm{m}^{-3}$\n- `item='na',species='N3'` Nitrogen $\\mathrm{N}^{+3}$ ion density $\\mathrm{m}^{-3}$\n- `item='na',species='N4'` Nitrogen $\\mathrm{N}^{+4}$ ion density $\\mathrm{m}^{-3}$\n- `item='na',species='N5'` Nitrogen $\\mathrm{N}^{+5}$ ion density $\\mathrm{m}^{-3}$\n- `item='na',species='N6'` Nitrogen $\\mathrm{N}^{+6}$ ion density $\\mathrm{m}^{-3}$\n- `item='na',species='N7'` Nitrogen $\\mathrm{N}^{+7}$ ion density $\\mathrm{m}^{-3}$\n\n- `item='ua',species='D0'` Deuterium neutral gas parallel velocity $\\mathrm{m}/\\mathrm{s}$\n- `item='ua',species='D1'` Deuterium ion parallel velocity $\\mathrm{m}/\\mathrm{s}$\n- `item='ua',species='N0'` Nitrogen neutral gas parallel velocity $\\mathrm{m}/\\mathrm{s}$\n- `item='ua',species='N1'` Nitrogen $\\mathrm{N}^{+1}$ ion parallel velocity $\\mathrm{m}/\\mathrm{s}$\n- `item='ua',species='N2'` Nitrogen $\\mathrm{N}^{+2}$ ion parallel velocity $\\mathrm{m}/\\mathrm{s}$\n- `item='ua',species='N3'` Nitrogen $\\mathrm{N}^{+3}$ ion parallel velocity $\\mathrm{m}/\\mathrm{s}$\n- `item='ua',species='N4'` Nitrogen $\\mathrm{N}^{+4}$ ion parallel velocity $\\mathrm{m}/\\mathrm{s}$\n- `item='ua',species='N5'` Nitrogen $\\mathrm{N}^{+5}$ ion parallel velocity $\\mathrm{m}/\\mathrm{s}$\n- `item='ua',species='N6'` Nitrogen $\\mathrm{N}^{+6}$ ion parallel velocity $\\mathrm{m}/\\mathrm{s}$\n- `item='ua',species='N7'` Nitrogen $\\mathrm{N}^{+7}$ ion parallel velocity $\\mathrm{m}/\\mathrm{s}$\n\nAdditionally the model can predict the following scalar quantities\n- `item='pwmxap'` Peak heatflux at the outer (LFS) divertor target $\\mathrm{W}/\\mathrm{m}^2$\n- `item='fnixap'` Integrated deuterium ion flux to the outer (LFS) divertor target  $\\mathrm{atoms}/\\mathrm{s}$\n- `item='psol'` Power crossing the separtrix from core to SOL plasma $\\mathrm{W}$\n\nTo perform predictions after the model has been initialized the `Model.predict` method can be called.\nThe method expects as input a numpy.array of shape (N,8). Here N>=1 specifies the number of predictions that are made by the model. Especially when executing the model on GPUs it is way faster to execute multi predictions at once, in contrast to multiple calls of the models  `predict` method.\n\nFor each prediction the eight input parameters need to be given in that order in the given units:\n- $R$ Tokamak major radius $\\mathrm{m}$\n- $B$ Toroidal magnetic field strength (on axis) $\\mathrm{T}$\n- $P$ Input power into simulation domain $\\mathrm{W}$\n- $D_\\mathrm{puff}$ Deuterium gas puff rate $\\mathrm{atoms}/\\mathrm{s}$\n- $N_\\mathrm{puff}$ Nitrogen gas puff rate $\\mathrm{atoms}/\\mathrm{s}$\n- $D_\\mathrm{core}$ Deuterium core fueling rate $\\mathrm{atoms}/\\mathrm{s}$\n- $D_\\perp$ Cross-field particle transport coefficient $\\mathrm{m}^2/\\mathrm{s}$\n- $\\chi_\\perp$ Cross-field heat transport coefficient  $\\mathrm{m}^2/\\mathrm{s}$\n\nSee the example.py script for setting the model parameters.\n\n### Model download\nBefore the model can be used the neural network weights have to be downloaded.\nTo download a model invoke: `solpsnn.download_model(item='te',species=None)`.\nTo download all available models use `item='all'`.\nIf all models are downloaded more than 20GB of disk space are required.\n### Parameter range\nThe model has been trained with simulations spanning the following parameter ranges:\n\n| Parameter         | Range                                      |\n| ----------------- | ------------------------------------------ |\n| $R$               | $1-10\\mathrm{m}$                           |\n| $B$               | $1-10\\mathrm{T}$                           |\n| $P$               | $10-200\\mathrm{MW}$                        |\n| $D_\\mathrm{puff}$ | $10^{18}-10^{24}\\mathrm{atoms}/\\mathrm{s}$ |\n| $N_\\mathrm{puff}$ | $10^{18}-10^{23}\\mathrm{atoms}/\\mathrm{s}$ |\n| $D_\\mathrm{core}$ | $10^{19}-10^{24}\\mathrm{atoms}/\\mathrm{s}$ |\n| $D_\\perp$         | $0.1-2\\mathrm{m}^2/\\mathrm{s}$             |\n| $\\chi_\\perp$      | $0.1-2\\mathrm{m}^2/\\mathrm{s}$             |\n\nUsing the model to make predictions outside of these ranges is possible but not recommended.\nIt is doubtful whether the model predictions for such extrapolations contain any physical meaning.\n### Memory managment\nThe neural networks loaded in each model are quite large, such that loading multiple models might exceed the systems memory capacity.\nTo circumvent this the predictions for the different plasma properties should be made one after another such, that only one model is loaded at the time.\nBefore loading a new model it is recommended to invoke `keras.backend.clear_session()` to remove all network layers still occupying the keras namespace and system memory.\n### Model accuracy\nThe model has been trained using a database of fluid neutral SOLPS-ITER simulations.\nThis reduced fidelity simulation setup introduces unphysical simulation artifact into the model here\nThe most noticeable is the occurance of large temperature spikes at the lower edge of the outer target in the private flux region. In these cases also the peak heatflux to the target might be unphysically high, as it occurs at this location.\n## Acknowledgement\nThis package has been developed as part of the PhD Thesis of S. Dasbach conducted at the Forschungszentrum Jülich.\nFurther improvements are currently developed at the Dutch Institute for Fundamental Energy Research.\n\nThis work has been carried out within the framework of the EUROfusion Consortium,\nfunded by the European Union via the Euratom Research and Training\nProgramme (Grant Agreement No 101052200 — EUROfusion). Views and opinions\nexpressed are however those of the author(s) only and do not necessarily reflect\nthose of the European Union or the European Commission. Neither the European\nUnion nor the European Commission can be held responsible for them.\n\nThe author gratefully acknowledges computing time on the supercomputer JURECA at Forschungszentrum Jülich under grant no. solsur.\n## License\nSOLPS-NN is licensed under the MIT license.\n\nCopyright (c) 2024 Stefan Dasbach (Forschungszentrum Jülich)\n## Citation\nUsers of the model are kindly asked to cite all of the following publications:\n- Dasbach, S., & Wiesen, S. (2023). Towards fast surrogate models for interpolation of tokamak edge plasmas. Nuclear Materials and Energy, 34, 101396. https://doi.org/10.1016/j.nme.2023.101396\n- Wiesen, S., et al. (2024). Data-driven models in fusion exhaust: AI methods and perspectives. Nuclear Fusion, 64(8), 086046. https://doi.org/10.1088/1741-4326/ad5a1d\n"
+  },
+  "zenodo": {
+    "url": "https://zenodo.org/api/records/19237127",
+    "http": 200,
+    "metadata": {
+      "id": 19237127,
+      "doi": "10.5281/zenodo.19237127",
+      "conceptdoi": "10.5281/zenodo.19237126",
+      "metadata": {
+        "title": "SOLPS-NN Training Data v1",
+        "doi": "10.5281/zenodo.19237127",
+        "publication_date": "2026-03-26",
+        "description": "<p></p>\n<h1>SOLPS-NN Training Data v1</h1>\n<p>This repository contains the condensed SOLPS-ITER simulation data used to train surrogate models as part of the PhD Thesis \"Surrogate models for particle and power exhaust in divertor tokamak simulations\" of S. Dasbach conducted at the Forschungszentrum J&uuml;lich.</p>\n<table>\n\n<tbody><tr>\n<th>File/Folder</th>\n<th>Explanation</th>\n</tr>\n\n</tbody><tbody>\n<tr>\n<td>baserun</td>\n<td>Contains the SOLPS-ITER baserun used to conduct the parameter scan</td>\n</tr>\n<tr>\n<td>geometry</td>\n<td>The files crx.npy / cry.npy contain the x and y coordinates of the 4 corners of each grid cell in the computational grid.</td>\n</tr>\n<tr>\n<td>train</td>\n<td>Data used for training of surrogate models (Sobol sequence distribution)</td>\n</tr>\n<tr>\n<td>test</td>\n<td>Data used for testing of surrogate models (Random distribution)</td>\n</tr>\n<tr>\n<td>example.py</td>\n<td>Example python script to plot the data</td>\n</tr>\n<tr>\n<td>thesis.pdf</td>\n<td>Copy of PhD thesis documenting the data generation process</td>\n</tr>\n</tbody>\n</table>\n<h2>Description of train/test data</h2>\n<table>\n\n<tbody><tr>\n<th>File</th>\n<th>Explanation</th>\n</tr>\n\n</tbody><tbody>\n<tr>\n<td>simulations.db</td>\n<td>SQlite database containing the parameters of all attempted simulations even if these crashed</td>\n</tr>\n<tr>\n<td>completed</td>\n<td>sim_ids of all simulations that achieved a result</td>\n</tr>\n<tr>\n<td>failed</td>\n<td>simd_ids of all simulations that crashed</td>\n</tr>\n</tbody>\n</table>\n<p>For all simulations which completed the following data is provided:</p>\n<table>\n\n<tbody><tr>\n<th>Item</th>\n<th>Shape</th>\n<th>Unit</th>\n<th>Explanation</th>\n</tr>\n\n</tbody><tbody>\n<tr>\n<td>te</td>\n<td>(n_sim,nx,ny)</td>\n<td>J</td>\n<td>Electron temperature</td>\n</tr>\n<tr>\n<td>ti</td>\n<td>(n_sim,nx,ny)</td>\n<td>J</td>\n<td>Ion temperature</td>\n</tr>\n<tr>\n<td>na</td>\n<td>(n_sim,nx,ny,ns)</td>\n<td>m^-3</td>\n<td>Particle density</td>\n</tr>\n<tr>\n<td>ua</td>\n<td>(n_sim,nx,ny,ns)</td>\n<td>m/s</td>\n<td>Particle parallel velocity</td>\n</tr>\n<tr>\n<td>fna</td>\n<td>(n_sim,nx,ny,2,ns)</td>\n<td>atoms/s</td>\n<td>Particle flux</td>\n</tr>\n<tr>\n<td>fht</td>\n<td>(n_sim,nx,ny,2)</td>\n<td>W</td>\n<td>Total heatflux</td>\n</tr>\n<tr>\n<td>fhe</td>\n<td>(n_sim,nx,ny,2)</td>\n<td>W</td>\n<td>Electron heatflux</td>\n</tr>\n<tr>\n<td>fhi</td>\n<td>(n_sim,nx,ny,2)</td>\n<td>W</td>\n<td>Ion heatflux</td>\n</tr>\n<tr>\n<td>rqrad</td>\n<td>(n_sim,nx,ny,ns)</td>\n<td>W</td>\n<td>Line radiation</td>\n</tr>\n<tr>\n<td>fnixap</td>\n<td>(n_sim)</td>\n<td>atoms/s</td>\n<td>Integrated deuterium ion flux to the outer (LFS) divertor target</td>\n</tr>\n<tr>\n<td>pwmxap</td>\n<td>(n_sim)</td>\n<td>W/m^2</td>\n<td>Peak heatflux at the outer (LFS) divertor target</td>\n</tr>\n<tr>\n<td>psol</td>\n<td>(n_sim)</td>\n<td>W</td>\n<td>Power crossing the separatrix from core to SOL</td>\n</tr>\n<tr>\n<td>X_legacy</td>\n<td>(n_sim,8)</td>\n<td>&nbsp;</td>\n<td>Legacy input file format</td>\n</tr>\n<tr>\n<td>X_units</td>\n<td>(n_sim,8)</td>\n<td>&nbsp;</td>\n<td>Parameters of each simulation</td>\n</tr>\n</tbody>\n</table>\n<p>n_sim - number of simulations<br>nx - SOLPS-ITER grid dimension parallel to magnetic field<br>ny - SOLPS-ITER grid dimension perpendicular to magnetic field<br>ns - particle index (D0,D1,N0,N1,N2,N3,...,N7)</p>\n<p>X_units contains the following parameters in this order:</p>\n<table>\n\n<tbody><tr>\n<th>Parameter</th>\n<th>Scanned range</th>\n<th>Unit</th>\n<th>Explanation</th>\n</tr>\n\n</tbody><tbody>\n<tr>\n<td>R</td>\n<td>1-10</td>\n<td>m</td>\n<td>Tokamak major radius</td>\n</tr>\n<tr>\n<td>B</td>\n<td>1-10</td>\n<td>T</td>\n<td>Toroidal magnetic field strength (on axis)</td>\n</tr>\n<tr>\n<td>P</td>\n<td>10e6-200e6</td>\n<td>W</td>\n<td>Input power into simulation domain</td>\n</tr>\n<tr>\n<td><span class=\"math math-inline\">D_\\mathrm{puff}</span></td>\n<td>1e18-1e24</td>\n<td>atoms/s</td>\n<td>Deuterium gas puff rate</td>\n</tr>\n<tr>\n<td><span class=\"math math-inline\">N_\\mathrm{puff}</span></td>\n<td>1e18-1e23</td>\n<td>atoms/s</td>\n<td>Nitrogen gas puff rate</td>\n</tr>\n<tr>\n<td><span class=\"math math-inline\">D_\\mathrm{core}</span></td>\n<td>1e19-1e24</td>\n<td>atoms/s</td>\n<td>Deuterium core fueling rate</td>\n</tr>\n<tr>\n<td><span class=\"math math-inline\">D_\\perp</span></td>\n<td>0.1-2</td>\n<td>m^2/s</td>\n<td>Cross-field particle transport coefficient</td>\n</tr>\n<tr>\n<td><span class=\"math math-inline\">\\chi_\\perp</span></td>\n<td>0.1-2</td>\n<td>m^2/s</td>\n<td>Cross-field heat transport coefficient</td>\n</tr>\n</tbody>\n</table>\n<h2>Acknowledgement</h2>\n<p>This work has been carried out within the framework of the EUROfusion Consortium,<br>funded by the European Union via the Euratom Research and Training<br>Programme (Grant Agreement No 101052200 &mdash; EUROfusion). Views and opinions<br>expressed are however those of the author(s) only and do not necessarily reflect<br>those of the European Union or the European Commission. Neither the European<br>Union nor the European Commission can be held responsible for them.</p>\n<p>The authors gratefully acknowledges computing time on the supercomputer JURECA at Forschungszentrum J&uuml;lich under grant no. solsur.</p>\n<h2>License</h2>\n<p>SOLPS-NN Training Data v1 &copy; 2024 by Stefan Dasbach (Forschungszentrum J&uuml;lich) is licensed under CC BY 4.0. To view a copy of this license, visit <a class=\"external-link\" href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"noopener nofollow\">https://creativecommons.org/licenses/by/4.0/</a></p>\n<h2>Citation</h2>\n<p>Users of the data are kindly asked to cite all of the following publications:</p>\n<ul>\n<li>Dasbach, S., &amp; Wiesen, S. (2023). Towards fast surrogate models for interpolation of tokamak edge plasmas. <em>Nuclear Materials and Energy</em>, <em>34</em>, 101396.</li>\n</ul>",
+        "access_right": "open",
+        "creators": [
+          {
+            "name": "Dasbach, Stefan",
+            "affiliation": "Dutch Institute for Fundamental Energy Research",
+            "orcid": "0000-0001-8262-9942"
+          },
+          {
+            "name": "Brezinsek, Sebastijan",
+            "affiliation": "Heinrich-Heine-Universität Düsseldorf Mathematisch-Naturwissenschaftliche Fakultät",
+            "orcid": "0000-0002-7213-3326"
+          },
+          {
+            "name": "Liang, Yunfeng",
+            "affiliation": "Forschungszentrum Jülich",
+            "orcid": "0000-0002-9483-6911"
+          },
+          {
+            "name": "Reiser, Dirk",
+            "affiliation": "Forschungszentrum Jülich",
+            "orcid": "0000-0002-2667-4818"
+          },
+          {
+            "name": "Wiesen, Sven",
+            "affiliation": "Dutch Institute for Fundamental Energy Research",
+            "orcid": "0000-0002-3696-5475"
+          }
+        ],
+        "resource_type": {
+          "title": "Dataset",
+          "type": "dataset"
+        },
+        "license": {
+          "id": "cc-by-4.0"
+        },
+        "grants": [
+          {
+            "code": "101052200",
+            "internal_id": "10.13039/501100000780::101052200",
+            "funder": {
+              "name": "European Commission",
+              "doi": "10.13039/501100000780",
+              "acronym": "EC"
+            },
+            "title": "Implementation of activities described in the Roadmap to Fusion during Horizon Europe through a joint programme of the members of the EUROfusion consortium",
+            "acronym": "EUROfusion",
+            "program": "EURATOM2027",
+            "url": "https://cordis.europa.eu/projects/101052200"
+          }
+        ],
+        "communities": [
+          {
+            "id": "eu"
+          }
+        ],
+        "relations": {
+          "version": [
+            {
+              "index": 0,
+              "is_last": true,
+              "parent": {
+                "pid_type": "recid",
+                "pid_value": "19237126"
+              }
+            }
+          ]
+        }
+      },
+      "files": [
+        {
+          "id": "a9d6ac4b-4708-4001-b56f-caffbab54214",
+          "key": "dataset.zip",
+          "size": 17554150086,
+          "checksum": "md5:ed79946a34b93f9b3462a1ee99f6c8f1",
+          "links": {
+            "self": "https://zenodo.org/api/records/19237127/files/dataset.zip/content"
+          }
+        }
+      ],
+      "links": {
+        "self": "https://zenodo.org/api/records/19237127",
+        "self_html": "https://zenodo.org/records/19237127",
+        "preview_html": "https://zenodo.org/records/19237127?preview=1",
+        "doi": "https://doi.org/10.5281/zenodo.19237127",
+        "self_doi": "https://doi.org/10.5281/zenodo.19237127",
+        "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.19237127",
+        "reserve_doi": "https://zenodo.org/api/records/19237127/draft/pids/doi",
+        "parent": "https://zenodo.org/api/records/19237126",
+        "parent_html": "https://zenodo.org/records/19237126",
+        "parent_doi": "https://doi.org/10.5281/zenodo.19237126",
+        "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.19237126",
+        "self_iiif_manifest": "https://zenodo.org/api/iiif/record:19237127/manifest",
+        "self_iiif_sequence": "https://zenodo.org/api/iiif/record:19237127/sequence/default",
+        "files": "https://zenodo.org/api/records/19237127/files",
+        "media_files": "https://zenodo.org/api/records/19237127/media-files",
+        "latest": "https://zenodo.org/api/records/19237127/versions/latest",
+        "latest_html": "https://zenodo.org/records/19237127/latest",
+        "versions": "https://zenodo.org/api/records/19237127/versions",
+        "draft": "https://zenodo.org/api/records/19237127/draft",
+        "access_links": "https://zenodo.org/api/records/19237127/access/links",
+        "access_grants": "https://zenodo.org/api/records/19237127/access/grants",
+        "access_users": "https://zenodo.org/api/records/19237127/access/users",
+        "access_request": "https://zenodo.org/api/records/19237127/access/request",
+        "access": "https://zenodo.org/api/records/19237127/access",
+        "communities": "https://zenodo.org/api/records/19237127/communities",
+        "communities-suggestions": "https://zenodo.org/api/records/19237127/communities-suggestions",
+        "request_deletion": "https://zenodo.org/api/records/19237127/request-deletion",
+        "file_modification": "https://zenodo.org/api/records/19237127/file-modification",
+        "quota_increase": "https://zenodo.org/api/records/19237127/quota-increase",
+        "requests": "https://zenodo.org/api/records/19237127/requests"
+      }
+    }
+  },
+  "checked_at": "2026-12-08T07:15:03.222478+08:00",
+  "scope": "API metadata and README only; no source tree, weights, ZIP/data downloaded or execution; current branch identity not established as exact paper version"
+}

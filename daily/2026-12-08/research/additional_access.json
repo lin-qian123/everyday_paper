@@ -1,0 +1,193 @@
+{
+  "solps-pdf": {
+    "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec614/pdf",
+    "http": 200,
+    "mime": "application/pdf;charset=UTF-8",
+    "final_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec614/pdf",
+    "bytes": 6890210,
+    "sha256": "963343c1a1b0a40002eec02b6ce953d13dd08f8aa632c3ef6943886a2b86c951",
+    "pdf_magic": true,
+    "saved_path": "daily/2026-12-08/pdfs/solps-2026.pdf"
+  },
+  "solps-arxiv": {
+    "url": "https://arxiv.org/abs/2604.19223",
+    "http": 200,
+    "mime": "text/html; charset=utf-8",
+    "final_url": "https://arxiv.org/abs/2604.19223",
+    "bytes": 41864,
+    "sha256": "c978a5b345f3d5d165a5302f642ae21b1bf64408be8a8898743c82d2fc135d4e",
+    "pdf_magic": false,
+    "title": "[2604.19223] Deep-Learning based surrogate models for plasma exhaust simulations -- SOLPS-NN",
+    "meta": [
+      {
+        "name": "citation_title",
+        "content": "Deep-Learning based surrogate models for plasma exhaust simulations -- SOLPS-NN"
+      },
+      {
+        "name": "citation_author",
+        "content": "Dasbach, Stefan"
+      },
+      {
+        "name": "citation_author",
+        "content": "Brezinsek, Sebastijan"
+      },
+      {
+        "name": "citation_author",
+        "content": "Liang, Yunfeng"
+      },
+      {
+        "name": "citation_author",
+        "content": "Reiser, Dirk"
+      },
+      {
+        "name": "citation_author",
+        "content": "Wiesen, Sven"
+      },
+      {
+        "name": "citation_date",
+        "content": "2026/04/21"
+      },
+      {
+        "name": "citation_online_date",
+        "content": "2026/04/21"
+      },
+      {
+        "name": "citation_pdf_url",
+        "content": "https://arxiv.org/pdf/2604.19223"
+      },
+      {
+        "name": "citation_arxiv_id",
+        "content": "2604.19223"
+      },
+      {
+        "name": "citation_abstract",
+        "content": "Accurate models of the scrape-off layer are required for the design and operation of tokamak fusion reactors. Scrape-off layer simulations are computationally expensive, difficult to operate and suffer from numerical instabilities. A potential remedy comes in using machine learning models trained on simulations for fast and easy to use predictions. We present a such candidate surrogate model - named SOLPS-NN - to provide recommendations for the methods to construct it. Based on a large dataset of several thousand SOLPS-ITER simulations with reduced neutral fidelity, a variation of machine learning models with differing architectures and scopes are tested. The evaluation shows that simple fully connected neural networks are a suitable architecture. It is demonstrated that the whole spatial domain can be predicted at once, but that it is easier to achieve high accuracy by employing independent models for different observables. The presented surrogate model with reduced neutral fidelity is sufficient to predict access to detachment with trends similar to experiments. A small dataset of higher fidelity ITER baseline SOLPS-ITER simulations is used to (re-)train surrogate models. The smaller extent of the ITER dataset allows for achieving much more accurate predictions. Transfer learning from the previous surrogate model works but has no direct benefits over training a new model from scratch. Future efforts should focus on discovering the potential and the methods for models utilizing simulations with mixtures of fidelity."
+      }
+    ],
+    "pdf_links": [
+      "/pdf/2604.19223",
+      "/pdf/2604.19223"
+    ],
+    "text": "[2604.19223] Deep-Learning based surrogate models for plasma exhaust simulations -- SOLPS-NN Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Physics > Plasma Physics arXiv:2604.19223 (physics) [Submitted on 21 Apr 2026] Title: Deep-Learning based surrogate models for plasma exhaust simulations -- SOLPS-NN Authors: Stefan Dasbach , Sebastijan Brezinsek , Yunfeng Liang , Dirk Reiser , Sven Wiesen View a PDF of the paper titled Deep-Learning based surrogate models for plasma exhaust simulations -- SOLPS-NN, by Stefan Dasbach and 4 other authors View PDF HTML (experimental) Abstract: Accurate models of the scrape-off layer are required for the design and operation of tokamak fusion reactors. Scrape-off layer simulations are computationally expensive, difficult to operate and suffer from numerical instabilities. A potential remedy comes in using machine learning models trained on simulations for fast and easy to use predictions. We present a such candidate surrogate model - named SOLPS-NN - to provide recommendations for the methods to construct it. Based on a large dataset of several thousand SOLPS-ITER simulations with reduced neutral fidelity, a variation of machine learning models with differing architectures and scopes are tested. The evaluation shows that simple fully connected neural networks are a suitable architecture. It is demonstrated that the whole spatial domain can be predicted at once, but that it is easier to achieve high accuracy by employing independent models for different observables. The presented surrogate model with reduced neutral fidelity is sufficient to predict access to detachment with trends similar to experiments. A small dataset of higher fidelity ITER baseline SOLPS-ITER simulations is used to (re-)train surrogate models. The smaller extent of the ITER dataset allows for achieving much more accurate predictions. Transfer learning from the previous surrogate model works but has no direct benefits over training a new model from scratch. Future efforts should focus on discovering the potential and the methods for models utilizing simulations with mixtures of fidelity. Subjects: Plasma Physics (physics.plasm-ph) Cite as: arXiv:2604.19223 [physics.plasm-ph] (or arXiv:2604.19223v1 [physics.plasm-ph] for this version) https://doi.org/10.48550/arXiv.2604.19223 Focus to learn more arXiv-issued DOI via DataCite Submission history From: Stefan Dasbach [ view email ] [v1] Tue, 21 Apr 2026 08:26:22 UTC (3,582 KB) Full-text links: Access Paper: View a PDF of the paper titled Deep-Learning based surrogate models for plasma exhaust simulations -- SOLPS-NN, by Stefan Dasbach and 4 other authors View PDF HTML (experimental) TeX Source view license Current browse context: physics.plasm-ph < prev | next > new | recent | 2026-04 Change to browse by: physics References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? ) We gratefully acknowledge support from our major funders , member institutions , ,\n        and all contributors. About · Help · Contact · Subscribe · Copyright · Privacy · Accessibility · Operational Status (opens in new tab)"
+  },
+  "relaxation-arxiv": {
+    "url": "https://arxiv.org/abs/2612.06817",
+    "http": 200,
+    "mime": "text/html; charset=utf-8",
+    "final_url": "https://arxiv.org/abs/2612.06817",
+    "bytes": 42539,
+    "sha256": "950010e5c6feb29a8df56330b8f130654e92613f8b1989d18859dcf07127fd01",
+    "pdf_magic": false,
+    "title": "[2612.06817] Temperature relaxation in binary Coulomb mixtures: dependence on mass ratio and coupling from molecular dynamics",
+    "meta": [
+      {
+        "name": "citation_title",
+        "content": "Temperature relaxation in binary Coulomb mixtures: dependence on mass ratio and coupling from molecular dynamics"
+      },
+      {
+        "name": "citation_author",
+        "content": "Jo, Jawon"
+      },
+      {
+        "name": "citation_author",
+        "content": "Ji, Jeong-Young"
+      },
+      {
+        "name": "citation_author",
+        "content": "Lee, Min Uk"
+      },
+      {
+        "name": "citation_date",
+        "content": "2026/12/04"
+      },
+      {
+        "name": "citation_online_date",
+        "content": "2026/12/04"
+      },
+      {
+        "name": "citation_pdf_url",
+        "content": "https://arxiv.org/pdf/2612.06817"
+      },
+      {
+        "name": "citation_arxiv_id",
+        "content": "2612.06817"
+      },
+      {
+        "name": "citation_abstract",
+        "content": "We report molecular dynamics simulations of temperature relaxation in binary mixtures of like charges with the bare Coulomb interaction and a neutralizing background, for mass ratios 1, 2, 4, and 16, coupling strengths Gamma = 0.1, 0.5, and 2.5, and either species initially hot. The initial states combine equilibrium configurations with Maxwellian velocities. Each relaxation curve is characterized by its time integral, which includes the initial stage. At Gamma = 0.1 three models with Maxwellian species agree with the simulations within about 15%. A Monte Carlo solution of the nonlinear Boltzmann equation for binary collisions, with the cutoff fixed by a separate measurement of the friction, gives relaxation times longer than the simulated ones by a factor 1.24 for equal masses and 1.06 for mass ratio 16; the first-order Lenard-Balescu correction for the difference between energy exchange and friction accounts for these factors. The ratio of the fitted decay times for the two choices of the hot species is reproduced by the binary-collision calculation at Gamma = 0.1; at Gamma >= 0.5 it exceeds the model predictions at small mass ratios but not at mass ratio 16. The fourth velocity moment of the light species follows the binary-collision calculation with an amplitude of 0.85 to 0.92; that of a heated heavy species has the opposite sign. At Gamma = 2.5 the integral relaxation time is shorter than one plasma period for mass ratios up to 4, and the relaxation is accompanied by an exchange between kinetic and potential energy whose sign depends on which species is hot. A table and formulas in practical units give the relaxation time for a given density and given temperatures."
+      }
+    ],
+    "pdf_links": [
+      "/pdf/2612.06817",
+      "/pdf/2612.06817"
+    ],
+    "text": "[2612.06817] Temperature relaxation in binary Coulomb mixtures: dependence on mass ratio and coupling from molecular dynamics Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Physics > Plasma Physics arXiv:2612.06817 (physics) [Submitted on 4 Dec 2026] Title: Temperature relaxation in binary Coulomb mixtures: dependence on mass ratio and coupling from molecular dynamics Authors: Jawon Jo , Jeong-Young Ji , Min Uk Lee View a PDF of the paper titled Temperature relaxation in binary Coulomb mixtures: dependence on mass ratio and coupling from molecular dynamics, by Jawon Jo and 2 other authors View PDF HTML (experimental) Abstract: We report molecular dynamics simulations of temperature relaxation in binary mixtures of like charges with the bare Coulomb interaction and a neutralizing background, for mass ratios 1, 2, 4, and 16, coupling strengths Gamma = 0.1, 0.5, and 2.5, and either species initially hot. The initial states combine equilibrium configurations with Maxwellian velocities. Each relaxation curve is characterized by its time integral, which includes the initial stage. At Gamma = 0.1 three models with Maxwellian species agree with the simulations within about 15%. A Monte Carlo solution of the nonlinear Boltzmann equation for binary collisions, with the cutoff fixed by a separate measurement of the friction, gives relaxation times longer than the simulated ones by a factor 1.24 for equal masses and 1.06 for mass ratio 16; the first-order Lenard-Balescu correction for the difference between energy exchange and friction accounts for these factors. The ratio of the fitted decay times for the two choices of the hot species is reproduced by the binary-collision calculation at Gamma = 0.1; at Gamma >= 0.5 it exceeds the model predictions at small mass ratios but not at mass ratio 16. The fourth velocity moment of the light species follows the binary-collision calculation with an amplitude of 0.85 to 0.92; that of a heated heavy species has the opposite sign. At Gamma = 2.5 the integral relaxation time is shorter than one plasma period for mass ratios up to 4, and the relaxation is accompanied by an exchange between kinetic and potential energy whose sign depends on which species is hot. A table and formulas in practical units give the relaxation time for a given density and given temperatures. Comments: 16 pages, 5 figures, 2 tables. Data and codes: doi: https://doi.org/10.5281/zenodo.24774631 Subjects: Plasma Physics (physics.plasm-ph) Cite as: arXiv:2612.06817 [physics.plasm-ph] (or arXiv:2612.06817v1 [physics.plasm-ph] for this version) https://doi.org/10.48550/arXiv.2612.06817 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Jawon Jo [ view email ] [v1] Fri, 4 Dec 2026 03:54:08 UTC (1,331 KB) Full-text links: Access Paper: View a PDF of the paper titled Temperature relaxation in binary Coulomb mixtures: dependence on mass ratio and coupling from molecular dynamics, by Jawon Jo and 2 other authors View PDF HTML (experimental) TeX Source view license Current browse context: physics.plasm-ph < prev | next > new | recent | 2026-12 Change to browse by: physics References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? ) We gratefully acknowledge support from our major funders , member institutions , ,\n        and all contributors. About · Help · Contact · Subscribe · Copyright · Privacy · Accessibility · Operational Status (opens in new tab)"
+  },
+  "carbon-cpc": {
+    "url": "https://cpc.ihep.ac.cn/article/doi/10.1088/1674-1137/aecaab",
+    "http": 200,
+    "mime": "text/html;charset=utf-8",
+    "final_url": "https://cpc.ihep.ac.cn/article/doi/10.1088/1674-1137/aecaab",
+    "bytes": 1566,
+    "sha256": "a2e56d2729f057a4a383f429492cae1db481131fd0ffdb4754b6ea7b11a7b726",
+    "pdf_magic": false,
+    "title": "Error 404",
+    "meta": [],
+    "pdf_links": [],
+    "text": ""
+  },
+  "stopping-hal": {
+    "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22A+non-perturbative+framework+for+ion+stopping+in+partially+ionized+warm+dense+matter+with+a+physics-informed+neural-network+solver%22&rows=5&wt=json&fl=title_s%2CdoiId_s%2CarxivId_s%2CfileMain_s%2Curi_s%2CdocType_s",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "final_url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22A+non-perturbative+framework+for+ion+stopping+in+partially+ionized+warm+dense+matter+with+a+physics-informed+neural-network+solver%22&rows=5&wt=json&fl=title_s%2CdoiId_s%2CarxivId_s%2CfileMain_s%2Curi_s%2CdocType_s",
+    "bytes": 116,
+    "sha256": "316b596864c92e18c8f6688107ad49ecfc3fe632ebdc85efe82c65ed28ba8064",
+    "pdf_magic": false,
+    "response": {
+      "response": {
+        "numFound": 0,
+        "start": 0,
+        "maxScore": 0.0,
+        "numFoundExact": true,
+        "docs": []
+      }
+    }
+  },
+  "sodium-hal": {
+    "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22High-resolution+neutron+elastic+scattering+cross+section+measurements+of+%24%24%5E%7B23%7D%24%24Na%22&rows=5&wt=json&fl=title_s%2CdoiId_s%2CarxivId_s%2CfileMain_s%2Curi_s%2CdocType_s",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "final_url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22High-resolution+neutron+elastic+scattering+cross+section+measurements+of+%24%24%5E%7B23%7D%24%24Na%22&rows=5&wt=json&fl=title_s%2CdoiId_s%2CarxivId_s%2CfileMain_s%2Curi_s%2CdocType_s",
+    "bytes": 116,
+    "sha256": "316b596864c92e18c8f6688107ad49ecfc3fe632ebdc85efe82c65ed28ba8064",
+    "pdf_magic": false,
+    "response": {
+      "response": {
+        "numFound": 0,
+        "start": 0,
+        "maxScore": 0.0,
+        "numFoundExact": true,
+        "docs": []
+      }
+    }
+  },
+  "carbon-hal": {
+    "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22Neutron-induced+4.44-MeV+%CE%B3-ray+production+in+natural+carbon+from+4.8+to+100+MeV%22&rows=5&wt=json&fl=title_s%2CdoiId_s%2CarxivId_s%2CfileMain_s%2Curi_s%2CdocType_s",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "final_url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22Neutron-induced+4.44-MeV+%CE%B3-ray+production+in+natural+carbon+from+4.8+to+100+MeV%22&rows=5&wt=json&fl=title_s%2CdoiId_s%2CarxivId_s%2CfileMain_s%2Curi_s%2CdocType_s",
+    "bytes": 116,
+    "sha256": "316b596864c92e18c8f6688107ad49ecfc3fe632ebdc85efe82c65ed28ba8064",
+    "pdf_magic": false,
+    "response": {
+      "response": {
+        "numFound": 0,
+        "start": 0,
+        "maxScore": 0.0,
+        "numFoundExact": true,
+        "docs": []
+      }
+    }
+  }
+}

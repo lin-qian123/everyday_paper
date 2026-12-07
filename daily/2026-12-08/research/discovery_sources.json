@@ -1,0 +1,65 @@
+{
+  "checked_at": "2026-12-08T07:14:20.163514+08:00",
+  "crossref": {
+    "online_date_filter": [
+      "2026-12-07",
+      "2026-12-08"
+    ],
+    "themes": 10,
+    "limit_per_theme": 40,
+    "rows": 400,
+    "unique_dois": 287,
+    "query_status": {
+      "laser-plasma": [
+        200
+      ],
+      "qed": [
+        200
+      ],
+      "hedp": [
+        429,
+        429,
+        200
+      ],
+      "pic": [
+        429,
+        429,
+        429,
+        200
+      ],
+      "ml": [
+        200
+      ],
+      "converter": [
+        200
+      ],
+      "photonuclear": [
+        200
+      ],
+      "beam-applications": [
+        200
+      ],
+      "target-diagnostics": [
+        200
+      ],
+      "nuclear-materials": [
+        200
+      ]
+    },
+    "note": "HEDP recovered third attempt; PIC recovered on one later sequential fourth attempt. All final200."
+  },
+  "arxiv": {
+    "categories": 10,
+    "announcement_dates": [
+      "Showing new listings for Monday, 7 December 2026"
+    ],
+    "rows": 551,
+    "unique_ids": 523,
+    "nonempty_abstracts": 551,
+    "all_group_counts_match": true
+  },
+  "scope": "Bounded topical metadata search, not exhaustive; discovery rows are not fulltext readings.",
+  "selection": "One verified Dec7 formal VOR selected. No new preprint necessary this run.",
+  "new_retries": 3,
+  "queuewide_retry": false
+}

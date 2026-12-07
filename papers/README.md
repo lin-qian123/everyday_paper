@@ -1,10 +1,11 @@
 # 论文总索引
 
-- 当前入库论文：626 篇
-- 索引更新时间：2026-12-07
+- 当前入库论文：627 篇
+- 索引更新时间：2026-12-08
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-08 | [Deep-Learning based surrogate models for plasma exhaust simulations—SOLPS-NN](./10-1088-1741-4326-aec614/README.md) | Nuclear Fusion 67 (2027) 026035 | [10.1088/1741-4326/aec614](https://doi.org/10.1088/1741-4326/aec614) |
 | 2026-12-07 | [Exact collision-invariant reduction and semi-analytical propagation of the full linearized Fokker-Planck operator](./arxiv-2612-04933/README.md) | arXiv preprint (not peer reviewed) | [10.48550/arXiv.2612.04933](https://doi.org/10.48550/arXiv.2612.04933) |
 | 2026-12-07 | [Implementation of spin- and polarisation-resolved QED processes in the particle-in-cell code EPOCH](./arxiv-2612-03815/README.md) | arXiv preprint (not peer reviewed) | [10.48550/arXiv.2612.03815](https://doi.org/10.48550/arXiv.2612.03815) |
 | 2026-12-06 | [IRMA: thermal neutron scattering data and instrument spectra from first principles and machine-learned potentials](./10-1038-s41524-026-02399-x/README.md) | npj Computational Materials | [10.1038/s41524-026-02399-x](https://doi.org/10.1038/s41524-026-02399-x) |

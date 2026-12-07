@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-12-08T07:14:20.163514+08:00",
+  "identifiers_checked": [
+    "journal DOI",
+    "arXiv ID",
+    "source URLs",
+    "fresh NFKC title"
+  ],
+  "new_work_duplicate": false,
+  "arxiv_same_work": "2604.19223 v1: same title/five authors/abstract scenario; metadata only, formal PDF read. One work only.",
+  "nearest_titles": [
+    {
+      "similarity": 1.0,
+      "title": "Deep-Learning based surrogate models for plasma exhaust simulations—SOLPS-NN"
+    },
+    {
+      "similarity": 0.5581,
+      "title": "Machine-learning surrogate models for nonlinear energetic-particle transport predictions in ITER"
+    },
+    {
+      "similarity": 0.544,
+      "title": "Flow-based surrogate models for particle tracking"
+    },
+    {
+      "similarity": 0.5379,
+      "title": "Mixed Hermite-Legendre spectral method for kinetic plasma simulations"
+    }
+  ],
+  "physical_scope": "Two-dimensional fixed-scaled-JET fluid-neutral SOLPS surrogate; not same work as previously processed generic edge ML or PIC methods",
+  "old_completed_unchanged": false,
+  "old_retry_unchanged": false
+}
