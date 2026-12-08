@@ -2,11 +2,13 @@
 
 stellarator、tokamak、runaway electron、alpha-particle confinement 与聚变装置优化。
 
-- 当前收录：71 篇
-- 索引更新时间：2026-12-08
+- 当前收录：73 篇
+- 索引更新时间：2026-12-09
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-09 | [Neutronics characterisation of the radiation environment for the qualification of magnetic sensors on DEMO](../papers/10-1088-1741-4326-aeba9a/README.md) | Nuclear Fusion 67 (2027) 026026 | [笔记](../daily/2026-12-09/notes/luis-2026-demo-magnetic-sensors.md) |
+| 2026-12-09 | [Real-time virtual circuits for plasma shape control via neural network emulators](../papers/10-1088-1361-6587-aec7fc/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125006 | [笔记](../daily/2026-12-09/notes/ross-2026-neural-virtual-circuits.md) |
 | 2026-12-08 | [Deep-Learning based surrogate models for plasma exhaust simulations—SOLPS-NN](../papers/10-1088-1741-4326-aec614/README.md) | Nuclear Fusion 67 (2027) 026035 | [笔记](../daily/2026-12-08/notes/dasbach-2026-solps-nn.md) |
 | 2026-12-07 | [Exact collision-invariant reduction and semi-analytical propagation of the full linearized Fokker-Planck operator](../papers/arxiv-2612-04933/README.md) | arXiv preprint (not peer reviewed) | [笔记](../daily/2026-12-07/notes/wang-2026-collision-invariant.md) |
 | 2026-12-04 | [Full Tokamak Device Model for Nonlinear Effects of Fusion Neutron Irradiation](../papers/10-1103-k2ht-nnz6/README.md) | PRX Energy | [笔记](../daily/2026-12-04/notes/reali-2026-neutron.md) |

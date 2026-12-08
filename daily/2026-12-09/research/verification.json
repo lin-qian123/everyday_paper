@@ -1,0 +1,187 @@
+{
+  "checked_at": "2026-12-09T07:17:36.508395+08:00",
+  "changed_and_new_files_before_this_report": 53,
+  "markdown_files": 20,
+  "json_files": 20,
+  "ast_parser": "pandoc gfm+tex_math_dollars JSON; inspect Link and Image nodes",
+  "ast_local_links": 2808,
+  "unique_local_destinations": 1172,
+  "math_nodes": 51,
+  "missing_local_targets": [],
+  "fresh_NFKC_titles_unique": 629,
+  "same_work_identifiers_crosswork_unique": true,
+  "all_627_old_completed_objects_unchanged": true,
+  "all_88_old_retry_objects_unchanged": true,
+  "AGENTS_original_sha256_preserved": "34e18320c8191458fa513b47c4d55f6fc9c63da79e6b02f22d201ce5dfbb8e8d",
+  "source_page_contacts_viewed": 62,
+  "final_source_crops_reviewed_and_pixel_SHA_checked": 13,
+  "reading_boundary": "All main scientific text and VC appendix prose read; DEMO numerical appendices structural/units/key rows only, not every numerical cell; references structure only",
+  "mineru_requests": 0,
+  "historical_mineru_failure_not_retested": true,
+  "author_code_or_experiment_rerun": false,
+  "index_and_daily_links_populated": true,
+  "unrelated_legacy_wrapper_repairs_preserved": 8,
+  "tests": {
+    "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q",
+    "result": "7 passed",
+    "seconds": 11.99
+  },
+  "scoped_files_sha256": {
+    "INDEX.md": "8d9442609d554832b2affbe663bf90ae34379ce853fa500e2bceec40a406bfce",
+    "README.md": "ecb334f0ef9a09850eb62094143f7dc7300c6e050cc4ddefe289705c63907ca9",
+    "TODO.md": "9f49c56e169d8b35f1c866315d0e3d6d892409017dcdfce05e1fe17d836a6cd4",
+    "categories/README.md": "42a645ea172a2277a3759dc2821d04dd8eb54fbe03d527f4adce2e9c48c004d7",
+    "categories/ai-ml-plasma-physics.md": "ea74cc201fab67d31b41c664a81d0331c15fb2e8e6419a117bfcc52c745816e8",
+    "categories/experimental-platforms-diagnostics.md": "c90a98a2d30dc47fdcb2fb20831486171992420b6cc4bc196d3907c5ab0f8ce1",
+    "categories/general-plasma-and-methods.md": "51f95e74ad166023a95eb911aa46f69940e1214a0d5a6e8b77e06c9b156055ea",
+    "categories/hedp-icf-laboratory-astrophysics.md": "bddfbb09491e133ac310f0d5f7ceaeead08ca47ea9359e4cf5eed59ef20bbd88",
+    "categories/laser-accelerated-beam-applications.md": "8216ea7e7be9d82156e54034e802e00c8f6d9810bccb913ba51707092dd7a459",
+    "categories/laser-plasma-acceleration.md": "571d037498b65b7babbf477878fd2997cd7befc66789a71fdd23288b82ed0eb1",
+    "categories/magnetic-fusion-and-alpha-particles.md": "7a307919e376d98c6f86284b525a43cd36b234013109a917c18a41e3a61c9f45",
+    "categories/pic-and-plasma-simulation.md": "26996a01e42b6ffb70434b0d43694d666d5809851cd042ad61571c6f929d9851",
+    "categories/strong-field-qed-radiation.md": "b7514a5e57cbb23a6a93c84a5168a63cc858ecbb4b3fd3519ad0d85332429b47",
+    "daily/2026-12-09/download_report.json": "7b838eb7495eccd32a06263ecb2257d060c8c943c95b5953de05d064cb6ad8f9",
+    "daily/2026-12-09/index.md": "9d56615c5e2d572ea3a9c1aa4d8ae8fcecd6a724c164a6f3f9f64d67d953210f",
+    "daily/2026-12-09/notes/circuits/figures/fig-01.png": "f6a2c54cc1e16750e6a2f23cef6075f8ded7e7c989f470f4b3fa59b3b2a0ad4e",
+    "daily/2026-12-09/notes/circuits/figures/fig-04.png": "3eb1338b58a0ea8fc0a9cb33b759fe62a14151adfd64010937e64df1ecfd4efd",
+    "daily/2026-12-09/notes/circuits/figures/fig-05.png": "27e76eac411c799a339765668ab940ceb9837602f543c3bb9099d0aff566a6a1",
+    "daily/2026-12-09/notes/circuits/figures/table-02.png": "d57d8295d4535e28c5fae9fc1bd15459ac51fa67dfc7e7eed87c22dec2dde5bf",
+    "daily/2026-12-09/notes/circuits/figures/table-03.png": "f7e12ce20a9f3f6a8fca849f9e4cf7e2a8c42dd28632d3435895d9eb3f2bbd70",
+    "daily/2026-12-09/notes/circuits/figures/table-07-08.png": "c906eeae8378fb0bdd42ff5f6e3841f95fc41802bb04c9e464e10b4d71269057",
+    "daily/2026-12-09/notes/circuits/figures/table-09-10.png": "178a5521da9985841d9d464872cdac10ad3351c814cb001c88a76c481af695d6",
+    "daily/2026-12-09/notes/luis-2026-demo-magnetic-sensors.md": "eaa54b442e5598e5801b5e83af27dd946ce60c99ca8d2fe4d7e60ded180413be",
+    "daily/2026-12-09/notes/ross-2026-neural-virtual-circuits.md": "3a5a06283c48abe430bad05862eee42b8c13fc1ca70023cb2f65e7723d7f6ecd",
+    "daily/2026-12-09/notes/sensors/figures/fig-04.png": "bb58369ea431eea8f9fd0326bde326741a6a7b78013cb19baed7ad0cae9f115b",
+    "daily/2026-12-09/notes/sensors/figures/fig-28-29.png": "46950014067c88bd391b4171fca6170c8636f0b25077b114e827c22506758fbc",
+    "daily/2026-12-09/notes/sensors/figures/fig-30-31.png": "111b8020188dc569f86a2fa82e85cff903de40c4995b18347a5fbb680b432522",
+    "daily/2026-12-09/notes/sensors/figures/fig-32.png": "566fdffa59a933cc33dff10486ef6a9aaf025be6462e97a4a731ec5ffc6a4eaf",
+    "daily/2026-12-09/notes/sensors/figures/table-06.png": "d6c109e522145b79036f0072e0ee23b665287ea75849a5bb941ebd18577691ae",
+    "daily/2026-12-09/notes/sensors/figures/table-07-08.png": "efb292e4bbd689447adc81b8d4dab0b4db175627e866764425339aec8a8e811f",
+    "daily/2026-12-09/pdf_validation.json": "1af808978aed52d9f2bb7ee412ae5e28c96055b5d1dd5f6847d74e1b1873e109",
+    "daily/2026-12-09/research/additional_access.json": "4c03de78ba9108467743f5ffc5332b1ec4e126b51928cbb645e60b2736186aaa",
+    "daily/2026-12-09/research/arxiv_discovery.json": "a97df4c017718cde22153a47006e5c128ae0bdf58c7e620a3aefb4ac018a4d24",
+    "daily/2026-12-09/research/code_data_metadata.json": "9c49bf1d745f4e7152065e4c7aa6f02fc033166129797759e80da1df51bc3a97",
+    "daily/2026-12-09/research/crossref_discovery.json": "42fe2bff19b007b198de1453d1f71bb7bcb0d09726a8af4396e8c90a72e86353",
+    "daily/2026-12-09/research/dedup_checks.json": "1176fe380bd9b0bcea42962e67822a7536441de0ece8c3456b6580f61b89e764",
+    "daily/2026-12-09/research/deferred_candidates.json": "dc51a55c2c107eb2e8e0c9a859d9136c67cba927a5c6bece01c68fdd43d5ae22",
+    "daily/2026-12-09/research/discovery_sources.json": "2d6ba3c4661135116a355c321277412047d0989d9316c22d8bc37f3ae54b3275",
+    "daily/2026-12-09/research/figure_manifest.json": "9700ca357b018384f46f91ecdf319393b0c8c088f3c85fa467ca027095c4a921",
+    "daily/2026-12-09/research/fulltext_access.json": "64975284741132cea83d4a753e6d97da6b8246bf9083e61be6efe4ee1c4ce1de",
+    "daily/2026-12-09/research/index_rebuild_preservation.json": "3a36f2e0f9536281da55ca4f51176ba59bd562eea34f4d3095eee2892a9a4941",
+    "daily/2026-12-09/research/initial_state.json": "cb8a8840b2affdc19330b9538c95a43cfc50b0042832dfa0ffe4118ace90a2dc",
+    "daily/2026-12-09/research/reported_table_checks.json": "1cc26e013e57498d887bf61ff96bd852d617f12541963a9240453108191b6199",
+    "daily/2026-12-09/research/retry_command_check.json": "0e0ffd44e932f43b5aab9e0d736ad73b984bab421dc6014809f21237cda6f827",
+    "daily/2026-12-09/research/selected_articles.json": "73cd80ca19f6e46a318aafc83cd029942ebe5d75fe8cbdae4a97b08b19da8cb0",
+    "daily/2026-12-09/research/selected_source_metadata.json": "886d3bf85684724e6091b63d535e7e6fb688e2539b412c9556744ecb7683f578",
+    "daily/2026-12-09/run_results.json": "851c08f80eac21cc40e5acaec5d7bd10e2cd3be192f5e5d4660c47aa9c66201d",
+    "daily/README.md": "00915abe82cfdf81ff840d5987f25c41342cd4ed9231e0a988e0fe1bc775f977",
+    "papers/10-1088-1361-6587-aec7fc/README.md": "98b0399d9cd0ded4014872c74d0371667700e8d7813dd138a926d2b273cf0259",
+    "papers/10-1088-1741-4326-aeba9a/README.md": "1be3fdb2316b42e041966fc984202447321ade432f9ca70086557a915821d42c",
+    "papers/README.md": "627f50136238a90833bd84125fa2014a7fffecd729b5bffb1a9e66d3a8c09ce8",
+    "state/daily_retry_candidates.json": "118c5284d93c6d40a95f8910149401aac5da71b13da09b482b7576156a2b2198",
+    "state/processed_articles.json": "c5515886511b8f312ea7826d8e5b2aea12b942d61867d853075e7796c0327c6a"
+  },
+  "per_markdown_counts": [
+    {
+      "path": "INDEX.md",
+      "local_links": 27,
+      "math_nodes": 0
+    },
+    {
+      "path": "README.md",
+      "local_links": 37,
+      "math_nodes": 12
+    },
+    {
+      "path": "TODO.md",
+      "local_links": 0,
+      "math_nodes": 16
+    },
+    {
+      "path": "categories/README.md",
+      "local_links": 9,
+      "math_nodes": 0
+    },
+    {
+      "path": "categories/ai-ml-plasma-physics.md",
+      "local_links": 126,
+      "math_nodes": 0
+    },
+    {
+      "path": "categories/experimental-platforms-diagnostics.md",
+      "local_links": 271,
+      "math_nodes": 4
+    },
+    {
+      "path": "categories/general-plasma-and-methods.md",
+      "local_links": 134,
+      "math_nodes": 0
+    },
+    {
+      "path": "categories/hedp-icf-laboratory-astrophysics.md",
+      "local_links": 170,
+      "math_nodes": 1
+    },
+    {
+      "path": "categories/laser-accelerated-beam-applications.md",
+      "local_links": 212,
+      "math_nodes": 4
+    },
+    {
+      "path": "categories/laser-plasma-acceleration.md",
+      "local_links": 228,
+      "math_nodes": 0
+    },
+    {
+      "path": "categories/magnetic-fusion-and-alpha-particles.md",
+      "local_links": 83,
+      "math_nodes": 0
+    },
+    {
+      "path": "categories/pic-and-plasma-simulation.md",
+      "local_links": 343,
+      "math_nodes": 3
+    },
+    {
+      "path": "categories/strong-field-qed-radiation.md",
+      "local_links": 93,
+      "math_nodes": 0
+    },
+    {
+      "path": "daily/2026-12-09/index.md",
+      "local_links": 21,
+      "math_nodes": 0
+    },
+    {
+      "path": "daily/2026-12-09/notes/luis-2026-demo-magnetic-sensors.md",
+      "local_links": 7,
+      "math_nodes": 0
+    },
+    {
+      "path": "daily/2026-12-09/notes/ross-2026-neural-virtual-circuits.md",
+      "local_links": 10,
+      "math_nodes": 5
+    },
+    {
+      "path": "daily/README.md",
+      "local_links": 398,
+      "math_nodes": 0
+    },
+    {
+      "path": "papers/10-1088-1361-6587-aec7fc/README.md",
+      "local_links": 5,
+      "math_nodes": 0
+    },
+    {
+      "path": "papers/10-1088-1741-4326-aeba9a/README.md",
+      "local_links": 5,
+      "math_nodes": 0
+    },
+    {
+      "path": "papers/README.md",
+      "local_links": 629,
+      "math_nodes": 6
+    }
+  ],
+  "publication_stage": "pre-commit static audit; push parity recorded in automation memory after actual push"
+}

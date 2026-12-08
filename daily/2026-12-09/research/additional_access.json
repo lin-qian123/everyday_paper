@@ -1,0 +1,392 @@
+[
+  {
+    "key": "circuits-arxiv",
+    "url": "https://arxiv.org/abs/2605.14939",
+    "status": 200,
+    "final_url": "https://arxiv.org/abs/2605.14939",
+    "fetched_at": "2026-12-09T07:07:09.303652+08:00",
+    "text": "[2605.14939] Real-time virtual circuits for plasma shape control via neural network emulators Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Physics > Plasma Physics arXiv:2605.14939 (physics) [Submitted on 14 May 2026 ( v1 ), last revised 2 Nov 2026 (this version, v3)] Title: Real-time virtual circuits for plasma shape control via neural network emulators Authors: Alasdair Ross , George K. Holt , Kamran Pentland , Adriano Agnello , Nicola C. Amorisco , Pedro Cavestany , Aran Garrod , Timothy Nunn , Charles Vincent , Graham McArdle View a PDF of the paper titled Real-time virtual circuits for plasma shape control via neural network emulators, by Alasdair Ross and 9 other authors View PDF HTML (experimental) Abstract: Reliable position and shape control in tokamak plasmas requires accurate real-time regulation of several strongly coupled shape parameters. The control vectors that disentangle these couplings, referred to as \\textit{virtual circuits} (VCs), enable independent shape parameter control for a specific Grad--Shafranov (GS) equilibrium. Numerical calculation of VCs is not currently feasible in real time, therefore VCs are usually computed prior to each experiment, using a small number of reference GS equilibria sampled along the desired scenario trajectory, with each VC used to control the plasma within a preset time interval. While effective near the reference equilibrium, this approach can lead to degraded performance as the plasma departs from the reference equilibrium and/or from the desired trajectory, and it complicates the design of robust control strategies for rapidly evolving plasma configurations. In this paper, we construct neural-network-based emulators of plasma shape parameters from which VCs can be derived, to provide the MAST Upgrade (MAST-U) plasma control system with state-aware VCs in real-time. To do this, we develop an extensive library of over a million simulated GS equilibria, covering a substantial portion of the MAST-U operational space. These emulators provide differentiable functions whose gradients can be rapidly computed, enabling the derivation of accurate VCs for real-time shape control. We perform extensive verification of the emulated VCs by testing whether they disentangle the control problem. The neural-network-based approach delivers high accuracy and orthogonality across a diverse range of equilibria. This work establishes the physical validity of emulated VCs as a scalable and general alternative to schedules of precomputed VCs. Comments: V3: Updates after peer review comments. Added new figure 5, and Table 5. Text clarifications in all sections Subjects: Plasma Physics (physics.plasm-ph) ; Machine Learning (cs.LG) Cite as: arXiv:2605.14939 [physics.plasm-ph] (or arXiv:2605.14939v3 [physics.plasm-ph] for this version) https://doi.org/10.48550/arXiv.2605.14939 Focus to learn more arXiv-issued DOI via DataCite Submission history From: Alasdair Ross [ view email ] [v1] Thu, 14 May 2026 15:15:43 UTC (8,436 KB) [v2] Wed, 1 Jul 2026 15:14:47 UTC (6,975 KB) [v3] Mon, 2 Nov 2026 17:53:53 UTC (7,057 KB) Full-text links: Access Paper: View a PDF of the paper titled Real-time virtual circuits for plasma shape control via neural network emulators, by Alasdair Ross and 9 other authors View PDF HTML (experimental) TeX Source view license Current browse context: physics.plasm-ph < prev | next > new | recent | 2026-05 Change to browse by: cs cs.LG physics References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? ) We gratefully acknowledge support from our major funders , member institutions , ,\n        and all contributors. About · Help · Contact · Subscribe · Copyright · Privacy · Accessibility · Operational Status (opens in new tab)",
+    "meta": [
+      {
+        "name": "citation_title",
+        "content": "Real-time virtual circuits for plasma shape control via neural network emulators"
+      },
+      {
+        "name": "citation_author",
+        "content": "Ross, Alasdair"
+      },
+      {
+        "name": "citation_author",
+        "content": "Holt, George K."
+      },
+      {
+        "name": "citation_author",
+        "content": "Pentland, Kamran"
+      },
+      {
+        "name": "citation_author",
+        "content": "Agnello, Adriano"
+      },
+      {
+        "name": "citation_author",
+        "content": "Amorisco, Nicola C."
+      },
+      {
+        "name": "citation_author",
+        "content": "Cavestany, Pedro"
+      },
+      {
+        "name": "citation_author",
+        "content": "Garrod, Aran"
+      },
+      {
+        "name": "citation_author",
+        "content": "Nunn, Timothy"
+      },
+      {
+        "name": "citation_author",
+        "content": "Vincent, Charles"
+      },
+      {
+        "name": "citation_author",
+        "content": "McArdle, Graham"
+      },
+      {
+        "name": "citation_date",
+        "content": "2026/05/14"
+      },
+      {
+        "name": "citation_online_date",
+        "content": "2026/11/02"
+      },
+      {
+        "name": "citation_pdf_url",
+        "content": "https://arxiv.org/pdf/2605.14939"
+      },
+      {
+        "name": "citation_arxiv_id",
+        "content": "2605.14939"
+      },
+      {
+        "name": "citation_abstract",
+        "content": "Reliable position and shape control in tokamak plasmas requires accurate real-time regulation of several strongly coupled shape parameters. The control vectors that disentangle these couplings, referred to as \\textit{virtual circuits} (VCs), enable independent shape parameter control for a specific Grad--Shafranov (GS) equilibrium. Numerical calculation of VCs is not currently feasible in real time, therefore VCs are usually computed prior to each experiment, using a small number of reference GS equilibria sampled along the desired scenario trajectory, with each VC used to control the plasma within a preset time interval. While effective near the reference equilibrium, this approach can lead to degraded performance as the plasma departs from the reference equilibrium and/or from the desired trajectory, and it complicates the design of robust control strategies for rapidly evolving plasma configurations. In this paper, we construct neural-network-based emulators of plasma shape parameters from which VCs can be derived, to provide the MAST Upgrade (MAST-U) plasma control system with state-aware VCs in real-time. To do this, we develop an extensive library of over a million simulated GS equilibria, covering a substantial portion of the MAST-U operational space. These emulators provide differentiable functions whose gradients can be rapidly computed, enabling the derivation of accurate VCs for real-time shape control. We perform extensive verification of the emulated VCs by testing whether they disentangle the control problem. The neural-network-based approach delivers high accuracy and orthogonality across a diverse range of equilibria. This work establishes the physical validity of emulated VCs as a scalable and general alternative to schedules of precomputed VCs."
+      }
+    ]
+  },
+  {
+    "key": "circuits-data",
+    "url": "https://api.datacite.org/dois/10.14468/rrbr-vf87",
+    "status": 200,
+    "final_url": "https://api.datacite.org/dois/10.14468/rrbr-vf87",
+    "fetched_at": "2026-12-09T07:07:11.201801+08:00",
+    "json": {
+      "data": {
+        "id": "10.14468/rrbr-vf87",
+        "type": "dois",
+        "attributes": {
+          "doi": "10.14468/rrbr-vf87",
+          "prefix": "10.14468",
+          "suffix": "rrbr-vf87",
+          "identifiers": [
+            {
+              "identifier": "7aa2fb08ea2744f037995871252df90f8de11197",
+              "identifierType": "sha1"
+            }
+          ],
+          "alternateIdentifiers": [
+            {
+              "alternateIdentifierType": "sha1",
+              "alternateIdentifier": "7aa2fb08ea2744f037995871252df90f8de11197"
+            }
+          ],
+          "creators": [
+            {
+              "name": "Holt K",
+              "nameType": "Personal",
+              "givenName": "George",
+              "familyName": "Holt",
+              "affiliation": [
+                "United Kingdom Atomic Energy Authority (UKAEA)"
+              ],
+              "nameIdentifiers": [
+                {
+                  "schemeUri": "https://orcid.org",
+                  "nameIdentifier": "https://orcid.org/0000-0001-6814-9117",
+                  "nameIdentifierScheme": "ORCID"
+                }
+              ]
+            }
+          ],
+          "titles": [
+            {
+              "title": "Data used for neural network optimisation for the paper: \\\"Real-time virtual circuits for plasma shape control via neural network emulators\\\""
+            }
+          ],
+          "publisher": "United Kingdom Atomic Energy Authority (UKAEA)",
+          "container": {},
+          "publicationYear": 2026,
+          "subjects": [],
+          "contributors": [
+            {
+              "name": "Alasdair Ross",
+              "nameType": "Personal",
+              "affiliation": [
+                "STFC Hartree Centre"
+              ],
+              "contributorType": "Researcher",
+              "nameIdentifiers": [
+                {
+                  "schemeUri": "https://orcid.org",
+                  "nameIdentifier": "ORCID",
+                  "nameIdentifierScheme": "ORCID"
+                }
+              ]
+            },
+            {
+              "name": "Kamran Pentland",
+              "nameType": "Personal",
+              "affiliation": [
+                "United Kingdom Atomic Energy Authority (UKAEA)"
+              ],
+              "contributorType": "Researcher",
+              "nameIdentifiers": [
+                {
+                  "schemeUri": "https://orcid.org",
+                  "nameIdentifier": "ORCID",
+                  "nameIdentifierScheme": "ORCID"
+                }
+              ]
+            },
+            {
+              "name": "Adriano Agnello",
+              "nameType": "Personal",
+              "affiliation": [
+                "STFC Hartree Centre"
+              ],
+              "contributorType": "Researcher",
+              "nameIdentifiers": [
+                {
+                  "schemeUri": "https://orcid.org",
+                  "nameIdentifier": "ORCID",
+                  "nameIdentifierScheme": "ORCID"
+                }
+              ]
+            },
+            {
+              "name": "Nicola C Amorisco",
+              "nameType": "Personal",
+              "affiliation": [
+                "United Kingdom Atomic Energy Authority (UKAEA)"
+              ],
+              "contributorType": "Researcher",
+              "nameIdentifiers": []
+            },
+            {
+              "name": "Pedro Cavestany",
+              "nameType": "Personal",
+              "affiliation": [
+                "STFC Hartree Centre"
+              ],
+              "contributorType": "Researcher",
+              "nameIdentifiers": []
+            },
+            {
+              "name": "Aran Garrod",
+              "nameType": "Personal",
+              "affiliation": [
+                "STFC Hartree Centre"
+              ],
+              "contributorType": "Researcher",
+              "nameIdentifiers": []
+            },
+            {
+              "name": "Timothy Nunn",
+              "nameType": "Personal",
+              "affiliation": [
+                "United Kingdom Atomic Energy Authority (UKAEA)"
+              ],
+              "contributorType": "Researcher",
+              "nameIdentifiers": [
+                {
+                  "schemeUri": "https://orcid.org",
+                  "nameIdentifier": "ORCID",
+                  "nameIdentifierScheme": "ORCID"
+                }
+              ]
+            },
+            {
+              "name": "Charles Vincent",
+              "nameType": "Personal",
+              "affiliation": [
+                "United Kingdom Atomic Energy Authority (UKAEA)"
+              ],
+              "contributorType": "Researcher",
+              "nameIdentifiers": [
+                {
+                  "schemeUri": "https://orcid.org",
+                  "nameIdentifier": "ORCID",
+                  "nameIdentifierScheme": "ORCID"
+                }
+              ]
+            },
+            {
+              "name": "Graham McArdle",
+              "nameType": "Personal",
+              "affiliation": [
+                "United Kingdom Atomic Energy Authority (UKAEA)"
+              ],
+              "contributorType": "Researcher",
+              "nameIdentifiers": [
+                {
+                  "schemeUri": "https://orcid.org",
+                  "nameIdentifier": "ORCID",
+                  "nameIdentifierScheme": "ORCID"
+                }
+              ]
+            }
+          ],
+          "dates": [],
+          "language": "en",
+          "types": {
+            "ris": "DATA",
+            "bibtex": "misc",
+            "citeproc": "dataset",
+            "schemaOrg": "Dataset",
+            "resourceType": "Dataset",
+            "resourceTypeGeneral": "Dataset"
+          },
+          "relatedIdentifiers": [],
+          "relatedItems": [],
+          "sizes": [
+            "417834688"
+          ],
+          "formats": [
+            "Comma Separated Values, text/csv"
+          ],
+          "version": "0",
+          "rightsList": [
+            {
+              "rights": "Creative Commons Attribution Non Commercial Share Alike 4.0 International",
+              "rightsUri": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode",
+              "schemeUri": "https://spdx.org/licenses/",
+              "rightsIdentifier": "cc-by-nc-sa-4.0",
+              "rightsIdentifierScheme": "SPDX"
+            },
+            {
+              "rights": "Access to the data resource is open."
+            }
+          ],
+          "descriptions": [
+            {
+              "description": "Mapping from symbols used in paper to column names in data table\nI_shape: (PX_current, P4_current, P5_current, D1_current, D2_current, D3_current, Dp_current, D5_current, D6_current, D7_current)\nI_solenoid: Solenoid_current\nI_vert: P6_current\nI_p: Ip\nalpha_0: alpha_0\nalpha_1: alpha_1\nbeta_0: beta_0\nbeta_1: beta_1\nR_in: smooth_R_in_PXPS\nR_out: R_out_PXPS\nR_X: Rx_lower_PXPS\nZ_X: Zx_lower_PXPS\nR_strike: R_strike_unified_PXPS\nR_nose: smooth_nose_gap_PXPS\nS_gap: smooth_square_gap_PXPS",
+              "descriptionType": "TechnicalInfo"
+            },
+            {
+              "description": "Programme Area:Plasma Science",
+              "descriptionType": "Other"
+            }
+          ],
+          "geoLocations": [],
+          "fundingReferences": [
+            {
+              "awardUri": "https://gtr.ukri.org/projects?ref=EP%2FW006839%2F1",
+              "schemeUri": "https://ror.org",
+              "awardTitle": "UKAEA / EPSRC Fusion Grant 2022/27",
+              "funderName": "Engineering and Physical Sciences Research Council (EPSRC)",
+              "awardNumber": "EP/W006839/1",
+              "funderIdentifier": "https://ror.org/0439y7842",
+              "funderIdentifierType": "ROR"
+            }
+          ],
+          "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjQvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC4xNDQ2OC9SUkJSLVZGODc8L2lkZW50aWZpZXI+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJEYXRhc2V0Ij5EYXRhc2V0PC9yZXNvdXJjZVR5cGU+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkhvbHQgSzwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+R2VvcmdlPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkhvbHQ8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmcvIj5odHRwczovL29yY2lkLm9yZy8wMDAwLTAwMDEtNjgxNC05MTE3PC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzAzNjFid3g2NCIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnLyI+VW5pdGVkIEtpbmdkb20gQXRvbWljIEVuZXJneSBBdXRob3JpdHkgKFVLQUVBKTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlPkRhdGEgdXNlZCBmb3IgbmV1cmFsIG5ldHdvcmsgb3B0aW1pc2F0aW9uIGZvciB0aGUgcGFwZXI6IFwiUmVhbC10aW1lIHZpcnR1YWwgY2lyY3VpdHMgZm9yIHBsYXNtYSBzaGFwZSBjb250cm9sIHZpYSBuZXVyYWwgbmV0d29yayBlbXVsYXRvcnNcIjwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5Vbml0ZWQgS2luZ2RvbSBBdG9taWMgRW5lcmd5IEF1dGhvcml0eSAoVUtBRUEpPC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDI2PC9wdWJsaWNhdGlvblllYXI+CiAgPGNvbnRyaWJ1dG9ycz4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IlJlc2VhcmNoZXIiPgogICAgICA8Y29udHJpYnV0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+QWxhc2RhaXIgUm9zczwvY29udHJpYnV0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lLz4KICAgICAgPGZhbWlseU5hbWUvPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnLyI+T1JDSUQ8L25hbWVJZGVudGlmaWVyPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDU3ZzIwejYxIiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmcvIj5TVEZDIEhhcnRyZWUgQ2VudHJlPC9hZmZpbGlhdGlvbj4KICAgIDwvY29udHJpYnV0b3I+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJSZXNlYXJjaGVyIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkthbXJhbiBQZW50bGFuZDwvY29udHJpYnV0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lLz4KICAgICAgPGZhbWlseU5hbWUvPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnLyI+T1JDSUQ8L25hbWVJZGVudGlmaWVyPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDM2MWJ3eDY0IiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmcvIj5Vbml0ZWQgS2luZ2RvbSBBdG9taWMgRW5lcmd5IEF1dGhvcml0eSAoVUtBRUEpPC9hZmZpbGlhdGlvbj4KICAgIDwvY29udHJpYnV0b3I+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJSZXNlYXJjaGVyIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkFkcmlhbm8gQWduZWxsbzwvY29udHJpYnV0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lLz4KICAgICAgPGZhbWlseU5hbWUvPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnLyI+T1JDSUQ8L25hbWVJZGVudGlmaWVyPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDU3ZzIwejYxIiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmcvIj5TVEZDIEhhcnRyZWUgQ2VudHJlPC9hZmZpbGlhdGlvbj4KICAgIDwvY29udHJpYnV0b3I+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJSZXNlYXJjaGVyIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPk5pY29sYSBDIEFtb3Jpc2NvPC9jb250cmlidXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWUvPgogICAgICA8ZmFtaWx5TmFtZS8+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wMzYxYnd4NjQiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIiBzY2hlbWVVUkk9Imh0dHBzOi8vcm9yLm9yZy8iPlVuaXRlZCBLaW5nZG9tIEF0b21pYyBFbmVyZ3kgQXV0aG9yaXR5IChVS0FFQSk8L2FmZmlsaWF0aW9uPgogICAgPC9jb250cmlidXRvcj4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IlJlc2VhcmNoZXIiPgogICAgICA8Y29udHJpYnV0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+UGVkcm8gQ2F2ZXN0YW55PC9jb250cmlidXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWUvPgogICAgICA8ZmFtaWx5TmFtZS8+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wNTdnMjB6NjEiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIiBzY2hlbWVVUkk9Imh0dHBzOi8vcm9yLm9yZy8iPlNURkMgSGFydHJlZSBDZW50cmU8L2FmZmlsaWF0aW9uPgogICAgPC9jb250cmlidXRvcj4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IlJlc2VhcmNoZXIiPgogICAgICA8Y29udHJpYnV0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+QXJhbiBHYXJyb2Q8L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZS8+CiAgICAgIDxmYW1pbHlOYW1lLz4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzA1N2cyMHo2MSIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnLyI+U1RGQyBIYXJ0cmVlIENlbnRyZTwvYWZmaWxpYXRpb24+CiAgICA8L2NvbnRyaWJ1dG9yPgogICAgPGNvbnRyaWJ1dG9yIGNvbnRyaWJ1dG9yVHlwZT0iUmVzZWFyY2hlciI+CiAgICAgIDxjb250cmlidXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5UaW1vdGh5IE51bm48L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZS8+CiAgICAgIDxmYW1pbHlOYW1lLz4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZy8iPk9SQ0lEPC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzAzNjFid3g2NCIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnLyI+VW5pdGVkIEtpbmdkb20gQXRvbWljIEVuZXJneSBBdXRob3JpdHkgKFVLQUVBKTwvYWZmaWxpYXRpb24+CiAgICA8L2NvbnRyaWJ1dG9yPgogICAgPGNvbnRyaWJ1dG9yIGNvbnRyaWJ1dG9yVHlwZT0iUmVzZWFyY2hlciI+CiAgICAgIDxjb250cmlidXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5DaGFybGVzIFZpbmNlbnQ8L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZS8+CiAgICAgIDxmYW1pbHlOYW1lLz4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZy8iPk9SQ0lEPC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzAzNjFid3g2NCIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnLyI+VW5pdGVkIEtpbmdkb20gQXRvbWljIEVuZXJneSBBdXRob3JpdHkgKFVLQUVBKTwvYWZmaWxpYXRpb24+CiAgICA8L2NvbnRyaWJ1dG9yPgogICAgPGNvbnRyaWJ1dG9yIGNvbnRyaWJ1dG9yVHlwZT0iUmVzZWFyY2hlciI+CiAgICAgIDxjb250cmlidXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5HcmFoYW0gTWNBcmRsZTwvY29udHJpYnV0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lLz4KICAgICAgPGZhbWlseU5hbWUvPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnLyI+T1JDSUQ8L25hbWVJZGVudGlmaWVyPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDM2MWJ3eDY0IiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmcvIj5Vbml0ZWQgS2luZ2RvbSBBdG9taWMgRW5lcmd5IEF1dGhvcml0eSAoVUtBRUEpPC9hZmZpbGlhdGlvbj4KICAgIDwvY29udHJpYnV0b3I+CiAgPC9jb250cmlidXRvcnM+CiAgPGFsdGVybmF0ZUlkZW50aWZpZXJzPgogICAgPGFsdGVybmF0ZUlkZW50aWZpZXIgYWx0ZXJuYXRlSWRlbnRpZmllclR5cGU9InNoYTEiPjdhYTJmYjA4ZWEyNzQ0ZjAzNzk5NTg3MTI1MmRmOTBmOGRlMTExOTc8L2FsdGVybmF0ZUlkZW50aWZpZXI+CiAgPC9hbHRlcm5hdGVJZGVudGlmaWVycz4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnktbmMtc2EvNC4wL2xlZ2FsY29kZSIgcmlnaHRzSWRlbnRpZmllcj0iQ0MgQlktTkMtU0EgNC4wIiByaWdodHNJZGVudGlmaWVyU2NoZW1lPSJTUERYIiBzY2hlbWVVUkk9Imh0dHBzOi8vc3BkeC5vcmcvbGljZW5zZXMvIj5DcmVhdGl2ZSBDb21tb25zIEF0dHJpYnV0aW9uLU5vbkNvbW1lcmNpYWwtU2hhcmVBbGlrZSA0LjAgSW50ZXJuYXRpb25hbDwvcmlnaHRzPgogICAgPHJpZ2h0cz5BY2Nlc3MgdG8gdGhlIGRhdGEgcmVzb3VyY2UgaXMgb3Blbi48L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IlRlY2huaWNhbEluZm8iPk1hcHBpbmcgZnJvbSBzeW1ib2xzIHVzZWQgaW4gcGFwZXIgdG8gY29sdW1uIG5hbWVzIGluIGRhdGEgdGFibGUKSV9zaGFwZTogKFBYX2N1cnJlbnQsIFA0X2N1cnJlbnQsIFA1X2N1cnJlbnQsIEQxX2N1cnJlbnQsIEQyX2N1cnJlbnQsIEQzX2N1cnJlbnQsIERwX2N1cnJlbnQsIEQ1X2N1cnJlbnQsIEQ2X2N1cnJlbnQsIEQ3X2N1cnJlbnQpCklfc29sZW5vaWQ6IFNvbGVub2lkX2N1cnJlbnQKSV92ZXJ0OiBQNl9jdXJyZW50CklfcDogSXAKYWxwaGFfMDogYWxwaGFfMAphbHBoYV8xOiBhbHBoYV8xCmJldGFfMDogYmV0YV8wCmJldGFfMTogYmV0YV8xClJfaW46IHNtb290aF9SX2luX1BYUFMKUl9vdXQ6IFJfb3V0X1BYUFMKUl9YOiBSeF9sb3dlcl9QWFBTClpfWDogWnhfbG93ZXJfUFhQUwpSX3N0cmlrZTogUl9zdHJpa2VfdW5pZmllZF9QWFBTClJfbm9zZTogc21vb3RoX25vc2VfZ2FwX1BYUFMKU19nYXA6IHNtb290aF9zcXVhcmVfZ2FwX1BYUFM8L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iT3RoZXIiPlByb2dyYW1tZSBBcmVhOlBsYXNtYSBTY2llbmNlPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KICA8ZnVuZGluZ1JlZmVyZW5jZXM+CiAgICA8ZnVuZGluZ1JlZmVyZW5jZT4KICAgICAgPGZ1bmRlck5hbWU+RW5naW5lZXJpbmcgYW5kIFBoeXNpY2FsIFNjaWVuY2VzIFJlc2VhcmNoIENvdW5jaWwgKEVQU1JDKTwvZnVuZGVyTmFtZT4KICAgICAgPGZ1bmRlcklkZW50aWZpZXIgZnVuZGVySWRlbnRpZmllclR5cGU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmciPmh0dHBzOi8vcm9yLm9yZy8wNDM5eTc4NDI8L2Z1bmRlcklkZW50aWZpZXI+CiAgICAgIDxhd2FyZE51bWJlciBhd2FyZFVSST0iaHR0cHM6Ly9ndHIudWtyaS5vcmcvcHJvamVjdHM/cmVmPUVQJTJGVzAwNjgzOSUyRjEiPkVQL1cwMDY4MzkvMTwvYXdhcmROdW1iZXI+CiAgICAgIDxhd2FyZFRpdGxlPlVLQUVBIC8gRVBTUkMgRnVzaW9uIEdyYW50IDIwMjIvMjc8L2F3YXJkVGl0bGU+CiAgICA8L2Z1bmRpbmdSZWZlcmVuY2U+CiAgPC9mdW5kaW5nUmVmZXJlbmNlcz4KICA8c2l6ZXM+CiAgICA8c2l6ZT40MTc4MzQ2ODg8L3NpemU+CiAgPC9zaXplcz4KICA8Zm9ybWF0cz4KICAgIDxmb3JtYXQ+Q29tbWEgU2VwYXJhdGVkIFZhbHVlcywgdGV4dC9jc3Y8L2Zvcm1hdD4KICA8L2Zvcm1hdHM+CiAgPHZlcnNpb24vPgo8L3Jlc291cmNlPg==",
+          "url": "https://opendata.ukaea.uk/doi/?id=rrbr-vf87&br=REGISTER",
+          "contentUrl": null,
+          "metadataVersion": 4,
+          "schemaVersion": "http://datacite.org/schema/kernel-4",
+          "source": "mds",
+          "isActive": true,
+          "state": "findable",
+          "reason": null,
+          "viewCount": 0,
+          "viewsOverTime": [],
+          "downloadCount": 0,
+          "downloadsOverTime": [],
+          "referenceCount": 0,
+          "citationCount": 0,
+          "citationsOverTime": [],
+          "partCount": 0,
+          "partOfCount": 0,
+          "versionCount": 0,
+          "versionOfCount": 0,
+          "created": "2026-10-22T09:30:28.000Z",
+          "registered": "2026-10-22T09:42:06.000Z",
+          "published": "2026",
+          "updated": "2026-10-22T09:42:06.000Z"
+        },
+        "relationships": {
+          "client": {
+            "data": {
+              "id": "mykg.vnpmwf",
+              "type": "clients"
+            }
+          },
+          "provider": {
+            "data": {
+              "id": "mykg",
+              "type": "providers"
+            }
+          },
+          "media": {
+            "data": {
+              "id": "10.14468/rrbr-vf87",
+              "type": "media"
+            }
+          },
+          "references": {
+            "data": []
+          },
+          "citations": {
+            "data": []
+          },
+          "parts": {
+            "data": []
+          },
+          "partOf": {
+            "data": []
+          },
+          "versions": {
+            "data": []
+          },
+          "versionOf": {
+            "data": []
+          }
+        }
+      }
+    }
+  },
+  {
+    "key": "betatron-hal",
+    "url": "https://api.archives-ouvertes.fr/search/?q=title_t:%22Laser-driven%20high-flux%20and%20high%20efficiency%20betatron%20radiation%20in%20parabolic%20plasma%20channel%22&rows=5&fl=title_s,doiId_s,uri_s,fileMain_s",
+    "status": 200,
+    "final_url": "https://api.archives-ouvertes.fr/search/?q=title_t:%22Laser-driven%20high-flux%20and%20high%20efficiency%20betatron%20radiation%20in%20parabolic%20plasma%20channel%22&rows=5&fl=title_s,doiId_s,uri_s,fileMain_s",
+    "fetched_at": "2026-12-09T07:07:12.731621+08:00",
+    "json": {
+      "response": {
+        "numFound": 0,
+        "start": 0,
+        "maxScore": 0.0,
+        "numFoundExact": true,
+        "docs": []
+      }
+    }
+  },
+  {
+    "key": "betatron-partner",
+    "url": "https://pst.hfcas.ac.cn/article/cstr/32219.14.2058-6272/ae9f33",
+    "error": "SSLError CERTIFICATE_VERIFY_FAILED: Hostname mismatch, certificate is not valid for pst.hfcas.ac.cn",
+    "certificate_verification_disabled": false,
+    "web_open_result": "Tool inaccessible; indexed partner search excerpt available",
+    "indexed_partner_version": "Corrected proof; historical accepted08-26/available08-27; actual fulltext not acquired",
+    "bounded_web_title_search": "No verified same-work author PDF found in returned results"
+  }
+]

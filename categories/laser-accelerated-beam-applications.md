@@ -2,11 +2,12 @@
 
 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。
 
-- 当前收录：175 篇
-- 索引更新时间：2026-12-08
+- 当前收录：176 篇
+- 索引更新时间：2026-12-09
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-09 | [Neutronics characterisation of the radiation environment for the qualification of magnetic sensors on DEMO](../papers/10-1088-1741-4326-aeba9a/README.md) | Nuclear Fusion 67 (2027) 026026 | [笔记](../daily/2026-12-09/notes/luis-2026-demo-magnetic-sensors.md) |
 | 2026-12-07 | [Implementation of spin- and polarisation-resolved QED processes in the particle-in-cell code EPOCH](../papers/arxiv-2612-03815/README.md) | arXiv preprint (not peer reviewed) | [笔记](../daily/2026-12-07/notes/chen-2026-epoch-qed.md) |
 | 2026-12-06 | [IRMA: thermal neutron scattering data and instrument spectra from first principles and machine-learned potentials](../papers/10-1038-s41524-026-02399-x/README.md) | npj Computational Materials | [笔记](../daily/2026-12-06/notes/ramic-2026-irma.md) |
 | 2026-12-05 | [Beam intensity and quality predictions for laser-accelerated ions after capture and transport](../papers/10-1103-p6rk-st6c/README.md) | Physical Review Accelerators and Beams | [笔记](../daily/2026-12-05/notes/dewitt-2026-ion-transport.md) |

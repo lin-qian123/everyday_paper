@@ -1,0 +1,2468 @@
+[
+  {
+    "doi": "10.1088/1741-4326/aeba9a",
+    "crossref": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "date-time": "2026-12-08T14:03:49Z",
+        "timestamp": 1796738629833,
+        "version": "4.11.3"
+      },
+      "reference-count": 44,
+      "publisher": "IOP Publishing",
+      "issue": "2",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                8
+              ]
+            ],
+            "date-time": "2026-12-08T00:00:00Z",
+            "timestamp": 1796688000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                8
+              ]
+            ],
+            "date-time": "2026-12-08T00:00:00Z",
+            "timestamp": 1796688000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "funder": [
+        {
+          "name": "Fundação para a Ciência e a Tecnologia",
+          "award": [
+            "LA/P/0061/2020"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "LA/P/0061/2020"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/00snfqn58",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "Euratom Research and Training Programme",
+          "award": [
+            "101052200"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "101052200"
+              ]
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "iopscience.iop.org"
+        ],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Nucl. Fusion"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2027,
+            2,
+            1
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Magnetic sensors are a primary diagnostic tool for plasma control on DEMO, required to measure the local distribution of magnetic fields at multiple positions. As these sensors must be located between the BB and the VV, they will be exposed to a harsh radiation environment, with neutron fluences expected to exceed those of ITER by up to an order of magnitude. This paper presents a comprehensive assessment of the radiation environment at the expected locations of magnetic sensors on DEMO, for both the HCPB and WCLL BB configurations. MCNP simulations were performed using heterogeneous reference models of both blankets. Neutron and gamma fluxes, nuclear heat loads, dose rates and displacements per atom were estimated at 60 in-vessel and 60 ex-vessel positions, distributed poloidally around the plasma. The HCPB configuration produces a maximum in-vessel neutron flux of\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:mn>3.6</mml:mn>\n                          <mml:mo>×</mml:mo>\n                          <mml:msup>\n                            <mml:mn>10</mml:mn>\n                            <mml:mrow>\n                              <mml:mn>13</mml:mn>\n                            </mml:mrow>\n                          </mml:msup>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:mrow>\n                            <mml:mrow>\n                              <mml:mtext mathvariant=\"italic\">n</mml:mtext>\n                              <mml:mstyle scriptlevel=\"0\"/>\n                              <mml:msup>\n                                <mml:mi>cm</mml:mi>\n                                <mml:mrow>\n                                  <mml:mo>−</mml:mo>\n                                  <mml:mn>2</mml:mn>\n                                </mml:mrow>\n                              </mml:msup>\n                              <mml:mstyle scriptlevel=\"0\"/>\n                              <mml:msup>\n                                <mml:mi mathvariant=\"normal\">s</mml:mi>\n                                <mml:mrow>\n                                  <mml:mo>−</mml:mo>\n                                  <mml:mn>1</mml:mn>\n                                </mml:mrow>\n                              </mml:msup>\n                            </mml:mrow>\n                          </mml:mrow>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    at the equatorial inboard positions, a factor 18 higher than the WCLL value at the same location. The WCLL maximum in-vessel neutron flux is\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:mn>8.6</mml:mn>\n                          <mml:mo>×</mml:mo>\n                          <mml:msup>\n                            <mml:mn>10</mml:mn>\n                            <mml:mrow>\n                              <mml:mn>12</mml:mn>\n                            </mml:mrow>\n                          </mml:msup>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:mrow>\n                            <mml:mrow>\n                              <mml:mtext mathvariant=\"italic\">n</mml:mtext>\n                              <mml:mstyle scriptlevel=\"0\"/>\n                              <mml:msup>\n                                <mml:mi>cm</mml:mi>\n                                <mml:mrow>\n                                  <mml:mo>−</mml:mo>\n                                  <mml:mn>2</mml:mn>\n                                </mml:mrow>\n                              </mml:msup>\n                              <mml:mstyle scriptlevel=\"0\"/>\n                              <mml:msup>\n                                <mml:mi mathvariant=\"normal\">s</mml:mi>\n                                <mml:mrow>\n                                  <mml:mo>−</mml:mo>\n                                  <mml:mn>1</mml:mn>\n                                </mml:mrow>\n                              </mml:msup>\n                            </mml:mrow>\n                          </mml:mrow>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    , found below the divertor, where the shielding is less effective. The impact of the MS—a modular structure proposed to integrate the sensors while ensuring compatibility with RM—was also assessed, through a parametric study in which the radial thickness of the MS envelope was varied between 5 and 11 cm. Overall, the results presented in this paper establish the boundaries of the radiation environment that must be sustained by the magnetic diagnostic front-end components over the plant lifetime, and provide the quantitative neutronics basis for the irradiation testing and qualification programme required to advance the TRL of the DEMO magnetic sensors from the proof-of-concept stage to full validation in a fusion-relevant environment.\n                  </jats:p>",
+      "DOI": "10.1088/1741-4326/aeba9a",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            28
+          ]
+        ],
+        "date-time": "2026-10-28T22:48:25Z",
+        "timestamp": 1793227705000
+      },
+      "page": "026026",
+      "update-policy": "https://doi.org/10.1088/crossmark-policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 1,
+      "title": [
+        "Neutronics characterisation of the radiation environment for the qualification of magnetic sensors on DEMO"
+      ],
+      "prefix": "10.1088",
+      "volume": "67",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-8949-0402",
+          "authenticated-orcid": true,
+          "given": "R.",
+          "family": "Luís",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Instituto de Plasmas e Fusão Nuclear, Instituto Superior Técnico"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7546-0456",
+          "authenticated-orcid": true,
+          "given": "A.",
+          "family": "Quercia",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "DIETI / Consorzio CREATE, Università Federico II"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "266",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "nfaeba9abib1",
+          "doi-asserted-by": "publisher",
+          "first-page": "465",
+          "DOI": "10.1016/j.fusengdes.2018.12.092",
+          "type": "journal-article",
+          "volume": "146",
+          "author": "Biel",
+          "year": "2019",
+          "journal-title": "Fusion Eng. Des."
+        },
+        {
+          "key": "nfaeba9abib2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/1741-4326/adfc7c",
+          "type": "journal-article",
+          "volume": "65",
+          "author": "Mazon",
+          "year": "2025",
+          "journal-title": "Nucl. Fusion"
+        },
+        {
+          "key": "nfaeba9abib3",
+          "doi-asserted-by": "publisher",
+          "first-page": "699",
+          "DOI": "10.13182/FST08-A1684",
+          "type": "journal-article",
+          "volume": "53",
+          "author": "Vayakis",
+          "year": "2008",
+          "journal-title": "Fusion Sci. Technol."
+        },
+        {
+          "key": "nfaeba9abib4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/1741-4326/aeba9d",
+          "type": "journal-article",
+          "volume": "67",
+          "author": "Luís",
+          "year": "2026",
+          "journal-title": "Nucl. Fusion"
+        },
+        {
+          "key": "nfaeba9abib5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/1741-4326/ac8aad",
+          "type": "journal-article",
+          "volume": "62",
+          "author": "Quercia",
+          "year": "2022",
+          "journal-title": "Nucl. Fusion"
+        },
+        {
+          "key": "nfaeba9abib6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/1741-4326/ab1178",
+          "type": "journal-article",
+          "volume": "59",
+          "author": "Federici",
+          "year": "2019",
+          "journal-title": "Nucl. Fusion"
+        },
+        {
+          "key": "nfaeba9abib7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.fusengdes.2022.113077",
+          "type": "journal-article",
+          "volume": "177",
+          "author": "Bachmann",
+          "year": "2022",
+          "journal-title": "Fusion Eng. Des."
+        },
+        {
+          "key": "nfaeba9abib8",
+          "doi-asserted-by": "publisher",
+          "first-page": "5104",
+          "DOI": "10.3390/s23115104",
+          "type": "journal-article",
+          "volume": "23",
+          "author": "Luís",
+          "year": "2023",
+          "journal-title": "Sensors"
+        },
+        {
+          "key": "nfaeba9abib9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.fusengdes.2021.112349",
+          "type": "journal-article",
+          "volume": "167",
+          "author": "Nietiadi",
+          "year": "2021",
+          "journal-title": "Fusion Eng. Des."
+        },
+        {
+          "key": "nfaeba9abib10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/1741-4326/ad00cb",
+          "type": "journal-article",
+          "volume": "63",
+          "author": "Federici",
+          "year": "2023",
+          "journal-title": "Nucl. Fusion"
+        },
+        {
+          "key": "nfaeba9abib11",
+          "author": "Carin",
+          "year": "2024",
+          "type": "report"
+        },
+        {
+          "key": "nfaeba9abib12",
+          "doi-asserted-by": "publisher",
+          "first-page": "565",
+          "DOI": "10.3390/jne4030037",
+          "type": "journal-article",
+          "volume": "4",
+          "author": "Hernández",
+          "year": "2023",
+          "journal-title": "J. Nucl. Eng."
+        },
+        {
+          "key": "nfaeba9abib13",
+          "doi-asserted-by": "publisher",
+          "author": "Kulesza",
+          "year": "2022",
+          "DOI": "10.2172/1889957",
+          "type": "report"
+        },
+        {
+          "key": "nfaeba9abib14",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.fusengdes.2025.115133",
+          "type": "journal-article",
+          "volume": "217",
+          "author": "Villari",
+          "year": "2025",
+          "journal-title": "Fusion Eng. Des."
+        },
+        {
+          "key": "nfaeba9abib15",
+          "doi-asserted-by": "publisher",
+          "first-page": "181",
+          "DOI": "10.1140/epja/s10050-020-00141-9",
+          "type": "journal-article",
+          "volume": "56",
+          "author": "Plompen",
+          "year": "2020",
+          "journal-title": "Eur. Phys. J. A"
+        },
+        {
+          "key": "nfaeba9abib16",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.1016/j.nds.2024.01.001",
+          "type": "journal-article",
+          "volume": "193",
+          "author": "Schnabel",
+          "year": "2024",
+          "journal-title": "Nucl. Data Sheets"
+        },
+        {
+          "key": "nfaeba9abib17",
+          "article-title": "CATIA V5-6R2021 (Dassault Systèmes)",
+          "author": "",
+          "year": "2021",
+          "type": "other"
+        },
+        {
+          "key": "nfaeba9abib18",
+          "author": "",
+          "year": "2023",
+          "type": "other"
+        },
+        {
+          "key": "nfaeba9abib19",
+          "doi-asserted-by": "publisher",
+          "first-page": "2404",
+          "DOI": "10.1016/j.net.2024.01.052",
+          "type": "journal-article",
+          "volume": "56",
+          "author": "Catalán",
+          "year": "2024",
+          "journal-title": "Nucl. Eng. Technol."
+        },
+        {
+          "key": "nfaeba9abib20",
+          "doi-asserted-by": "publisher",
+          "first-page": "354",
+          "DOI": "10.1016/j.fusengdes.2017.11.004",
+          "type": "journal-article",
+          "volume": "129",
+          "author": "Iannone",
+          "year": "2018",
+          "journal-title": "Fusion Eng. Des."
+        },
+        {
+          "key": "nfaeba9abib21",
+          "doi-asserted-by": "publisher",
+          "first-page": "186",
+          "DOI": "10.17815/jlsrf-8-186",
+          "type": "journal-article",
+          "volume": "9",
+          "author": "Turisini",
+          "year": "2024",
+          "journal-title": "J. Large-Scale Res. Facilit."
+        },
+        {
+          "key": "nfaeba9abib22",
+          "article-title": "Pitagora high performance computing cluster",
+          "author": "",
+          "year": "2025",
+          "type": "other"
+        },
+        {
+          "key": "nfaeba9abib23",
+          "article-title": "INCD-UTAD high performance computing cluster",
+          "author": "",
+          "year": "2024",
+          "type": "other"
+        },
+        {
+          "key": "nfaeba9abib24",
+          "article-title": "Python 3 language reference",
+          "author": "",
+          "year": "2024",
+          "type": "other"
+        },
+        {
+          "key": "nfaeba9abib25",
+          "author": "Pereslavtsev",
+          "year": "2019",
+          "type": "report"
+        },
+        {
+          "key": "nfaeba9abib26",
+          "doi-asserted-by": "publisher",
+          "first-page": "563",
+          "DOI": "10.1016/j.fusengdes.2019.01.023",
+          "type": "journal-article",
+          "volume": "146",
+          "author": "Pereslavtsev",
+          "year": "2019",
+          "journal-title": "Fusion Eng. Des."
+        },
+        {
+          "key": "nfaeba9abib27",
+          "author": "Moro",
+          "year": "2019",
+          "type": "report"
+        },
+        {
+          "key": "nfaeba9abib28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.fusengdes.2021.112514",
+          "type": "journal-article",
+          "volume": "168",
+          "author": "Moro",
+          "year": "2021",
+          "journal-title": "Fusion Eng. Des."
+        },
+        {
+          "key": "nfaeba9abib29",
+          "author": "Fischer",
+          "year": "2021",
+          "type": "report"
+        },
+        {
+          "key": "nfaeba9abib30",
+          "doi-asserted-by": "publisher",
+          "first-page": "50",
+          "DOI": "10.1016/0029-5493(75)90035-7",
+          "type": "journal-article",
+          "volume": "33",
+          "author": "Norgett",
+          "year": "1975",
+          "journal-title": "Nucl. Eng. Des."
+        },
+        {
+          "key": "nfaeba9abib31",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1051/epjconf/201817002008",
+          "type": "journal-article",
+          "volume": "170",
+          "author": "Vermeeren",
+          "year": "2018"
+        },
+        {
+          "key": "nfaeba9abib32",
+          "author": "Mosher",
+          "year": "2015",
+          "type": "report"
+        },
+        {
+          "key": "nfaeba9abib33",
+          "doi-asserted-by": "publisher",
+          "first-page": "100",
+          "DOI": "10.1016/S0022-3115(96)00319-4",
+          "type": "journal-article",
+          "volume": "233-237",
+          "author": "Kinoshita",
+          "year": "1996",
+          "journal-title": "J. Nucl. Mater."
+        },
+        {
+          "key": "nfaeba9abib34",
+          "doi-asserted-by": "publisher",
+          "first-page": "474",
+          "DOI": "10.1557/PROC-792-S11.4",
+          "type": "journal-article",
+          "volume": "792",
+          "author": "Gritsyna",
+          "year": "2003",
+          "journal-title": "Mater. Res. Soc. Symposia Proc."
+        },
+        {
+          "key": "nfaeba9abib35",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.fusengdes.2020.111614",
+          "type": "journal-article",
+          "volume": "157",
+          "author": "Hernández",
+          "year": "2020",
+          "journal-title": "Fusion Eng. Des."
+        },
+        {
+          "key": "nfaeba9abib36",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/app112411592",
+          "type": "journal-article",
+          "volume": "11",
+          "author": "Arena",
+          "year": "2021",
+          "journal-title": "Appl. Sci."
+        },
+        {
+          "key": "nfaeba9abib37",
+          "doi-asserted-by": "publisher",
+          "first-page": "1704",
+          "DOI": "10.1109/TPS.2016.2580380",
+          "type": "journal-article",
+          "volume": "44",
+          "author": "Peruzzo",
+          "year": "2016",
+          "journal-title": "IEEE Trans. Plasma Sci."
+        },
+        {
+          "key": "nfaeba9abib38",
+          "doi-asserted-by": "publisher",
+          "first-page": "655",
+          "DOI": "10.1016/0022-3115(82)90538-4",
+          "type": "journal-article",
+          "volume": "108",
+          "author": "Clinard",
+          "year": "1982",
+          "journal-title": "J. Nucl. Mater."
+        },
+        {
+          "key": "nfaeba9abib39",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/1361-6587/ae5cd1",
+          "type": "journal-article",
+          "volume": "68",
+          "author": "Ivanek",
+          "year": "2026",
+          "journal-title": "Plasma Phys. Control. Fusion"
+        },
+        {
+          "key": "nfaeba9abib40",
+          "doi-asserted-by": "publisher",
+          "first-page": "887",
+          "DOI": "10.1016/j.fusengdes.2019.01.106",
+          "type": "journal-article",
+          "volume": "146",
+          "author": "Ma",
+          "year": "2019",
+          "journal-title": "Fusion Eng. Des."
+        },
+        {
+          "key": "nfaeba9abib41",
+          "author": "Quercia",
+          "year": "2026",
+          "type": "report"
+        },
+        {
+          "key": "nfaeba9abib42",
+          "article-title": "private communication",
+          "author": "Quercia",
+          "year": "2025",
+          "type": "other"
+        },
+        {
+          "key": "nfaeba9abib43",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.fusengdes.2024.114796",
+          "type": "journal-article",
+          "volume": "211",
+          "author": "Bachmann",
+          "year": "2025",
+          "journal-title": "Fusion Eng. Des."
+        },
+        {
+          "key": "nfaeba9abib44",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.fusengdes.2025.115053",
+          "type": "journal-article",
+          "volume": "217",
+          "author": "Acampora",
+          "year": "2025",
+          "journal-title": "Fusion Eng. Des."
+        }
+      ],
+      "container-title": [
+        "Nuclear Fusion"
+      ],
+      "link": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1741-4326/aeba9a",
+          "content-type": "text/html",
+          "content-version": "am",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1741-4326/aeba9a/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1741-4326/aeba9a",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1741-4326/aeba9a/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1741-4326/aeba9a/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1741-4326/aeba9a/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1741-4326/aeba9a/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "similarity-checking"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1741-4326/aeba9a/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "date-time": "2026-12-08T13:15:30Z",
+        "timestamp": 1796735730000
+      },
+      "score": 9.439363,
+      "resource": {
+        "primary": {
+          "URL": "https://iopscience.iop.org/article/10.1088/1741-4326/aeba9a"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ]
+      },
+      "references-count": 44,
+      "journal-issue": {
+        "issue": "2",
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              8
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2027,
+              2,
+              1
+            ]
+          ]
+        }
+      },
+      "URL": "https://doi.org/10.1088/1741-4326/aeba9a",
+      "ISSN": [
+        "0029-5515",
+        "1741-4326"
+      ],
+      "issn-type": [
+        {
+          "value": "0029-5515",
+          "type": "print"
+        },
+        {
+          "value": "1741-4326",
+          "type": "electronic"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "Neutronics characterisation of the radiation environment for the qualification of magnetic sensors on DEMO",
+          "name": "article_title",
+          "label": "Article Title"
+        },
+        {
+          "value": "Nuclear Fusion",
+          "name": "journal_title",
+          "label": "Journal Title"
+        },
+        {
+          "value": "paper",
+          "name": "article_type",
+          "label": "Article Type"
+        },
+        {
+          "value": "© 2026 The Author(s). Published by IOP Publishing Ltd on behalf of the IAEA",
+          "name": "copyright_information",
+          "label": "Copyright Information"
+        },
+        {
+          "value": "2026-05-29",
+          "name": "date_received",
+          "label": "Date Received",
+          "group": {
+            "name": "publication_dates",
+            "label": "Publication dates"
+          }
+        },
+        {
+          "value": "2026-10-28",
+          "name": "date_accepted",
+          "label": "Date Accepted",
+          "group": {
+            "name": "publication_dates",
+            "label": "Publication dates"
+          }
+        },
+        {
+          "value": "2026-12-08",
+          "name": "date_epub",
+          "label": "Online publication date",
+          "group": {
+            "name": "publication_dates",
+            "label": "Publication dates"
+          }
+        }
+      ]
+    },
+    "publisher_meta": [
+      {
+        "name": "citation_journal_title",
+        "content": "Nuclear Fusion"
+      },
+      {
+        "name": "citation_journal_abbrev",
+        "content": "Nucl. Fusion"
+      },
+      {
+        "name": "citation_issn",
+        "content": "0029-5515"
+      },
+      {
+        "name": "citation_publisher",
+        "content": "IOP Publishing"
+      },
+      {
+        "name": "citation_author",
+        "content": "R. Luís"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "Instituto de Plasmas e Fusão Nuclear, Instituto Superior Técnico, Universidade de Lisboa, Av. Rovisco Pais 1, 1049-001 Lisboa, Portugal"
+      },
+      {
+        "name": "citation_author_orcid",
+        "content": "http://orcid.org/0000-0001-8949-0402"
+      },
+      {
+        "name": "citation_author",
+        "content": "A. Quercia"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "DIETI / Consorzio CREATE, Università Federico II, Via Claudio 21, 80125 Napoli, Italy"
+      },
+      {
+        "name": "citation_author_orcid",
+        "content": "http://orcid.org/0000-0001-7546-0456"
+      },
+      {
+        "name": "citation_title",
+        "content": "Neutronics characterisation of the radiation environment for the qualification of magnetic sensors on DEMO"
+      },
+      {
+        "name": "citation_online_date",
+        "content": "2026/12/08"
+      },
+      {
+        "name": "citation_volume",
+        "content": "67"
+      },
+      {
+        "name": "citation_issue",
+        "content": "2"
+      },
+      {
+        "name": "citation_firstpage",
+        "content": "026026"
+      },
+      {
+        "name": "citation_doi",
+        "content": "10.1088/1741-4326/aeba9a"
+      },
+      {
+        "name": "citation_abstract_html_url",
+        "content": "https://iopscience.iop.org/article/10.1088/1741-4326/aeba9a/meta"
+      },
+      {
+        "name": "citation_pdf_url",
+        "content": "https://iopscience.iop.org/article/10.1088/1741-4326/aeba9a/pdf"
+      },
+      {
+        "name": "citation_xml_url",
+        "content": "https://iopscience.iop.org/article/10.1088/1741-4326/aeba9a/xml"
+      },
+      {
+        "name": "citation_fulltext_html_url",
+        "content": "https://iopscience.iop.org/article/10.1088/1741-4326/aeba9a"
+      },
+      {
+        "name": "citation_language",
+        "content": "en"
+      },
+      {
+        "name": "citation_fulltext_world_readable",
+        "content": ""
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Fusion Eng. Des.; citation_author=Biel W.; citation_author=others; citation_volume=146; citation_publication_date=2019; citation_firstpage=465; citation_doi=10.1016/j.fusengdes.2018.12.092;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Fusion; citation_author=Mazon D.; citation_author=others; citation_volume=65; citation_publication_date=2025; citation_firstpage=113001; citation_doi=10.1088/1741-4326/adfc7c;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Fusion Sci. Technol.; citation_author=Vayakis G.; citation_author=others; citation_volume=53; citation_publication_date=2008; citation_firstpage=699; citation_doi=10.13182/FST08-A1684;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Fusion; citation_author=Luís R.; citation_author=others; citation_volume=67; citation_publication_date=2026; citation_firstpage=026025; citation_doi=10.1088/1741-4326/aeba9d;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Fusion; citation_author=Quercia A.; citation_author=others; citation_volume=62; citation_publication_date=2022; citation_firstpage=106032; citation_doi=10.1088/1741-4326/ac8aad;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Fusion; citation_author=Federici G.; citation_author=others; citation_volume=59; citation_publication_date=2019; citation_firstpage=066013; citation_doi=10.1088/1741-4326/ab1178;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Fusion Eng. Des.; citation_author=Bachmann C.; citation_author=others; citation_volume=177; citation_publication_date=2022; citation_firstpage=113077; citation_doi=10.1016/j.fusengdes.2022.113077;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Sensors; citation_author=Luís R.; citation_author=others; citation_volume=23; citation_publication_date=2023; citation_firstpage=5104; citation_doi=10.3390/s23115104;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Fusion Eng. Des.; citation_author=Nietiadi Y.; citation_author=others; citation_volume=167; citation_publication_date=2021; citation_firstpage=112349; citation_doi=10.1016/j.fusengdes.2021.112349;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Fusion; citation_author=Federici G.; citation_volume=63; citation_publication_date=2023; citation_firstpage=125002; citation_doi=10.1088/1741-4326/ad00cb;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_author=Carin Y.; citation_author=others; citation_publication_date=2024;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=J. Nucl. Eng.; citation_author=Hernández F.A.; citation_author=others; citation_volume=4; citation_publication_date=2023; citation_firstpage=565; citation_doi=10.3390/jne4030037;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_author=Kulesza J.A.; citation_author=others; citation_publication_date=2022; citation_doi=10.2172/1889957;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Fusion Eng. Des.; citation_author=Villari R.; citation_author=others; citation_volume=217; citation_publication_date=2025; citation_firstpage=115133; citation_doi=10.1016/j.fusengdes.2025.115133;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Eur. Phys. J. A; citation_author=Plompen A.J.M.; citation_author=others; citation_volume=56; citation_publication_date=2020; citation_firstpage=181; citation_doi=10.1140/epja/s10050-020-00141-9;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Data Sheets; citation_author=Schnabel G.; citation_author=others; citation_volume=193; citation_publication_date=2024; citation_firstpage=1; citation_doi=10.1016/j.nds.2024.01.001;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=CATIA V5-6R2021 (Dassault Systèmes); citation_publication_date=2021;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_publication_date=2023;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Eng. Technol.; citation_author=Catalán J.P.; citation_author=others; citation_volume=56; citation_publication_date=2024; citation_firstpage=2404; citation_doi=10.1016/j.net.2024.01.052;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Fusion Eng. Des.; citation_author=Iannone F.; citation_author=others; citation_volume=129; citation_publication_date=2018; citation_firstpage=354; citation_doi=10.1016/j.fusengdes.2017.11.004;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=J. Large-Scale Res. Facilit.; citation_author=Turisini M.; citation_author=Cestari M.; citation_author=Amati G.; citation_volume=9; citation_publication_date=2024; citation_firstpage=186; citation_doi=10.17815/jlsrf-8-186;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=Pitagora high performance computing cluster; citation_publication_date=2025;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=INCD-UTAD high performance computing cluster; citation_publication_date=2024;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=Python 3 language reference; citation_publication_date=2024;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_author=Pereslavtsev P.; citation_publication_date=2019;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Fusion Eng. Des.; citation_author=Pereslavtsev P.; citation_author=others; citation_volume=146; citation_publication_date=2019; citation_firstpage=563; citation_doi=10.1016/j.fusengdes.2019.01.023;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_author=Moro F.; citation_author=others; citation_publication_date=2019;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Fusion Eng. Des.; citation_author=Moro F.; citation_author=others; citation_volume=168; citation_publication_date=2021; citation_firstpage=112514; citation_doi=10.1016/j.fusengdes.2021.112514;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_author=Fischer U.; citation_publication_date=2021;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Eng. Des.; citation_author=Norgett M.J.; citation_author=Robinson M.T.; citation_author=Torrens I.M.; citation_volume=33; citation_publication_date=1975; citation_firstpage=50; citation_doi=10.1016/0029-5493(75)90035-7;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_author=Vermeeren L.; citation_author=Leysen W.; citation_author=Brichard B.; citation_volume=170; citation_publication_date=2018; citation_firstpage=02008; citation_doi=10.1051/epjconf/201817002008;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_author=Mosher S.W.; citation_author=others; citation_publication_date=2015;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=J. Nucl. Mater.; citation_author=Kinoshita C.; citation_author=Zinkle S.J.; citation_volume=233-237; citation_publication_date=1996; citation_firstpage=100; citation_doi=10.1016/S0022-3115(96)00319-4;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Mater. Res. Soc. Symposia Proc.; citation_author=Gritsyna V.T.; citation_author=Afanasye-Charkin I.V.; citation_author=Kazarinov Y.G.; citation_author=Sickafus K.E.; citation_volume=792; citation_publication_date=2003; citation_firstpage=474; citation_doi=10.1557/PROC-792-S11.4;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Fusion Eng. Des.; citation_author=Hernández F.A.; citation_author=others; citation_volume=157; citation_publication_date=2020; citation_firstpage=111614; citation_doi=10.1016/j.fusengdes.2020.111614;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Appl. Sci.; citation_author=Arena P.; citation_author=others; citation_volume=11; citation_publication_date=2021; citation_firstpage=11592; citation_doi=10.3390/app112411592;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=IEEE Trans. Plasma Sci.; citation_author=Peruzzo S.; citation_author=others; citation_volume=44; citation_publication_date=2016; citation_firstpage=1704; citation_doi=10.1109/TPS.2016.2580380;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=J. Nucl. Mater.; citation_author=Clinard F. Jr; citation_author=Hurley G.; citation_author=Hobbs L.; citation_volume=108; citation_publication_date=1982; citation_firstpage=655; citation_doi=10.1016/0022-3115(82)90538-4;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Plasma Phys. Control. Fusion; citation_author=Ivanek M.; citation_author=others; citation_volume=68; citation_publication_date=2026; citation_firstpage=045034; citation_doi=10.1088/1361-6587/ae5cd1;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Fusion Eng. Des.; citation_author=Ma Y.; citation_author=others; citation_volume=146; citation_publication_date=2019; citation_firstpage=887; citation_doi=10.1016/j.fusengdes.2019.01.106;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_author=Quercia A.; citation_author=Pironti A.; citation_author=Luís R.; citation_publication_date=2026;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=private communication; citation_author=Quercia A.; citation_author=Elbez-Uzan J.; citation_publication_date=2025;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Fusion Eng. Des.; citation_author=Bachmann C.; citation_author=others; citation_volume=211; citation_publication_date=2025; citation_firstpage=114796; citation_doi=10.1016/j.fusengdes.2024.114796;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Fusion Eng. Des.; citation_author=Acampora E.; citation_author=others; citation_volume=217; citation_publication_date=2025; citation_firstpage=115053; citation_doi=10.1016/j.fusengdes.2025.115053;"
+      },
+      {
+        "name": "dc.creator",
+        "content": "R. Luís"
+      },
+      {
+        "name": "dc.creator",
+        "content": "A. Quercia"
+      },
+      {
+        "name": "dc.publisher",
+        "content": "IOP Publishing"
+      },
+      {
+        "name": "dc.date",
+        "content": "2026-12-08"
+      },
+      {
+        "name": "dc.type",
+        "content": "Text"
+      },
+      {
+        "name": "dc.format",
+        "content": "text/html"
+      },
+      {
+        "name": "dc.identifier",
+        "content": "doi:10.1088/1741-4326/aeba9a"
+      },
+      {
+        "name": "dc.language",
+        "content": "en"
+      }
+    ],
+    "pdf_first_article_page": "International Atomic Energy Agency\nNuclear Fusion\nNucl. Fusion 67 (2027) 026026 (34pp)\nhttps://doi.org/10.1088/1741-4326/aeba9a\nNeutronics characterisation of the\nradiation environment for the\nqualification of magnetic sensors on\nDEMO\nR. Luís1,∗and A. Quercia2\n1 Instituto de Plasmas e Fus˜ao Nuclear, Instituto Superior Técnico, Universidade de Lisboa, Av. Rovisco\nPais 1, 1049-001 Lisboa, Portugal\n2 DIETI / Consorzio CREATE, Università Federico II, Via Claudio 21, 80125 Napoli, Italy\nE-mail: rluis@ipfn.tecnico.ulisboa.pt\nReceived 29 May 2026, revised 6 September 2026\nAccepted for publication 28 October 2026\nPublished 8 December 2026\nAbstract\nMagnetic sensors are a primary diagnostic tool for plasma control on DEMO, required to\nmeasure the local distribution of magnetic fields at multiple positions. As these sensors must be\nlocated between the BB and the VV, they will be exposed to a harsh radiation environment, with\nneutron fluences expected to exceed those of ITER by up to an order of magnitude. This paper\npresents a comprehensive assessment of the radiation environment at the expected locations of\nmagnetic sensors on DEMO, for both the HCPB and WCLL BB configurations. MCNP\nsimulations were performed using heterogeneous reference models of both blankets. Neutron\nand gamma fluxes, nuclear heat loads, dose rates and displacements per atom were estimated at\n60 in-vessel and 60 ex-vessel positions, distributed poloidally around the plasma. The HCPB\nconfiguration produces a maximum in-vessel neutron flux of 3.6 × 1013 ncm−2 s−1 at the\nequatorial inboard positions, a factor 18 higher than the WCLL value at the same location. The\nWCLL maximum in-vessel neutron flux is 8.6 × 1012 ncm−2 s−1, found below the divertor,\nwhere the shielding is less effective. The impact of the MS—a modular structure proposed to\nintegrate the sensors while ensuring compatibility with RM—was also assessed, through a\nparametric study in which the radial thickness of the MS envelope was varied between 5 and\n11 cm. Overall, the results presented in this paper establish the boundaries of the radiation\nenvironment that must be sustained by the magnetic diagnostic front-end components over the\nplant lifetime, and provide the quantitative neutronics basis for the irradiation testing and\nqualification programme required to advance the TRL of the DEMO magnetic sensors from the\nproof-of-concept stage to full validation in a fusion-relevant environment.\n∗Author to whom any correspondence should be addressed.\nOriginal content from this work may be used under the\nterms of the Creative Commons Attribution 4.0 licence. Any\nfurther distribution of this work must maintain attribution to the author(s) and\nthe title of the work, journal citation and DOI.\n1741-4326/27/026026+34$33.00\nPrinted in the UK\n1\n© 2026 The Author(s). Published by IOP Publishing Ltd on behalf of the IAEA\n",
+    "actual_version": "publisher VOR",
+    "version_read": "daily/2026-12-09/pdfs/sensors-2026.pdf"
+  },
+  {
+    "doi": "10.1088/1361-6587/aec7fc",
+    "crossref": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "date-time": "2026-12-08T12:04:14Z",
+        "timestamp": 1796731454876,
+        "version": "4.11.3"
+      },
+      "reference-count": 48,
+      "publisher": "IOP Publishing",
+      "issue": "12",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                8
+              ]
+            ],
+            "date-time": "2026-12-08T00:00:00Z",
+            "timestamp": 1796688000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 7,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                8
+              ]
+            ],
+            "date-time": "2026-12-08T00:00:00Z",
+            "timestamp": 1796688000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 7,
+          "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+        }
+      ],
+      "funder": [
+        {
+          "name": "Fusion Computing Lab"
+        },
+        {
+          "name": "EPSRC Energy Programme",
+          "award": [
+            "EP/W006839/1"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "EP/W006839/1"
+              ]
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "iopscience.iop.org"
+        ],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Plasma Phys. Control. Fusion"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Reliable position and shape control in tokamak plasmas requires accurate real-time regulation of several strongly coupled shape parameters. The control vectors that disentangle these couplings, referred to as\n                    <jats:italic>virtual circuits</jats:italic>\n                    (VCs), enable independent shape parameter control for a specific Grad Shafranov (GS) equilibrium. Numerical calculation of VCs is not currently feasible in real time, therefore VCs are usually computed prior to each experiment, using a small number of reference GS equilibria sampled along the desired scenario trajectory, with each VC used to control the plasma within a preset time interval. While effective near the reference equilibrium, this approach can lead to degraded performance as the plasma departs from the reference equilibrium and/or from the desired trajectory, and it complicates the design of robust control strategies for rapidly evolving plasma configurations. In this paper, we construct neural-network-based emulators of plasma shape parameters from which VCs can be derived, to provide the MAST Upgrade (MAST-U) plasma control system with state-aware VCs in real time. To do this, we develop an extensive library of over a million simulated GS equilibria, covering a substantial portion of the MAST-U operational space. These emulators provide differentiable functions whose gradients can be rapidly computed, enabling the derivation of accurate VCs for real-time shape control. We perform extensive verification of the emulated VCs by testing whether they disentangle the control problem. The neural-network-based approach delivers high accuracy and orthogonality across a diverse range of equilibria. This work establishes the physical validity of emulated VCs as a scalable and general alternative to schedules of precomputed VCs.\n                  </jats:p>",
+      "DOI": "10.1088/1361-6587/aec7fc",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            30
+          ]
+        ],
+        "date-time": "2026-11-30T22:50:21Z",
+        "timestamp": 1796079021000
+      },
+      "page": "125006",
+      "update-policy": "https://doi.org/10.1088/crossmark-policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Real-time virtual circuits for plasma shape control via neural network emulators"
+      ],
+      "prefix": "10.1088",
+      "volume": "68",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-0787-6756",
+          "authenticated-orcid": true,
+          "given": "Alasdair",
+          "family": "Ross",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Sci-Tech Daresbury"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6814-9117",
+          "authenticated-orcid": true,
+          "given": "George K",
+          "family": "Holt",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "United Kingdom Atomic Energy Authority"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-9530-1890",
+          "authenticated-orcid": true,
+          "given": "Kamran",
+          "family": "Pentland",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "United Kingdom Atomic Energy Authority"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-9775-0331",
+          "authenticated-orcid": true,
+          "given": "Adriano",
+          "family": "Agnello",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Sci-Tech Daresbury"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3205-5335",
+          "authenticated-orcid": true,
+          "given": "Nicola C",
+          "family": "Amorisco",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "United Kingdom Atomic Energy Authority"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Pedro",
+          "family": "Cavestany",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Sci-Tech Daresbury"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Aran",
+          "family": "Garrod",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Sci-Tech Daresbury"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7608-5512",
+          "authenticated-orcid": true,
+          "given": "Timothy",
+          "family": "Nunn",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "United Kingdom Atomic Energy Authority"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Charles",
+          "family": "Vincent",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "United Kingdom Atomic Energy Authority"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0888-0105",
+          "authenticated-orcid": true,
+          "given": "Graham",
+          "family": "McArdle",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "United Kingdom Atomic Energy Authority"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "266",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "ppcfaec7fcbib1",
+          "article-title": "Magnetic Control of Tokamak Plasmas",
+          "author": "Ariola",
+          "year": "2008",
+          "type": "book"
+        },
+        {
+          "key": "ppcfaec7fcbib2",
+          "first-page": "pp 2901",
+          "type": "conference-proceedings",
+          "article-title": "Introduction to tokamak plasma control",
+          "author": "Walker",
+          "year": "2020"
+        },
+        {
+          "key": "ppcfaec7fcbib3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/1361-6587/addeee",
+          "type": "journal-article",
+          "article-title": "the TCV team and the Eurofusion Tokamak Exploitation team. Design and implementation of a model-based hierarchical architecture for plasma shape control in the TCV tokamak",
+          "volume": "67",
+          "author": "Mele",
+          "year": "2025",
+          "journal-title": "Plasma Phys. Control. Fusion"
+        },
+        {
+          "key": "ppcfaec7fcbib4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.fusengdes.2020.111764",
+          "type": "journal-article",
+          "article-title": "The MAST Upgrade plasma control system",
+          "volume": "159",
+          "author": "McArdle",
+          "year": "2020",
+          "journal-title": "Fusion Eng. Des."
+        },
+        {
+          "key": "ppcfaec7fcbib5",
+          "article-title": "A tutorial on inversion-based shape control with design application to NSTX-U",
+          "author": "Wai",
+          "year": "2026",
+          "type": "preprint"
+        },
+        {
+          "key": "ppcfaec7fcbib6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/1741-4326/ad5c80",
+          "type": "journal-article",
+          "article-title": "Real-time plasma equilibrium reconstruction and shape control for the MAST Upgrade tokamak",
+          "volume": "64",
+          "author": "Anand",
+          "year": "2024",
+          "journal-title": "Nucl. Fusion"
+        },
+        {
+          "key": "ppcfaec7fcbib7",
+          "doi-asserted-by": "publisher",
+          "first-page": "65",
+          "DOI": "10.1109/MCS.2005.1512796",
+          "type": "journal-article",
+          "article-title": "Plasma shape control for the JET tokamak: an optimal output regulation approach",
+          "volume": "25",
+          "author": "Ariola",
+          "year": "2005",
+          "journal-title": "IEEE Control Syst. Mag."
+        },
+        {
+          "key": "ppcfaec7fcbib8",
+          "doi-asserted-by": "publisher",
+          "first-page": "1101",
+          "DOI": "10.1109/TCST.2008.917216",
+          "type": "journal-article",
+          "article-title": "Design and implementation of an output regulation controller for the JET tokamak",
+          "volume": "16",
+          "author": "Ambrosino",
+          "year": "2008",
+          "journal-title": "IEEE Trans. Control Syst. Technol."
+        },
+        {
+          "key": "ppcfaec7fcbib9",
+          "doi-asserted-by": "publisher",
+          "first-page": "789",
+          "DOI": "10.13182/FST08-A1735",
+          "type": "journal-article",
+          "article-title": "Integrated plasma shape and boundary flux control on JET tokamak",
+          "volume": "53",
+          "author": "Ariola",
+          "year": "2008",
+          "journal-title": "Fusion Sci. Technol."
+        },
+        {
+          "key": "ppcfaec7fcbib10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/1361-6587/ae8b29",
+          "type": "journal-article",
+          "article-title": "The FreeGSNKE pulse design tool (FPDT): a computational framework for evolutive plasma scenario and control design",
+          "volume": "68",
+          "author": "Pentland",
+          "year": "2026",
+          "journal-title": "Plasma Phys. Control. Fusion"
+        },
+        {
+          "key": "ppcfaec7fcbib11",
+          "first-page": "pp 114",
+          "type": "book",
+          "article-title": "A neural network approach to tokamak equilibrium control",
+          "author": "Bishop",
+          "year": "1992"
+        },
+        {
+          "key": "ppcfaec7fcbib12",
+          "doi-asserted-by": "publisher",
+          "first-page": "206",
+          "DOI": "10.1162/neco.1995.7.1.206",
+          "type": "journal-article",
+          "article-title": "Real-time control of a tokamak plasma using neural networks",
+          "volume": "7",
+          "author": "Bishop",
+          "year": "1995",
+          "journal-title": "Neural Comput."
+        },
+        {
+          "key": "ppcfaec7fcbib13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/1741-4326/ac77e6",
+          "type": "journal-article",
+          "article-title": "Neural net modeling of equilibria in NSTX-U",
+          "volume": "62",
+          "author": "Wai",
+          "year": "2022",
+          "journal-title": "Nucl. Fusion"
+        },
+        {
+          "key": "ppcfaec7fcbib14",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/1361-6587/ac6fff",
+          "type": "journal-article",
+          "article-title": "Application of machine learning and artificial intelligence to extend EFIT equilibrium reconstruction",
+          "volume": "64",
+          "author": "Lao",
+          "year": "2022",
+          "journal-title": "Plasma Phys. Control. Fusion"
+        },
+        {
+          "key": "ppcfaec7fcbib15",
+          "first-page": "pp 857",
+          "type": "book",
+          "article-title": "The plasma shape control system in the tokamak with the artificial neural network as a plasma equilibrium reconstruction algorithm",
+          "volume": "vol 53",
+          "author": "Prokhorov",
+          "year": "2020"
+        },
+        {
+          "key": "ppcfaec7fcbib16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.fusengdes.2024.114193",
+          "type": "journal-article",
+          "article-title": "Reconstruction of plasma equilibrium and separatrix using convolutional physics-informed neural operator",
+          "volume": "200",
+          "author": "Bonotto",
+          "year": "2024",
+          "journal-title": "Fusion Eng. Des."
+        },
+        {
+          "key": "ppcfaec7fcbib17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/1741-4326/ad8014",
+          "type": "journal-article",
+          "article-title": "Real-time equilibrium reconstruction by multi-task learning neural network based on HL-3 tokamak",
+          "volume": "64",
+          "author": "Zheng",
+          "year": "2024",
+          "journal-title": "Nucl. Fusion"
+        },
+        {
+          "key": "ppcfaec7fcbib18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/1741-4326/adff94",
+          "type": "journal-article",
+          "article-title": "EFIT-mini: an embedded, multi-task neural network-driven equilibrium inversion algorithm",
+          "volume": "65",
+          "author": "Zheng",
+          "year": "2025",
+          "journal-title": "Nucl. Fusion"
+        },
+        {
+          "key": "ppcfaec7fcbib19",
+          "article-title": "TCV team, and EUROfusion Tokamak Exploitation team. Experimental validation of a fast control-oriented, physics-informed surrogate model for plasma equilibrium reconstruction in the TCV tokamak",
+          "author": "Grandin",
+          "year": "2026",
+          "type": "preprint"
+        },
+        {
+          "key": "ppcfaec7fcbib20",
+          "doi-asserted-by": "publisher",
+          "first-page": "105705",
+          "DOI": "10.1109/ACCESS.2026.3712498",
+          "type": "journal-article",
+          "article-title": "CARONTE: A physics-informed extreme learning machine-based algorithm for plasma boundary reconstruction in magnetically confined fusion devices",
+          "volume": "14",
+          "author": "Fiorenza",
+          "year": "2026",
+          "journal-title": "IEEE Access"
+        },
+        {
+          "key": "ppcfaec7fcbib21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/1741-4326/ae2693",
+          "type": "journal-article",
+          "article-title": "Adaptive vertical position control system based on neural networks",
+          "volume": "66",
+          "author": "Rui",
+          "year": "2025",
+          "journal-title": "Nucl. Fusion"
+        },
+        {
+          "key": "ppcfaec7fcbib22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1063/1.4791925",
+          "type": "journal-article",
+          "article-title": "Identification and control of plasma vertical position using neural network in Damavand tokamak",
+          "volume": "84",
+          "author": "Rasouli",
+          "year": "2013",
+          "journal-title": "Rev. Sci. Instrum."
+        },
+        {
+          "key": "ppcfaec7fcbib23",
+          "doi-asserted-by": "publisher",
+          "first-page": "4157",
+          "DOI": "10.1109/TPS.2022.3198596",
+          "type": "journal-article",
+          "article-title": "Neural network-based confinement mode prediction for real-time disruption avoidance",
+          "volume": "50",
+          "author": "Orozco",
+          "year": "2022",
+          "journal-title": "IEEE Trans. Plasma Sci."
+        },
+        {
+          "key": "ppcfaec7fcbib24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/ctpp.202200095",
+          "type": "journal-article",
+          "article-title": "Implementation of ai/deep learning disruption predictor into a plasma control system",
+          "volume": "63",
+          "author": "Tang",
+          "year": "2023",
+          "journal-title": "Contrib. Plasma Phys."
+        },
+        {
+          "key": "ppcfaec7fcbib25",
+          "author": "Sutton",
+          "year": "1998",
+          "type": "book"
+        },
+        {
+          "key": "ppcfaec7fcbib26",
+          "first-page": "pp 5328",
+          "type": "conference-proceedings",
+          "article-title": "A RL-based vertical stabilization system for the EAST tokamak",
+          "author": "De Tommasi",
+          "year": "2022"
+        },
+        {
+          "key": "ppcfaec7fcbib27",
+          "doi-asserted-by": "publisher",
+          "first-page": "414",
+          "DOI": "10.1038/s41586-021-04301-9",
+          "type": "journal-article",
+          "article-title": "Magnetic control of tokamak plasmas through deep reinforcement learning",
+          "volume": "602",
+          "author": "Degrave",
+          "year": "2022",
+          "journal-title": "Nature"
+        },
+        {
+          "key": "ppcfaec7fcbib28",
+          "doi-asserted-by": "publisher",
+          "first-page": "746",
+          "DOI": "10.1038/s41586-024-07024-9",
+          "type": "journal-article",
+          "article-title": "Avoiding fusion plasma tearing instability with deep reinforcement learning",
+          "volume": "626",
+          "author": "Seo",
+          "year": "2024",
+          "journal-title": "Nature"
+        },
+        {
+          "key": "ppcfaec7fcbib29",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.fusengdes.2024.114161",
+          "type": "journal-article",
+          "article-title": "Towards practical reinforcement learning for tokamak magnetic control",
+          "volume": "200",
+          "author": "Tracey",
+          "year": "2024",
+          "journal-title": "Fusion Eng. Des."
+        },
+        {
+          "key": "ppcfaec7fcbib30",
+          "doi-asserted-by": "publisher",
+          "first-page": "3698",
+          "DOI": "10.1109/TPS.2024.3377811",
+          "type": "journal-article",
+          "article-title": "Magnetic control of WEST plasmas through deep reinforcement learning",
+          "volume": "52",
+          "author": "Kerboua-Benlarbi",
+          "year": "2024",
+          "journal-title": "IEEE Trans. Plasma Sci."
+        },
+        {
+          "key": "ppcfaec7fcbib31",
+          "first-page": "pp 1357",
+          "type": "conference-proceedings",
+          "article-title": "Offline model-based reinforcement learning for tokamak control",
+          "volume": "vol 211",
+          "author": "Char",
+          "year": "2023"
+        },
+        {
+          "key": "ppcfaec7fcbib32",
+          "doi-asserted-by": "publisher",
+          "first-page": "1611",
+          "DOI": "10.1088/0029-5515/25/11/007",
+          "type": "journal-article",
+          "article-title": "Reconstruction of current profile parameters and plasma shapes in tokamaks",
+          "volume": "25",
+          "author": "Lao",
+          "year": "1985",
+          "journal-title": "Nucl. Fusion"
+        },
+        {
+          "key": "ppcfaec7fcbib33",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/1402-4896/ada192",
+          "type": "journal-article",
+          "article-title": "Validation of the static forward Grad–Shafranov equilibrium solvers in FreeGSNKE and Fiesta using EFIT++ reconstructions from MAST-U",
+          "volume": "100",
+          "author": "Pentland",
+          "year": "2024",
+          "journal-title": "Phys. Scr."
+        },
+        {
+          "key": "ppcfaec7fcbib34",
+          "first-page": "pp 9",
+          "type": "conference-proceedings",
+          "article-title": "Real-time plasma shape reconstruction on MAST Upgrade based on local expansion",
+          "author": "Kochan",
+          "year": "2023"
+        },
+        {
+          "key": "ppcfaec7fcbib35",
+          "first-page": "pp 826",
+          "type": "conference-proceedings",
+          "article-title": "Real-time applicability of emulated virtual circuits for tokamak plasma shape control",
+          "author": "Cavestany",
+          "year": "2025"
+        },
+        {
+          "key": "ppcfaec7fcbib36",
+          "doi-asserted-by": "publisher",
+          "first-page": "303",
+          "DOI": "10.1007/BF02551274",
+          "type": "journal-article",
+          "article-title": "Approximation by superpositions of a sigmoidal function",
+          "volume": "2",
+          "author": "Cybenko",
+          "year": "1989",
+          "journal-title": "Math. Control Signals Syst."
+        },
+        {
+          "key": "ppcfaec7fcbib37",
+          "doi-asserted-by": "publisher",
+          "first-page": "359",
+          "DOI": "10.1016/0893-6080(89)90020-8",
+          "type": "journal-article",
+          "article-title": "Multilayer feedforward networks are universal approximators",
+          "volume": "2",
+          "author": "Hornik",
+          "year": "1989",
+          "journal-title": "Neural Netw."
+        },
+        {
+          "key": "ppcfaec7fcbib38",
+          "doi-asserted-by": "publisher",
+          "first-page": "861",
+          "DOI": "10.1016/S0893-6080(05)80131-5",
+          "type": "journal-article",
+          "article-title": "Multilayer feedforward networks with a nonpolynomial activation function can approximate any function",
+          "volume": "6",
+          "author": "Leshno",
+          "year": "1993",
+          "journal-title": "Neural Netw."
+        },
+        {
+          "key": "ppcfaec7fcbib39",
+          "doi-asserted-by": "publisher",
+          "first-page": "551",
+          "DOI": "10.1016/0893-6080(90)90005-6",
+          "type": "journal-article",
+          "article-title": "Universal approximation of an unknown mapping and its derivatives using multilayer feedforward networks",
+          "volume": "3",
+          "author": "Hornik",
+          "year": "1990",
+          "journal-title": "Neural Netw."
+        },
+        {
+          "key": "ppcfaec7fcbib40",
+          "doi-asserted-by": "publisher",
+          "first-page": "251",
+          "DOI": "10.1016/0893-6080(91)90009-T",
+          "type": "journal-article",
+          "article-title": "Approximation capabilities of multilayer feedforward networks",
+          "volume": "4",
+          "author": "Hornik",
+          "year": "1991",
+          "journal-title": "Neural Netw."
+        },
+        {
+          "key": "ppcfaec7fcbib41",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1063/5.0188467",
+          "type": "journal-article",
+          "article-title": "FreeGSNKE: A python-based dynamic free-boundary toroidal plasma equilibrium solver",
+          "volume": "31",
+          "author": "Amorisco",
+          "year": "2024",
+          "journal-title": "Phys. Plasmas"
+        },
+        {
+          "key": "ppcfaec7fcbib42",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1063/5.0187822",
+          "type": "journal-article",
+          "article-title": "Emulation techniques for scenario and classical control design of tokamak plasmas",
+          "volume": "31",
+          "author": "Agnello",
+          "year": "2024",
+          "journal-title": "Phys. Plasmas"
+        },
+        {
+          "key": "ppcfaec7fcbib43",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/1361-6587/ad4058",
+          "type": "journal-article",
+          "article-title": "Benefits of the Super-X divertor configuration for scenario integration on MAST Upgrade",
+          "volume": "66",
+          "author": "Harrison",
+          "year": "2024",
+          "journal-title": "Plasma Phys. Control. Fusion"
+        },
+        {
+          "key": "ppcfaec7fcbib44",
+          "first-page": "pp 2623",
+          "type": "conference-proceedings",
+          "article-title": "Optuna: A next-generation hyperparameter optimization framework",
+          "author": "Akiba",
+          "year": "2019"
+        },
+        {
+          "key": "ppcfaec7fcbib45",
+          "article-title": "Real-time virtual circuits for plasma shape control via neural network emulators: integration and testing in the MAST-U PCS",
+          "author": "Marshall",
+          "year": "2026",
+          "type": "other"
+        },
+        {
+          "key": "ppcfaec7fcbib46",
+          "article-title": "Real-time virtual circuits for plasma shape control via neural network surrogates: dynamic validation in closed-loop simulations",
+          "author": "Pentland",
+          "year": "2026",
+          "type": "preprint"
+        },
+        {
+          "key": "ppcfaec7fcbib47",
+          "doi-asserted-by": "publisher",
+          "first-page": "604",
+          "DOI": "10.1049/iet-cta:20060237",
+          "type": "journal-article",
+          "article-title": "Optimal steady-state control for linear non-right-invertible systems",
+          "volume": "1",
+          "author": "Ambrosino",
+          "year": "2007",
+          "journal-title": "IET Control Theory Appl."
+        },
+        {
+          "key": "ppcfaec7fcbib48",
+          "article-title": "Sobolev training for neural networks",
+          "author": "Czarnecki",
+          "year": "2017",
+          "type": "preprint"
+        }
+      ],
+      "container-title": [
+        "Plasma Physics and Controlled Fusion"
+      ],
+      "link": [
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fc",
+          "content-type": "text/html",
+          "content-version": "am",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fc/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fc",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fc/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fc/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fc/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fc/pdf",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "similarity-checking"
+        },
+        {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fc/pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "date-time": "2026-12-08T11:30:53Z",
+        "timestamp": 1796729453000
+      },
+      "score": 7.6787734,
+      "resource": {
+        "primary": {
+          "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fc"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "references-count": 48,
+      "journal-issue": {
+        "issue": "12",
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              8
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              1
+            ]
+          ]
+        }
+      },
+      "URL": "https://doi.org/10.1088/1361-6587/aec7fc",
+      "ISSN": [
+        "0741-3335",
+        "1361-6587"
+      ],
+      "issn-type": [
+        {
+          "value": "0741-3335",
+          "type": "print"
+        },
+        {
+          "value": "1361-6587",
+          "type": "electronic"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "Real-time virtual circuits for plasma shape control via neural network emulators",
+          "name": "article_title",
+          "label": "Article Title"
+        },
+        {
+          "value": "Plasma Physics and Controlled Fusion",
+          "name": "journal_title",
+          "label": "Journal Title"
+        },
+        {
+          "value": "paper",
+          "name": "article_type",
+          "label": "Article Type"
+        },
+        {
+          "value": "© 2026 The Author(s). Published by IOP Publishing Ltd",
+          "name": "copyright_information",
+          "label": "Copyright Information"
+        },
+        {
+          "value": "2026-07-03",
+          "name": "date_received",
+          "label": "Date Received",
+          "group": {
+            "name": "publication_dates",
+            "label": "Publication dates"
+          }
+        },
+        {
+          "value": "2026-11-30",
+          "name": "date_accepted",
+          "label": "Date Accepted",
+          "group": {
+            "name": "publication_dates",
+            "label": "Publication dates"
+          }
+        },
+        {
+          "value": "2026-12-08",
+          "name": "date_epub",
+          "label": "Online publication date",
+          "group": {
+            "name": "publication_dates",
+            "label": "Publication dates"
+          }
+        }
+      ]
+    },
+    "publisher_meta": [
+      {
+        "name": "citation_journal_title",
+        "content": "Plasma Physics and Controlled Fusion"
+      },
+      {
+        "name": "citation_journal_abbrev",
+        "content": "Plasma Phys. Control. Fusion"
+      },
+      {
+        "name": "citation_issn",
+        "content": "0741-3335"
+      },
+      {
+        "name": "citation_publisher",
+        "content": "IOP Publishing"
+      },
+      {
+        "name": "citation_author",
+        "content": "Alasdair Ross"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "STFC Hartree Centre, Sci-Tech Daresbury, Keckwick Lane, Daresbury, Warrington WA4 4AD, United Kingdom"
+      },
+      {
+        "name": "citation_author_orcid",
+        "content": "http://orcid.org/0000-0002-0787-6756"
+      },
+      {
+        "name": "citation_author",
+        "content": "George K Holt"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "United Kingdom Atomic Energy Authority, Culham Campus, Abingdon, Oxfordshire OX14 3DB, United Kingdom"
+      },
+      {
+        "name": "citation_author_orcid",
+        "content": "http://orcid.org/0000-0001-6814-9117"
+      },
+      {
+        "name": "citation_author",
+        "content": "Kamran Pentland"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "United Kingdom Atomic Energy Authority, Culham Campus, Abingdon, Oxfordshire OX14 3DB, United Kingdom"
+      },
+      {
+        "name": "citation_author_orcid",
+        "content": "http://orcid.org/0000-0001-9530-1890"
+      },
+      {
+        "name": "citation_author",
+        "content": "Adriano Agnello"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "STFC Hartree Centre, Sci-Tech Daresbury, Keckwick Lane, Daresbury, Warrington WA4 4AD, United Kingdom"
+      },
+      {
+        "name": "citation_author_orcid",
+        "content": "http://orcid.org/0000-0001-9775-0331"
+      },
+      {
+        "name": "citation_author",
+        "content": "Nicola C Amorisco"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "United Kingdom Atomic Energy Authority, Culham Campus, Abingdon, Oxfordshire OX14 3DB, United Kingdom"
+      },
+      {
+        "name": "citation_author_orcid",
+        "content": "http://orcid.org/0000-0002-3205-5335"
+      },
+      {
+        "name": "citation_author",
+        "content": "Pedro Cavestany"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "STFC Hartree Centre, Sci-Tech Daresbury, Keckwick Lane, Daresbury, Warrington WA4 4AD, United Kingdom"
+      },
+      {
+        "name": "citation_author",
+        "content": "Aran Garrod"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "STFC Hartree Centre, Sci-Tech Daresbury, Keckwick Lane, Daresbury, Warrington WA4 4AD, United Kingdom"
+      },
+      {
+        "name": "citation_author",
+        "content": "Timothy Nunn"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "United Kingdom Atomic Energy Authority, Culham Campus, Abingdon, Oxfordshire OX14 3DB, United Kingdom"
+      },
+      {
+        "name": "citation_author_orcid",
+        "content": "http://orcid.org/0000-0001-7608-5512"
+      },
+      {
+        "name": "citation_author",
+        "content": "Charles Vincent"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "United Kingdom Atomic Energy Authority, Culham Campus, Abingdon, Oxfordshire OX14 3DB, United Kingdom"
+      },
+      {
+        "name": "citation_author",
+        "content": "Graham McArdle"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "United Kingdom Atomic Energy Authority, Culham Campus, Abingdon, Oxfordshire OX14 3DB, United Kingdom"
+      },
+      {
+        "name": "citation_author_orcid",
+        "content": "http://orcid.org/0000-0003-0888-0105"
+      },
+      {
+        "name": "citation_title",
+        "content": "Real-time virtual circuits for plasma shape control via neural network emulators"
+      },
+      {
+        "name": "citation_online_date",
+        "content": "2026/12/08"
+      },
+      {
+        "name": "citation_volume",
+        "content": "68"
+      },
+      {
+        "name": "citation_issue",
+        "content": "12"
+      },
+      {
+        "name": "citation_firstpage",
+        "content": "125006"
+      },
+      {
+        "name": "citation_doi",
+        "content": "10.1088/1361-6587/aec7fc"
+      },
+      {
+        "name": "citation_abstract_html_url",
+        "content": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fc/meta"
+      },
+      {
+        "name": "citation_pdf_url",
+        "content": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fc/pdf"
+      },
+      {
+        "name": "citation_xml_url",
+        "content": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fc/xml"
+      },
+      {
+        "name": "citation_fulltext_html_url",
+        "content": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fc"
+      },
+      {
+        "name": "citation_language",
+        "content": "en"
+      },
+      {
+        "name": "citation_fulltext_world_readable",
+        "content": ""
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=Advances in Industrial Control.; citation_author=Ariola M; citation_author=Pironti A; citation_publication_date=2008;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=Introduction to tokamak plasma control; citation_conference_title=2020 American Control Conf. (ACC); citation_author=Walker M L; citation_author=De Vries P; citation_author=Felici F; citation_author=Schuster E; citation_publication_date=2020; citation_firstpage=pp 2901; citation_lastpage=18;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Plasma Phys. Control. Fusion; citation_title=the TCV team and the Eurofusion Tokamak Exploitation team. Design and implementation of a model-based hierarchical architecture for plasma shape control in the TCV tokamak; citation_author=Mele A; citation_author=Tenaglia A; citation_author=Felici F; citation_author=Galperti C; citation_author=Carnevale D; citation_author=Coda S; citation_author=Merle A; citation_author=Pironti A; citation_author=Sauter O; citation_volume=67; citation_publication_date=2025; citation_firstpage=065035; citation_doi=10.1088/1361-6587/addeee;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Fusion Eng. Des.; citation_title=The MAST Upgrade plasma control system; citation_author=McArdle G; citation_author=Pangione L; citation_author=Kochan M; citation_volume=159; citation_publication_date=2020; citation_firstpage=111764; citation_doi=10.1016/j.fusengdes.2020.111764;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=A tutorial on inversion-based shape control with design application to NSTX-U; citation_author=Wai J T; citation_author=Boyer M D; citation_author=Battaglia D J; citation_author=Carpanese F; citation_author=Felici F; citation_author=Wehner W P; citation_author=Welander A S; citation_author=Kolemen E; citation_publication_date=2026;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Fusion; citation_title=Real-time plasma equilibrium reconstruction and shape control for the MAST Upgrade tokamak; citation_author=Anand H; citation_author=others; citation_volume=64; citation_publication_date=2024; citation_firstpage=086051; citation_doi=10.1088/1741-4326/ad5c80;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=IEEE Control Syst. Mag.; citation_title=Plasma shape control for the JET tokamak: an optimal output regulation approach; citation_author=Ariola M; citation_author=Pironti A; citation_volume=25; citation_publication_date=2005; citation_firstpage=65; citation_doi=10.1109/MCS.2005.1512796;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=IEEE Trans. Control Syst. Technol.; citation_title=Design and implementation of an output regulation controller for the JET tokamak; citation_author=Ambrosino G; citation_author=Ariola M; citation_author=Pironti A; citation_author=Sartori F; citation_volume=16; citation_publication_date=2008; citation_firstpage=1101; citation_doi=10.1109/TCST.2008.917216;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Fusion Sci. Technol.; citation_title=Integrated plasma shape and boundary flux control on JET tokamak; citation_author=Ariola M; citation_author=De Tommasi G; citation_author=Mazon D; citation_author=Moreau D; citation_author=Piccolo F; citation_author=Pironti A; citation_author=Sartori F; citation_author=Zabeo L; citation_author=JET-EFDA Contributors; citation_volume=53; citation_publication_date=2008; citation_firstpage=789; citation_doi=10.13182/FST08-A1735;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Plasma Phys. Control. Fusion; citation_title=The FreeGSNKE pulse design tool (FPDT): a computational framework for evolutive plasma scenario and control design; citation_author=Pentland K; citation_author=others; citation_volume=68; citation_publication_date=2026; citation_firstpage=075035; citation_doi=10.1088/1361-6587/ae8b29;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=Neural Network Applications; citation_author=Bishop C; citation_author=Cox P; citation_author=Haynes P; citation_author=Roach C; citation_author=Smith M; citation_author=Todd T; citation_author=Trotman D; citation_publisher=Springer; citation_publication_date=1992;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Neural Comput.; citation_title=Real-time control of a tokamak plasma using neural networks; citation_author=Bishop C M; citation_author=Haynes P S; citation_author=Smith M E U; citation_author=Todd T N; citation_author=Trotman D L; citation_volume=7; citation_publication_date=1995; citation_firstpage=206; citation_lastpage=17; citation_doi=10.1162/neco.1995.7.1.206;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Fusion; citation_title=Neural net modeling of equilibria in NSTX-U; citation_author=Wai J T; citation_author=Boyer M D; citation_author=Kolemen E; citation_volume=62; citation_publication_date=2022; citation_firstpage=086042; citation_doi=10.1088/1741-4326/ac77e6;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Plasma Phys. Control. Fusion; citation_title=Application of machine learning and artificial intelligence to extend EFIT equilibrium reconstruction; citation_author=Lao L L; citation_author=others; citation_volume=64; citation_publication_date=2022; citation_firstpage=074001; citation_doi=10.1088/1361-6587/ac6fff;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=Ifac-Papersonline; citation_author=Prokhorov A A; citation_author=Mitrishkin Y V; citation_author=Korenev P S; citation_author=Patrov M I; citation_publisher=21st IFAC World Congress; citation_publication_date=2020; citation_volume=vol 53;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Fusion Eng. Des.; citation_title=Reconstruction of plasma equilibrium and separatrix using convolutional physics-informed neural operator; citation_author=Bonotto M; citation_author=Abate D; citation_author=Pigatto L; citation_volume=200; citation_publication_date=2024; citation_firstpage=114193; citation_doi=10.1016/j.fusengdes.2024.114193;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Fusion; citation_title=Real-time equilibrium reconstruction by multi-task learning neural network based on HL-3 tokamak; citation_author=Zheng G H; citation_author=Yang Z Y; citation_author=Liu S F; citation_author=Ma R; citation_author=Gong X W; citation_author=Wang A; citation_author=Wang S; citation_author=Zhong W L; citation_volume=64; citation_publication_date=2024; citation_firstpage=126041; citation_doi=10.1088/1741-4326/ad8014;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Fusion; citation_title=EFIT-mini: an embedded, multi-task neural network-driven equilibrium inversion algorithm; citation_author=Zheng G H; citation_author=others; citation_volume=65; citation_publication_date=2025; citation_firstpage=106008; citation_doi=10.1088/1741-4326/adff94;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=TCV team, and EUROfusion Tokamak Exploitation team. Experimental validation of a fast control-oriented, physics-informed surrogate model for plasma equilibrium reconstruction in the TCV tokamak; citation_author=Grandin M; citation_author=Mele A; citation_author=Galperti C; citation_author=Castineiras D G; citation_author=Heiß C; citation_author=Cenedese A; citation_publication_date=2026;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=IEEE Access; citation_title=CARONTE: A physics-informed extreme learning machine-based algorithm for plasma boundary reconstruction in magnetically confined fusion devices; citation_author=Fiorenza F; citation_author=Dubbioso S; citation_author=De Tommasi G; citation_author=Pironti A; citation_volume=14; citation_publication_date=2026; citation_firstpage=105705; citation_lastpage=21; citation_doi=10.1109/ACCESS.2026.3712498;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Fusion; citation_title=Adaptive vertical position control system based on neural networks; citation_author=Rui W; citation_author=Wang Y; citation_author=Song H; citation_author=Huang Z; citation_author=Luo Z; citation_author=Huang Y; citation_author=Liu Z; citation_author=Wu K; citation_author=Huang J; citation_author=Xiao B; citation_volume=66; citation_publication_date=2025; citation_firstpage=026012; citation_doi=10.1088/1741-4326/ae2693;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Rev. Sci. Instrum.; citation_title=Identification and control of plasma vertical position using neural network in Damavand tokamak; citation_author=Rasouli H; citation_author=Rasouli C; citation_author=Koohi A; citation_volume=84; citation_publication_date=2013; citation_firstpage=023504; citation_doi=10.1063/1.4791925;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=IEEE Trans. Plasma Sci.; citation_title=Neural network-based confinement mode prediction for real-time disruption avoidance; citation_author=Orozco D; citation_author=Sammuli B; citation_author=Barr J; citation_author=Wehner W; citation_author=Humphreys D; citation_volume=50; citation_publication_date=2022; citation_firstpage=4157; citation_lastpage=64; citation_doi=10.1109/TPS.2022.3198596;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Contrib. Plasma Phys.; citation_title=Implementation of ai/deep learning disruption predictor into a plasma control system; citation_author=Tang W; citation_author=others; citation_volume=63; citation_publication_date=2023; citation_firstpage=e202200095; citation_doi=10.1002/ctpp.202200095;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=Reinforcement Learning - an Introduction (Adaptive Computation and Machine Learning); citation_author=Sutton R S; citation_author=Barto A G; citation_publisher=MIT Press; citation_publication_date=1998;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=A RL-based vertical stabilization system for the EAST tokamak; citation_conference_title=2022 American Control Conf. (ACC); citation_author=De Tommasi G; citation_author=Dubbioso S; citation_author=Huang Y; citation_author=Luo Z-P; citation_author=Mele A; citation_author=Xiao B J; citation_publication_date=2022; citation_firstpage=pp 5328; citation_lastpage=33;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nature; citation_title=Magnetic control of tokamak plasmas through deep reinforcement learning; citation_author=Degrave J; citation_author=others; citation_volume=602; citation_publication_date=2022; citation_firstpage=414; citation_lastpage=9; citation_doi=10.1038/s41586-021-04301-9;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nature; citation_title=Avoiding fusion plasma tearing instability with deep reinforcement learning; citation_author=Seo J; citation_author=Kim S; citation_author=Jalalvand A; citation_author=Conlin R; citation_author=Rothstein A; citation_author=Abbate J; citation_author=Erickson K; citation_author=Wai J; citation_author=Shousha R; citation_author=Kolemen E; citation_volume=626; citation_publication_date=2024; citation_firstpage=746; citation_lastpage=51; citation_doi=10.1038/s41586-024-07024-9;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Fusion Eng. Des.; citation_title=Towards practical reinforcement learning for tokamak magnetic control; citation_author=Tracey B D; citation_author=others; citation_volume=200; citation_publication_date=2024; citation_firstpage=114161; citation_doi=10.1016/j.fusengdes.2024.114161;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=IEEE Trans. Plasma Sci.; citation_title=Magnetic control of WEST plasmas through deep reinforcement learning; citation_author=Kerboua-Benlarbi S; citation_author=Nouailletas R; citation_author=Faugeras B; citation_author=Nardon E; citation_author=Moreau P; citation_volume=52; citation_publication_date=2024; citation_firstpage=3698; citation_lastpage=703; citation_doi=10.1109/TPS.2024.3377811;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=Offline model-based reinforcement learning for tokamak control; citation_conference_title=Proc. of The 5th Annual Learning for Dynamics and Control Conf., (Proc. of Machine Learning Research); citation_author=Char I; citation_author=others; citation_publication_date=2023; citation_firstpage=pp 1357; citation_lastpage=72; citation_volume=vol 211;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Fusion; citation_title=Reconstruction of current profile parameters and plasma shapes in tokamaks; citation_author=Lao L L; citation_author=St H; citation_author=John R D S; citation_author=Kellman A G; citation_author=Pfeiffer W; citation_volume=25; citation_publication_date=1985; citation_firstpage=1611; citation_doi=10.1088/0029-5515/25/11/007;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Phys. Scr.; citation_title=Validation of the static forward Grad–Shafranov equilibrium solvers in FreeGSNKE and Fiesta using EFIT++ reconstructions from MAST-U; citation_author=Pentland K; citation_author=others; citation_volume=100; citation_publication_date=2024; citation_firstpage=025608; citation_doi=10.1088/1402-4896/ada192;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=Real-time plasma shape reconstruction on MAST Upgrade based on local expansion; citation_conference_title=30th IEEE Symp. on Fusion Engineering (SOFE); citation_author=Kochan M; citation_author=Anand H; citation_author=Lvovskiy A; citation_author=Ryan P; citation_author=Verhaegh K; citation_author=Wijkamp T; citation_author=Kirk A; citation_author=McArdle G; citation_publication_date=2023; citation_firstpage=pp 9; citation_lastpage=13;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=Real-time applicability of emulated virtual circuits for tokamak plasma shape control; citation_conference_title=2025 IEEE Conf. on Control Technology and Applications (CCTA); citation_author=Cavestany P; citation_author=Ross A; citation_author=Agnello A; citation_author=Garrod A; citation_author=Amorisco N C; citation_author=Holt G K; citation_author=Pentland K; citation_author=Buchanan J; citation_publication_date=2025; citation_firstpage=pp 826; citation_lastpage=31;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Math. Control Signals Syst.; citation_title=Approximation by superpositions of a sigmoidal function; citation_author=Cybenko G; citation_volume=2; citation_publication_date=1989; citation_firstpage=303; citation_lastpage=14; citation_doi=10.1007/BF02551274;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Neural Netw.; citation_title=Multilayer feedforward networks are universal approximators; citation_author=Hornik K; citation_author=Stinchcombe M; citation_author=White H; citation_volume=2; citation_publication_date=1989; citation_firstpage=359; citation_lastpage=66; citation_doi=10.1016/0893-6080(89)90020-8;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Neural Netw.; citation_title=Multilayer feedforward networks with a nonpolynomial activation function can approximate any function; citation_author=Leshno M; citation_author=Lin V Y; citation_author=Pinkus A; citation_author=Schocken S; citation_volume=6; citation_publication_date=1993; citation_firstpage=861; citation_lastpage=7; citation_doi=10.1016/S0893-6080(05)80131-5;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Neural Netw.; citation_title=Universal approximation of an unknown mapping and its derivatives using multilayer feedforward networks; citation_author=Hornik K; citation_author=Stinchcombe M; citation_author=White H; citation_volume=3; citation_publication_date=1990; citation_firstpage=551; citation_lastpage=60; citation_doi=10.1016/0893-6080(90)90005-6;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Neural Netw.; citation_title=Approximation capabilities of multilayer feedforward networks; citation_author=Hornik K; citation_volume=4; citation_publication_date=1991; citation_firstpage=251; citation_lastpage=7; citation_doi=10.1016/0893-6080(91)90009-T;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Phys. Plasmas; citation_title=FreeGSNKE: A python-based dynamic free-boundary toroidal plasma equilibrium solver; citation_author=Amorisco N C; citation_author=Agnello A; citation_author=Holt G; citation_author=Mars M; citation_author=Buchanan J; citation_author=Pamela S; citation_volume=31; citation_publication_date=2024; citation_firstpage=042517; citation_doi=10.1063/5.0188467;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Phys. Plasmas; citation_title=Emulation techniques for scenario and classical control design of tokamak plasmas; citation_author=Agnello A; citation_author=Amorisco N C; citation_author=Keats A; citation_author=Holt G K; citation_author=Buchanan J; citation_author=Pamela S; citation_author=Vincent C; citation_author=McArdle G; citation_volume=31; citation_publication_date=2024; citation_firstpage=043901; citation_doi=10.1063/5.0187822;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Plasma Phys. Control. Fusion; citation_title=Benefits of the Super-X divertor configuration for scenario integration on MAST Upgrade; citation_author=Harrison J R; citation_author=others; citation_volume=66; citation_publication_date=2024; citation_firstpage=065019; citation_doi=10.1088/1361-6587/ad4058;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=Optuna: A next-generation hyperparameter optimization framework; citation_conference_title=25th ACM SIGKDD Int. Conf. on Knowledge Discovery & Data Mining; citation_author=Akiba T; citation_author=Sano S; citation_author=Yanase T; citation_author=Ohta T; citation_author=Koyama M; citation_publication_date=2019; citation_firstpage=pp 2623; citation_lastpage=31;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=Real-time virtual circuits for plasma shape control via neural network emulators: integration and testing in the MAST-U PCS; citation_author=Marshall M J; citation_author=others; citation_publication_date=2026;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=Real-time virtual circuits for plasma shape control via neural network surrogates: dynamic validation in closed-loop simulations; citation_author=Pentland K; citation_author=Ross A; citation_author=Amorisco N C; citation_author=Cavestany P; citation_author=Nunn T; citation_author=Agnello A; citation_author=Holt G K; citation_author=Vincent C; citation_publication_date=2026;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=IET Control Theory Appl.; citation_title=Optimal steady-state control for linear non-right-invertible systems; citation_author=Ambrosino G; citation_author=Ariola M; citation_author=Pironti A; citation_volume=1; citation_publication_date=2007; citation_firstpage=604; citation_doi=10.1049/iet-cta:20060237;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=Sobolev training for neural networks; citation_author=Czarnecki W M; citation_author=Osindero S; citation_author=Jaderberg M; citation_author=Swirszcz G; citation_author=Pascanu R; citation_publication_date=2017;"
+      },
+      {
+        "name": "dc.creator",
+        "content": "Alasdair Ross"
+      },
+      {
+        "name": "dc.creator",
+        "content": "George K Holt"
+      },
+      {
+        "name": "dc.creator",
+        "content": "Kamran Pentland"
+      },
+      {
+        "name": "dc.creator",
+        "content": "Adriano Agnello"
+      },
+      {
+        "name": "dc.creator",
+        "content": "Nicola C Amorisco"
+      },
+      {
+        "name": "dc.creator",
+        "content": "Pedro Cavestany"
+      },
+      {
+        "name": "dc.creator",
+        "content": "Aran Garrod"
+      },
+      {
+        "name": "dc.creator",
+        "content": "Timothy Nunn"
+      },
+      {
+        "name": "dc.creator",
+        "content": "Charles Vincent"
+      },
+      {
+        "name": "dc.creator",
+        "content": "Graham McArdle"
+      },
+      {
+        "name": "dc.publisher",
+        "content": "IOP Publishing"
+      },
+      {
+        "name": "dc.date",
+        "content": "2026-12-08"
+      },
+      {
+        "name": "dc.type",
+        "content": "Text"
+      },
+      {
+        "name": "dc.format",
+        "content": "text/html"
+      },
+      {
+        "name": "dc.identifier",
+        "content": "doi:10.1088/1361-6587/aec7fc"
+      },
+      {
+        "name": "dc.language",
+        "content": "en"
+      }
+    ],
+    "pdf_first_article_page": "Plasma Phys. Control. Fusion 68 (2026) 125006\nhttps://doi.org/10.1088/1361-6587/aec7fc\nOPEN ACCESS\nRECEIVED\n3 July 2026\nREVISED\n29 October 2026\nACCEPTED FOR PUBLICATION\n30 November 2026\nPUBLISHED\n8 December 2026\nOriginal content from\nthis work may be used\nunder the terms of the\nCreative Commons\nAttribution 4.0 licence.\nAny further distribution\nof this work must\nmaintain attribution to\nthe author(s) and the title\nof the work, journal\ncitation and DOI.\nPAPER\nReal-time virtual circuits for plasma shape control via neural\nnetwork emulators\nAlasdair Ross1,3,∗, George K Holt2,3,∗, Kamran Pentland2, Adriano Agnello1,\nNicola C Amorisco2, Pedro Cavestany1, Aran Garrod1, Timothy Nunn2, Charles Vincent2\nand Graham McArdle2\n1 STFC Hartree Centre, Sci-Tech Daresbury, Keckwick Lane, Daresbury, Warrington WA4 4AD, United Kingdom\n2 United Kingdom Atomic Energy Authority, Culham Campus, Abingdon, Oxfordshire OX14 3DB, United Kingdom\n3 These authors contributed equally to this work.\n∗Authors to whom any correspondence should be addressed.\nE-mail: alasdair.ross@stfc.ac.uk and george.holt@ukaea.uk\nKeywords: tokamak plasma shape control, virtual circuits, neural network emulators, real-time control, surrogate modelling,\nGrad Shafranov equilibrium, MAST-U\nAbstract\nReliable position and shape control in tokamak plasmas requires accurate real-time regulation of\nseveral strongly coupled shape parameters. The control vectors that disentangle these couplings,\nreferred to as virtual circuits (VCs), enable independent shape parameter control for a specific\nGrad Shafranov (GS) equilibrium. Numerical calculation of VCs is not currently feasible in real\ntime, therefore VCs are usually computed prior to each experiment, using a small number of refer-\nence GS equilibria sampled along the desired scenario trajectory, with each VC used to control the\nplasma within a preset time interval. While effective near the reference equilibrium, this approach\ncan lead to degraded performance as the plasma departs from the reference equilibrium and/or\nfrom the desired trajectory, and it complicates the design of robust control strategies for rapidly\nevolving plasma configurations. In this paper, we construct neural-network-based emulators of\nplasma shape parameters from which VCs can be derived, to provide the MAST Upgrade (MAST-\nU) plasma control system with state-aware VCs in real time. To do this, we develop an extensive\nlibrary of over a million simulated GS equilibria, covering a substantial portion of the MAST-U\noperational space. These emulators provide differentiable functions whose gradients can be rapidly\ncomputed, enabling the derivation of accurate VCs for real-time shape control. We perform exten-\nsive verification of the emulated VCs by testing whether they disentangle the control problem. The\nneural-network-based approach delivers high accuracy and orthogonality across a diverse range\nof equilibria. This work establishes the physical validity of emulated VCs as a scalable and general\nalternative to schedules of precomputed VCs.\n1. Introduction\nTokamaks require safe and reliable plasma position and shape controllers to reach high performance\noperating scenarios and advanced divertor configurations. To maintain the intended configurations\nthroughout a discharge, the magnetic fields generated by the poloidal field (PF) coils are modulated\non sub-millisecond timescales by the plasma control system (PCS) [1, 2]. Rather than controlling the\nentire plasma separatrix, most tokamak PCSs target sets of globally defined shape parameters (e.g. X-\npoints, midplane radii), gaps (i.e. distances between the separatrix and the first wall), or fixed poloidal\nisoflux locations [3]. The control problem is inherently coupled: each PF coil influences the global mag-\nnetic equilibrium, and therefore affects all shape parameters simultaneously. To manage this, linearised\nmappings—commonly referred to as virtual circuits (VCs) – are constructed to relate small changes in\ncoil currents to variations in individual shape parameters around a reference equilibrium [4, 5]. These\nmappings approximately decouple the system, enabling targeted and independent regulation of each\n© 2026 The Author(s). Published by IOP Publishing Ltd\n",
+    "actual_version": "publisher VOR",
+    "version_read": "daily/2026-12-09/pdfs/circuits-2026.pdf"
+  }
+]

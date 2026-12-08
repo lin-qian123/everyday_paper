@@ -2,11 +2,12 @@
 
 代理模型、Bayesian optimization、神经算子、数据驱动诊断与物理约束机器学习。
 
-- 当前收录：108 篇
-- 索引更新时间：2026-12-08
+- 当前收录：109 篇
+- 索引更新时间：2026-12-09
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-09 | [Real-time virtual circuits for plasma shape control via neural network emulators](../papers/10-1088-1361-6587-aec7fc/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125006 | [笔记](../daily/2026-12-09/notes/ross-2026-neural-virtual-circuits.md) |
 | 2026-12-08 | [Deep-Learning based surrogate models for plasma exhaust simulations—SOLPS-NN](../papers/10-1088-1741-4326-aec614/README.md) | Nuclear Fusion 67 (2027) 026035 | [笔记](../daily/2026-12-08/notes/dasbach-2026-solps-nn.md) |
 | 2026-12-06 | [IRMA: thermal neutron scattering data and instrument spectra from first principles and machine-learned potentials](../papers/10-1038-s41524-026-02399-x/README.md) | npj Computational Materials | [笔记](../daily/2026-12-06/notes/ramic-2026-irma.md) |
 | 2026-12-04 | [Discovering Interpretable Inertial Confinement Fusion Hot Spot Models with Deep Learning](../papers/10-1103-sfc1-sc68/README.md) | PRX Intelligence | [笔记](../daily/2026-12-04/notes/pokornik-2026-hotspot.md) |

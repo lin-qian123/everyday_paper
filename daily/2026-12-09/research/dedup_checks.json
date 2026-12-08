@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-12-09T07:13:37.279050+08:00",
+  "old_completed": 627,
+  "new_completed": 2,
+  "final_completed": 629,
+  "all_old_completed_objects_unchanged": true,
+  "all_old_retry_objects_unchanged": true,
+  "old_retry_byte_snapshot_sha256": "ac33ae42ac3f5ff5f9ca63ef5683f51fc076001a3abfe328f1b179497196925e",
+  "new_dois": [
+    "10.1088/1741-4326/aeba9a",
+    "10.1088/1361-6587/aec7fc"
+  ],
+  "cross_work_identifiers_title_url_authors_and_scenario_reviewed": true,
+  "circuits_same_work_arxiv": "2605.14939v1 May14/v3 November2 metadata only; no separate count",
+  "companion_papers_distinct": [
+    "2608.26216 integration/replay",
+    "2608.28468 experimental demonstration"
+  ],
+  "global_normalized_title_and_doi_alias_audit": "629 NFKC-normalized fresh titles and same-work DOI/arXiv aliases unique across works"
+}

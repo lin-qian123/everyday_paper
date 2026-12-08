@@ -1,0 +1,20 @@
+{
+  "basis": "Arithmetic on publisher tables only; no raw sample recomputation",
+  "circuits_table3_median_diag_percent": {
+    "ensemble_AD": 1.5800000000000036,
+    "ensemble_FD": 1.2599999999999945,
+    "GS": 2.6599999999999957
+  },
+  "Rstrike_mean_shift_mm": {
+    "ensemble_AD": 7.165,
+    "ensemble_FD": 7.4205,
+    "GS": 6.233499999999999
+  },
+  "Rstrike_mean_error_percent": {
+    "ensemble_AD": 43.300000000000004,
+    "ensemble_FD": 48.41,
+    "GS": 24.66999999999999
+  },
+  "spinel_5FPY_at_HCPB_MS9_dpa": 3.0549999999999997,
+  "source_note": "Means vs robust q16/q84 width separated; <=15percent is not a full error bound."
+}

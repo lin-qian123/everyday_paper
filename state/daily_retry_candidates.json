@@ -2060,5 +2060,32 @@
     "attempted_at": "2026-12-08T07:14:20.163514+08:00",
     "evidence_path": "daily/2026-12-08/research/fulltext_access.json",
     "additional_evidence_path": "daily/2026-12-08/research/additional_access.json"
+  },
+  {
+    "doi": "10.1088/2058-6272/ae9f33",
+    "title": "Laser-driven high-flux and high efficiency betatron radiation in parabolic plasma channel",
+    "authors": [
+      "Abdughupur Ablimit",
+      "Chen Ouyang",
+      "Xinglan Gao",
+      "Jingxuan Wang",
+      "Jinqing Yu",
+      "Han Wen"
+    ],
+    "journal": "Plasma Science and Technology 28 (2026) 124002",
+    "publication_date": "2026-12-08",
+    "publication_date_type": "IOP page explicitly Published8December2026 with volume28/124002; partner indexed early AM online08-27; final PDF not acquired",
+    "source_url": "https://iopscience.iop.org/article/10.1088/2058-6272/ae9f33",
+    "pdf_hint_url": "https://iopscience.iop.org/article/10.1088/2058-6272/ae9f33/pdf",
+    "output_pdf": "daily/2026-12-09/pdfs/betatron-2026.pdf",
+    "source_family": "iop",
+    "status": "download_failed",
+    "last_failure_class": "publisher_subscription_html_instead_of_pdf",
+    "stderr": "Official PDF HTTP200 text/html165569B; page explicitly says computer not registered with subscription; no %PDF signature. Partner pst.hfcas.ac.cn request failed TLS certificate hostname mismatch; verification not disabled. HAL exact-title top5 numFound0; bounded title search no verified same-work author PDF. No abstract-only note.",
+    "run_date": "2026-12-09",
+    "failure_count": 1,
+    "attempted_at": "2026-12-09T07:13:37.011985+08:00",
+    "evidence_path": "daily/2026-12-09/research/fulltext_access.json",
+    "additional_evidence_path": "daily/2026-12-09/research/additional_access.json"
   }
 ]

@@ -1,0 +1,20 @@
+{
+  "constructor": "scripts.retry_download_queue.build_cmd",
+  "constructed_only_not_executed": true,
+  "command": [
+    "/Users/yuxiangzhang/anaconda3/envs/python312/bin/python",
+    "/Volumes/PHILIPS/programs/everyday_paper/scripts/safe_pdf_download.py",
+    "--url",
+    "https://iopscience.iop.org/article/10.1088/2058-6272/ae9f33/pdf",
+    "--url",
+    "https://iopscience.iop.org/article/10.1088/2058-6272/ae9f33",
+    "--doi",
+    "10.1088/2058-6272/ae9f33",
+    "--output",
+    "/Volumes/PHILIPS/programs/everyday_paper/daily/2026-12-09/pdfs/betatron-2026.pdf",
+    "--report-json",
+    "<report-path>"
+  ],
+  "source_family": "iop",
+  "queuewide_retry": false
+}

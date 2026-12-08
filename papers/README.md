@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：627 篇
-- 索引更新时间：2026-12-08
+- 当前入库论文：629 篇
+- 索引更新时间：2026-12-09
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-09 | [Neutronics characterisation of the radiation environment for the qualification of magnetic sensors on DEMO](./10-1088-1741-4326-aeba9a/README.md) | Nuclear Fusion 67 (2027) 026026 | [10.1088/1741-4326/aeba9a](https://doi.org/10.1088/1741-4326/aeba9a) |
+| 2026-12-09 | [Real-time virtual circuits for plasma shape control via neural network emulators](./10-1088-1361-6587-aec7fc/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125006 | [10.1088/1361-6587/aec7fc](https://doi.org/10.1088/1361-6587/aec7fc) |
 | 2026-12-08 | [Deep-Learning based surrogate models for plasma exhaust simulations—SOLPS-NN](./10-1088-1741-4326-aec614/README.md) | Nuclear Fusion 67 (2027) 026035 | [10.1088/1741-4326/aec614](https://doi.org/10.1088/1741-4326/aec614) |
 | 2026-12-07 | [Exact collision-invariant reduction and semi-analytical propagation of the full linearized Fokker-Planck operator](./arxiv-2612-04933/README.md) | arXiv preprint (not peer reviewed) | [10.48550/arXiv.2612.04933](https://doi.org/10.48550/arXiv.2612.04933) |
 | 2026-12-07 | [Implementation of spin- and polarisation-resolved QED processes in the particle-in-cell code EPOCH](./arxiv-2612-03815/README.md) | arXiv preprint (not peer reviewed) | [10.48550/arXiv.2612.03815](https://doi.org/10.48550/arXiv.2612.03815) |

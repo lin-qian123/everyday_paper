@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-12-09T07:13:37.155784+08:00",
+  "circuits": {
+    "doi": "10.14468/rrbr-vf87",
+    "api_url": "https://api.datacite.org/dois/10.14468/rrbr-vf87",
+    "http_status": 200,
+    "landing_url": "https://opendata.ukaea.uk/doi/?id=rrbr-vf87&br=REGISTER",
+    "format": "CSV",
+    "size_field": "417834688",
+    "size_field_unit": "not supplied in API field itself",
+    "registered_sha1": "7aa2fb08ea2744f037995871252df90f8de11197",
+    "metadata_only": true,
+    "archive_downloaded": false,
+    "row_count_or_content_verified": false,
+    "weights_or_source_inspected": false,
+    "code_executed": false
+  },
+  "sensors": {
+    "public_input_archive_identified_in_read_paper": false,
+    "appendix_tables": "A9-A16 and B17-B20, not executable input archive",
+    "authors_mc_inputs_acquired": false,
+    "code_executed": false
+  }
+}

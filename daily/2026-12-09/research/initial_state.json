@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-09T07:13:35.710799+08:00",
+  "head_before": "f0921b6fdbafa31156e5c34c99bdfa4cbe5d5b68",
+  "branch": "master",
+  "ledger_count": 627,
+  "retry_count": 88,
+  "ledger_sha256": "225b02967404dfaeabbc2870417dc390a2423442ab9221b8e46d020a0bb3248a",
+  "retry_sha256": "ac33ae42ac3f5ff5f9ca63ef5683f51fc076001a3abfe328f1b179497196925e",
+  "agents_sha256": "34e18320c8191458fa513b47c4d55f6fc9c63da79e6b02f22d201ce5dfbb8e8d",
+  "preexisting_changes": [
+    "AGENTS.md"
+  ],
+  "initial_staging_empty": true
+}

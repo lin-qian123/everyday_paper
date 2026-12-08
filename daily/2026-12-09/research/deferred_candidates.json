@@ -1,0 +1,180 @@
+[
+  {
+    "arxiv_id": "2612.08394",
+    "title": "Enhanced target normal sheath acceleration of protons with tailored pre-ionized long-scale foams at sub-picosecond, high-energy lasers",
+    "abstract": "In experiments at the high-energy sub-picosecond laser PHELIX ($10^{19}$ W cm$^{-2}$, $0.75$ ps), we observed enhanced target normal sheath acceleration (TNSA) of protons using a double-layer target (DLT) scheme that utilizes direct laser acceleration (DLA) in a long-scale foam layer pre-ionized by an additional controlled nanosecond pulse. Compared with bare-foil shots, the proton cutoff energy increased from $\\approx 20$ to $\\approx 35$ MeV, and the laser-to-proton conversion efficiency increased by a factor of two for protons above 7 MeV and by a factor of six for protons above 15 MeV. In contrast to conventional DLTs used at ultra-high laser contrast, the proposed scheme tolerates low contrast and irregular focal spots, making it relevant to petawatt-class, kilojoule laser facilities, while allowing the plasma density profile to be tailored to the laser parameters. Three-dimensional particle-in-cell simulations show that a high-current, directed beam of super-ponderomotive DLA electrons, confined by self-generated channel fields in the long-scale near-critical-density (NCD) plasma, reaches the foil rear with a Debye length exceeding the proton-layer thickness and forms a plateau-like accelerating sheath field. This flattens the proton spectrum and increases the cutoff energy, as observed experimentally. Thicker NCD layers produce similar DLA electron spectra but much lower proton energies. The enhancement requires the relativistic laser channel to reach the foil. This provides a design rule for selecting the foam thickness and the parameters of the nanosecond pulse in accordance with the characteristics of the relativistic laser pulse.",
+    "authors": "Olga N. Rosmej , Parysatis Tavana , Mikhail Gyrdymov , Nikolai Bukharskii , Jakub Cikhardt , Sero Zähter , Natalya G. Borisenko , Philipp Korneev , Vyacheslav Popov , Alexander Pukhov , Xiaofei F. Shen , Marc M. Günther , Zhuo Pan , Wenjun J. Ma , Kevin Ambrogioni , Francesco Mirani , Alessandro Maffini , Maria Sole Galli De Magistris , Matteo Passoni , Nikolay E. Andreev",
+    "subjects": "Plasma Physics (physics.plasm-ph) ; High Energy Physics - Experiment (hep-ex)",
+    "group": "New submissions (showing 12 of 12 entries)",
+    "url": "https://arxiv.org/abs/2612.08394",
+    "state": "metadata/abstract screened; fulltext not requested/read; no ingestion",
+    "reason": "Formal fulltexts available and prioritised; retain high-relevance preprint lead for later selection"
+  },
+  {
+    "arxiv_id": "2612.09342",
+    "title": "A Fast Conservative Stochastic Particle Method for the Free-Space Landau Equation",
+    "abstract": "We develop a fast conservative stochastic particle method for the spatially homogeneous Coulomb Landau equation. The method builds on the stochastic particle formulation of Fu et al. (Phys. Rev. E, 111, 02521, 2025) and retains all particle-pair contributions to the drift and covariance matrix. By exploiting the dense block graph-Laplacian structure of the covariance matrix and the potential representations of the drift and the diffusion tensor, we construct a free-space tensor Ewald--PPPM evaluator for both terms, as well as an efficient covariance matrix--vector product action that further enables matrix-free, preconditioned range-start Lanczos sampling of the correlated noise. A curvature-corrected rank-two Cayley update preserves total momentum and kinetic energy pathwise. With O(N) grid points and bounded Lanczos iteration and neighboring particle number, the method achieves O(N\\log N) cost per step. The weak-error estimate yields first-order temporal accuracy under proper regularity assumptions and consistent sampling tolerances. Numerical experiments of non-equilibrium relaxation processes show the computational efficiency and accuracy of the present method.",
+    "authors": "Yue Zhao , Shilin Dou , Huan Lei",
+    "subjects": "Numerical Analysis (math.NA) ; Computational Physics (physics.comp-ph); Plasma Physics (physics.plasm-ph)",
+    "group": "Cross submissions (showing 6 of 6 entries)",
+    "url": "https://arxiv.org/abs/2612.09342",
+    "state": "metadata/abstract screened; fulltext not requested/read; no ingestion",
+    "reason": "Formal fulltexts available and prioritised; retain high-relevance preprint lead for later selection"
+  },
+  {
+    "arxiv_id": "2612.10733",
+    "title": "Linear Response of Machine Learning Closures for Vlasov-Poisson System",
+    "abstract": "Machine learning (ML) closures trained on kinetic simulations can introduce kinetic effects, such as Landau damping, into fluid models of collisionless plasmas. They have mainly been validated only at the states that kinetic simulations visit. Here we introduce the operator test that allows us to evaluate the linear response of an ML closure at any chosen state and compare the eigenvalues and eigenvectors of the resulting linearized operator with kinetic theory. We apply it to a heat-flux closure predicted by a Fourier neural operator (FNO) in a three-moment model of one-dimensional, linear, electrostatic Landau damping in the Vlasov-Poisson system. The FNO closure agrees on average with kinetic theory when the perturbation lies in the plane spanned by the pair of kinetic Langmuir eigenmodes. In contrast, even a modest component orthogonal to this plane, which we call the entropy part, results in a significant error in the rate of Landau damping. This error appears even where the closed fluid system reproduces the kinetic electric field. We argue that the decay of the entropy part via phase mixing in the kinetic system cannot be represented by any eigenmode of a fluid model with a finite number of moments. The failure of the closure is therefore attributed to the difficulty in reproducing phase mixing. Since phase mixing is an intrinsic property of collisionless plasmas, we expect the problem to be generic, restricted neither to this particular ML closure nor to the Vlasov-Poisson system.",
+    "authors": "Mei Kanda , Takanobu Amano",
+    "subjects": "Plasma Physics (physics.plasm-ph) ; Space Physics (physics.space-ph)",
+    "group": "New submissions (showing 12 of 12 entries)",
+    "url": "https://arxiv.org/abs/2612.10733",
+    "state": "metadata/abstract screened; fulltext not requested/read; no ingestion",
+    "reason": "Formal fulltexts available and prioritised; retain high-relevance preprint lead for later selection"
+  },
+  {
+    "arxiv_id": "2612.10417",
+    "title": "BOUT++-K: A kinetic--fluid hybrid extension of BOUT++",
+    "abstract": "We present BOUT++-K, a hybrid extension of BOUT++ that couples a gyrokinetic description of energetic particles to a reduced two-fluid model of the bulk plasma. A $\\delta f$ particle-in-cell module advances energetic particles in the evolving electromagnetic fields and deposits the parallel and perpendicular energetic particle pressure perturbations on the shared field-aligned mesh. The pressure perturbations feed back on the bulk plasma via the vorticity equation. Single particle tests reproduce the orbits characteristics of passing and trapped particles. Markers are recycled at both radial boundary, resetting weight to be zero. We also benchmark linear simulations of reversed-shear Alfvén eigenmodes (RSAEs) using the equilibrium from DIII-D discharge #159243 at $805\\,\\mathrm{ms}$. For toroidal Alfvén eigenmodes (TAEs), we perform linear simulations using the International Tokamak Physics Activity (ITPA) equilibrium. The results for both instabilities agree well with those from other codes, supporting the capability of BOUT++-K for Alfvén eigenmode studies and as a baseline for BOUT++ hybrid simulation development.",
+    "authors": "Kaixuan Fan , Chang Liu , Xueqiao Xu , Yang Chen , Jian Bao , Yao Zhou , Yanlong Li , Tianyang Xia",
+    "subjects": "Plasma Physics (physics.plasm-ph)",
+    "group": "New submissions (showing 12 of 12 entries)",
+    "url": "https://arxiv.org/abs/2612.10417",
+    "state": "metadata/abstract screened; fulltext not requested/read; no ingestion",
+    "reason": "Formal fulltexts available and prioritised; retain high-relevance preprint lead for later selection"
+  },
+  {
+    "doi": "10.1103/fl3v-8cm5",
+    "title": "Dispersive properties of plasma diffraction gratings",
+    "state": "Crossref metadata only; no PDF request or scientific read",
+    "publication_metadata": {
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ]
+      },
+      "volume": null,
+      "article-number": null,
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                8
+              ]
+            ],
+            "date-time": "2026-12-08T00:00:00Z",
+            "timestamp": 1796688000000
+          },
+          "content-version": "am",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        }
+      ]
+    },
+    "boundary": "Crossref acceptance/online same date and AM license without volume for grating; final publication not established from registration alone"
+  },
+  {
+    "doi": "10.1364/josab.622071",
+    "title": "Photoelectron Metrology of Ultra-Intense Laser Pulses in the   Relativistic Regime",
+    "state": "Crossref metadata only; no PDF request or scientific read",
+    "publication_metadata": {
+      "accepted": null,
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ]
+      },
+      "volume": null,
+      "article-number": null,
+      "license": null
+    },
+    "boundary": "Metadata does not establish fulltext content or final PDF date"
+  },
+  {
+    "doi": "10.1103/zfzz-ft99",
+    "title": "Screening effects in nuclear fusion processes: General treatment and exact solution for the Hulthen potential",
+    "state": "Crossref metadata only; no PDF request or scientific read",
+    "publication_metadata": {
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            12
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ]
+      },
+      "volume": "114",
+      "article-number": "065205",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                8
+              ]
+            ],
+            "date-time": "2026-12-08T00:00:00Z",
+            "timestamp": 1796688000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://link.aps.org/licenses/aps-default-license"
+        }
+      ]
+    },
+    "boundary": "Metadata does not establish fulltext content or final PDF date"
+  },
+  {
+    "doi": "10.1063/5.0350615",
+    "title": "One-dimensional high-order moment models with realistic collisions for nonequilibrium ion transport in weakly ionized plasmas",
+    "state": "Crossref metadata only; no PDF request or scientific read",
+    "publication_metadata": {
+      "accepted": null,
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ]
+      },
+      "volume": "33",
+      "article-number": "123504",
+      "license": null
+    },
+    "boundary": "Metadata does not establish fulltext content or final PDF date"
+  }
+]
