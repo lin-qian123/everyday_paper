@@ -1,0 +1,38 @@
+{
+  "checked_at": "2026-12-10T07:11:44.847800+08:00",
+  "downloads": [
+    {
+      "key": "dpf",
+      "url": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805/pdf",
+      "final_url": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805/pdf",
+      "status": 200,
+      "content_type": "application/pdf;charset=UTF-8",
+      "bytes": 2390837,
+      "is_pdf": true,
+      "sha256": "7052b9eae8c7a1d22a58cfad28ae78150330fba0346afdf228adf1238ac14520",
+      "fetched_at": "2026-12-10T07:04:01.421029+08:00",
+      "path": "daily/2026-12-10/pdfs/dpf-2026.pdf"
+    },
+    {
+      "key": "shields-cdn",
+      "url": "https://mdpi-res.com/d_attachment/polymers/polymers-18-03119/article_deploy/polymers-18-03119.pdf",
+      "final_url": "https://mdpi-res.com/d_attachment/polymers/polymers-18-03119/article_deploy/polymers-18-03119.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1944193,
+      "is_pdf": true,
+      "sha256": "679bc774df6add21dbc26a68742d4a274eed38b94ce321f8015da84cf8ae2c5e",
+      "fetched_at": "2026-12-10T07:04:24.230533+08:00",
+      "path": "daily/2026-12-10/pdfs/shields-2026.pdf"
+    }
+  ],
+  "resolved_access_failure": "MDPI normal PDF/page403 recovered public official mdpi-res.com CDN200; no new main-fulltext retry",
+  "unresolved_supporting_access": "Shield supplementary official s1 page403; guessed common CDN s001.pdf404, not verified actual anchor; no supplement acquired",
+  "total_validated_pages": 45,
+  "article_pages_excluding_cover": 44,
+  "total_validated_bytes": 4335030,
+  "mineru_requests": 0,
+  "mineru_last_known_failure": "2026-11-30 HTTP401/A0211; not retested; memory-derived history",
+  "extraction_engine": "pdftotext -layout, PyMuPDF source rendering, pypdf page count",
+  "pdfs_and_layout_gitignored": true
+}

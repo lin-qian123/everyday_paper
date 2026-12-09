@@ -2,11 +2,12 @@
 
 HEDP、惯性约束聚变、冲击、辐射输运、等离子体不稳定性与实验室天体物理。
 
-- 当前收录：153 篇
-- 索引更新时间：2026-12-09
+- 当前收录：154 篇
+- 索引更新时间：2026-12-10
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Spatiotemporal and spectral characterization of a DD fusion source in a small dense plasma focus](../papers/10-1088-1361-6587-aec805/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125008 | [笔记](../daily/2026-12-10/notes/klir-2026-dd-fusion-diagnostics.md) |
 | 2026-12-04 | [Discovering Interpretable Inertial Confinement Fusion Hot Spot Models with Deep Learning](../papers/10-1103-sfc1-sc68/README.md) | PRX Intelligence | [笔记](../daily/2026-12-04/notes/pokornik-2026-hotspot.md) |
 | 2026-11-30 | [Statistical analysis of crossing beam speckle fields](../papers/arxiv-2611-33483/README.md) | arXiv preprint | [笔记](../daily/2026-11-30/notes/min-roberts-2026-speckles.md) |
 | 2026-11-27 | [Speckle renewal, not bandwidth alone, mitigates kinetic Raman scattering at moderate bandwidth](../papers/arxiv-2611-33971/README.md) | arXiv preprint | [笔记](../daily/2026-11-27/notes/massonlaborde-2026-speckle.md) |

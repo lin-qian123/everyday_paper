@@ -2,11 +2,12 @@
 
 PIC 算法、动理学求解、能量守恒格式、谱方法、数值稳定性与多物理耦合。
 
-- 当前收录：287 篇
-- 索引更新时间：2026-12-09
+- 当前收录：288 篇
+- 索引更新时间：2026-12-10
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Capture Gamma Dose and Layer Order in Equal-Mass Boron/Heavy-Filler Polymer Thermal-Neutron Shields: A FLUKA Monte Carlo Study](../papers/10-3390-polym18243119/README.md) | Polymers 18 (2026) 3119 | [笔记](../daily/2026-12-10/notes/ozkalayci-2026-layered-thermal-shields.md) |
 | 2026-12-09 | [Real-time virtual circuits for plasma shape control via neural network emulators](../papers/10-1088-1361-6587-aec7fc/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125006 | [笔记](../daily/2026-12-09/notes/ross-2026-neural-virtual-circuits.md) |
 | 2026-12-08 | [Deep-Learning based surrogate models for plasma exhaust simulations—SOLPS-NN](../papers/10-1088-1741-4326-aec614/README.md) | Nuclear Fusion 67 (2027) 026035 | [笔记](../daily/2026-12-08/notes/dasbach-2026-solps-nn.md) |
 | 2026-12-07 | [Exact collision-invariant reduction and semi-analytical propagation of the full linearized Fokker-Planck operator](../papers/arxiv-2612-04933/README.md) | arXiv preprint (not peer reviewed) | [笔记](../daily/2026-12-07/notes/wang-2026-collision-invariant.md) |

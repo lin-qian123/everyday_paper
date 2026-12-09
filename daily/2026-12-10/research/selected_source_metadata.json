@@ -1,0 +1,1988 @@
+{
+  "10.1088/1361-6587/aec805": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ],
+      "date-time": "2026-12-09T12:05:10Z",
+      "timestamp": 1796817910561,
+      "version": "4.11.3"
+    },
+    "reference-count": 50,
+    "publisher": "IOP Publishing",
+    "issue": "12",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              9
+            ]
+          ],
+          "date-time": "2026-12-09T00:00:00Z",
+          "timestamp": 1796774400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 8,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              9
+            ]
+          ],
+          "date-time": "2026-12-09T00:00:00Z",
+          "timestamp": 1796774400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 8,
+        "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+      }
+    ],
+    "funder": [
+      {
+        "name": "Fondo Nacional de Desarrollo Científico y Tecnológico",
+        "award": [
+          "FONDECYT-ANID N • 1240375"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "FONDECYT-ANID N • 1240375"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "https://ror.org/016nafs32",
+            "id-type": "ROR",
+            "asserted-by": "crossref"
+          }
+        ]
+      },
+      {
+        "name": "Ministry of Education, Youth, and Sports of the Czech Republic",
+        "award": [
+          "LUAUS26025"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "LUAUS26025"
+            ]
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "iopscience.iop.org"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Plasma Phys. Control. Fusion"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Dense plasma focus (DPF) devices are often investigated as nanosecond sources of DD fusion neutrons. Characterization of the fusion source is essential for understanding ion acceleration and fusion processes, as well as for assessing potential applications. In this work, diagnostics of fusion neutrons and fusion protons are combined to determine the spatial, temporal, and spectral properties of the DD fusion source. The DPF operated in deuterium gas at pressures between 16 and 20 mbar without cathode rods. At a charging voltage of 18 kV, the peak discharge current reached approximately 140 kA. Fusion neutron emission lasted approximately 30 ns. From the maximum energies of fusion neutrons and protons, the kinetic energy of the most energetic deuterons was estimated to be about 125 keV. Penumbral imaging analysis revealed a fusion source diameter of approximately 1 mm and an axial length of about 3 mm. Measurements of the fusion-proton fluence over a wide range of polar angles enabled a more accurate determination of the total proton yield, which was found to be\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:mn>4</mml:mn>\n                          <mml:mo>×</mml:mo>\n                          <mml:msup>\n                            <mml:mn>10</mml:mn>\n                            <mml:mn>7</mml:mn>\n                          </mml:msup>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    in high-yield shots. These results demonstrate that the combined use of proton and neutron diagnostics enables nearly complete single-shot characterization of DD fusion sources even in low-current DPF devices.\n                  </jats:p>",
+    "DOI": "10.1088/1361-6587/aec805",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ],
+      "date-time": "2026-11-30T22:51:13Z",
+      "timestamp": 1796079073000
+    },
+    "page": "125008",
+    "update-policy": "https://doi.org/10.1088/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Spatiotemporal and spectral characterization of a DD fusion source in a small dense plasma focus"
+    ],
+    "prefix": "10.1088",
+    "volume": "68",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-0510-3653",
+        "authenticated-orcid": true,
+        "given": "D",
+        "family": "Klir",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Czech Technical University in Prague, Faculty of Electrical Engineering"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "conceptualization",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "data-curation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "funding-acquisition",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "methodology",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "visualization",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-original-draft",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4703-6022",
+        "authenticated-orcid": true,
+        "given": "J",
+        "family": "Novotny",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Czech Technical University in Prague, Faculty of Electrical Engineering"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "data-curation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "visualization",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1286-5162",
+        "authenticated-orcid": true,
+        "given": "G",
+        "family": "Avaria",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Universidad Técnica Federico Santa María, Departamento de Física"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "data-curation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3636-2794",
+        "authenticated-orcid": false,
+        "given": "B",
+        "family": "Cikhardtova",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Czech Technical University in Prague, Faculty of Electrical Engineering"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "data-curation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0190-0222",
+        "authenticated-orcid": false,
+        "given": "J",
+        "family": "Moreno",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Comisión Chilena de Energía Nuclear"
+          },
+          {
+            "name": "Universidad Andrés Bello, Facultad de Ciencias Exactas"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "data-curation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0002-4138-9983",
+        "authenticated-orcid": true,
+        "given": "M A",
+        "family": "Quijada",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Universidad de Chile"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "data-curation",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4246-0593",
+        "authenticated-orcid": true,
+        "given": "C",
+        "family": "Pavez",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Comisión Chilena de Energía Nuclear"
+          },
+          {
+            "name": "Universidad Andrés Bello, Facultad de Ciencias Exactas"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "data-curation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "funding-acquisition",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "resources",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      }
+    ],
+    "member": "266",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "ppcfaec805bib1",
+        "doi-asserted-by": "publisher",
+        "first-page": "4883",
+        "DOI": "10.1103/PhysRevLett.81.4883",
+        "type": "journal-article",
+        "article-title": "Enhancement of x-ray power from a Z pinch using nested-wire arrays",
+        "volume": "81",
+        "author": "Deeney",
+        "year": "1998",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "ppcfaec805bib2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.2446177",
+        "type": "journal-article",
+        "article-title": "Neutron production and implosion characteristics of a deuterium gas-puff Z pinch",
+        "volume": "14",
+        "author": "Coverdale",
+        "year": "2007",
+        "journal-title": "Phys. Plasmas"
+      },
+      {
+        "key": "ppcfaec805bib3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1741-4326/ad9c96",
+        "type": "journal-article",
+        "article-title": "Optimal conditions for efficient ion acceleration and neutron production in deuterium gas-puff z-pinches",
+        "volume": "65",
+        "author": "Klir",
+        "year": "2025",
+        "journal-title": "Nucl. Fusion"
+      },
+      {
+        "key": "ppcfaec805bib4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.3333505",
+        "type": "journal-article",
+        "article-title": "Pulsed-power-driven cylindrical liner implosions of laser preheated fuel magnetized with an axial field",
+        "volume": "17",
+        "author": "Slutz",
+        "year": "2010",
+        "journal-title": "Phys. Plasmas"
+      },
+      {
+        "key": "ppcfaec805bib5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.122.135001",
+        "type": "journal-article",
+        "article-title": "Sustained neutron production from a sheared-flow stabilized Z pinch",
+        "volume": "122",
+        "author": "Zhang",
+        "year": "2019",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "ppcfaec805bib6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.125.155002",
+        "type": "journal-article",
+        "article-title": "Performance scaling in magnetized liner inertial fusion experiments",
+        "volume": "125",
+        "author": "Gomez",
+        "year": "2020",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "ppcfaec805bib7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.132.155101",
+        "type": "journal-article",
+        "article-title": "Elevated electron temperature coincident with observed fusion reactions in a sheared-flow-stabilized Z pinch",
+        "volume": "132",
+        "author": "Levitt",
+        "year": "2024",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "ppcfaec805bib8",
+        "doi-asserted-by": "publisher",
+        "first-page": "2192",
+        "DOI": "10.1103/PhysRevLett.73.2192",
+        "type": "journal-article",
+        "article-title": "Demonstration of a discharge pumped table-top soft-x-ray laser",
+        "volume": "73",
+        "author": "Rocca",
+        "year": "1994",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "ppcfaec805bib9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/RevModPhys.91.025002",
+        "type": "journal-article",
+        "article-title": "Exploring astrophysics-relevant magnetohydrodynamics with pulsed-power laboratory facilities",
+        "volume": "91",
+        "author": "Lebedev",
+        "year": "2019",
+        "journal-title": "Rev. Mod. Phys."
+      },
+      {
+        "key": "ppcfaec805bib10",
+        "doi-asserted-by": "publisher",
+        "first-page": "56",
+        "DOI": "10.1038/nature14048",
+        "type": "journal-article",
+        "article-title": "A higher-than-predicted measurement of iron opacity at solar interior temperatures",
+        "volume": "517",
+        "author": "Bailey",
+        "year": "2015",
+        "journal-title": "Nature"
+      },
+      {
+        "key": "ppcfaec805bib11",
+        "first-page": "577",
+        "type": "journal-article",
+        "article-title": "Dense, high-temperature plasma in a noncylindrical z-pinch compression",
+        "author": "Filippov",
+        "year": "1962",
+        "journal-title": "Nucl. Fusion"
+      },
+      {
+        "key": "ppcfaec805bib12",
+        "doi-asserted-by": "publisher",
+        "first-page": "366",
+        "DOI": "10.1063/1.1761231",
+        "type": "journal-article",
+        "article-title": "Formation of a high-density deuterium plasma focus",
+        "volume": "8",
+        "author": "Mather",
+        "year": "1965",
+        "journal-title": "Phys. Fluids"
+      },
+      {
+        "key": "ppcfaec805bib13",
+        "doi-asserted-by": "publisher",
+        "first-page": "3189",
+        "DOI": "10.1109/TPS.2012.2222676",
+        "type": "journal-article",
+        "article-title": "The dense plasma focus: a versatile dense pinch for diverse applications",
+        "volume": "40",
+        "author": "Krishnan",
+        "year": "2012",
+        "journal-title": "IEEE Trans. Plasma Sci."
+      },
+      {
+        "key": "ppcfaec805bib14",
+        "doi-asserted-by": "publisher",
+        "first-page": "4906",
+        "DOI": "10.1109/TPS.2024.3382229",
+        "type": "journal-article",
+        "article-title": "MegaJOuLe neutron imaging radiography (MJOLNIR) dense plasma focus rebuild and high current experiments",
+        "volume": "52",
+        "author": "Schmidt",
+        "year": "2024",
+        "journal-title": "IEEE Trans. Plasma Sci."
+      },
+      {
+        "key": "ppcfaec805bib15",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0187567",
+        "type": "journal-article",
+        "article-title": "Spot size measurement of a deuterium-tritium dense plasma focus using neutron radiography",
+        "volume": "95",
+        "author": "Tafoya",
+        "year": "2024",
+        "journal-title": "Rev. Sci. Instrum."
+      },
+      {
+        "key": "ppcfaec805bib16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0253547",
+        "type": "journal-article",
+        "article-title": "Neutron generation dynamics inside a MA-class dense plasma focus Z-pinch",
+        "volume": "32",
+        "author": "Goyon",
+        "year": "2025",
+        "journal-title": "Phys. Plasmas"
+      },
+      {
+        "key": "ppcfaec805bib17",
+        "doi-asserted-by": "publisher",
+        "first-page": "10E131",
+        "DOI": "10.1063/1.4739314",
+        "type": "journal-article",
+        "article-title": "A new compact, high sensitivity neutron imaging system",
+        "volume": "83",
+        "author": "Caillaud",
+        "year": "2012",
+        "journal-title": "Rev. Sci. Instrum."
+      },
+      {
+        "key": "ppcfaec805bib18",
+        "doi-asserted-by": "publisher",
+        "first-page": "10I132",
+        "DOI": "10.1063/1.5038118",
+        "type": "journal-article",
+        "article-title": "One dimensional imager of neutrons on the Z machine",
+        "volume": "89",
+        "author": "Ampleford",
+        "year": "2018",
+        "journal-title": "Rev. Sci. Instrum."
+      },
+      {
+        "key": "ppcfaec805bib19",
+        "doi-asserted-by": "publisher",
+        "first-page": "A361",
+        "DOI": "10.1088/0741-3335/47/5A/027",
+        "type": "journal-article",
+        "article-title": "New trends and future perspectives on plasma focus research",
+        "volume": "47",
+        "author": "Soto",
+        "year": "2005",
+        "journal-title": "Plasma Phys. Control. Fusion"
+      },
+      {
+        "key": "ppcfaec805bib20",
+        "doi-asserted-by": "publisher",
+        "first-page": "3298",
+        "DOI": "10.1109/TPS.2012.2221167",
+        "type": "journal-article",
+        "article-title": "Neutron production from a small modified plasma focus device",
+        "volume": "40",
+        "author": "Kubes",
+        "year": "2012",
+        "journal-title": "IEEE Trans. Plasma Sci."
+      },
+      {
+        "key": "ppcfaec805bib21",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/0741-3335/57/3/035008",
+        "type": "journal-article",
+        "article-title": "Neutron energy distribution and temporal correlations with hard x-ray emission from a hundreds of joules plasma focus device",
+        "volume": "57",
+        "author": "Moreno",
+        "year": "2015",
+        "journal-title": "Plasma Phys. Control. Fusion"
+      },
+      {
+        "key": "ppcfaec805bib22",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevC.73.045801",
+        "type": "journal-article",
+        "article-title": "Precision measurements of 2H( d,p) 3H and 2H( d,n) 3He total cross sections at big bang nucleosynthesis energies",
+        "volume": "73",
+        "author": "Leonard",
+        "year": "2006",
+        "journal-title": "Phys. Rev. C"
+      },
+      {
+        "key": "ppcfaec805bib23",
+        "doi-asserted-by": "publisher",
+        "first-page": "4117",
+        "DOI": "10.1143/JJAP.44.4117",
+        "type": "journal-article",
+        "article-title": "Imaging of fusion protons from a 3 kJ deuterium plasma focus",
+        "volume": "44",
+        "author": "Springham",
+        "year": "2005",
+        "journal-title": "Japan. J. Appl. Phys. 1"
+      },
+      {
+        "key": "ppcfaec805bib24",
+        "doi-asserted-by": "publisher",
+        "first-page": "234",
+        "DOI": "10.1007/s10894-011-9462-8",
+        "type": "journal-article",
+        "article-title": "Imaging of plasma focus fusion by proton coded aperture technique",
+        "volume": "31",
+        "author": "Talebitaher",
+        "year": "2012",
+        "journal-title": "J. Fusion Energy"
+      },
+      {
+        "key": "ppcfaec805bib25",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.4752256",
+        "type": "journal-article",
+        "article-title": "Coded aperture imaging of fusion source in a plasma focus operated with pure D 2 and a D 2-Kr gas admixture",
+        "volume": "101",
+        "author": "Springham",
+        "year": "2012",
+        "journal-title": "Appl. Phys. Lett."
+      },
+      {
+        "key": "ppcfaec805bib26",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1361-6587/ae2d96",
+        "type": "journal-article",
+        "article-title": "Deuterium hybrid X-pinch driven by small dense plasma focus",
+        "volume": "68",
+        "author": "Novotny",
+        "year": "2026",
+        "journal-title": "Plasma Phys. Control. Fusion"
+      },
+      {
+        "key": "ppcfaec805bib27",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.rinp.2021.104016",
+        "type": "journal-article",
+        "article-title": "Influence of electrode geometry on x-ray emission, plasma inductance, voltage and current derivative signals obtained from a plasma focus device",
+        "volume": "23",
+        "author": "Jain",
+        "year": "2021",
+        "journal-title": "Results Phys."
+      },
+      {
+        "key": "ppcfaec805bib28",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1361-6587/aca358",
+        "type": "journal-article",
+        "article-title": "New evidence about the nature of plasma filaments in plasma accelerators of type plasma-focus",
+        "volume": "65",
+        "author": "Pavez",
+        "year": "2023",
+        "journal-title": "Plasma Phys. Control. Fusion"
+      },
+      {
+        "key": "ppcfaec805bib29",
+        "doi-asserted-by": "publisher",
+        "first-page": "975",
+        "DOI": "10.1063/1.1518141",
+        "type": "journal-article",
+        "article-title": "Spectrometry of charged particles from inertial-confinement-fusion plasmas",
+        "volume": "74",
+        "author": "Séguin",
+        "year": "2003",
+        "journal-title": "Rev. Sci. Instrum."
+      },
+      {
+        "key": "ppcfaec805bib30",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.3653549",
+        "type": "journal-article",
+        "article-title": "The response of CR-39 nuclear track detector to 1-9 MeV protons",
+        "volume": "82",
+        "author": "Sinenian",
+        "year": "2011",
+        "journal-title": "Rev. Sci. Instrum."
+      },
+      {
+        "key": "ppcfaec805bib31",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0350738",
+        "type": "journal-article",
+        "article-title": "Evaluation of the high-performance technotrak CR-39 for detection of 1–9 MeV fusion protons",
+        "volume": "97",
+        "author": "Vanderloo",
+        "year": "2026",
+        "journal-title": "Rev. Sci. Instrum."
+      },
+      {
+        "key": "ppcfaec805bib32",
+        "doi-asserted-by": "publisher",
+        "first-page": "1818",
+        "DOI": "10.1016/j.nimb.2010.02.091",
+        "type": "journal-article",
+        "article-title": "SRIM - the stopping and range of ions in matter (2010)",
+        "volume": "268",
+        "author": "Ziegler",
+        "year": "2010",
+        "journal-title": "Nucl. Instrum. Methods Phys. Res. B"
+      },
+      {
+        "key": "ppcfaec805bib33",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0332435",
+        "type": "journal-article",
+        "article-title": "Low-mass x-pinch as a point-like source of mev protons",
+        "volume": "33",
+        "author": "Klir",
+        "year": "2026",
+        "journal-title": "Phys. Plasmas"
+      },
+      {
+        "key": "ppcfaec805bib34",
+        "doi-asserted-by": "publisher",
+        "first-page": "77",
+        "DOI": "10.1063/1.1138483",
+        "type": "journal-article",
+        "article-title": "Energy-spectra and space resolved measurements of fusion reaction protons from plasma-focus devices",
+        "volume": "56",
+        "author": "Jager",
+        "year": "1985",
+        "journal-title": "Rev. Sci. Instrum."
+      },
+      {
+        "key": "ppcfaec805bib35",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0218498",
+        "type": "journal-article",
+        "article-title": "Learning from each other: cross-cutting diagnostic development activities between magnetic and inertial confinement fusion (invited)",
+        "volume": "95",
+        "author": "Gatu Johnson",
+        "year": "2024",
+        "journal-title": "Rev. Sci. Instrum."
+      },
+      {
+        "key": "ppcfaec805bib36",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1361-6587/ad5104",
+        "type": "journal-article",
+        "article-title": "Self-driven ion deflectometry measurements using MeV fusion-driven protons and accelerated deuterons in the deuterated hybrid x-pinch on the MAIZE LTD generator",
+        "volume": "66",
+        "author": "Munzar",
+        "year": "2024",
+        "journal-title": "Plasma Phys. Control. Fusion"
+      },
+      {
+        "key": "ppcfaec805bib37",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.4842297",
+        "type": "journal-article",
+        "article-title": "Calibration methodology for proportional counters applied to yield measurements of a neutron burst",
+        "volume": "85",
+        "author": "Tarifeno-Saldivia",
+        "year": "2014",
+        "journal-title": "Rev. Sci. Instrum."
+      },
+      {
+        "key": "ppcfaec805bib38",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.6084/m9.figshare.34056579",
+        "type": "journal-article",
+        "article-title": "Experimental data from PF–2kJ dense plasma focus at CCHEN in Santiago, Chile (Figshare)",
+        "author": "Klir",
+        "year": "2026"
+      },
+      {
+        "key": "ppcfaec805bib39",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/0741-3335/54/10/105011",
+        "type": "journal-article",
+        "article-title": "Improvement of time-of-flight methods for reconstruction of neutron energy spectra from D(d,n) 3He fusion reactions",
+        "volume": "54",
+        "author": "Rezac",
+        "year": "2012",
+        "journal-title": "Plasma Phys. Control. Fusion"
+      },
+      {
+        "key": "ppcfaec805bib40",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.4810805",
+        "type": "journal-article",
+        "article-title": "Diagnosing suprathermal ion populations in Z-pinch plasmas using fusion neutron spectra",
+        "volume": "20",
+        "author": "Knapp",
+        "year": "2013",
+        "journal-title": "Phys. Plasmas"
+      },
+      {
+        "key": "ppcfaec805bib41",
+        "doi-asserted-by": "publisher",
+        "first-page": "225",
+        "DOI": "10.1134/S1063780X12030087",
+        "type": "journal-article",
+        "article-title": "On the spectrum of Z-pinch plasma neutrons",
+        "volume": "38",
+        "author": "Vikhrev",
+        "year": "2012",
+        "journal-title": "Plasma Phys. Rep."
+      },
+      {
+        "key": "ppcfaec805bib42",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/0741-3335/57/4/044005",
+        "type": "journal-article",
+        "article-title": "Efficient generation of fast neutrons by magnetized deuterons in an optimized deuterium gas-puff z-pinch",
+        "volume": "57",
+        "author": "Klir",
+        "year": "2014",
+        "journal-title": "Plasma Phys. Control. Fusion"
+      },
+      {
+        "key": "ppcfaec805bib43",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1016/j.nds.2018.02.001",
+        "type": "journal-article",
+        "article-title": "ENDF/B-VIII. 0: The 8th major release of the nuclear reaction data library with CIELO-project cross sections, new standards and thermal scattering data",
+        "volume": "148",
+        "author": "Brown",
+        "year": "2018",
+        "journal-title": "Nucl. Data Sheets"
+      },
+      {
+        "key": "ppcfaec805bib44",
+        "doi-asserted-by": "publisher",
+        "first-page": "407",
+        "DOI": "10.1088/0029-5515/27/3/006",
+        "type": "journal-article",
+        "article-title": "Fast ion kinetics and fusion reaction-mechanism in the plasma-focus",
+        "volume": "27",
+        "author": "Jager",
+        "year": "1987",
+        "journal-title": "Nucl. Fusion"
+      },
+      {
+        "key": "ppcfaec805bib45",
+        "doi-asserted-by": "publisher",
+        "first-page": "878",
+        "DOI": "10.1016/j.radmeas.2009.10.021",
+        "type": "journal-article",
+        "article-title": "Application of SSNTDs for measurements of fusion reaction products in high-temperature plasma experiments",
+        "volume": "44",
+        "author": "Malinowska",
+        "year": "2009",
+        "journal-title": "Radiat. Meas."
+      },
+      {
+        "key": "ppcfaec805bib46",
+        "doi-asserted-by": "publisher",
+        "first-page": "1161",
+        "DOI": "10.1088/0029-5515/22/9/003",
+        "type": "journal-article",
+        "article-title": "Particle beams generated by a 6–12.5 kJ dense-plasma focus",
+        "volume": "22",
+        "author": "Stygar",
+        "year": "1982",
+        "journal-title": "Nucl. Fusion"
+      },
+      {
+        "key": "ppcfaec805bib47",
+        "doi-asserted-by": "publisher",
+        "first-page": "1645",
+        "DOI": "10.1088/0741-3335/28/11/003",
+        "type": "journal-article",
+        "article-title": "Power limits for dynamical pinch discharges",
+        "volume": "28",
+        "author": "Kies",
+        "year": "1986",
+        "journal-title": "Plasma Phys. Control. Fusion"
+      },
+      {
+        "key": "ppcfaec805bib48",
+        "doi-asserted-by": "publisher",
+        "first-page": "1255",
+        "DOI": "10.1088/0029-5515/29/8/002",
+        "type": "journal-article",
+        "article-title": "Comparative analysis of large plasma focus experiments performed at IPF, Stuttgart, and IPJ, Świerk",
+        "volume": "29",
+        "author": "Herold",
+        "year": "1989",
+        "journal-title": "Nucl. Fusion"
+      },
+      {
+        "key": "ppcfaec805bib49",
+        "doi-asserted-by": "publisher",
+        "first-page": "271",
+        "DOI": "10.1134/S1063780X07040022",
+        "type": "journal-article",
+        "article-title": "Saturation of the neutron yield from megajoule plasma focus facilities",
+        "volume": "33",
+        "author": "Nikulin",
+        "year": "2007",
+        "journal-title": "Plasma Phys. Rep."
+      },
+      {
+        "key": "ppcfaec805bib50",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.2827579",
+        "type": "journal-article",
+        "article-title": "Pinch current limitation effect in plasma focus",
+        "volume": "92",
+        "author": "Lee",
+        "year": "2008",
+        "journal-title": "Appl. Phys. Lett."
+      }
+    ],
+    "container-title": [
+      "Plasma Physics and Controlled Fusion"
+    ],
+    "link": [
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805",
+        "content-type": "text/html",
+        "content-version": "am",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805/pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805/pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805/pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "similarity-checking"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ],
+      "date-time": "2026-12-09T11:43:01Z",
+      "timestamp": 1796816581000
+    },
+    "score": 7.3881955,
+    "resource": {
+      "primary": {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "references-count": 50,
+    "journal-issue": {
+      "issue": "12",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            9
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.1088/1361-6587/aec805",
+    "ISSN": [
+      "0741-3335",
+      "1361-6587"
+    ],
+    "issn-type": [
+      {
+        "value": "0741-3335",
+        "type": "print"
+      },
+      {
+        "value": "1361-6587",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Spatiotemporal and spectral characterization of a DD fusion source in a small dense plasma focus",
+        "name": "article_title",
+        "label": "Article Title"
+      },
+      {
+        "value": "Plasma Physics and Controlled Fusion",
+        "name": "journal_title",
+        "label": "Journal Title"
+      },
+      {
+        "value": "paper",
+        "name": "article_type",
+        "label": "Article Type"
+      },
+      {
+        "value": "© 2026 The Author(s). Published by IOP Publishing Ltd",
+        "name": "copyright_information",
+        "label": "Copyright Information"
+      },
+      {
+        "value": "2026-10-06",
+        "name": "date_received",
+        "label": "Date Received",
+        "group": {
+          "name": "publication_dates",
+          "label": "Publication dates"
+        }
+      },
+      {
+        "value": "2026-11-30",
+        "name": "date_accepted",
+        "label": "Date Accepted",
+        "group": {
+          "name": "publication_dates",
+          "label": "Publication dates"
+        }
+      },
+      {
+        "value": "2026-12-09",
+        "name": "date_epub",
+        "label": "Online publication date",
+        "group": {
+          "name": "publication_dates",
+          "label": "Publication dates"
+        }
+      }
+    ]
+  },
+  "10.3390/polym18243119": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ],
+      "date-time": "2026-12-09T13:06:34Z",
+      "timestamp": 1796821594309,
+      "version": "4.11.3"
+    },
+    "reference-count": 73,
+    "publisher": "MDPI AG",
+    "issue": "24",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              9
+            ]
+          ],
+          "date-time": "2026-12-09T00:00:00Z",
+          "timestamp": 1796774400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              9
+            ]
+          ],
+          "date-time": "2026-12-09T00:00:00Z",
+          "timestamp": 1796774400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Polymers"
+    ],
+    "abstract": "<jats:p>Polymer thermal-neutron shields pair a boron absorber with a heavy filler against capture gamma rays, although the filler also captures neutrons. The thermal-field benefit of placing the heavy phase behind the boron phase at fixed mass remains unquantified. Eighteen layer arrangements of hafnium carbide/tantalum diboride (HfC/TaB2), boron carbide/tungsten (B4C/W), and boron carbide/lead (B4C/Pb) polymer shields of equal areal mass and boron were modeled in FLUKA Monte Carlo simulations. The best arrangement, with boron ahead of the heavy phase, transmitted 0.32–0.40, 0.66–0.71, and 0.79–0.87 of the homogeneous forward ambient dose equivalent, respectively. Hafnium and tantalum capture photons accounted for this order effect, tungsten photons for part of it, and lead photons for almost none. B4C/Pb yielded the lowest dose: 0.65–0.86 of the best HfC/TaB2 arrangement, and 0.41–0.53 with 10% epithermal neutrons. The order effect and system ranking held under cosine-law incidence and in finite slabs. At 10 g/cm2, the best stacks began with a matrix layer, an advantage dependent on the hydrogen scattering model in thermoplastic polyurethane. In a californium-252 field, reversing the order changed the dose by less than 3%. Among the three systems, a boron carrier without other strongly capturing elements, ahead of a weakly capturing heavy filler, yielded the lowest forward thermal dose at fixed mass.</jats:p>",
+    "DOI": "10.3390/polym18243119",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ],
+      "date-time": "2026-12-09T12:07:30Z",
+      "timestamp": 1796818050000
+    },
+    "page": "3119",
+    "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Capture Gamma Dose and Layer Order in Equal-Mass Boron/Heavy-Filler Polymer Thermal-Neutron Shields: A FLUKA Monte Carlo Study"
+    ],
+    "prefix": "10.3390",
+    "volume": "18",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-5711-1068",
+        "authenticated-orcid": false,
+        "given": "Fatih",
+        "family": "Özkalaycı",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Central Research Laboratory Application and Research Center, Karadeniz Technical University, 61080 Trabzon, Türkiye"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "1968",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "ref_1",
+        "doi-asserted-by": "crossref",
+        "first-page": "170719",
+        "DOI": "10.1016/j.nima.2025.170719",
+        "article-title": "KOMPASS: The new cold neutron triple-axis-spectrometer specialized for polarization analysis",
+        "volume": "1080",
+        "author": "Gorkov",
+        "year": "2025",
+        "journal-title": "Nucl. Instrum. Methods Phys. Res. Sect. A"
+      },
+      {
+        "key": "ref_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "104",
+        "DOI": "10.1016/j.phpro.2015.07.015",
+        "article-title": "The CG-1D Neutron Imaging Beamline at the Oak Ridge National Laboratory High Flux Isotope Reactor",
+        "volume": "69",
+        "author": "Santodonato",
+        "year": "2015",
+        "journal-title": "Phys. Procedia"
+      },
+      {
+        "key": "ref_3",
+        "doi-asserted-by": "crossref",
+        "first-page": "156",
+        "DOI": "10.15669/pnst.4.156",
+        "article-title": "Novel monolayer shields of a neutron powder diffractometer SPICA at BL09 of J-PARC",
+        "volume": "4",
+        "author": "Kawai",
+        "year": "2014",
+        "journal-title": "Prog. Nucl. Sci. Technol."
+      },
+      {
+        "key": "ref_4",
+        "doi-asserted-by": "crossref",
+        "first-page": "401",
+        "DOI": "10.1016/j.nima.2015.10.023",
+        "article-title": "Background radiation measurements at high power research reactors",
+        "volume": "806",
+        "author": "Ashenfelter",
+        "year": "2016",
+        "journal-title": "Nucl. Instrum. Methods Phys. Res. Sect. A"
+      },
+      {
+        "key": "ref_5",
+        "doi-asserted-by": "crossref",
+        "first-page": "2553",
+        "DOI": "10.1088/0031-9155/52/9/015",
+        "article-title": "Development and characteristics of the HANARO neutron irradiation facility for applications in the boron neutron capture therapy field",
+        "volume": "52",
+        "author": "Kim",
+        "year": "2007",
+        "journal-title": "Phys. Med. Biol."
+      },
+      {
+        "key": "ref_6",
+        "doi-asserted-by": "crossref",
+        "first-page": "49",
+        "DOI": "10.21037/tro.2018.10.03",
+        "article-title": "A review of the development of In-Hospital Neutron Irradiator-1 and boron neutron capture therapy clinical research on malignant melanoma",
+        "volume": "2",
+        "author": "Zhang",
+        "year": "2018",
+        "journal-title": "Ther. Radiol. Oncol."
+      },
+      {
+        "key": "ref_7",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Lehmann, E. (2017). Neutron Imaging Facilities in a Global Context. J. Imaging, 3.",
+        "DOI": "10.3390/jimaging3040052"
+      },
+      {
+        "key": "ref_8",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Blizard, E.P. (1950). Shielding of Nuclear Reactors. Lecture V. The Economical Distribution of Gamma and Neutron Attenuating Material in a Reactor Shield, Oak Ridge National Laboratory. Technical Report.",
+        "DOI": "10.2172/4357100"
+      },
+      {
+        "key": "ref_9",
+        "doi-asserted-by": "crossref",
+        "first-page": "2376",
+        "DOI": "10.1109/TNS.2008.2000800",
+        "article-title": "Study on Composite Material for Shielding Mixed Neutron and γ-Rays",
+        "volume": "55",
+        "author": "Hu",
+        "year": "2008",
+        "journal-title": "IEEE Trans. Nucl. Sci."
+      },
+      {
+        "key": "ref_10",
+        "doi-asserted-by": "crossref",
+        "first-page": "111732",
+        "DOI": "10.1016/j.anucene.2025.111732",
+        "article-title": "Genetic algorithm optimization of neutron and gamma radiation shielding for neutron sources",
+        "volume": "224",
+        "author": "Khabaz",
+        "year": "2025",
+        "journal-title": "Ann. Nucl. Energy"
+      },
+      {
+        "key": "ref_11",
+        "doi-asserted-by": "crossref",
+        "first-page": "111507",
+        "DOI": "10.1016/j.anucene.2025.111507",
+        "article-title": "A method fusing self-attention-SPN and NSGA-III for multi-objective radiation shielding design optimization",
+        "volume": "219",
+        "author": "He",
+        "year": "2025",
+        "journal-title": "Ann. Nucl. Energy"
+      },
+      {
+        "key": "ref_12",
+        "doi-asserted-by": "crossref",
+        "first-page": "2387",
+        "DOI": "10.1016/j.net.2020.03.029",
+        "article-title": "Development of gradient composite shielding material for shielding neutrons and gamma rays",
+        "volume": "52",
+        "author": "Hu",
+        "year": "2020",
+        "journal-title": "Nucl. Eng. Technol."
+      },
+      {
+        "key": "ref_13",
+        "doi-asserted-by": "crossref",
+        "first-page": "2153",
+        "DOI": "10.1016/j.net.2024.01.023",
+        "article-title": "Development and application analysis of high-energy neutron radiation shielding materials from tungsten boron polyethylene",
+        "volume": "56",
+        "author": "Shao",
+        "year": "2024",
+        "journal-title": "Nucl. Eng. Technol."
+      },
+      {
+        "key": "ref_14",
+        "doi-asserted-by": "crossref",
+        "first-page": "113185",
+        "DOI": "10.1016/j.radphyschem.2025.113185",
+        "article-title": "Polymer-based tungsten/lead-boron carbide composites for dual-mode photon and neutron shielding in LINACs",
+        "volume": "238",
+        "author": "Dejangah",
+        "year": "2026",
+        "journal-title": "Radiat. Phys. Chem."
+      },
+      {
+        "key": "ref_15",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Yu, M., Luo, F., Li, X., Chen, X., and Guo, Z. (2025). Design and Fabrication of High-Temperature-Resistant Poly(4-methyl-1-pentene) Loaded with Tungsten and Boron Carbide Particles Against Neutron and Gamma Rays. Polymers, 17.",
+        "DOI": "10.3390/polym17172306"
+      },
+      {
+        "key": "ref_16",
+        "doi-asserted-by": "crossref",
+        "first-page": "178",
+        "DOI": "10.1016/j.net.2019.07.016",
+        "article-title": "Study on the design and experimental verification of multilayer radiation shield against mixed neutrons and γ-rays",
+        "volume": "52",
+        "author": "Hu",
+        "year": "2020",
+        "journal-title": "Nucl. Eng. Technol."
+      },
+      {
+        "key": "ref_17",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Toyen, D., Wimolmala, E., Hemvichian, K., Lertsarawut, P., and Saenboonruang, K. (2024). Highly Efficient and Eco-Friendly Thermal-Neutron-Shielding Materials Based on Recycled High-Density Polyethylene and Gadolinium Oxide Composites. Polymers, 16.",
+        "DOI": "10.3390/polym16081139"
+      },
+      {
+        "key": "ref_18",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Wang, H., Huang, Q., and Zhai, Y. (2022). Influences of Modified Sm2O3 on Thermal Stability, Mechanical and Neutron Shielding Properties of Aminophenol Trifunctional Epoxy Resin. Polymers, 14.",
+        "DOI": "10.3390/polym14030638"
+      },
+      {
+        "key": "ref_19",
+        "doi-asserted-by": "crossref",
+        "first-page": "108435",
+        "DOI": "10.1016/j.radphyschem.2019.108435",
+        "article-title": "Computational and experimental comparison of boron carbide, gadolinium oxide, samarium oxide, and graphene platelets as additives for a neutron shield",
+        "volume": "165",
+        "author": "Castley",
+        "year": "2019",
+        "journal-title": "Radiat. Phys. Chem."
+      },
+      {
+        "key": "ref_20",
+        "doi-asserted-by": "crossref",
+        "first-page": "114453",
+        "DOI": "10.1016/j.radphyschem.2026.114453",
+        "article-title": "Comparative neutron shielding and secondary gamma-ray calculations of B4C, Sm2O3, and Gd2O3 reinforced HDPE composites",
+        "volume": "251",
+        "author": "Gaylan",
+        "year": "2027",
+        "journal-title": "Radiat. Phys. Chem."
+      },
+      {
+        "key": "ref_21",
+        "doi-asserted-by": "crossref",
+        "first-page": "104719",
+        "DOI": "10.1016/j.net.2026.104719",
+        "article-title": "Response-dependent layer ordering in fixed-inventory compact neutron–photon shields: Exhaustive OpenMC benchmarks at 2.45 and 14.1 MeV",
+        "volume": "59",
+        "author": "Kraishan",
+        "year": "2027",
+        "journal-title": "Nucl. Eng. Technol."
+      },
+      {
+        "key": "ref_22",
+        "doi-asserted-by": "crossref",
+        "first-page": "111451",
+        "DOI": "10.1016/j.compscitech.2025.111451",
+        "article-title": "Multilayer design and multi-objective optimization of neutron shielding composites by means of MCNP simulation and machine learning",
+        "volume": "274",
+        "author": "Liu",
+        "year": "2026",
+        "journal-title": "Compos. Sci. Technol."
+      },
+      {
+        "key": "ref_23",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Stewart, R.H., Bays, S.E., Zelina, J.N., Spears, R.E., Zabriskie, A.X., Kurt, E., and Ougouag, A.M. (2024). Mass Optimization of a Multilayered Shield for Transportable Microreactors. Nucl. Sci. Eng., in press.",
+        "DOI": "10.1080/00295639.2024.2403899"
+      },
+      {
+        "key": "ref_24",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Toyen, D., Wimolmala, E., and Saenboonruang, K. (2023). Multi-Layered Composites of Natural Rubber (NR) and Bismuth Oxide (Bi2O3) with Enhanced X-ray Shielding and Mechanical Properties. Polymers, 15.",
+        "DOI": "10.3390/polym15122717"
+      },
+      {
+        "key": "ref_25",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Marshall, S.K., and Wattanaphonpinich, W. (2026). Hybrid Multilayer Epoxy Composites Filled with Mixed-Phase Bismuth- and Tungsten-Containing Nanoparticles for Lead-Free 99mTc Shielding in Occupational Nuclear Medicine. Polymers, 18.",
+        "DOI": "10.3390/polym18192434"
+      },
+      {
+        "key": "ref_26",
+        "doi-asserted-by": "crossref",
+        "first-page": "115302",
+        "DOI": "10.1088/1402-4896/acfa3e",
+        "article-title": "Tungsten-based polymer composite, a new lead-free material for efficient shielding of coupled neutron-gamma radiation fields: A FLUKA simulation study",
+        "volume": "98",
+        "author": "Das",
+        "year": "2023",
+        "journal-title": "Phys. Scr."
+      },
+      {
+        "key": "ref_27",
+        "doi-asserted-by": "crossref",
+        "first-page": "114489",
+        "DOI": "10.1016/j.radphyschem.2026.114489",
+        "article-title": "Two-layer TPU/MoS2 and TPU/Er2O3–colemanite composite shields: Design, fabrication and radiation shielding performance",
+        "volume": "251",
+        "author": "Akman",
+        "year": "2027",
+        "journal-title": "Radiat. Phys. Chem."
+      },
+      {
+        "key": "ref_28",
+        "doi-asserted-by": "crossref",
+        "first-page": "36961",
+        "DOI": "10.1016/j.ceramint.2025.05.406",
+        "article-title": "Advanced ceramic-reinforced functionally graded Composites: Optimized shielding performance against neutron and gamma radiation",
+        "volume": "51",
+        "year": "2025",
+        "journal-title": "Ceram. Int."
+      },
+      {
+        "key": "ref_29",
+        "doi-asserted-by": "crossref",
+        "first-page": "106813",
+        "DOI": "10.1016/j.mtcomm.2023.106813",
+        "article-title": "An investigation on gamma-ray and neutron attenuation properties of multi-layered Al/B4C composite",
+        "volume": "36",
+        "author": "ALMisned",
+        "year": "2023",
+        "journal-title": "Mater. Today Commun."
+      },
+      {
+        "key": "ref_30",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Karabacak, A.H., Çanakçı, A., Tunç, S.A., Başkan, T., and Yılmaz, A.H. (2026). Structure–Property–Radiation Shielding Relationships in Functionally Graded AA2024/B4C Metal Matrix Composites. Crystals, 16.",
+        "DOI": "10.3390/cryst16040274"
+      },
+      {
+        "key": "ref_31",
+        "doi-asserted-by": "crossref",
+        "first-page": "125326",
+        "DOI": "10.1088/1402-4896/ac41ef",
+        "article-title": "Impact of the gamma and neutron attenuation behaviors on the functionally graded composite materials",
+        "volume": "96",
+        "year": "2021",
+        "journal-title": "Phys. Scr."
+      },
+      {
+        "key": "ref_32",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Arslonova, S., Laurikaitiene, J., and Adliene, D. (2026). Development of 3D-Printable Lead-Free Composite Materials for Mixed Photon and Neutron Attenuation. Polymers, 18.",
+        "DOI": "10.3390/polym18020176"
+      },
+      {
+        "key": "ref_33",
+        "doi-asserted-by": "crossref",
+        "first-page": "7442",
+        "DOI": "10.1016/j.jeurceramsoc.2021.08.038",
+        "article-title": "High-temperature deformation in bulk polycrystalline hafnium carbide consolidated using spark plasma sintering",
+        "volume": "41",
+        "author": "Demirskyi",
+        "year": "2021",
+        "journal-title": "J. Eur. Ceram. Soc."
+      },
+      {
+        "key": "ref_34",
+        "doi-asserted-by": "crossref",
+        "first-page": "110567",
+        "DOI": "10.1016/j.vacuum.2021.110567",
+        "article-title": "Review of transition-metal diboride thin films",
+        "volume": "196",
+        "author": "Magnuson",
+        "year": "2022",
+        "journal-title": "Vacuum"
+      },
+      {
+        "key": "ref_35",
+        "unstructured": "Seltzer, S. (2026, November 10). Stopping-Powers and Range Tables for Electrons, Protons, and Helium Ions, NIST Standard Reference Database 124, 1993, Available online: https://www.nist.gov/pml/stopping-power-range-tables-electrons-protons-and-helium-ions."
+      },
+      {
+        "key": "ref_36",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Poenitz, W.P., and Tamura, T. (1982). Investigation of the Prompt-Neutron Spectrum for Spontaneously-Fissioning 252Cf, Argonne National Laboratory. Report CONF-820942-29; International Conference on Nuclear Data for Science and Technology, Antwerp. OSTI ID 6371518.",
+        "DOI": "10.1007/978-94-009-7099-1_101"
+      },
+      {
+        "key": "ref_37",
+        "doi-asserted-by": "crossref",
+        "first-page": "45518",
+        "DOI": "10.1021/acsomega.2c06152",
+        "article-title": "Comparison of the Thermal and Mechanical Properties of Poly(phenylene sulfide) and Poly(phenylene sulfide)–Syndiotactic Polystyrene-Based Thermal Conductive Composites",
+        "volume": "7",
+        "author": "Seki",
+        "year": "2022",
+        "journal-title": "ACS Omega"
+      },
+      {
+        "key": "ref_38",
+        "doi-asserted-by": "crossref",
+        "first-page": "10",
+        "DOI": "10.1016/j.anucene.2014.11.007",
+        "article-title": "Overview of the FLUKA code",
+        "volume": "82",
+        "author": "Battistoni",
+        "year": "2015",
+        "journal-title": "Ann. Nucl. Energy"
+      },
+      {
+        "key": "ref_39",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Ahdida, C., Bozzato, D., Calzolari, D., Cerutti, F., Charitonidis, N., Cimmino, A., Coronetti, A., D’Alessandro, G.L., Donadon Servelle, A., and Esposito, L.S. (2022). New Capabilities of the FLUKA Multi-Purpose Code. Front. Phys., 9.",
+        "DOI": "10.3389/fphy.2021.788253"
+      },
+      {
+        "key": "ref_40",
+        "doi-asserted-by": "crossref",
+        "first-page": "03021",
+        "DOI": "10.1051/epjconf/202328403021",
+        "article-title": "Recent developments in the point wise neutron treatment for FLUKA v4",
+        "volume": "284",
+        "author": "Vlachoudis",
+        "year": "2023",
+        "journal-title": "EPJ Web Conf."
+      },
+      {
+        "key": "ref_41",
+        "unstructured": "FLUKA.CERN Collaboration (2026, November 10). FLUKA Manual, Version 4-5.2. Available online: https://flukafiles.web.cern.ch/manual/."
+      },
+      {
+        "key": "ref_42",
+        "doi-asserted-by": "crossref",
+        "first-page": "04025",
+        "DOI": "10.1051/epjconf/202328804025",
+        "article-title": "Validation of Monte Carlo simulations by experimental measurements of neutron-induced activation in cyclotrons",
+        "volume": "288",
+        "author": "Collin",
+        "year": "2023",
+        "journal-title": "EPJ Web Conf."
+      },
+      {
+        "key": "ref_43",
+        "doi-asserted-by": "crossref",
+        "first-page": "3545",
+        "DOI": "10.1016/j.net.2024.04.002",
+        "article-title": "Monte Carlo simulation and optimization of neutron ray shielding performance of related materials",
+        "volume": "56",
+        "author": "Cui",
+        "year": "2024",
+        "journal-title": "Nucl. Eng. Technol."
+      },
+      {
+        "key": "ref_44",
+        "doi-asserted-by": "crossref",
+        "first-page": "181",
+        "DOI": "10.1140/epja/s10050-020-00141-9",
+        "article-title": "The joint evaluated fission and fusion nuclear data library, JEFF-3.3",
+        "volume": "56",
+        "author": "Plompen",
+        "year": "2020",
+        "journal-title": "Eur. Phys. J. A"
+      },
+      {
+        "key": "ref_45",
+        "doi-asserted-by": "crossref",
+        "first-page": "2841",
+        "DOI": "10.1016/j.nds.2012.11.002",
+        "article-title": "Modern Nuclear Data Evaluation with the TALYS Code System",
+        "volume": "113",
+        "author": "Koning",
+        "year": "2012",
+        "journal-title": "Nucl. Data Sheets"
+      },
+      {
+        "key": "ref_46",
+        "doi-asserted-by": "crossref",
+        "first-page": "2931",
+        "DOI": "10.1016/j.nds.2006.11.001",
+        "article-title": "ENDF/B-VII.0: Next Generation Evaluated Nuclear Data Library for Nuclear Science and Technology",
+        "volume": "107",
+        "author": "Chadwick",
+        "year": "2006",
+        "journal-title": "Nucl. Data Sheets"
+      },
+      {
+        "key": "ref_47",
+        "unstructured": "IAEA Nuclear Data Section (2001). ENDF/B-VI Release 8 (Last Release of ENDF/B-VI): The U.S. Evaluated Nuclear Data Library for Neutron Reaction Data, International Atomic Energy Agency. Technical Report."
+      },
+      {
+        "key": "ref_48",
+        "doi-asserted-by": "crossref",
+        "unstructured": "ICRP (1996). Conversion Coefficients for Use in Radiological Protection Against External Radiation, Pergamon. ICRP Publication 74; Ann. ICRP 26 (3–4).",
+        "DOI": "10.1016/S0146-6453(96)90003-2"
+      },
+      {
+        "key": "ref_49",
+        "doi-asserted-by": "crossref",
+        "first-page": "279",
+        "DOI": "10.1093/oxfordjournals.rpd.a033046",
+        "article-title": "Overview of Fluence-to-Effective Dose and Fluence-to-Ambient Dose Equivalent Conversion Coefficients for High Energy Radiation Calculated Using the FLUKA Code",
+        "volume": "88",
+        "author": "Pelliccioni",
+        "year": "2000",
+        "journal-title": "Radiat. Prot. Dosim."
+      },
+      {
+        "key": "ref_50",
+        "doi-asserted-by": "crossref",
+        "first-page": "207",
+        "DOI": "10.1103/PhysRev.40.207",
+        "article-title": "The Calculation of Errors by the Method of Least Squares",
+        "volume": "40",
+        "author": "Birge",
+        "year": "1932",
+        "journal-title": "Phys. Rev."
+      },
+      {
+        "key": "ref_51",
+        "doi-asserted-by": "crossref",
+        "first-page": "030001",
+        "DOI": "10.1103/PhysRevD.110.030001",
+        "article-title": "Review of Particle Physics",
+        "volume": "110",
+        "author": "Navas",
+        "year": "2024",
+        "journal-title": "Phys. Rev. D"
+      },
+      {
+        "key": "ref_52",
+        "first-page": "28",
+        "article-title": "The Generalization of ‘Student’s’ Problem when Several Different Population Variances are Involved",
+        "volume": "34",
+        "author": "Welch",
+        "year": "1947",
+        "journal-title": "Biometrika"
+      },
+      {
+        "key": "ref_53",
+        "doi-asserted-by": "crossref",
+        "first-page": "289",
+        "DOI": "10.1111/j.2517-6161.1995.tb02031.x",
+        "article-title": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+        "volume": "57",
+        "author": "Benjamini",
+        "year": "1995",
+        "journal-title": "J. R. Stat. Soc. Ser. B Methodol."
+      },
+      {
+        "key": "ref_54",
+        "unstructured": "Hubbell, J.H., and Seltzer, S. (1995). Tables of X-Ray Mass Attenuation Coefficients and Mass Energy-Absorption Coefficients, NIST Standard Reference Database 126."
+      },
+      {
+        "key": "ref_55",
+        "doi-asserted-by": "crossref",
+        "first-page": "143",
+        "DOI": "10.1016/j.nds.2018.02.002",
+        "article-title": "Evaluation of the Neutron Data Standards",
+        "volume": "148",
+        "author": "Carlson",
+        "year": "2018",
+        "journal-title": "Nucl. Data Sheets"
+      },
+      {
+        "key": "ref_56",
+        "unstructured": "International Atomic Energy Agency (2007). Database of Prompt Gamma Rays from Slow Neutron Capture for Elemental Analysis, International Atomic Energy Agency."
+      },
+      {
+        "key": "ref_57",
+        "doi-asserted-by": "crossref",
+        "first-page": "030003",
+        "DOI": "10.1088/1674-1137/abddaf",
+        "article-title": "The AME 2020 atomic mass evaluation (II). Tables, graphs and references",
+        "volume": "45",
+        "author": "Wang",
+        "year": "2021",
+        "journal-title": "Chin. Phys. C"
+      },
+      {
+        "key": "ref_58",
+        "doi-asserted-by": "crossref",
+        "first-page": "110122",
+        "DOI": "10.1016/j.radphyschem.2022.110122",
+        "article-title": "Determination of double-layer gamma build-up factor using Monte Carlo code, FLUKA: Development of new empirical formula",
+        "volume": "196",
+        "author": "Das",
+        "year": "2022",
+        "journal-title": "Radiat. Phys. Chem."
+      },
+      {
+        "key": "ref_59",
+        "doi-asserted-by": "crossref",
+        "first-page": "455",
+        "DOI": "10.13182/NSE124-455",
+        "article-title": "Systematic Evaluation of Neutron Shielding Effects for Materials",
+        "volume": "124",
+        "author": "Ueki",
+        "year": "1996",
+        "journal-title": "Nucl. Sci. Eng."
+      },
+      {
+        "key": "ref_60",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Celik, C., Peplow, D.E., Dupont, M.N., and Radulescu, G. (2022). SCALE 6.2.4 Validation: Radiation Shielding, Oak Ridge National Laboratory. Report ORNL/TM-2020/1500/v4.",
+        "DOI": "10.2172/1902814"
+      },
+      {
+        "key": "ref_61",
+        "first-page": "1",
+        "article-title": "Conversion Coefficients for Radiological Protection Quantities for External Radiation Exposures",
+        "volume": "40",
+        "author": "Bolch",
+        "year": "2010",
+        "journal-title": "Ann. ICRP"
+      },
+      {
+        "key": "ref_62",
+        "doi-asserted-by": "crossref",
+        "first-page": "270",
+        "DOI": "10.13182/NT11-110",
+        "article-title": "Photon Buildup Factors in Laminated Dual-Layer Shields",
+        "volume": "173",
+        "author": "Davis",
+        "year": "2011",
+        "journal-title": "Nucl. Technol."
+      },
+      {
+        "key": "ref_63",
+        "doi-asserted-by": "crossref",
+        "first-page": "55",
+        "DOI": "10.21037/tro.2018.10.05",
+        "article-title": "Accelerator-based neutron source for boron neutron capture therapy",
+        "volume": "2",
+        "author": "Kiyanagi",
+        "year": "2018",
+        "journal-title": "Ther. Radiol. Oncol."
+      },
+      {
+        "key": "ref_64",
+        "doi-asserted-by": "crossref",
+        "first-page": "12657",
+        "DOI": "10.1038/s41598-023-39603-7",
+        "article-title": "Measurement of the 181Ta(n,γ) cross sections up to stellar s-process temperatures at the CSNS Back-n",
+        "volume": "13",
+        "author": "An",
+        "year": "2023",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "ref_65",
+        "doi-asserted-by": "crossref",
+        "first-page": "406",
+        "DOI": "10.1002/cac2.12089",
+        "article-title": "Boron neutron capture therapy: Current status and future perspectives",
+        "volume": "40",
+        "author": "Dymova",
+        "year": "2020",
+        "journal-title": "Cancer Commun."
+      },
+      {
+        "key": "ref_66",
+        "doi-asserted-by": "crossref",
+        "first-page": "8",
+        "DOI": "10.1140/epjti/s40485-022-00083-0",
+        "article-title": "General considerations for effective thermal neutron shielding in detector applications",
+        "volume": "9",
+        "author": "Backis",
+        "year": "2022",
+        "journal-title": "EPJ Tech. Instrum."
+      },
+      {
+        "key": "ref_67",
+        "doi-asserted-by": "crossref",
+        "first-page": "114546",
+        "DOI": "10.1016/j.radphyschem.2026.114546",
+        "article-title": "Geant4 simulation study of PP/epoxy–Li2B4O7/epoxy–WO3 multilayer shielding architectures for neutron attenuation and secondary gamma reduction from a 252Cf source",
+        "volume": "252",
+        "author": "Abady",
+        "year": "2027",
+        "journal-title": "Radiat. Phys. Chem."
+      },
+      {
+        "key": "ref_68",
+        "doi-asserted-by": "crossref",
+        "first-page": "114215",
+        "DOI": "10.1016/j.nucengdes.2025.114215",
+        "article-title": "Development of a novel neutron-gamma spectrum-based composite material optimization process for the shielding design of a space reactor",
+        "volume": "442",
+        "author": "Khan",
+        "year": "2025",
+        "journal-title": "Nucl. Eng. Des."
+      },
+      {
+        "key": "ref_69",
+        "doi-asserted-by": "crossref",
+        "first-page": "086018",
+        "DOI": "10.1088/1741-4326/ac09ce",
+        "article-title": "Tungsten boride shields in a spherical tokamak fusion power plant",
+        "volume": "61",
+        "author": "Windsor",
+        "year": "2021",
+        "journal-title": "Nucl. Fusion"
+      },
+      {
+        "key": "ref_70",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Di Giacomo, M., Campos, M., Cubi, A., Kolšek, A., Juarez, R., and Fabbri, M. (2026). Shield for Fusion (S4F): A Proof-of-Concept Neutronics Genetic Algorithm Optimization of Shielding Cabinets for Nuclear Fusion Applications. Energies, 19.",
+        "DOI": "10.3390/en19184303"
+      },
+      {
+        "key": "ref_71",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Giegel, S.H., Craft, A.E., Papaioannou, G.C., Smolinski, A.T., and Pope, C.L. (2021). Neutron Beam Characterization at Neutron Radiography (NRAD) Reactor East Beam Following Reactor Modifications. Quantum Beam Sci., 5.",
+        "DOI": "10.3390/qubs5020008"
+      },
+      {
+        "key": "ref_72",
+        "doi-asserted-by": "crossref",
+        "unstructured": "ICRU (2026, November 10). Operational Quantities for External Radiation Exposure. ICRU Report 95, International Commission on Radiation Units and Measurements, 2020. J. ICRU 20 (1). Available online: https://www.icru.org/report/icru-report-95-operational-quantities-for-external-radiation-exposure/.",
+        "DOI": "10.1177/1473669120966213"
+      },
+      {
+        "key": "ref_73",
+        "doi-asserted-by": "crossref",
+        "first-page": "113911",
+        "DOI": "10.1016/j.radphyschem.2026.113911",
+        "article-title": "Design and radiation shielding evaluation of two-layered PLA/H3BO3 and PLA/ZrB2 structures",
+        "volume": "245",
+        "author": "Yaz",
+        "year": "2026",
+        "journal-title": "Radiat. Phys. Chem."
+      }
+    ],
+    "container-title": [
+      "Polymers"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.mdpi.com/2073-4360/18/24/3119/pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ],
+      "date-time": "2026-12-09T12:46:19Z",
+      "timestamp": 1796820379000
+    },
+    "score": 7.396969,
+    "resource": {
+      "primary": {
+        "URL": "https://www.mdpi.com/2073-4360/18/24/3119"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ]
+    },
+    "references-count": 73,
+    "journal-issue": {
+      "issue": "24",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "polym18243119"
+    ],
+    "URL": "https://doi.org/10.3390/polym18243119",
+    "ISSN": [
+      "2073-4360"
+    ],
+    "issn-type": [
+      {
+        "value": "2073-4360",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ]
+    }
+  }
+}

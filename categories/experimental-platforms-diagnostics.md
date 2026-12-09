@@ -2,11 +2,13 @@
 
 高功率激光平台、靶设计、光学元件、诊断、重复频率、束线与实验工程问题。
 
-- 当前收录：229 篇
-- 索引更新时间：2026-12-09
+- 当前收录：231 篇
+- 索引更新时间：2026-12-10
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Spatiotemporal and spectral characterization of a DD fusion source in a small dense plasma focus](../papers/10-1088-1361-6587-aec805/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125008 | [笔记](../daily/2026-12-10/notes/klir-2026-dd-fusion-diagnostics.md) |
+| 2026-12-10 | [Capture Gamma Dose and Layer Order in Equal-Mass Boron/Heavy-Filler Polymer Thermal-Neutron Shields: A FLUKA Monte Carlo Study](../papers/10-3390-polym18243119/README.md) | Polymers 18 (2026) 3119 | [笔记](../daily/2026-12-10/notes/ozkalayci-2026-layered-thermal-shields.md) |
 | 2026-12-09 | [Neutronics characterisation of the radiation environment for the qualification of magnetic sensors on DEMO](../papers/10-1088-1741-4326-aeba9a/README.md) | Nuclear Fusion 67 (2027) 026026 | [笔记](../daily/2026-12-09/notes/luis-2026-demo-magnetic-sensors.md) |
 | 2026-12-06 | [IRMA: thermal neutron scattering data and instrument spectra from first principles and machine-learned potentials](../papers/10-1038-s41524-026-02399-x/README.md) | npj Computational Materials | [笔记](../daily/2026-12-06/notes/ramic-2026-irma.md) |
 | 2026-12-05 | [Electron accelerator Microtron MT25 as a suitable source for photon activation analysis](../papers/10-1007-s10967-026-11335-8/README.md) | Journal of Radioanalytical and Nuclear Chemistry | [笔记](../daily/2026-12-05/notes/olsansky-2026-microtron-paa.md) |

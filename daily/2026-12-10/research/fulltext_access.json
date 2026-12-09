@@ -1,0 +1,481 @@
+[
+  {
+    "key": "dpf",
+    "url": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805/pdf",
+    "final_url": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805/pdf",
+    "status": 200,
+    "content_type": "application/pdf;charset=UTF-8",
+    "bytes": 2390837,
+    "is_pdf": true,
+    "sha256": "7052b9eae8c7a1d22a58cfad28ae78150330fba0346afdf228adf1238ac14520",
+    "fetched_at": "2026-12-10T07:04:01.421029+08:00",
+    "path": "daily/2026-12-10/pdfs/dpf-2026.pdf"
+  },
+  {
+    "key": "shields",
+    "url": "https://www.mdpi.com/2073-4360/18/24/3119/pdf",
+    "final_url": "https://www.mdpi.com/2073-4360/18/24/3119/pdf",
+    "status": 403,
+    "content_type": "text/html",
+    "bytes": 410,
+    "is_pdf": false,
+    "sha256": "6a7cf07ca8446b6c712684c6a3463516b275a9026f674f64b75b1850e6773708",
+    "fetched_at": "2026-12-10T07:03:59.117045+08:00",
+    "path": null,
+    "metadata": [],
+    "pdf_supplement_links": []
+  },
+  {
+    "key": "dpf-page",
+    "url": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805",
+    "final_url": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805",
+    "status": 200,
+    "content_type": "text/html;charset=ISO-8859-1",
+    "bytes": 277523,
+    "is_pdf": false,
+    "sha256": "b53640507067d6c9d275618027bd334655e23758660454a79cb756edc3dfce38",
+    "fetched_at": "2026-12-10T07:04:01.403747+08:00",
+    "path": null,
+    "metadata": [
+      {
+        "name": "citation_journal_title",
+        "content": "Plasma Physics and Controlled Fusion"
+      },
+      {
+        "name": "citation_journal_abbrev",
+        "content": "Plasma Phys. Control. Fusion"
+      },
+      {
+        "name": "citation_issn",
+        "content": "0741-3335"
+      },
+      {
+        "name": "citation_publisher",
+        "content": "IOP Publishing"
+      },
+      {
+        "name": "citation_author",
+        "content": "D Klir"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "Czech Technical University in Prague, Faculty of Electrical Engineering, 16627 Prague 6, Czech Republic"
+      },
+      {
+        "name": "citation_author_orcid",
+        "content": "http://orcid.org/0000-0002-0510-3653"
+      },
+      {
+        "name": "citation_author",
+        "content": "J Novotny"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "Czech Technical University in Prague, Faculty of Electrical Engineering, 16627 Prague 6, Czech Republic"
+      },
+      {
+        "name": "citation_author_orcid",
+        "content": "http://orcid.org/0000-0002-4703-6022"
+      },
+      {
+        "name": "citation_author",
+        "content": "G Avaria"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "Universidad TÃ©cnica Federico Santa MarÃ­a, Departamento de FÃ­sica, Santiago 8940897, Chile"
+      },
+      {
+        "name": "citation_author_orcid",
+        "content": "http://orcid.org/0000-0002-1286-5162"
+      },
+      {
+        "name": "citation_author",
+        "content": "B Cikhardtova"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "Czech Technical University in Prague, Faculty of Electrical Engineering, 16627 Prague 6, Czech Republic"
+      },
+      {
+        "name": "citation_author_orcid",
+        "content": "http://orcid.org/0000-0003-3636-2794"
+      },
+      {
+        "name": "citation_author",
+        "content": "J Moreno"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "ComisiÃ³n Chilena de EnergÃ­a Nuclear, Center for Research in the Intersection of Plasma Physics, Matter and Complexity, Santiago 7600713, Chile"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "Universidad AndrÃ©s Bello, Facultad de Ciencias Exactas, RepÃºblica 220, Santiago, Chile"
+      },
+      {
+        "name": "citation_author_orcid",
+        "content": "http://orcid.org/0000-0003-0190-0222"
+      },
+      {
+        "name": "citation_author",
+        "content": "M A Quijada"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "Universidad de Chile, Facultad de Ciencias, Las Palmeras 3425, ÃuÃ±oa, Santiago 7800003, Chile"
+      },
+      {
+        "name": "citation_author_orcid",
+        "content": "http://orcid.org/0009-0002-4138-9983"
+      },
+      {
+        "name": "citation_author",
+        "content": "C Pavez"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "ComisiÃ³n Chilena de EnergÃ­a Nuclear, Center for Research in the Intersection of Plasma Physics, Matter and Complexity, Santiago 7600713, Chile"
+      },
+      {
+        "name": "citation_author_institution",
+        "content": "Universidad AndrÃ©s Bello, Facultad de Ciencias Exactas, RepÃºblica 220, Santiago, Chile"
+      },
+      {
+        "name": "citation_author_orcid",
+        "content": "http://orcid.org/0000-0003-4246-0593"
+      },
+      {
+        "name": "citation_title",
+        "content": "Spatiotemporal and spectral characterization of a DD fusion source in a small dense plasma focus"
+      },
+      {
+        "name": "citation_online_date",
+        "content": "2026/12/09"
+      },
+      {
+        "name": "citation_volume",
+        "content": "68"
+      },
+      {
+        "name": "citation_issue",
+        "content": "12"
+      },
+      {
+        "name": "citation_firstpage",
+        "content": "125008"
+      },
+      {
+        "name": "citation_doi",
+        "content": "10.1088/1361-6587/aec805"
+      },
+      {
+        "name": "citation_abstract_html_url",
+        "content": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805/meta"
+      },
+      {
+        "name": "citation_pdf_url",
+        "content": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805/pdf"
+      },
+      {
+        "name": "citation_xml_url",
+        "content": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805/xml"
+      },
+      {
+        "name": "citation_fulltext_html_url",
+        "content": "https://iopscience.iop.org/article/10.1088/1361-6587/aec805"
+      },
+      {
+        "name": "citation_language",
+        "content": "en"
+      },
+      {
+        "name": "citation_fulltext_world_readable",
+        "content": ""
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Phys. Rev. Lett.; citation_title=Enhancement of x-ray power from a Z pinch using nested-wire arrays; citation_author=Deeney C; citation_author=Douglas M R; citation_author=Spielman R B; citation_author=Nash T J; citation_author=Peterson D L; citation_author=LâEplattenier P; citation_author=Chandler G A; citation_author=Seamen J F; citation_author=Struve K W; citation_volume=81; citation_publication_date=1998; citation_firstpage=4883; citation_lastpage=6; citation_doi=10.1103/PhysRevLett.81.4883;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Phys. Plasmas; citation_title=Neutron production and implosion characteristics of a deuterium gas-puff Z pinch; citation_author=Coverdale C A; citation_author=others; citation_volume=14; citation_publication_date=2007; citation_firstpage=022706; citation_doi=10.1063/1.2446177;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Fusion; citation_title=Optimal conditions for efficient ion acceleration and neutron production in deuterium gas-puff z-pinches; citation_author=Klir D; citation_author=Jackson S L; citation_author=Cikhardt J; citation_author=Cikhardtova B; citation_author=Kubes P; citation_author=Malir J; citation_author=Munzar V; citation_author=Novotny J; citation_author=Rezac K; citation_volume=65; citation_publication_date=2025; citation_firstpage=026014; citation_doi=10.1088/1741-4326/ad9c96;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Phys. Plasmas; citation_title=Pulsed-power-driven cylindrical liner implosions of laser preheated fuel magnetized with an axial field; citation_author=Slutz S A; citation_author=Herrmann M C; citation_author=Vesey R A; citation_author=Sefkow A B; citation_author=Sinars D B; citation_author=Rovang D C; citation_author=Peterson K J; citation_author=Cuneo M E; citation_volume=17; citation_publication_date=2010; citation_firstpage=056303; citation_doi=10.1063/1.3333505;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Phys. Rev. Lett.; citation_title=Sustained neutron production from a sheared-flow stabilized Z pinch; citation_author=Zhang Y; citation_author=others; citation_volume=122; citation_publication_date=2019; citation_firstpage=135001; citation_doi=10.1103/PhysRevLett.122.135001;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Phys. Rev. Lett.; citation_title=Performance scaling in magnetized liner inertial fusion experiments; citation_author=Gomez M R; citation_author=others; citation_volume=125; citation_publication_date=2020; citation_firstpage=155002; citation_doi=10.1103/PhysRevLett.125.155002;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Phys. Rev. Lett.; citation_title=Elevated electron temperature coincident with observed fusion reactions in a sheared-flow-stabilized Z pinch; citation_author=Levitt B; citation_author=others; citation_volume=132; citation_publication_date=2024; citation_firstpage=155101; citation_doi=10.1103/PhysRevLett.132.155101;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Phys. Rev. Lett.; citation_title=Demonstration of a discharge pumped table-top soft-x-ray laser; citation_author=Rocca J J; citation_author=Shlyaptsev V; citation_author=Tomasel F G; citation_author=Cortazar O D; citation_author=Hartshorn D; citation_author=Chilla J L A; citation_volume=73; citation_publication_date=1994; citation_firstpage=2192; citation_lastpage=5; citation_doi=10.1103/PhysRevLett.73.2192;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Rev. Mod. Phys.; citation_title=Exploring astrophysics-relevant magnetohydrodynamics with pulsed-power laboratory facilities; citation_author=Lebedev S V; citation_author=Frank A; citation_author=Ryutov D D; citation_volume=91; citation_publication_date=2019; citation_firstpage=025002; citation_doi=10.1103/RevModPhys.91.025002;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nature; citation_title=A higher-than-predicted measurement of iron opacity at solar interior temperatures; citation_author=Bailey J E; citation_author=others; citation_volume=517; citation_publication_date=2015; citation_firstpage=56; citation_lastpage=U120; citation_doi=10.1038/nature14048;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Fusion; citation_title=Dense, high-temperature plasma in a noncylindrical z-pinch compression; citation_author=Filippov N V; citation_author=Filippova T I; citation_author=Vinogradov V P; citation_publication_date=1962; citation_firstpage=577; citation_lastpage=87;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Phys. Fluids; citation_title=Formation of a high-density deuterium plasma focus; citation_author=Mather J W; citation_volume=8; citation_publication_date=1965; citation_firstpage=366; citation_doi=10.1063/1.1761231;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=IEEE Trans. Plasma Sci.; citation_title=The dense plasma focus: a versatile dense pinch for diverse applications; citation_author=Krishnan M; citation_volume=40; citation_publication_date=2012; citation_firstpage=3189; citation_lastpage=221; citation_doi=10.1109/TPS.2012.2222676;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=IEEE Trans. Plasma Sci.; citation_title=MegaJOuLe neutron imaging radiography (MJOLNIR) dense plasma focus rebuild and high current experiments; citation_author=Schmidt A; citation_author=others; citation_volume=52; citation_publication_date=2024; citation_firstpage=4906; citation_lastpage=15; citation_doi=10.1109/TPS.2024.3382229;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Rev. Sci. Instrum.; citation_title=Spot size measurement of a deuterium-tritium dense plasma focus using neutron radiography; citation_author=Tafoya L; citation_author=others; citation_volume=95; citation_publication_date=2024; citation_firstpage=053501; citation_doi=10.1063/5.0187567;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Phys. Plasmas; citation_title=Neutron generation dynamics inside a MA-class dense plasma focus Z-pinch; citation_author=Goyon C; citation_author=others; citation_volume=32; citation_publication_date=2025; citation_firstpage=033105; citation_doi=10.1063/5.0253547;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Rev. Sci. Instrum.; citation_title=A new compact, high sensitivity neutron imaging system; citation_author=Caillaud T; citation_author=others; citation_volume=83; citation_publication_date=2012; citation_firstpage=10E131; citation_doi=10.1063/1.4739314;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Rev. Sci. Instrum.; citation_title=One dimensional imager of neutrons on the Z machine; citation_author=Ampleford D J; citation_author=others; citation_volume=89; citation_publication_date=2018; citation_firstpage=10I132; citation_doi=10.1063/1.5038118;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Plasma Phys. Control. Fusion; citation_title=New trends and future perspectives on plasma focus research; citation_author=Soto L; citation_volume=47; citation_publication_date=2005; citation_firstpage=A361; citation_lastpage=81; citation_doi=10.1088/0741-3335/47/5A/027;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=IEEE Trans. Plasma Sci.; citation_title=Neutron production from a small modified plasma focus device; citation_author=Kubes P; citation_author=Kravarik J; citation_author=Klir D; citation_author=Kortanek J; citation_author=Rezac K; citation_volume=40; citation_publication_date=2012; citation_firstpage=3298; citation_lastpage=302; citation_doi=10.1109/TPS.2012.2221167;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Plasma Phys. Control. Fusion; citation_title=Neutron energy distribution and temporal correlations with hard x-ray emission from a hundreds of joules plasma focus device; citation_author=Moreno J; citation_author=Veloso F; citation_author=Pavez C; citation_author=Tarifeno-Saldivia A; citation_author=Klir D; citation_author=Soto L; citation_volume=57; citation_publication_date=2015; citation_firstpage=035008; citation_doi=10.1088/0741-3335/57/3/035008;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Phys. Rev.C; citation_title=Precision measurements of 2H(d,p)3H and 2H(d,n)3He total cross sections at big bang nucleosynthesis energies; citation_author=Leonard D S; citation_author=Karwowski H J; citation_author=Brune C R; citation_author=Fisher B M; citation_author=Ludwig E J; citation_volume=73; citation_publication_date=2006; citation_firstpage=045801; citation_doi=10.1103/PhysRevC.73.045801;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Japan. J. Appl. Phys. 1; citation_title=Imaging of fusion protons from a 3 kJ deuterium plasma focus; citation_author=Springham S V; citation_author=Moo S P; citation_author=Lee P; citation_author=Rawat R S; citation_author=Patran A C; citation_author=Lee S; citation_volume=44; citation_publication_date=2005; citation_firstpage=4117; citation_lastpage=21; citation_doi=10.1143/JJAP.44.4117;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=J. Fusion Energy; citation_title=Imaging of plasma focus fusion by proton coded aperture technique; citation_author=Talebitaher A; citation_author=Springham S V; citation_author=Shutler P M E; citation_author=Lee P; citation_author=Rawat R S; citation_volume=31; citation_publication_date=2012; citation_firstpage=234; citation_lastpage=41; citation_doi=10.1007/s10894-011-9462-8;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Appl. Phys. Lett.; citation_title=Coded aperture imaging of fusion source in a plasma focus operated with pure D2 and a D2-Kr gas admixture; citation_author=Springham S V; citation_author=Talebitaher A; citation_author=Shutler P M E; citation_author=Lee S; citation_author=Rawat R S; citation_author=Lee P; citation_volume=101; citation_publication_date=2012; citation_firstpage=114104; citation_doi=10.1063/1.4752256;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Plasma Phys. Control. Fusion; citation_title=Deuterium hybrid X-pinch driven by small dense plasma focus; citation_author=Novotny J; citation_author=Munzar V; citation_author=Cikhardt J; citation_author=Cikhardtova B; citation_author=Juras V; citation_author=Kubes P; citation_author=Malir J; citation_author=Rezac K; citation_author=Klir D; citation_volume=68; citation_publication_date=2026; citation_firstpage=015002; citation_doi=10.1088/1361-6587/ae2d96;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Results Phys.; citation_title=Influence of electrode geometry on x-ray emission, plasma inductance, voltage and current derivative signals obtained from a plasma focus device; citation_author=Jain J; citation_author=Moreno J; citation_author=Bora B; citation_author=Soto L; citation_volume=23; citation_publication_date=2021; citation_firstpage=104016; citation_doi=10.1016/j.rinp.2021.104016;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Plasma Phys. Control. Fusion; citation_title=New evidence about the nature of plasma filaments in plasma accelerators of type plasma-focus; citation_author=Pavez C; citation_author=Zorondo M; citation_author=Pedreros J; citation_author=Sepulveda A; citation_author=Soto L; citation_author=Avaria G; citation_author=Moreno J; citation_author=Davis S; citation_author=Bora B; citation_author=Jain J; citation_volume=65; citation_publication_date=2023; citation_firstpage=015003; citation_doi=10.1088/1361-6587/aca358;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Rev. Sci. Instrum.; citation_title=Spectrometry of charged particles from inertial-confinement-fusion plasmas; citation_author=SÃ©guin F H; citation_author=others; citation_volume=74; citation_publication_date=2003; citation_firstpage=975; citation_lastpage=95; citation_doi=10.1063/1.1518141;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Rev. Sci. Instrum.; citation_title=The response of CR-39 nuclear track detector to 1-9 MeV protons; citation_author=Sinenian N; citation_author=others; citation_volume=82; citation_publication_date=2011; citation_firstpage=103303; citation_doi=10.1063/1.3653549;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Rev. Sci. Instrum.; citation_title=Evaluation of the high-performance technotrak CR-39 for detection of 1â9 MeV fusion protons; citation_author=Vanderloo N; citation_author=others; citation_volume=97; citation_publication_date=2026; citation_firstpage=113518; citation_doi=10.1063/5.0350738;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Instrum. Methods Phys. Res. B; citation_title=SRIM - the stopping and range of ions in matter (2010); citation_author=Ziegler J F; citation_author=Ziegler M D; citation_author=Biersack J P; citation_volume=268; citation_publication_date=2010; citation_firstpage=1818; citation_lastpage=23; citation_doi=10.1016/j.nimb.2010.02.091;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Phys. Plasmas; citation_title=Low-mass x-pinch as a point-like source of mev protons; citation_author=Klir D; citation_author=others; citation_volume=33; citation_publication_date=2026; citation_firstpage=072701; citation_doi=10.1063/5.0332435;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Rev. Sci. Instrum.; citation_title=Energy-spectra and space resolved measurements of fusion reaction protons from plasma-focus devices; citation_author=Jager U; citation_author=Bertalot L; citation_author=Herold H; citation_volume=56; citation_publication_date=1985; citation_firstpage=77; citation_lastpage=80; citation_doi=10.1063/1.1138483;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Rev. Sci. Instrum.; citation_title=Learning from each other: cross-cutting diagnostic development activities between magnetic and inertial confinement fusion (invited); citation_author=Gatu Johnson M; citation_author=others; citation_volume=95; citation_publication_date=2024; citation_firstpage=093533; citation_doi=10.1063/5.0218498;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Plasma Phys. Control. Fusion; citation_title=Self-driven ion deflectometry measurements using MeV fusion-driven protons and accelerated deuterons in the deuterated hybrid x-pinch on the MAIZE LTD generator; citation_author=Munzar V; citation_author=others; citation_volume=66; citation_publication_date=2024; citation_firstpage=075021; citation_doi=10.1088/1361-6587/ad5104;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Rev. Sci. Instrum.; citation_title=Calibration methodology for proportional counters applied to yield measurements of a neutron burst; citation_author=Tarifeno-Saldivia A; citation_author=Mayer R E; citation_author=Pavez C; citation_author=Soto L; citation_volume=85; citation_publication_date=2014; citation_firstpage=013502; citation_doi=10.1063/1.4842297;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_title=Experimental data from PFâ2kJ dense plasma focus at CCHEN in Santiago, Chile (Figshare); citation_author=Klir D; citation_publication_date=2026; citation_doi=10.6084/m9.figshare.34056579;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Plasma Phys. Control. Fusion; citation_title=Improvement of time-of-flight methods for reconstruction of neutron energy spectra from D(d,n)3He fusion reactions; citation_author=Rezac K; citation_author=Klir D; citation_author=Kubes P; citation_author=Kravarik J; citation_volume=54; citation_publication_date=2012; citation_firstpage=105011; citation_doi=10.1088/0741-3335/54/10/105011;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Phys. Plasmas; citation_title=Diagnosing suprathermal ion populations in Z-pinch plasmas using fusion neutron spectra; citation_author=Knapp P F; citation_author=Sinars D B; citation_author=Hahn K D; citation_volume=20; citation_publication_date=2013; citation_firstpage=062701; citation_doi=10.1063/1.4810805;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Plasma Phys. Rep.; citation_title=On the spectrum of Z-pinch plasma neutrons; citation_author=Vikhrev V V; citation_author=Mironenko-Marenkov A D; citation_volume=38; citation_publication_date=2012; citation_firstpage=225; citation_lastpage=34; citation_doi=10.1134/S1063780X12030087;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Plasma Phys. Control. Fusion; citation_title=Efficient generation of fast neutrons by magnetized deuterons in an optimized deuterium gas-puff z-pinch; citation_author=Klir D; citation_author=others; citation_volume=57; citation_publication_date=2014; citation_firstpage=044005; citation_doi=10.1088/0741-3335/57/4/044005;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Data Sheets; citation_title=ENDF/B-VIII. 0: The 8th major release of the nuclear reaction data library with CIELO-project cross sections, new standards and thermal scattering data; citation_author=Brown D A; citation_author=others; citation_volume=148; citation_publication_date=2018; citation_firstpage=1; citation_lastpage=142; citation_doi=10.1016/j.nds.2018.02.001;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Fusion; citation_title=Fast ion kinetics and fusion reaction-mechanism in the plasma-focus; citation_author=Jager U; citation_author=Herold H; citation_volume=27; citation_publication_date=1987; citation_firstpage=407; citation_lastpage=23; citation_doi=10.1088/0029-5515/27/3/006;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Radiat. Meas.; citation_title=Application of SSNTDs for measurements of fusion reaction products in high-temperature plasma experiments; citation_author=Malinowska A; citation_author=Szydlowski A; citation_author=Malinowski K; citation_author=Sadowski M J; citation_author=Zebrowski J; citation_author=Scholz M; citation_author=Paduch M; citation_author=Zielinska E; citation_author=Jaskola M; citation_author=Korman A; citation_volume=44; citation_publication_date=2009; citation_firstpage=878; citation_lastpage=80; citation_doi=10.1016/j.radmeas.2009.10.021;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Fusion; citation_title=Particle beams generated by a 6â12.5 kJ dense-plasma focus; citation_author=Stygar W; citation_author=Gerdin G; citation_author=Venneri F; citation_author=Mandrekas J; citation_volume=22; citation_publication_date=1982; citation_firstpage=1161; citation_lastpage=72; citation_doi=10.1088/0029-5515/22/9/003;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Plasma Phys. Control. Fusion; citation_title=Power limits for dynamical pinch discharges; citation_author=Kies W; citation_volume=28; citation_publication_date=1986; citation_firstpage=1645; citation_lastpage=57; citation_doi=10.1088/0741-3335/28/11/003;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Nucl. Fusion; citation_title=Comparative analysis of large plasma focus experiments performed at IPF, Stuttgart, and IPJ, Åwierk; citation_author=Herold H; citation_author=Jerzykiewicz A; citation_author=Sadowski M; citation_author=Schmidt H; citation_volume=29; citation_publication_date=1989; citation_firstpage=1255; citation_lastpage=69; citation_doi=10.1088/0029-5515/29/8/002;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Plasma Phys. Rep.; citation_title=Saturation of the neutron yield from megajoule plasma focus facilities; citation_author=Nikulin V Y; citation_author=Polukhin S N; citation_volume=33; citation_publication_date=2007; citation_firstpage=271; citation_lastpage=7; citation_doi=10.1134/S1063780X07040022;"
+      },
+      {
+        "name": "citation_reference",
+        "content": "citation_journal_title=Appl. Phys. Lett.; citation_title=Pinch current limitation effect in plasma focus; citation_author=Lee S; citation_author=Saw S H; citation_volume=92; citation_publication_date=2008; citation_firstpage=021503; citation_doi=10.1063/1.2827579;"
+      },
+      {
+        "name": "dc.creator",
+        "content": "D Klir"
+      },
+      {
+        "name": "dc.creator",
+        "content": "J Novotny"
+      },
+      {
+        "name": "dc.creator",
+        "content": "G Avaria"
+      },
+      {
+        "name": "dc.creator",
+        "content": "B Cikhardtova"
+      },
+      {
+        "name": "dc.creator",
+        "content": "J Moreno"
+      },
+      {
+        "name": "dc.creator",
+        "content": "M A Quijada"
+      },
+      {
+        "name": "dc.creator",
+        "content": "C Pavez"
+      },
+      {
+        "name": "dc.publisher",
+        "content": "IOP Publishing",
+        "lang": "en"
+      },
+      {
+        "name": "dc.date",
+        "content": "2026-12-09",
+        "scheme": "W3CDTF"
+      },
+      {
+        "name": "dc.type",
+        "content": "Text",
+        "scheme": "DCMIType"
+      },
+      {
+        "name": "dc.format",
+        "content": "text/html",
+        "scheme": "IMT"
+      },
+      {
+        "name": "dc.identifier",
+        "content": "doi:10.1088/1361-6587/aec805"
+      },
+      {
+        "name": "dc.language",
+        "content": "en"
+      }
+    ],
+    "pdf_supplement_links": []
+  },
+  {
+    "key": "shields-page",
+    "url": "https://www.mdpi.com/2073-4360/18/24/3119",
+    "final_url": "https://www.mdpi.com/2073-4360/18/24/3119",
+    "status": 403,
+    "content_type": "text/html",
+    "bytes": 402,
+    "is_pdf": false,
+    "sha256": "5f3862bf54010b2f8dc3c6ca7a11156d39a9048944aa9cacffec2068146a437c",
+    "fetched_at": "2026-12-10T07:04:02.485615+08:00",
+    "path": null,
+    "metadata": [],
+    "pdf_supplement_links": []
+  },
+  {
+    "key": "shields-cdn",
+    "url": "https://mdpi-res.com/d_attachment/polymers/polymers-18-03119/article_deploy/polymers-18-03119.pdf",
+    "final_url": "https://mdpi-res.com/d_attachment/polymers/polymers-18-03119/article_deploy/polymers-18-03119.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 1944193,
+    "is_pdf": true,
+    "sha256": "679bc774df6add21dbc26a68742d4a274eed38b94ce321f8015da84cf8ae2c5e",
+    "fetched_at": "2026-12-10T07:04:24.230533+08:00",
+    "path": "daily/2026-12-10/pdfs/shields-2026.pdf"
+  }
+]

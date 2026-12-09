@@ -1,0 +1,10 @@
+{
+  "scope": "Scalar recomputation from paper-reported inputs only; no rawdata analysis or author model rerun",
+  "dpf_bank_energy_J": 993.72,
+  "dpf_resolution1_mm": 0.144,
+  "dpf_diameter_from_penumbra_mm": 1.0333333333333334,
+  "dpf_axial_length_from_penumbra_mm": 3.306666666666667,
+  "dpf_average_reaction_rate_cm-3_s-1": 9.77436418180529e+17,
+  "shield_decomposition_MAZ_R_from_reported_rounded_terms": 0.5744,
+  "scope_limit": "Reported rounded MAZ terms sum0.5744 vs report0.5826; missing neutron/other-photon terms and rounding not supplied in narrative. No closure claim from only these four terms."
+}

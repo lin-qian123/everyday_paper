@@ -1,0 +1,88 @@
+{
+  "run_date": "2026-12-10",
+  "checked_at": "2026-12-10T07:11:43.828613+08:00",
+  "crossref": {
+    "date_interval": [
+      "2026-12-09",
+      "2026-12-10"
+    ],
+    "queries": {
+      "laser-plasma": "laser plasma acceleration",
+      "qed": "strong field QED laser",
+      "hedp": "high energy density inertial confinement fusion",
+      "pic": "particle in cell plasma simulation",
+      "ml": "machine learning plasma physics",
+      "converter": "electron converter bremsstrahlung gamma target",
+      "photonuclear": "laser photonuclear neutron isotope",
+      "beam-applications": "laser accelerated beam irradiation radiotherapy",
+      "target-diagnostics": "laser plasma target diagnostics",
+      "nuclear-materials": "nuclear reaction radiation shielding materials"
+    },
+    "rows_per_query": 40,
+    "rows": 400,
+    "unique_dois": 313,
+    "http_attempts": {
+      "laser-plasma": [
+        200
+      ],
+      "qed": [
+        429,
+        429,
+        200
+      ],
+      "hedp": [
+        200
+      ],
+      "pic": [
+        200
+      ],
+      "ml": [
+        429,
+        200
+      ],
+      "converter": [
+        200
+      ],
+      "photonuclear": [
+        200
+      ],
+      "beam-applications": [
+        200
+      ],
+      "target-diagnostics": [
+        200
+      ],
+      "nuclear-materials": [
+        200
+      ]
+    }
+  },
+  "arxiv": {
+    "categories": [
+      "physics.plasm-ph",
+      "physics.acc-ph",
+      "physics.comp-ph",
+      "physics.ins-det",
+      "physics.med-ph",
+      "nucl-ex",
+      "nucl-th",
+      "hep-ph",
+      "cs.LG",
+      "physics.app-ph"
+    ],
+    "announcement": "Wednesday,9December2026",
+    "rows": 645,
+    "unique_ids": 612,
+    "nonempty_abstracts": 645,
+    "all_group_counts_match": true,
+    "parser_correction": "Initial find_previous(h3) shifted all group labels; discarded classification and refetched with enclosing dl.find(h3). Final metadata all counts match."
+  },
+  "web_searches": [
+    "laser plasma December2026 electron gamma",
+    "strong field QED December9 2026",
+    "photonuclear neutron December2026 laser",
+    "exact titles of selected papers"
+  ],
+  "web_boundary": "Web open of two official pages unavailable; official DPF HTTP fetch and both publisher PDFs succeeded independently. News/aggregator snippets not used as scientific fulltext.",
+  "boundary": "Bounded metadata discovery, not exhaustive search or full-text review of all candidates. Two formal VORs selected; no new preprints and no old retry queue probes."
+}

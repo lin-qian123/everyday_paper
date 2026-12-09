@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：629 篇
-- 索引更新时间：2026-12-09
+- 当前入库论文：631 篇
+- 索引更新时间：2026-12-10
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Spatiotemporal and spectral characterization of a DD fusion source in a small dense plasma focus](./10-1088-1361-6587-aec805/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125008 | [10.1088/1361-6587/aec805](https://doi.org/10.1088/1361-6587/aec805) |
+| 2026-12-10 | [Capture Gamma Dose and Layer Order in Equal-Mass Boron/Heavy-Filler Polymer Thermal-Neutron Shields: A FLUKA Monte Carlo Study](./10-3390-polym18243119/README.md) | Polymers 18 (2026) 3119 | [10.3390/polym18243119](https://doi.org/10.3390/polym18243119) |
 | 2026-12-09 | [Neutronics characterisation of the radiation environment for the qualification of magnetic sensors on DEMO](./10-1088-1741-4326-aeba9a/README.md) | Nuclear Fusion 67 (2027) 026026 | [10.1088/1741-4326/aeba9a](https://doi.org/10.1088/1741-4326/aeba9a) |
 | 2026-12-09 | [Real-time virtual circuits for plasma shape control via neural network emulators](./10-1088-1361-6587-aec7fc/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125006 | [10.1088/1361-6587/aec7fc](https://doi.org/10.1088/1361-6587/aec7fc) |
 | 2026-12-08 | [Deep-Learning based surrogate models for plasma exhaust simulations—SOLPS-NN](./10-1088-1741-4326-aec614/README.md) | Nuclear Fusion 67 (2027) 026035 | [10.1088/1741-4326/aec614](https://doi.org/10.1088/1741-4326/aec614) |
