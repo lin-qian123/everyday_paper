@@ -1,0 +1,72 @@
+{
+  "run_date": "2026-12-11",
+  "coverage": "Bounded metadata discovery; not exhaustive literature search or full-text reading of every fetched candidate. Relevant formal titles and selected abstracts screened; arXiv focus categories and topic-related leads inspected.",
+  "crossref": {
+    "topics": 10,
+    "date_filter": "online2026-12-10..2026-12-11",
+    "rows_per_topic": 40,
+    "returned_rows": 400,
+    "unique_dois": 304,
+    "http_attempts": {
+      "laser-plasma": [
+        429,
+        429,
+        200
+      ],
+      "qed": [
+        200
+      ],
+      "hedp": [
+        200
+      ],
+      "pic": [
+        200
+      ],
+      "ml": [
+        429,
+        429,
+        200
+      ],
+      "converter": [
+        200
+      ],
+      "photonuclear": [
+        429,
+        200
+      ],
+      "beam-applications": [
+        200
+      ],
+      "target-diagnostics": [
+        429,
+        200
+      ],
+      "nuclear-materials": [
+        200
+      ]
+    }
+  },
+  "arxiv": {
+    "categories": [
+      "physics.plasm-ph",
+      "physics.acc-ph",
+      "physics.comp-ph",
+      "physics.ins-det",
+      "physics.med-ph",
+      "nucl-ex",
+      "nucl-th",
+      "hep-ph",
+      "cs.LG",
+      "physics.app-ph"
+    ],
+    "announcement": "2026-12-10",
+    "all_new_cross_replacement_rows": 590,
+    "unique_ids": 561,
+    "nonempty_abstracts": 590,
+    "group_counts_match": true
+  },
+  "formal_preference": true,
+  "new_preprints": 0,
+  "retry_queuewide_probe": false,
+  "web_searches": "Bounded exact-date, exact-title and author searches; news/aggregators not used as scientific full text. Search-engine snapshot of aec7fe is historical AM11-30; actual current publisher and downloaded VOR verify12-10."
+}

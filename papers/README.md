@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：631 篇
-- 索引更新时间：2026-12-10
+- 当前入库论文：633 篇
+- 索引更新时间：2026-12-11
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Enhanced proton acceleration from microchannel targets via a current-sustained structured sheath](./10-1017-hpl-2026-10217/README.md) | High Power Laser Science and Engineering 14 (2026) e113 | [10.1017/hpl.2026.10217](https://doi.org/10.1017/hpl.2026.10217) |
+| 2026-12-11 | [Multidimensional Pareto mapping of a laser wakefield accelerator using localised self-truncated ionisation injection](./10-1088-1361-6587-aec7fe/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125011 | [10.1088/1361-6587/aec7fe](https://doi.org/10.1088/1361-6587/aec7fe) |
 | 2026-12-10 | [Spatiotemporal and spectral characterization of a DD fusion source in a small dense plasma focus](./10-1088-1361-6587-aec805/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125008 | [10.1088/1361-6587/aec805](https://doi.org/10.1088/1361-6587/aec805) |
 | 2026-12-10 | [Capture Gamma Dose and Layer Order in Equal-Mass Boron/Heavy-Filler Polymer Thermal-Neutron Shields: A FLUKA Monte Carlo Study](./10-3390-polym18243119/README.md) | Polymers 18 (2026) 3119 | [10.3390/polym18243119](https://doi.org/10.3390/polym18243119) |
 | 2026-12-09 | [Neutronics characterisation of the radiation environment for the qualification of magnetic sensors on DEMO](./10-1088-1741-4326-aeba9a/README.md) | Nuclear Fusion 67 (2027) 026026 | [10.1088/1741-4326/aeba9a](https://doi.org/10.1088/1741-4326/aeba9a) |

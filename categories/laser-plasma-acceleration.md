@@ -2,11 +2,13 @@
 
 LWFA、PWFA、wakefield、电子束品质、注入、去相位、波导与高梯度加速。
 
-- 当前收录：200 篇
-- 索引更新时间：2026-12-10
+- 当前收录：202 篇
+- 索引更新时间：2026-12-11
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Enhanced proton acceleration from microchannel targets via a current-sustained structured sheath](../papers/10-1017-hpl-2026-10217/README.md) | High Power Laser Science and Engineering 14 (2026) e113 | [笔记](../daily/2026-12-11/notes/chintalwad-2026-microchannel-protons.md) |
+| 2026-12-11 | [Multidimensional Pareto mapping of a laser wakefield accelerator using localised self-truncated ionisation injection](../papers/10-1088-1361-6587-aec7fe/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125011 | [笔记](../daily/2026-12-11/notes/vainala-2026-lwfa-pareto.md) |
 | 2026-12-05 | [Beam intensity and quality predictions for laser-accelerated ions after capture and transport](../papers/10-1103-p6rk-st6c/README.md) | Physical Review Accelerators and Beams | [笔记](../daily/2026-12-05/notes/dewitt-2026-ion-transport.md) |
 | 2026-12-01 | [Synchronized laser-driven ion acceleration in a tailored density profile](../papers/10-1103-79kq-8mpn/README.md) | Physical Review E | [笔记](../daily/2026-12-01/notes/kehoe-2026-synchronized.md) |
 | 2026-12-01 | [Fractional velocity particles and momentum halos in high-intensity beam linacs](../papers/10-1103-znzk-8ryz/README.md) | Physical Review Accelerators and Beams | [笔记](../daily/2026-12-01/notes/takayama-2026-halos.md) |

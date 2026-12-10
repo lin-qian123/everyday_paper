@@ -2,11 +2,13 @@
 
 PIC 算法、动理学求解、能量守恒格式、谱方法、数值稳定性与多物理耦合。
 
-- 当前收录：288 篇
-- 索引更新时间：2026-12-10
+- 当前收录：290 篇
+- 索引更新时间：2026-12-11
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Enhanced proton acceleration from microchannel targets via a current-sustained structured sheath](../papers/10-1017-hpl-2026-10217/README.md) | High Power Laser Science and Engineering 14 (2026) e113 | [笔记](../daily/2026-12-11/notes/chintalwad-2026-microchannel-protons.md) |
+| 2026-12-11 | [Multidimensional Pareto mapping of a laser wakefield accelerator using localised self-truncated ionisation injection](../papers/10-1088-1361-6587-aec7fe/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125011 | [笔记](../daily/2026-12-11/notes/vainala-2026-lwfa-pareto.md) |
 | 2026-12-10 | [Capture Gamma Dose and Layer Order in Equal-Mass Boron/Heavy-Filler Polymer Thermal-Neutron Shields: A FLUKA Monte Carlo Study](../papers/10-3390-polym18243119/README.md) | Polymers 18 (2026) 3119 | [笔记](../daily/2026-12-10/notes/ozkalayci-2026-layered-thermal-shields.md) |
 | 2026-12-09 | [Real-time virtual circuits for plasma shape control via neural network emulators](../papers/10-1088-1361-6587-aec7fc/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125006 | [笔记](../daily/2026-12-09/notes/ross-2026-neural-virtual-circuits.md) |
 | 2026-12-08 | [Deep-Learning based surrogate models for plasma exhaust simulations—SOLPS-NN](../papers/10-1088-1741-4326-aec614/README.md) | Nuclear Fusion 67 (2027) 026035 | [笔记](../daily/2026-12-08/notes/dasbach-2026-solps-nn.md) |

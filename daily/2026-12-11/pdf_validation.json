@@ -1,0 +1,60 @@
+[
+  {
+    "path": "daily/2026-12-11/pdfs/proton-2026.pdf",
+    "bytes": 9260949,
+    "sha256": "704ad41dd4bb629a9731854942e81b727f8eb044c4d39076eefac81140f442a0",
+    "pdf_magic": true,
+    "file_mime": "application/pdf",
+    "pdfinfo_pages": 13,
+    "pypdf_pages": 13,
+    "pymupdf_pages": 13,
+    "per_page_text_characters": [
+      4928,
+      5801,
+      5023,
+      2300,
+      3732,
+      4161,
+      4359,
+      5304,
+      1477,
+      5190,
+      4848,
+      2820,
+      6471
+    ]
+  },
+  {
+    "path": "daily/2026-12-11/pdfs/pareto-2026.pdf",
+    "bytes": 2682981,
+    "sha256": "08dae4de5e37c6cfd95d87f3d9bb95702484ff513052223db1fe52e0ad1725b1",
+    "pdf_magic": true,
+    "file_mime": "application/pdf",
+    "pdfinfo_pages": 21,
+    "pypdf_pages": 21,
+    "pymupdf_pages": 21,
+    "per_page_text_characters": [
+      415,
+      4193,
+      5412,
+      2623,
+      4913,
+      4801,
+      2295,
+      5168,
+      4663,
+      3697,
+      2151,
+      4596,
+      4912,
+      4103,
+      3719,
+      3040,
+      4233,
+      5098,
+      5529,
+      3379,
+      4362
+    ]
+  }
+]

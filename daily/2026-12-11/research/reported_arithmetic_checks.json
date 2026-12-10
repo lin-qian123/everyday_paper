@@ -1,0 +1,86 @@
+{
+  "scope": "Arithmetic on printed source values only; no raw particle data/curve digitisation or PIC/GP rerun",
+  "proton": {
+    "cutoff_ratio": 2.590909090909091,
+    "I_W_cm2_from_a0_12_5_lambda1": 2.137409801306385e+20,
+    "hot_to_ponderomotive": 2.8454867177589307,
+    "all_particle_to_injected_energy_ratios": [
+      0.44041450777202074,
+      0.13989637305699484
+    ],
+    "energy_ratio_caveat": "J/m all-particle snapshot readings; not proton conversion efficiency",
+    "oneway_fs": 33.35640951981521,
+    "roundtrip_fs": 66.71281903963042,
+    "fig5_lifetime_discrepancy": "Text claims >2e12V/m for~300fs; displayed mean field below threshold by~200fs. Visual comparison only; no exact crossing reconstructed."
+  },
+  "pareto": {
+    "selected_bunch_fraction": 0.29444444444444445,
+    "actual_primary_evaluations": 360,
+    "planned_budget": 500,
+    "table1_abs_MAD_MeV": [
+      1.6737,
+      24.101499999999998,
+      18.832800000000002
+    ],
+    "table1_dark_charge_fraction": [
+      0.00744047619047619,
+      0.016405307599517492,
+      0.002808988764044944
+    ],
+    "claimed_runtime_ratio": 80.0,
+    "runtime_caveat": "Reported per-evaluation times, hardware and full I/O cost not independently verified",
+    "table2_intervals": {
+      "138": {
+        "Q": [
+          47.129999999999995,
+          83.8
+        ],
+        "MAD": [
+          2.65,
+          5.59
+        ],
+        "emittance": [
+          1.62,
+          2.04
+        ]
+      },
+      "167": {
+        "Q": [
+          347.7,
+          363.94
+        ],
+        "MAD": [
+          21.49,
+          26.66
+        ],
+        "emittance": [
+          7.2700000000000005,
+          8.08
+        ]
+      },
+      "288": {
+        "Q": [
+          294.28,
+          315.14
+        ],
+        "MAD": [
+          16.72,
+          19.09
+        ],
+        "emittance": [
+          6.64,
+          7.1899999999999995
+        ]
+      }
+    },
+    "source_internal_discrepancies": [
+      "Text360pC maximum versus Table1/Fig6 414.5pC",
+      "Text138 emittance~1.3/1.5 versus Table1/Fig5 1.77",
+      "Text288 nearby2..4percent versus Table1/Fig6 5.6percent",
+      "Text excellent beams<50pC versus benchmark67.2pC",
+      "Illustration Ar14->15 versus method Ar8->14 diagnosticAr9..14",
+      "Section3.3.1 final phrase increasing charge conflicts preceding emittance trend"
+    ],
+    "table_vs_surrogate_gap": "Table1Sim167Q414.5pC above Table2q95=363.94; Table1Sim138MAD~1.674 below Table2q05=2.65. Need model residual/perturbation/selection calibration, not an independently determined correction."
+  }
+}

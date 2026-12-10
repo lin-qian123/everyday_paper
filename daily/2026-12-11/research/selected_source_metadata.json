@@ -1,0 +1,1258 @@
+[
+  {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ],
+      "date-time": "2026-12-10T06:15:19Z",
+      "timestamp": 1796883319778,
+      "version": "4.11.3"
+    },
+    "reference-count": 42,
+    "publisher": "Cambridge University Press (CUP)",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              10
+            ]
+          ],
+          "date-time": "2026-12-10T00:00:00Z",
+          "timestamp": 1796860800000
+        },
+        "content-version": "unspecified",
+        "delay-in-days": 343,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              10
+            ]
+          ],
+          "date-time": "2026-12-10T00:00:00Z",
+          "timestamp": 1796860800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 343,
+        "URL": "https://www.cambridge.org/tdm/tdmrep-policy.json"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "cambridge.org"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "High Pow Laser Sci Eng"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Laser-driven proton acceleration from structured targets provides a promising route toward compact high-energy ion sources. Here, we investigate proton acceleration from a microchannel target coated with a rear-side CH layer using two-dimensional particle-in-cell simulations. Compared with a conventional CH foil, the microchannel target increases the proton cutoff energy from approximately 22 to 57 MeV, corresponding to a 2.6-fold enhancement under identical laser conditions (\n                    <jats:inline-formula>\n                      <jats:alternatives>\n                        <mml:math xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:mnf=\"http://cambridge.org/core/manifest\" xmlns:cup=\"http://contentservices.cambridge.org\" xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:m=\"http://cambridge.org/core/metadata\" xmlns:core=\"http://cambridge.org/core\" xmlns:c=\"http://cambridge.org/core/content\" display=\"inline\">\n                          <mml:msub>\n                            <mml:mrow>\n                              <mml:mi>I</mml:mi>\n                            </mml:mrow>\n                            <mml:mn>0</mml:mn>\n                          </mml:msub>\n                          <mml:mo>∼</mml:mo>\n                          <mml:msup>\n                            <mml:mrow>\n                              <mml:mn>10</mml:mn>\n                            </mml:mrow>\n                            <mml:mrow>\n                              <mml:mn>20</mml:mn>\n                            </mml:mrow>\n                          </mml:msup>\n                          <mml:mtext> </mml:mtext>\n                          <mml:mrow>\n                            <mml:mi mathvariant=\"normal\">W</mml:mi>\n                          </mml:mrow>\n                          <mml:mrow>\n                            <mml:mo>/</mml:mo>\n                          </mml:mrow>\n                          <mml:msup>\n                            <mml:mrow>\n                              <mml:mrow>\n                                <mml:mi>cm</mml:mi>\n                              </mml:mrow>\n                            </mml:mrow>\n                            <mml:mn>2</mml:mn>\n                          </mml:msup>\n                        </mml:math>\n                        <jats:tex-math>${I}_0\\sim {10}^{20}\\ \\mathrm{W}/{\\mathrm{cm}}^2$</jats:tex-math>\n                        <jats:inline-graphic xmlns:xlink=\"http://www.w3.org/1999/xlink\" mime-subtype=\"png\" content-type=\"simple\" xlink:href=\"S2095471926102175_inline1.png\">\n                          <jats:alt-text content-type=\"machine-generated\">upper I 0 tilde 10 Superscript 20 Baseline normal upper W divided by cm squared</jats:alt-text>\n                        </jats:inline-graphic>\n                      </jats:alternatives>\n                    </jats:inline-formula>\n                    ). The laser extracts electron bunches from the microchannel walls and accelerates them over an extended distance, producing a hotter, more confined electron population. Time-resolved field and particle diagnostics reveal sustained electron recirculation that repeatedly replenishes a structured target normal sheath acceleration sheath and its associated current-driven magnetic fields. The resulting sheath modulation produces plateau-like and quasi-monoenergetic spectral features whose morphology depends on the electron-recirculation timescale. Longer intervals between returning electron populations produce broader plateaus, whereas the continuous injection associated with longer pulses tends to preserve a narrower spectral feature.\n                  </jats:p>",
+    "DOI": "10.1017/hpl.2026.10217",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ],
+      "date-time": "2026-12-10T05:58:52Z",
+      "timestamp": 1796882332000
+    },
+    "update-policy": "https://doi.org/10.1017/policypage",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Enhanced proton acceleration from microchannel targets via a current-sustained structured sheath"
+    ],
+    "prefix": "10.1017",
+    "volume": "14",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-3854-6490",
+        "authenticated-orcid": false,
+        "given": "Sachin",
+        "family": "Chintalwad",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/01e41cf67",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "William & Mary"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0364-2733",
+        "authenticated-orcid": false,
+        "given": "David James",
+        "family": "Stark",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/01e41cf67",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "William & Mary"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "56",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "S2095471926102175_r1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1017/hpl.2019.36"
+      },
+      {
+        "key": "S2095471926102175_r2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/nphys966"
+      },
+      {
+        "key": "S2095471926102175_r3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0375-9601(02)00521-2"
+      },
+      {
+        "key": "S2095471926102175_r4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1118/1.1747751"
+      },
+      {
+        "key": "S2095471926102175_r5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.1459457"
+      },
+      {
+        "key": "S2095471926102175_r6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.86.436"
+      },
+      {
+        "key": "S2095471926102175_r7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/nphys476"
+      },
+      {
+        "key": "S2095471926102175_r8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1118/1.3058485"
+      },
+      {
+        "key": "S2095471926102175_r9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.1333697"
+      },
+      {
+        "key": "S2095471926102175_r10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.92.175003"
+      },
+      {
+        "key": "S2095471926102175_r11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.94.165003"
+      },
+      {
+        "key": "S2095471926102175_r12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.2436857"
+      },
+      {
+        "key": "S2095471926102175_r13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1017/S0263034606060459"
+      },
+      {
+        "key": "S2095471926102175_r14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.3372840"
+      },
+      {
+        "key": "S2095471926102175_r15",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.5094045"
+      },
+      {
+        "key": "S2095471926102175_r16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.92.015002"
+      },
+      {
+        "key": "S2095471926102175_r17",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/nphys2130"
+      },
+      {
+        "key": "S2095471926102175_r18",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.5028129"
+      },
+      {
+        "key": "S2095471926102175_r19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/RevModPhys.85.751"
+      },
+      {
+        "key": "S2095471926102175_r20",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.1735734"
+      },
+      {
+        "key": "S2095471926102175_r21",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevApplied.18.044051"
+      },
+      {
+        "key": "S2095471926102175_r22",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevE.105.025205"
+      },
+      {
+        "key": "S2095471926102175_r23",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0273530"
+      },
+      {
+        "key": "S2095471926102175_r24",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevResearch.6.033148"
+      },
+      {
+        "key": "S2095471926102175_r25",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevResearch.4.L042031"
+      },
+      {
+        "key": "S2095471926102175_r26",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1361-6455/ad31b1"
+      },
+      {
+        "key": "S2095471926102175_r27",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.4939814"
+      },
+      {
+        "key": "S2095471926102175_r28",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.fpp.2024.100038"
+      },
+      {
+        "key": "S2095471926102175_r29",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0185875"
+      },
+      {
+        "key": "S2095471926102175_r30",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/0741-3335/58/3/034019"
+      },
+      {
+        "key": "S2095471926102175_r31",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevE.85.046402"
+      },
+      {
+        "key": "S2095471926102175_r32",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1361-6587/ae81e4"
+      },
+      {
+        "key": "S2095471926102175_r33",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.5087409"
+      },
+      {
+        "key": "S2095471926102175_r34",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1367-2630/ac22e7"
+      },
+      {
+        "key": "S2095471926102175_r35",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.116.185003"
+      },
+      {
+        "key": "S2095471926102175_r36",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.5008806"
+      },
+      {
+        "key": "S2095471926102175_r37",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/0741-3335/57/11/113001"
+      },
+      {
+        "key": "S2095471926102175_r38",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.69.1383"
+      },
+      {
+        "key": "S2095471926102175_r39",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.4946024"
+      },
+      {
+        "key": "S2095471926102175_r40",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0077222"
+      },
+      {
+        "key": "S2095471926102175_r41",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.90.185002"
+      },
+      {
+        "key": "S2095471926102175_r42",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/srep42666"
+      }
+    ],
+    "container-title": [
+      "High Power Laser Science and Engineering"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S2095471926102175",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S2095471926102175",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ],
+      "date-time": "2026-12-10T05:58:53Z",
+      "timestamp": 1796882333000
+    },
+    "score": 7.4434233,
+    "resource": {
+      "primary": {
+        "URL": "https://www.cambridge.org/core/product/identifier/S2095471926102175/type/journal_article"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "references-count": 42,
+    "alternative-id": [
+      "S2095471926102175"
+    ],
+    "URL": "https://doi.org/10.1017/hpl.2026.10217",
+    "ISSN": [
+      "2095-4719",
+      "2052-3289"
+    ],
+    "issn-type": [
+      {
+        "value": "2095-4719",
+        "type": "print"
+      },
+      {
+        "value": "2052-3289",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "© The Author(s), 2026. Published by Cambridge University Press in association with Chinese Laser Press",
+        "name": "copyright",
+        "label": "Copyright",
+        "group": {
+          "name": "copyright_and_licensing",
+          "label": "Copyright and Licensing"
+        }
+      },
+      {
+        "value": "This is an Open Access article, distributed under the terms of the Creative Commons Attribution licence (https://creativecommons.org/licenses/by/4.0), which permits unrestricted re-use, distribution and reproduction, provided the original article is properly cited.",
+        "name": "license",
+        "label": "License",
+        "group": {
+          "name": "copyright_and_licensing",
+          "label": "Copyright and Licensing"
+        }
+      },
+      {
+        "value": "This content has been made available to all.",
+        "name": "free",
+        "label": "Free to read"
+      }
+    ],
+    "article-number": "e113"
+  },
+  {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ],
+      "date-time": "2026-12-10T11:01:58Z",
+      "timestamp": 1796900518187,
+      "version": "4.11.3"
+    },
+    "reference-count": 45,
+    "publisher": "IOP Publishing",
+    "issue": "12",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              10
+            ]
+          ],
+          "date-time": "2026-12-10T00:00:00Z",
+          "timestamp": 1796860800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 9,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              10
+            ]
+          ],
+          "date-time": "2026-12-10T00:00:00Z",
+          "timestamp": 1796860800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 9,
+        "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+      }
+    ],
+    "funder": [
+      {
+        "name": "Cockcroft Institute Core Grant",
+        "id": [
+          {
+            "id": "https://ror.org/02a5smf05",
+            "id-type": "ROR",
+            "asserted-by": "crossref"
+          }
+        ]
+      },
+      {
+        "name": "UKRI",
+        "award": [
+          "UKRI1887"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "UKRI1887"
+            ]
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "iopscience.iop.org"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Plasma Phys. Control. Fusion"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Harnessing laser plasma technology for practical applications requires navigating a highly non-linear parameter space where minute fluctuations in laser and plasma conditions drastically alter the injection and acceleration dynamics. We successfully constructed a three-dimensional Pareto surface defining the absolute physical limits of the accelerator and quantified the macroscopic trade-offs between beam characteristics, yielding a 67.2 pC bunch with\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:mrow>\n                            <mml:mo>&lt;</mml:mo>\n                          </mml:mrow>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    1% energy spread and\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:mrow>\n                            <mml:mo>&lt;</mml:mo>\n                          </mml:mrow>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    2 mm mrad emittance. Multi-objective Bayesian optimisation coupled with high-fidelity Fourier–Bessel particle-in-cell simulations is used to optimise a localised argon-doped, self-truncated ionisation injection scheme. The numerical modelling utilises a Lorentz-boosted frame, a configuration that mathematically eliminates spurious numerical dispersion whilst massively accelerating computational throughput.\n                  </jats:p>",
+    "DOI": "10.1088/1361-6587/aec7fe",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ],
+      "date-time": "2026-11-30T22:50:31Z",
+      "timestamp": 1796079031000
+    },
+    "page": "125011",
+    "update-policy": "https://doi.org/10.1088/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Multidimensional Pareto mapping of a laser wakefield accelerator using localised self-truncated ionisation injection"
+    ],
+    "prefix": "10.1088",
+    "volume": "68",
+    "author": [
+      {
+        "given": "Aryan",
+        "family": "Vainala",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "The University of Manchester"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "conceptualization",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "formal-analysis",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "investigation",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "methodology",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "writing-review-editing",
+            "vocabulary": "credit"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5410-7706",
+        "authenticated-orcid": true,
+        "given": "Oznur",
+        "family": "Apsimon",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "The University of Manchester"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "project-administration",
+            "vocabulary": "credit"
+          },
+          {
+            "role": "supervision",
+            "vocabulary": "credit"
+          }
+        ]
+      }
+    ],
+    "member": "266",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "ppcfaec7febib1",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.2172/833031",
+        "type": "other",
+        "article-title": "Gradient limitations for high-frequency accelerators",
+        "author": "Doebert",
+        "year": "2004"
+      },
+      {
+        "key": "ppcfaec7febib2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.105.105003",
+        "type": "journal-article",
+        "volume": "105",
+        "author": "Clayton",
+        "year": "2010",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "ppcfaec7febib3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.nima.2025.170586",
+        "type": "journal-article",
+        "volume": "1077",
+        "author": "Rockafellow",
+        "year": "2025",
+        "journal-title": "Nucl. Instrum. Methods Phys. Res. A"
+      },
+      {
+        "key": "ppcfaec7febib4",
+        "author": "Gibbon",
+        "year": "2005",
+        "type": "book"
+      },
+      {
+        "key": "ppcfaec7febib5",
+        "doi-asserted-by": "publisher",
+        "first-page": "355",
+        "DOI": "10.1007/s003400200795",
+        "type": "journal-article",
+        "volume": "74",
+        "author": "Pukhov",
+        "year": "2002",
+        "journal-title": "Appl. Phys. B"
+      },
+      {
+        "key": "ppcfaec7febib6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.104.025003",
+        "type": "journal-article",
+        "volume": "104",
+        "author": "Pak",
+        "year": "2010",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "ppcfaec7febib7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.104.025004",
+        "type": "journal-article",
+        "volume": "104",
+        "author": "McGuffey",
+        "year": "2010",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "ppcfaec7febib8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/srep14659",
+        "type": "journal-article",
+        "volume": "5",
+        "author": "Mirzaie",
+        "year": "2015",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "ppcfaec7febib9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1367-2630/abc9ee",
+        "type": "journal-article",
+        "volume": "22",
+        "author": "Zeng",
+        "year": "2020",
+        "journal-title": "New J. Phys."
+      },
+      {
+        "key": "ppcfaec7febib10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevSTAB.10.061301",
+        "type": "journal-article",
+        "volume": "10",
+        "author": "Lu",
+        "year": "2007",
+        "journal-title": "Phys. Rev. ST Accel. Beams"
+      },
+      {
+        "key": "ppcfaec7febib11",
+        "doi-asserted-by": "publisher",
+        "first-page": "1229",
+        "DOI": "10.1103/RevModPhys.81.1229",
+        "type": "journal-article",
+        "volume": "81",
+        "author": "Esarey",
+        "year": "2009",
+        "journal-title": "Rev. Mod. Phys."
+      },
+      {
+        "key": "ppcfaec7febib12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/2632-2153/ad7d89",
+        "type": "journal-article",
+        "volume": "5",
+        "author": "Kane",
+        "year": "2024",
+        "journal-title": "Mach. Learn.: Sci. Technol."
+      },
+      {
+        "key": "ppcfaec7febib13",
+        "doi-asserted-by": "publisher",
+        "first-page": "66",
+        "DOI": "10.1016/j.cpc.2016.02.007",
+        "type": "journal-article",
+        "volume": "203",
+        "author": "Lehe",
+        "year": "2016",
+        "journal-title": "Comput. Phys. Commun."
+      },
+      {
+        "key": "ppcfaec7febib14",
+        "doi-asserted-by": "publisher",
+        "first-page": "862",
+        "DOI": "10.1038/nphys2071",
+        "type": "journal-article",
+        "volume": "7",
+        "author": "Gonsalves",
+        "year": "2011",
+        "journal-title": "Nat. Phys."
+      },
+      {
+        "key": "ppcfaec7febib15",
+        "doi-asserted-by": "publisher",
+        "first-page": "208",
+        "DOI": "10.1016/j.nima.2013.10.052",
+        "type": "journal-article",
+        "volume": "740",
+        "author": "Schaper",
+        "year": "2014",
+        "journal-title": "Nucl. Instrum. Methods Phys. Res. A"
+      },
+      {
+        "key": "ppcfaec7febib16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevAccelBeams.20.051301",
+        "type": "journal-article",
+        "volume": "20",
+        "author": "Swanson",
+        "year": "2017",
+        "journal-title": "Phys. Rev. Accel. Beams"
+      },
+      {
+        "key": "ppcfaec7febib17",
+        "doi-asserted-by": "publisher",
+        "first-page": "383",
+        "DOI": "10.1016/j.nima.2018.01.053",
+        "type": "journal-article",
+        "volume": "909",
+        "author": "Audet",
+        "year": "2018",
+        "journal-title": "Nucl. Instrum. Methods Phys. Res. A: Accel. Spectrom. Detect. Assoc. Equip."
+      },
+      {
+        "key": "ppcfaec7febib18",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevAccelBeams.27.111301",
+        "type": "journal-article",
+        "volume": "27",
+        "author": "Cobo",
+        "year": "2024",
+        "journal-title": "Phys. Rev. Accel. Beams"
+      },
+      {
+        "key": "ppcfaec7febib19",
+        "article-title": "Physics of laser-wakefield accelerators (LWFA) lecture notes",
+        "author": "Wenz",
+        "year": "2020",
+        "type": "other"
+      },
+      {
+        "key": "ppcfaec7febib20",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.4868404",
+        "type": "journal-article",
+        "volume": "21",
+        "author": "Zeng",
+        "year": "2014",
+        "journal-title": "Phys. Plasmas"
+      },
+      {
+        "key": "ppcfaec7febib21",
+        "first-page": "1191",
+        "type": "journal-article",
+        "volume": "64",
+        "author": "Ammosov",
+        "year": "1986",
+        "journal-title": "Soviet Phys.–JETP"
+      },
+      {
+        "key": "ppcfaec7febib22",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.101.145002",
+        "type": "journal-article",
+        "volume": "101",
+        "author": "Tzoufras",
+        "year": "2008",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "ppcfaec7febib23",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.126.174801",
+        "type": "journal-article",
+        "volume": "126",
+        "author": "Kirchen",
+        "year": "2021",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "ppcfaec7febib24",
+        "doi-asserted-by": "publisher",
+        "first-page": "1803",
+        "DOI": "10.1016/j.jcp.2008.11.017",
+        "type": "journal-article",
+        "volume": "228",
+        "author": "Lifschitz",
+        "year": "2009",
+        "journal-title": "J. Comput. Phys."
+      },
+      {
+        "key": "ppcfaec7febib25",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.98.130405",
+        "type": "journal-article",
+        "volume": "98",
+        "author": "Vay",
+        "year": "2007",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "ppcfaec7febib26",
+        "doi-asserted-by": "publisher",
+        "first-page": "610",
+        "DOI": "10.1016/j.crme.2014.07.006",
+        "type": "journal-article",
+        "volume": "342",
+        "author": "Vay",
+        "year": "2014",
+        "journal-title": "Comptes Rendus Mécan."
+      },
+      {
+        "key": "ppcfaec7febib27",
+        "type": "journal-article",
+        "volume": "1777",
+        "author": "Godfrey",
+        "year": "2016",
+        "journal-title": "AIP Conf. Proc."
+      },
+      {
+        "key": "ppcfaec7febib28",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.4964770",
+        "type": "journal-article",
+        "volume": "23",
+        "author": "Kirchen",
+        "year": "2016",
+        "journal-title": "Phys. Plasmas"
+      },
+      {
+        "key": "ppcfaec7febib29",
+        "doi-asserted-by": "publisher",
+        "first-page": "053305",
+        "DOI": "10.1103/PhysRevE.94.053305",
+        "type": "journal-article",
+        "volume": "94",
+        "author": "Lehe",
+        "year": "2016",
+        "journal-title": "Phys. Rev. E"
+      },
+      {
+        "key": "ppcfaec7febib30",
+        "article-title": "Running boosted-frame simulations — fbpic 0.27.0 documentation",
+        "author": "",
+        "year": "2016",
+        "type": "other"
+      },
+      {
+        "key": "ppcfaec7febib31",
+        "author": "Garnett",
+        "year": "2023",
+        "type": "book"
+      },
+      {
+        "key": "ppcfaec7febib32",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevResearch.3.013245",
+        "type": "journal-article",
+        "volume": "3",
+        "author": "Campos",
+        "year": "2021",
+        "journal-title": "Phys. Rev. Res."
+      },
+      {
+        "key": "ppcfaec7febib33",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.5096020",
+        "type": "journal-article",
+        "volume": "90",
+        "author": "Kirschner",
+        "year": "2019",
+        "journal-title": "Rev. Sci. Instrum."
+      },
+      {
+        "key": "ppcfaec7febib34",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/knh7-hbr3",
+        "type": "journal-article",
+        "volume": "28",
+        "author": "Valenta",
+        "year": "2025",
+        "journal-title": "Phys. Rev. Accelerators Beams"
+      },
+      {
+        "key": "ppcfaec7febib35",
+        "doi-asserted-by": "publisher",
+        "first-page": "369",
+        "DOI": "10.1007/s00158-003-0368-6",
+        "type": "journal-article",
+        "volume": "26",
+        "author": "Marler",
+        "year": "2004",
+        "journal-title": "Struct. Multidiscipl. Optim."
+      },
+      {
+        "key": "ppcfaec7febib36",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevAccelBeams.27.084801",
+        "type": "journal-article",
+        "volume": "27",
+        "author": "Roussel",
+        "year": "2024",
+        "journal-title": "Phys. Rev. Accelerators Beams"
+      },
+      {
+        "key": "ppcfaec7febib37",
+        "author": "Wiedemann",
+        "year": "2015",
+        "edition": "4th edn",
+        "type": "book"
+      },
+      {
+        "key": "ppcfaec7febib38",
+        "article-title": "Beam loading in high-charge laser wakefield accelerators",
+        "author": "Götzfried",
+        "year": "2023",
+        "type": "other"
+      },
+      {
+        "key": "ppcfaec7febib39",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevAccelBeams.25.031301",
+        "type": "journal-article",
+        "volume": "25",
+        "author": "Bohlen",
+        "year": "2022",
+        "journal-title": "Phys. Rev. Accelerators Beams"
+      },
+      {
+        "key": "ppcfaec7febib40",
+        "doi-asserted-by": "publisher",
+        "first-page": "25",
+        "DOI": "10.1063/1.2401393",
+        "type": "journal-article",
+        "article-title": "Measuring and analyzing the transverse emittance of charged particle beams",
+        "volume": "868",
+        "author": "Stöckli",
+        "year": "2006"
+      },
+      {
+        "key": "ppcfaec7febib41",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevAccelBeams.26.071302",
+        "type": "journal-article",
+        "volume": "26",
+        "author": "Jalas",
+        "year": "2023",
+        "journal-title": "Phys. Rev. Accelerators Beams"
+      },
+      {
+        "key": "ppcfaec7febib42",
+        "doi-asserted-by": "publisher",
+        "first-page": "6355",
+        "DOI": "10.1038/s41467-020-20245-6",
+        "type": "journal-article",
+        "volume": "11",
+        "author": "Shalloo",
+        "year": "2020",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "key": "ppcfaec7febib43",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevResearch.5.013063",
+        "type": "journal-article",
+        "volume": "5",
+        "author": "Irshad",
+        "year": "2023",
+        "journal-title": "Phys. Rev. Res."
+      },
+      {
+        "key": "ppcfaec7febib44",
+        "first-page": "pp 1",
+        "type": "conference-proceedings",
+        "article-title": "Laser-driven sources of high energy particles and radiation",
+        "author": "Gizzi",
+        "year": "2019"
+      },
+      {
+        "key": "ppcfaec7febib45",
+        "article-title": "Github - aryanvainala/stii-mobo: Multiobjective bayesian optmisation of a laser wakefield accelerator using self trunctated ionisation injection",
+        "author": "",
+        "year": "2026",
+        "type": "journal-article"
+      }
+    ],
+    "container-title": [
+      "Plasma Physics and Controlled Fusion"
+    ],
+    "link": [
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fe",
+        "content-type": "text/html",
+        "content-version": "am",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fe/pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fe",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fe/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fe/pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fe/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fe/pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "similarity-checking"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fe/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ],
+      "date-time": "2026-12-10T10:11:44Z",
+      "timestamp": 1796897504000
+    },
+    "score": 12.415613,
+    "resource": {
+      "primary": {
+        "URL": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fe"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "references-count": 45,
+    "journal-issue": {
+      "issue": "12",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            10
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.1088/1361-6587/aec7fe",
+    "ISSN": [
+      "0741-3335",
+      "1361-6587"
+    ],
+    "issn-type": [
+      {
+        "value": "0741-3335",
+        "type": "print"
+      },
+      {
+        "value": "1361-6587",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Multidimensional Pareto mapping of a laser wakefield accelerator using localised self-truncated ionisation injection",
+        "name": "article_title",
+        "label": "Article Title"
+      },
+      {
+        "value": "Plasma Physics and Controlled Fusion",
+        "name": "journal_title",
+        "label": "Journal Title"
+      },
+      {
+        "value": "paper",
+        "name": "article_type",
+        "label": "Article Type"
+      },
+      {
+        "value": "© 2026 The Author(s). Published by IOP Publishing Ltd",
+        "name": "copyright_information",
+        "label": "Copyright Information"
+      },
+      {
+        "value": "2026-07-16",
+        "name": "date_received",
+        "label": "Date Received",
+        "group": {
+          "name": "publication_dates",
+          "label": "Publication dates"
+        }
+      },
+      {
+        "value": "2026-11-30",
+        "name": "date_accepted",
+        "label": "Date Accepted",
+        "group": {
+          "name": "publication_dates",
+          "label": "Publication dates"
+        }
+      },
+      {
+        "value": "2026-12-10",
+        "name": "date_epub",
+        "label": "Online publication date",
+        "group": {
+          "name": "publication_dates",
+          "label": "Publication dates"
+        }
+      }
+    ]
+  }
+]

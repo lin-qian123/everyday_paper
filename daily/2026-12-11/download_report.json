@@ -1,0 +1,35 @@
+{
+  "articles": [
+    {
+      "requested_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/AF51064C54FD4CDF2D6D04EBAB89A4C5/S2095471926102175a.pdf/div-class-title-enhanced-proton-acceleration-from-microchannel-targets-via-a-current-sustained-structured-sheath-div.pdf",
+      "final_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/AF51064C54FD4CDF2D6D04EBAB89A4C5/S2095471926102175a.pdf/div-class-title-enhanced-proton-acceleration-from-microchannel-targets-via-a-current-sustained-structured-sheath-div.pdf",
+      "status": 200,
+      "mime": "application/pdf",
+      "bytes": 9260949,
+      "pdf_magic": true,
+      "sha256": "704ad41dd4bb629a9731854942e81b727f8eb044c4d39076eefac81140f442a0",
+      "output_pdf": "daily/2026-12-11/pdfs/proton-2026.pdf"
+    },
+    {
+      "requested_url": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fe/pdf",
+      "final_url": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fe/pdf",
+      "status": 200,
+      "mime": "application/pdf;charset=UTF-8",
+      "bytes": 2682981,
+      "pdf_magic": true,
+      "sha256": "08dae4de5e37c6cfd95d87f3d9bb95702484ff513052223db1fe52e0ad1725b1",
+      "fetched_at": "2026-12-11T07:01:06.089335+08:00",
+      "output_pdf": "daily/2026-12-11/pdfs/pareto-2026.pdf"
+    }
+  ],
+  "validated_pdf_count": 2,
+  "total_bytes": 11943930,
+  "total_pages": 34,
+  "fulltext_retries_added": 0,
+  "mineru": {
+    "requests_this_run": 0,
+    "historical_failure": "2026-11-30HTTP401/A0211 per prior run, not retested",
+    "local_fallback": "pdftotext-layout,PyMuPDF page text/rendering, source-crop visual review"
+  },
+  "paper_cli": "Installed entrypoint failed ModuleNotFoundError paper_cli; project-native workflow used; no reinstall attempted"
+}

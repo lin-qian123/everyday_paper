@@ -1,0 +1,57 @@
+{
+  "proton_page": {
+    "requested_url": "https://www.cambridge.org/core/product/identifier/S2095471926102175/type/journal_article",
+    "final_url": "https://www.cambridge.org/core/journals/high-power-laser-science-and-engineering/article/enhanced-proton-acceleration-from-microchannel-targets-via-a-currentsustained-structured-sheath/AF51064C54FD4CDF2D6D04EBAB89A4C5",
+    "status": 200,
+    "mime": "text/html; charset=utf-8",
+    "bytes": 1706601,
+    "pdf_magic": false,
+    "sha256": "35cb92d4a439f1c92d87ae2637ed8b39b05aeaf4f2637f3e4632cb8671b26524",
+    "fetched_at": "2026-12-11T07:01:05.524537+08:00",
+    "pdf_links": [
+      "<meta content=\"https://www.cambridge.org/core/services/aop-cambridge-core/content/view/AF51064C54FD4CDF2D6D04EBAB89A4C5/S2095471926102175a.pdf/div-class-title-enhanced-proton-acceleration-from-microchannel-targets-via-a-current-sustained-structured-sheath-div.pdf\" name=\"citation_pdf_url\"/>",
+      "/core/services/authors/publishing-supplementary-material",
+      "/core/services/aop-cambridge-core/content/view/AF51064C54FD4CDF2D6D04EBAB89A4C5/S2095471926102175a.pdf/enhanced-proton-acceleration-from-microchannel-targets-via-a-current-sustained-structured-sheath.pdf",
+      "/core/services/aop-cambridge-core/content/view/AF51064C54FD4CDF2D6D04EBAB89A4C5/S2095471926102175a.pdf/enhanced-proton-acceleration-from-microchannel-targets-via-a-current-sustained-structured-sheath.pdf",
+      "/core/services/aop-cambridge-core/content/view/AF51064C54FD4CDF2D6D04EBAB89A4C5/S2095471926102175a_hi.pdf/enhanced-proton-acceleration-from-microchannel-targets-via-a-current-sustained-structured-sheath.pdf"
+    ],
+    "publication_date_evidence": "es Enhanced proton acceleration from microchannel targets via a current-sustained structured sheath Published online by Cambridge University Press: 10 December 2026 Sachin Chintalwad [Opens in a new window] and David James Stark [Opens in a new window] Show author details Sachin Chintalwad* Affiliation: Department of Physics, William & Mary ,",
+    "pdf_version_evidence": "Downloaded PDF inspected as final typeset journal article: HPL14 e113/13pages, no accepted-manuscript notice"
+  },
+  "pareto_page": {
+    "requested_url": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fe",
+    "final_url": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fe",
+    "status": 200,
+    "mime": "text/html;charset=ISO-8859-1",
+    "bytes": 362751,
+    "pdf_magic": false,
+    "sha256": "7dc5e74d5916f6c6a76450aaca9cedfe0acd361279c75947e2d828a0bd147bdb",
+    "fetched_at": "2026-12-11T07:01:05.222464+08:00",
+    "pdf_links": [
+      "<meta content=\"https://iopscience.iop.org/article/10.1088/1361-6587/aec7fe/pdf\" name=\"citation_pdf_url\"/>",
+      "/article/10.1088/1361-6587/aec7fe/pdf",
+      "https://crossmark.crossref.org/dialog/?doi=10.1088/1361-6587/aec7fe&domain=pdf"
+    ],
+    "publication_date_evidence": "d accelerator using localised self-truncated ionisation injection Aryan Vainala and Oznur Apsimon * Published 10 December 2026 • © 2026 The Author(s). Published by IOP Publishing Ltd Plasma Physics and Controlled Fusion , Volume 68 , Number 12 Citation Aryan Vainala and Oznur Apsimon 2026 Plasma Phys. Con",
+    "pdf_version_evidence": "Downloaded PDF inspected as final typeset journal article: PPCF68 125011/Published10December2026 on article p1, no AM notice"
+  },
+  "pareto_pdf": {
+    "requested_url": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fe/pdf",
+    "final_url": "https://iopscience.iop.org/article/10.1088/1361-6587/aec7fe/pdf",
+    "status": 200,
+    "mime": "application/pdf;charset=UTF-8",
+    "bytes": 2682981,
+    "pdf_magic": true,
+    "sha256": "08dae4de5e37c6cfd95d87f3d9bb95702484ff513052223db1fe52e0ad1725b1",
+    "fetched_at": "2026-12-11T07:01:06.089335+08:00"
+  },
+  "proton_pdf": {
+    "requested_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/AF51064C54FD4CDF2D6D04EBAB89A4C5/S2095471926102175a.pdf/div-class-title-enhanced-proton-acceleration-from-microchannel-targets-via-a-current-sustained-structured-sheath-div.pdf",
+    "final_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/AF51064C54FD4CDF2D6D04EBAB89A4C5/S2095471926102175a.pdf/div-class-title-enhanced-proton-acceleration-from-microchannel-targets-via-a-current-sustained-structured-sheath-div.pdf",
+    "status": 200,
+    "mime": "application/pdf",
+    "bytes": 9260949,
+    "pdf_magic": true,
+    "sha256": "704ad41dd4bb629a9731854942e81b727f8eb044c4d39076eefac81140f442a0"
+  }
+}

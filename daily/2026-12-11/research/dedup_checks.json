@@ -1,0 +1,54 @@
+{
+  "checked_at": "2026-12-11T07:08:53.000237+08:00",
+  "old_works": 631,
+  "new_works": 2,
+  "checks": [
+    {
+      "doi": "10.1017/hpl.2026.10217",
+      "identifier_title_url_duplicate": false,
+      "nearest_title_matches": [
+        {
+          "ratio": 0.45,
+          "title": "Enhanced laser-driven ion acceleration through electromagnetic energy coupling in annular sector targets",
+          "doi": "10.1038/s41598-026-79975-0"
+        },
+        {
+          "ratio": 0.44565217391304346,
+          "title": "Enhanced p11B fusion and alpha particle production from laser-irradiated nanowire arrays",
+          "doi": "10.1017/hpl.2026.10131"
+        },
+        {
+          "ratio": 0.4431137724550898,
+          "title": "Antimuon acceleration via electron driven coherent transition radiation",
+          "doi": "10.1038/s41598-026-81462-5"
+        }
+      ],
+      "physical_scenario_review": "No same work identified. Existing 10.1017/hpl.2025.10096 concerns all-optical electron/X-ray control; current work Al rear-CH proton sheath is distinct, old note not reaudited.",
+      "arxiv_alias": "No verified same-work arXiv alias identified in bounded exact-title/author search; absence not proven."
+    },
+    {
+      "doi": "10.1088/1361-6587/aec7fe",
+      "identifier_title_url_duplicate": false,
+      "nearest_title_matches": [
+        {
+          "ratio": 0.5502645502645502,
+          "title": "Field deployment of a laser wakefield accelerator for on-site application",
+          "doi": "10.48550/arXiv.2608.17554"
+        },
+        {
+          "ratio": 0.536,
+          "title": "Electron bunch optimization in laser wakefield acceleration through temporally asymmetric pulse shaping in ionization injection regime",
+          "doi": "10.1038/s41598-026-41795-7"
+        },
+        {
+          "ratio": 0.5353535353535354,
+          "title": "Automation and control of laser wakefield accelerators using Bayesian optimization",
+          "doi": "10.1038/s41467-020-20245-6"
+        }
+      ],
+      "physical_scenario_review": "No same work identified. Existing Bayesian LWFA tuning and asymmetric pulse ionisation injection concern other studies; current finite three-input MOBO LSTII work has different title/authors/results, old notes not reaudited.",
+      "arxiv_alias": "No verified same-work arXiv alias identified in bounded exact-title/author search; absence not proven."
+    }
+  ],
+  "old_objects_unchanged": true
+}
