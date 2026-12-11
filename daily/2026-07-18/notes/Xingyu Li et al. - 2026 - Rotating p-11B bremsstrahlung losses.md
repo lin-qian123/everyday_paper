@@ -1,6 +1,10 @@
 # Parameter Scan of Multi-Fluid Equilibria in Rotating p-11B Plasmas: Effects on Fusion Power and Bremsstrahlung Losses
 
-## 基本信息
+## 2026-12-12 版本更新（仅身份与日期核验）
+
+同一作品已正式发表为 Nuclear Fusion **67 (2027) 026045**，[正式DOI](https://doi.org/10.1088/1741-4326/aec577)，在线日期**2026-12-11**，接收日期2026-11-23；2027是卷期年份。最终PDF[本地文件](../../2026-12-12/pdfs/pb-2026.pdf)共21页，含1页下载封面，签名、哈希、三路页数和逐页文本已核验。本轮只阅读封面及论文首页作身份／版本核对，**没有逐节比较最终版，也没有重审以下科学结论和数字**。本笔记以下各节仍为7月作者预印本的原始阅读记录；旧PDF与arXiv DOI保留在台账来源关系中，不重复新增作品。
+
+## 首次阅读的预印本信息
 
 - 作者：Xingyu Li; Huasheng Xie; Lai Wei; Zhengxiong Wang
 - 期刊/平台：arXiv preprint

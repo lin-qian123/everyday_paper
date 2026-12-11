@@ -1,0 +1,3195 @@
+{
+  "10.1017/hpl.2026.10235": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2026-12-11T10:13:53Z",
+      "timestamp": 1796984033445,
+      "version": "4.11.3"
+    },
+    "update-to": [
+      {
+        "DOI": "10.1017/hpl.2026.10188",
+        "type": "correction",
+        "label": "Correction",
+        "source": "publisher",
+        "updated": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              3
+            ]
+          ],
+          "date-time": "2026-08-03T00:00:00Z",
+          "timestamp": 1785715200000
+        }
+      }
+    ],
+    "reference-count": 1,
+    "publisher": "Cambridge University Press (CUP)",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              11
+            ]
+          ],
+          "date-time": "2026-12-11T00:00:00Z",
+          "timestamp": 1796947200000
+        },
+        "content-version": "unspecified",
+        "delay-in-days": 344,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              11
+            ]
+          ],
+          "date-time": "2026-12-11T00:00:00Z",
+          "timestamp": 1796947200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 344,
+        "URL": "https://www.cambridge.org/tdm/tdmrep-policy.json"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "cambridge.org"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "High Pow Laser Sci Eng"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.1017/hpl.2026.10235",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2026-12-11T09:19:13Z",
+      "timestamp": 1796980753000
+    },
+    "update-policy": "https://doi.org/10.1017/policypage",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Detailed study of non-equilibrium characteristics of quasi-neutral target normal sheath acceleration plasmas – Erratum"
+    ],
+    "prefix": "10.1017",
+    "volume": "14",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0007-3861-930X",
+        "authenticated-orcid": false,
+        "given": "Zhe",
+        "family": "Zhu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Aldo",
+        "family": "Bonasera",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3159-9461",
+        "authenticated-orcid": false,
+        "given": "Dimitri",
+        "family": "Batani",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Márcia Regina Dias",
+        "family": "Rodrigues",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0009-9904",
+        "authenticated-orcid": false,
+        "given": "Katarzyna Liliana",
+        "family": "Batani",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1117-0190",
+        "authenticated-orcid": false,
+        "given": "José Antonio",
+        "family": "Pérez-Hernández",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael",
+        "family": "Ehret",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Evgeny",
+        "family": "Filippov",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Howel",
+        "family": "Larreur",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Daniel",
+        "family": "Molloy",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Giuseppe Gabriele",
+        "family": "Rapisarda",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dario",
+        "family": "Lattuada",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Giovanni Luca",
+        "family": "Guardo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Claudio",
+        "family": "Verona",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ferdinanda",
+        "family": "Consoli",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Giada",
+        "family": "Petringa",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Aaron",
+        "family": "McNamee",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marco",
+        "family": "La Cognata",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sara",
+        "family": "Palmerini",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Riccardo",
+        "family": "De Angelis",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Giuseppe Antonio Pablo",
+        "family": "Cirrone",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4768-9207",
+        "authenticated-orcid": false,
+        "given": "Valeria",
+        "family": "Istokskaia",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Roberto",
+        "family": "Lera",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0385-498X",
+        "authenticated-orcid": false,
+        "given": "Luca",
+        "family": "Volpe",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3762-9606",
+        "authenticated-orcid": false,
+        "given": "Danilo",
+        "family": "Giulietti",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shubham",
+        "family": "Agarwal",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0784-4145",
+        "authenticated-orcid": false,
+        "given": "Michal",
+        "family": "Krupka",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sushil Kumar",
+        "family": "Singh",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jun",
+        "family": "Xu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "56",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "S2095471926102357_r1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1017/hpl.2026.10188"
+      }
+    ],
+    "container-title": [
+      "High Power Laser Science and Engineering"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S2095471926102357",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S2095471926102357",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2026-12-11T09:19:14Z",
+      "timestamp": 1796980754000
+    },
+    "score": 8.330605,
+    "resource": {
+      "primary": {
+        "URL": "https://www.cambridge.org/core/product/identifier/S2095471926102357/type/journal_article"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "references-count": 1,
+    "alternative-id": [
+      "S2095471926102357"
+    ],
+    "URL": "https://doi.org/10.1017/hpl.2026.10235",
+    "ISSN": [
+      "2095-4719",
+      "2052-3289"
+    ],
+    "issn-type": [
+      {
+        "value": "2095-4719",
+        "type": "print"
+      },
+      {
+        "value": "2052-3289",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "© The Author(s), 2026. Published by Cambridge University Press in association with Chinese Laser Press",
+        "name": "copyright",
+        "label": "Copyright",
+        "group": {
+          "name": "copyright_and_licensing",
+          "label": "Copyright and Licensing"
+        }
+      },
+      {
+        "value": "This is an Open Access article, distributed under the terms of the Creative Commons Attribution licence (https://creativecommons.org/licenses/by/4.0), which permits unrestricted re-use, distribution and reproduction, provided the original article is properly cited.",
+        "name": "license",
+        "label": "License",
+        "group": {
+          "name": "copyright_and_licensing",
+          "label": "Copyright and Licensing"
+        }
+      },
+      {
+        "value": "This content has been made available to all.",
+        "name": "free",
+        "label": "Free to read"
+      }
+    ],
+    "article-number": "e119"
+  },
+  "10.1017/hpl.2026.10199": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2026-12-11T12:14:20Z",
+      "timestamp": 1796991260787,
+      "version": "4.11.3"
+    },
+    "reference-count": 65,
+    "publisher": "Cambridge University Press (CUP)",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              11
+            ]
+          ],
+          "date-time": "2026-12-11T00:00:00Z",
+          "timestamp": 1796947200000
+        },
+        "content-version": "unspecified",
+        "delay-in-days": 344,
+        "URL": "https://creativecommons.org/licenses/by-nc/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              11
+            ]
+          ],
+          "date-time": "2026-12-11T00:00:00Z",
+          "timestamp": 1796947200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 344,
+        "URL": "https://www.cambridge.org/tdm/tdmrep-policy.json"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "cambridge.org"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "High Pow Laser Sci Eng"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    In inertial confinement fusion, stimulated scatterings driven by broadband lasers remain critical issues, particularly the increase of stimulated Raman side-scattering (SRSS) that may exacerbate fuel preheating. This paper compares SRSS as well as stimulated Brillouin scattering (SBS) and stimulated Raman backscattering (SRBS) in low-, mid- and high-\n                    <jats:italic>Z</jats:italic>\n                    materials, namely plastic (CH, C\n                    <jats:sub>8</jats:sub>\n                    H\n                    <jats:sub>8</jats:sub>\n                    ), titanium (Ti) and gold (Au), respectively, under broadband laser irradiation with a fractional bandwidth of 0.6% and at intensities of (5–7) × 10\n                    <jats:sup>14</jats:sup>\n                    W/cm\n                    <jats:sup>2</jats:sup>\n                    . Results show that while laser bandwidth consistently reduces SBS and marginally affects SRBS across materials, its effect on SRSS differs significantly. SRSS is strongly enhanced in CH but not in Ti or Au plasmas. To mitigate the SRSS increase, a thin Au coating was applied to the CH target. Experiments reveal that the Au-coated CH exhibits similar SBS and SRBS to the uncoated CH, but the bandwidth-induced SRSS increase is markedly mitigated. Analysis indicates that the increased electron–ion collision frequency and the reduced gain in higher-\n                    <jats:italic>Z</jats:italic>\n                    plasmas contribute to the SRSS mitigation, which further suggests an optimal coating thickness for better performance. These findings demonstrate that high-\n                    <jats:italic>Z</jats:italic>\n                    coatings may effectively counteract the SRSS increase with broadband lasers, supporting their potential use in future target designs.\n                  </jats:p>",
+    "DOI": "10.1017/hpl.2026.10199",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2026-12-11T11:25:16Z",
+      "timestamp": 1796988316000
+    },
+    "update-policy": "https://doi.org/10.1017/policypage",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Mitigating stimulated Raman side-scattering driven by broadband lasers via high-\n                    <i>Z</i>\n                    coating"
+    ],
+    "prefix": "10.1017",
+    "volume": "14",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0007-0225-3094",
+        "authenticated-orcid": false,
+        "given": "Guoxiao",
+        "family": "Xu",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/039vqpp67",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "China Academy of Engineering Physics"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1232-3301",
+        "authenticated-orcid": false,
+        "given": "Ning",
+        "family": "Kang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/03g897070",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Shanghai Institute of Optics and Fine Mechanics, Chinese Academy of Sciences"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xichen",
+        "family": "Zhou",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/039vqpp67",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "China Academy of Engineering Physics"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Huiya",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/03g897070",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Shanghai Institute of Optics and Fine Mechanics, Chinese Academy of Sciences"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6922-8634",
+        "authenticated-orcid": false,
+        "given": "Chengzhuo",
+        "family": "Xiao",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/05htk5m33",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Hunan University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lin",
+        "family": "Yi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/039vqpp67",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "China Academy of Engineering Physics"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jian",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/039vqpp67",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "China Academy of Engineering Physics"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Honghai",
+        "family": "An",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/039vqpp67",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "China Academy of Engineering Physics"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jun",
+        "family": "Xiong",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/039vqpp67",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "China Academy of Engineering Physics"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zhiyong",
+        "family": "Xie",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/039vqpp67",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "China Academy of Engineering Physics"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Junjian",
+        "family": "Ye",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/039vqpp67",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "China Academy of Engineering Physics"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yuchun",
+        "family": "Tu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/039vqpp67",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "China Academy of Engineering Physics"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zhiheng",
+        "family": "Fang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/039vqpp67",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "China Academy of Engineering Physics"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Guo",
+        "family": "Jia",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/039vqpp67",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "China Academy of Engineering Physics"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Wei",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/039vqpp67",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "China Academy of Engineering Physics"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6359-8212",
+        "authenticated-orcid": false,
+        "given": "Lifeng",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/03sxpbt26",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Institute of Applied Physics and Computational Mathematics"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3313-2208",
+        "authenticated-orcid": false,
+        "given": "Anle",
+        "family": "Lei",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/039vqpp67",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "China Academy of Engineering Physics"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "56",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "S2095471926101996_r1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.4934714"
+      },
+      {
+        "key": "S2095471926101996_r2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/nphys3736"
+      },
+      {
+        "key": "S2095471926101996_r3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.31.1190"
+      },
+      {
+        "key": "S2095471926101996_r4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.31.697"
+      },
+      {
+        "key": "S2095471926101996_r5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.1694789"
+      },
+      {
+        "key": "S2095471926101996_r66",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1017/hpl.2025.10037"
+      },
+      {
+        "key": "S2095471926101996_r6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.865340"
+      },
+      {
+        "key": "S2095471926101996_r7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.42.644"
+      },
+      {
+        "key": "S2095471926101996_r8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.1578638"
+      },
+      {
+        "key": "S2095471926101996_r9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.48.1179"
+      },
+      {
+        "key": "S2095471926101996_r10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.864143"
+      },
+      {
+        "key": "S2095471926101996_r11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.1694867"
+      },
+      {
+        "key": "S2095471926101996_r12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.865341"
+      },
+      {
+        "key": "S2095471926101996_r13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.53.1739"
+      },
+      {
+        "key": "S2095471926101996_r14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.866970"
+      },
+      {
+        "key": "S2095471926101996_r15",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.858978"
+      },
+      {
+        "key": "S2095471926101996_r16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.77.3807"
+      },
+      {
+        "key": "S2095471926101996_r17",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.5139226"
+      },
+      {
+        "key": "S2095471926101996_r18",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevE.99.033203"
+      },
+      {
+        "key": "S2095471926101996_r19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0134000"
+      },
+      {
+        "key": "S2095471926101996_r20",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0180607"
+      },
+      {
+        "key": "S2095471926101996_r21",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1361-6587/aa9b41"
+      },
+      {
+        "key": "S2095471926101996_r22",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevE.107.025203"
+      },
+      {
+        "key": "S2095471926101996_r23",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0257022"
+      },
+      {
+        "key": "S2095471926101996_r24",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1741-4326/ad5e98"
+      },
+      {
+        "key": "S2095471926101996_r25",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.53.1057"
+      },
+      {
+        "key": "S2095471926101996_r26",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0030-4018(83)90024-X"
+      },
+      {
+        "key": "S2095471926101996_r27",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.344101"
+      },
+      {
+        "key": "S2095471926101996_r28",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1364/JOSAB.435784"
+      },
+      {
+        "key": "S2095471926101996_r29",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.fusengdes.2025.115337"
+      },
+      {
+        "key": "S2095471926101996_r30",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.59.1193"
+      },
+      {
+        "key": "S2095471926101996_r31",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.5134044"
+      },
+      {
+        "key": "S2095471926101996_r32",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0261155"
+      },
+      {
+        "key": "S2095471926101996_r33",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.4978625"
+      },
+      {
+        "key": "S2095471926101996_r34",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.116.155002"
+      },
+      {
+        "key": "S2095471926101996_r35",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0230737"
+      },
+      {
+        "key": "S2095471926101996_r36",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevE.106.055204"
+      },
+      {
+        "key": "S2095471926101996_r37",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1364/OL.412197"
+      },
+      {
+        "key": "S2095471926101996_r38",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0009319"
+      },
+      {
+        "key": "S2095471926101996_r39",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1364/OE.424167"
+      },
+      {
+        "key": "S2095471926101996_r40",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1017/hpl.2024.17"
+      },
+      {
+        "key": "S2095471926101996_r41",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.132.035102"
+      },
+      {
+        "key": "S2095471926101996_r42",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1741-4326/ada629"
+      },
+      {
+        "key": "S2095471926101996_r43",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1361-6587/ae1871"
+      },
+      {
+        "key": "S2095471926101996_r44",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1674-1056/ad426d"
+      },
+      {
+        "key": "S2095471926101996_r45",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0152668"
+      },
+      {
+        "key": "S2095471926101996_r46",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.5098479"
+      },
+      {
+        "key": "S2095471926101996_r47",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.355276"
+      },
+      {
+        "key": "S2095471926101996_r48",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0146342"
+      },
+      {
+        "key": "S2095471926101996_r49",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevLett.114.085001"
+      },
+      {
+        "key": "S2095471926101996_r50",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.1464541"
+      },
+      {
+        "key": "S2095471926101996_r51",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevE.108.035209"
+      },
+      {
+        "key": "S2095471926101996_r52",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0122406"
+      },
+      {
+        "key": "S2095471926101996_r53",
+        "article-title": "Stopping-power and range tables for electrons, protons, and helium ions",
+        "author": "Berger",
+        "year": "2017",
+        "journal-title": "NIST Standard Reference Database"
+      },
+      {
+        "key": "S2095471926101996_r54",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1086/317361"
+      },
+      {
+        "key": "S2095471926101996_r55",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.parco.2009.08.001"
+      },
+      {
+        "key": "S2095471926101996_r56",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.cpc.2018.01.008"
+      },
+      {
+        "key": "S2095471926101996_r57",
+        "unstructured": "58. https://data.mendeley.com-/datasets/6vjsv6v48p/1."
+      },
+      {
+        "key": "S2095471926101996_r58",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3847/0004-637X/817/2/116"
+      },
+      {
+        "key": "S2095471926101996_r59",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/acprof:oso/9780198562641.001.0001"
+      },
+      {
+        "key": "S2095471926101996_r60",
+        "first-page": "51",
+        "volume-title": "The Physics of Laser-Plasma Interaction",
+        "author": "Kruer",
+        "year": "2003"
+      },
+      {
+        "key": "S2095471926101996_r61",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0175539"
+      },
+      {
+        "key": "S2095471926101996_r62",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1361-6587/ae51c0"
+      },
+      {
+        "key": "S2095471926101996_r63",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1009-0630/13/1/09"
+      },
+      {
+        "key": "S2095471926101996_r65",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0022-4073(94)90061-2"
+      }
+    ],
+    "container-title": [
+      "High Power Laser Science and Engineering"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S2095471926101996",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S2095471926101996",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2026-12-11T11:25:17Z",
+      "timestamp": 1796988317000
+    },
+    "score": 5.9226747,
+    "resource": {
+      "primary": {
+        "URL": "https://www.cambridge.org/core/product/identifier/S2095471926101996/type/journal_article"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "references-count": 65,
+    "alternative-id": [
+      "S2095471926101996"
+    ],
+    "URL": "https://doi.org/10.1017/hpl.2026.10199",
+    "ISSN": [
+      "2095-4719",
+      "2052-3289"
+    ],
+    "issn-type": [
+      {
+        "value": "2095-4719",
+        "type": "print"
+      },
+      {
+        "value": "2052-3289",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "© The Author(s), 2026. Published by Cambridge University Press in association with Chinese Laser Press",
+        "name": "copyright",
+        "label": "Copyright",
+        "group": {
+          "name": "copyright_and_licensing",
+          "label": "Copyright and Licensing"
+        }
+      },
+      {
+        "value": "This is an Open Access article, distributed under the terms of the Creative Commons Attribution-NonCommercial licence (https://creativecommons.org/licenses/by-nc/4.0), which permits non-commercial re-use, distribution, and reproduction in any medium, provided the original article is properly cited. The written permission of Cambridge University Press or the rights holder(s) must be obtained prior to any commercial use.",
+        "name": "license",
+        "label": "License",
+        "group": {
+          "name": "copyright_and_licensing",
+          "label": "Copyright and Licensing"
+        }
+      },
+      {
+        "value": "This content has been made available to all.",
+        "name": "free",
+        "label": "Free to read"
+      }
+    ],
+    "article-number": "e114"
+  },
+  "10.1088/1741-4326/aec577": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2026-12-11T08:09:27Z",
+      "timestamp": 1796976567460,
+      "version": "4.11.3"
+    },
+    "reference-count": 24,
+    "publisher": "IOP Publishing",
+    "issue": "2",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              11
+            ]
+          ],
+          "date-time": "2026-12-11T00:00:00Z",
+          "timestamp": 1796947200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              11
+            ]
+          ],
+          "date-time": "2026-12-11T00:00:00Z",
+          "timestamp": 1796947200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://iopscience.iop.org/info/page/text-and-data-mining"
+      }
+    ],
+    "funder": [
+      {
+        "name": "National Natural Science Foundation of China",
+        "award": [
+          "12435014"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "12435014"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "https://ror.org/01h0zpd94",
+            "id-type": "ROR",
+            "asserted-by": "crossref"
+          }
+        ]
+      },
+      {
+        "name": "Natural Science Foundation of Liaoning Province",
+        "award": [
+          "2025-MSLH-157"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2025-MSLH-157"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fundamental Research Funds for the Central Universities of Ministry of Education of China",
+        "award": [
+          "DUT25Z2536"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "DUT25Z2536"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "National MCF Energy R&D Program of China",
+        "award": [
+          "2022YFE03090000"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2022YFE03090000"
+            ]
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "iopscience.iop.org"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Nucl. Fusion"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2027,
+          2,
+          1
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    We investigate how temperature, reference density, fuel-ion ratio and rotation affect the fusion power and bremsstrahlung losses of prescribed-profile\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:mi>p</mml:mi>\n                          <mml:msup>\n                            <mml:mtext>-</mml:mtext>\n                            <mml:mrow>\n                              <mml:mn>11</mml:mn>\n                            </mml:mrow>\n                          </mml:msup>\n                          <mml:mtext>B</mml:mtext>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    equilibria. The multi-fluid equilibrium solver VEQ-MF (Veloce Equilibrium–Multi-Fluid) couples generalized Boltzmann density responses and quasineutral electrostatic polarization to a spectral Grad–Shafranov solver, and evaluates the resulting fields with a drift-Maxwellian fusion reactivity and a relativistic bremsstrahlung model. For four cases with the same prescribed inputs, the finite-difference and VEQ-MF results agree to within 0.49% in total stored energy and both powers. Parameter scans in the EHL-2 and EHL-3B geometries show that the ion and electron temperatures affect the reaction-rate and radiation responses differently, while both modify the equilibrium density distribution. Increasing the reference density raises both powers almost quadratically and changes their ratio much less. At fixed reference electron density, varying the fuel-ion ratio\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:mi>f</mml:mi>\n                          <mml:mo>=</mml:mo>\n                          <mml:msub>\n                            <mml:mi>N</mml:mi>\n                            <mml:mrow>\n                              <mml:mi mathvariant=\"normal\">B</mml:mi>\n                              <mml:mn>0</mml:mn>\n                            </mml:mrow>\n                          </mml:msub>\n                          <mml:mrow>\n                            <mml:mo>/</mml:mo>\n                          </mml:mrow>\n                          <mml:msub>\n                            <mml:mi>N</mml:mi>\n                            <mml:mrow>\n                              <mml:mi mathvariant=\"normal\">p</mml:mi>\n                              <mml:mn>0</mml:mn>\n                            </mml:mrow>\n                          </mml:msub>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    produces a broad maximum in the fusion-to-bremsstrahlung ratio near\n                    <jats:inline-formula>\n                      <jats:tex-math>\n                        \n                      </jats:tex-math>\n                      <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" overflow=\"scroll\">\n                        <mml:mrow>\n                          <mml:mi>f</mml:mi>\n                          <mml:mo>=</mml:mo>\n                          <mml:mn>0.08</mml:mn>\n                        </mml:mrow>\n                      </mml:math>\n                    </jats:inline-formula>\n                    in the equal-rotation case examined here. When protons and boron ions rotate toroidally at the same angular velocity, faster rotation promotes outboard boron accumulation and increases bremsstrahlung. Reducing the boron angular velocity while holding the proton rotation fixed weakens the electrostatic polarization and lowers the radiation. Relative toroidal flow raises the effective reaction-rate coefficient over the range examined here, and the competition between this coefficient and the proton–boron overlap determines the total fusion-power response.\n                  </jats:p>",
+    "DOI": "10.1088/1741-4326/aec577",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          23
+        ]
+      ],
+      "date-time": "2026-11-23T22:49:18Z",
+      "timestamp": 1795474158000
+    },
+    "page": "026045",
+    "update-policy": "https://doi.org/10.1088/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Parameter scan of multi-fluid equilibria in rotating\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\">\n                      <mml:mrow>\n                        <mml:mi>p</mml:mi>\n                        <mml:msup>\n                          <mml:mtext>-</mml:mtext>\n                          <mml:mrow>\n                            <mml:mn>11</mml:mn>\n                          </mml:mrow>\n                        </mml:msup>\n                        <mml:mtext>B</mml:mtext>\n                      </mml:mrow>\n                    </mml:math>\n                    plasmas: effects on fusion power and bremsstrahlung losses"
+    ],
+    "prefix": "10.1088",
+    "volume": "67",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0003-1525-3262",
+        "authenticated-orcid": true,
+        "given": "Xingyu",
+        "family": "Li",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Dalian University of Technology"
+          },
+          {
+            "name": "ENN Science and Technology Development Co., Ltd"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9204-135X",
+        "authenticated-orcid": true,
+        "given": "Huasheng",
+        "family": "Xie",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "ENN Science and Technology Development Co., Ltd"
+          },
+          {
+            "name": "Beijing VeloAlpha Technology Co., Ltd"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2224-2038",
+        "authenticated-orcid": true,
+        "given": "Lai",
+        "family": "Wei",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Dalian University of Technology"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3760-4049",
+        "authenticated-orcid": false,
+        "given": "Zheng-Xiong",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Dalian University of Technology"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "266",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "nfaec577bib1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1741-4326/ab1a60",
+        "type": "journal-article",
+        "article-title": "Fusion reactivity of the pB11 plasma revisited",
+        "volume": "59",
+        "author": "Putvinski",
+        "year": "2019",
+        "journal-title": "Nucl. Fusion"
+      },
+      {
+        "key": "nfaec577bib2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1741-4326/acda4b",
+        "type": "journal-article",
+        "article-title": "Revisiting p-11B fusion cross section and reactivity and their analytic approximations",
+        "volume": "63",
+        "author": "Tentori",
+        "year": "2023",
+        "journal-title": "Nucl. Fusion"
+      },
+      {
+        "key": "nfaec577bib3",
+        "doi-asserted-by": "publisher",
+        "first-page": "1039",
+        "DOI": "10.1063/1.872556",
+        "type": "journal-article",
+        "article-title": "Fundamental limitations on plasma fusion systems not in thermodynamic equilibrium",
+        "volume": "4",
+        "author": "Rider",
+        "year": "1997",
+        "journal-title": "Phys. Plasmas"
+      },
+      {
+        "key": "nfaec577bib4",
+        "first-page": "pp 453",
+        "type": "book",
+        "article-title": "Advanced fusion reactors",
+        "volume": "vol 1",
+        "author": "Dawson",
+        "year": "1981"
+      },
+      {
+        "key": "nfaec577bib5",
+        "doi-asserted-by": "publisher",
+        "first-page": "612",
+        "DOI": "10.1103/PhysRevLett.69.612",
+        "type": "journal-article",
+        "article-title": "Interaction of energetic alpha particles with intense lower hybrid waves",
+        "volume": "69",
+        "author": "Fisch",
+        "year": "1992",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "nfaec577bib6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevE.106.055215",
+        "type": "journal-article",
+        "article-title": "Improving the feasibility of economical proton-boron-11 fusion via alpha channeling with a hybrid fast and thermal proton scheme",
+        "volume": "106",
+        "author": "Ochs",
+        "year": "2022",
+        "journal-title": "Phys. Rev. E"
+      },
+      {
+        "key": "nfaec577bib7",
+        "doi-asserted-by": "publisher",
+        "first-page": "S168",
+        "DOI": "10.1088/0029-5515/45/10/S14",
+        "type": "journal-article",
+        "article-title": "Progress towards high performance plasmas in the National Spherical Torus Experiment (NSTX)",
+        "volume": "45",
+        "author": "Kaye",
+        "year": "2005",
+        "journal-title": "Nucl. Fusion"
+      },
+      {
+        "key": "nfaec577bib8",
+        "doi-asserted-by": "publisher",
+        "first-page": "3066",
+        "DOI": "10.1063/1.873593",
+        "type": "journal-article",
+        "article-title": "Nonlinear neoclassical transport in a rotating impure plasma with large gradients",
+        "volume": "6",
+        "author": "Fülöp",
+        "year": "1999",
+        "journal-title": "Phys. Plasmas"
+      },
+      {
+        "key": "nfaec577bib9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.3491110",
+        "type": "journal-article",
+        "article-title": "Gyrokinetic simulations including the centrifugal force in a rotating tokamak plasma",
+        "volume": "17",
+        "author": "Casson",
+        "year": "2010",
+        "journal-title": "Phys. Plasmas"
+      },
+      {
+        "key": "nfaec577bib10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1361-6587/ae8968",
+        "type": "journal-article",
+        "article-title": "Development of a reduced multi-fluid equilibrium model and its application to proton–boron spherical tokamaks",
+        "volume": "68",
+        "author": "Xie",
+        "year": "2026",
+        "journal-title": "Plasma Phys. Control. Fusion"
+      },
+      {
+        "key": "nfaec577bib11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1361-6587/ad3f4b",
+        "type": "journal-article",
+        "article-title": "On the upper bound of non-thermal fusion reactivity with fixed total energy",
+        "volume": "66",
+        "author": "Xie",
+        "year": "2024",
+        "journal-title": "Plasma Phys. Control. Fusion"
+      },
+      {
+        "key": "nfaec577bib12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0050293",
+        "type": "journal-article",
+        "article-title": "Fusion yield of plasma with velocity-space anisotropy at constant energy",
+        "volume": "28",
+        "author": "Kolmes",
+        "year": "2021",
+        "journal-title": "Phys. Plasmas"
+      },
+      {
+        "key": "nfaec577bib13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1361-6587/ae9591",
+        "type": "journal-article",
+        "article-title": "Compact MXH-Chebyshev representation of fixed-boundary tokamak equilibria",
+        "volume": "68",
+        "author": "Xie",
+        "year": "2026",
+        "journal-title": "Plasma Phys. Control. Fusion"
+      },
+      {
+        "key": "nfaec577bib14",
+        "article-title": "VEQ: a fast parametric Grad–Shafranov solver for fixed-boundary tokamak equilibria with flexible source profiles",
+        "author": "Zhang",
+        "year": "2026",
+        "type": "preprint"
+      },
+      {
+        "key": "nfaec577bib15",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/5.0199112",
+        "type": "journal-article",
+        "article-title": "ENN’s roadmap for proton-boron fusion based on spherical torus",
+        "volume": "31",
+        "author": "Liu",
+        "year": "2024",
+        "journal-title": "Phys. Plasmas"
+      },
+      {
+        "key": "nfaec577bib16",
+        "doi-asserted-by": "publisher",
+        "first-page": "579",
+        "DOI": "10.1088/0032-1028/22/6/007",
+        "type": "journal-article",
+        "article-title": "Exact solutions of the stationary MHD equations for a rotating toroidal plasma",
+        "volume": "22",
+        "author": "Maschke",
+        "year": "1980",
+        "journal-title": "Plasma Phys."
+      },
+      {
+        "key": "nfaec577bib17",
+        "doi-asserted-by": "publisher",
+        "first-page": "230",
+        "DOI": "10.1063/1.864012",
+        "type": "journal-article",
+        "article-title": "The equilibrium and stability of rotating plasmas",
+        "volume": "26",
+        "author": "Hameiri",
+        "year": "1983",
+        "journal-title": "Phys. Fluids"
+      },
+      {
+        "key": "nfaec577bib18",
+        "doi-asserted-by": "publisher",
+        "first-page": "604",
+        "DOI": "10.1063/1.1637918",
+        "type": "journal-article",
+        "article-title": "Numerical study of tokamak equilibria with arbitrary flow",
+        "volume": "11",
+        "author": "Guazzotto",
+        "year": "2004",
+        "journal-title": "Phys. Plasmas"
+      },
+      {
+        "key": "nfaec577bib19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.3625275",
+        "type": "journal-article",
+        "article-title": "Plasma equilibria with multiple ion species: equations and algorithm",
+        "volume": "18",
+        "author": "Galeotti",
+        "year": "2011",
+        "journal-title": "Phys. Plasmas"
+      },
+      {
+        "key": "nfaec577bib20",
+        "doi-asserted-by": "publisher",
+        "first-page": "5297",
+        "DOI": "10.1063/1.1804533",
+        "type": "journal-article",
+        "article-title": "Ellipticity criterion for flowing two-fluid high β equilibria",
+        "volume": "11",
+        "author": "Ishida",
+        "year": "2004",
+        "journal-title": "Phys. Plasmas"
+      },
+      {
+        "key": "nfaec577bib21",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.2205189",
+        "type": "journal-article",
+        "article-title": "Toroidal and poloidal flows in single-fluid and two-fluid tokamak equilibria",
+        "volume": "13",
+        "author": "Thyagaraja",
+        "year": "2006",
+        "journal-title": "Phys. Plasmas"
+      },
+      {
+        "key": "nfaec577bib22",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.4929854",
+        "type": "journal-article",
+        "article-title": "Two-fluid equilibrium with flow: FLOW2",
+        "volume": "22",
+        "author": "Guazzotto",
+        "year": "2015",
+        "journal-title": "Phys. Plasmas"
+      },
+      {
+        "key": "nfaec577bib23",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1361-6587/ad877f",
+        "type": "journal-article",
+        "article-title": "Bremsstrahlung radiation power in fusion plasmas revisited: towards accurate analytical fitting",
+        "volume": "66",
+        "author": "Xie",
+        "year": "2024",
+        "journal-title": "Plasma Phys. Control. Fusion"
+      },
+      {
+        "key": "nfaec577bib24",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1063/1.2981391",
+        "type": "journal-article",
+        "article-title": "Fast electron bremsstrahlung in axisymmetric magnetic configuration",
+        "volume": "15",
+        "author": "Peysson",
+        "year": "2008",
+        "journal-title": "Phys. Plasmas"
+      }
+    ],
+    "container-title": [
+      "Nuclear Fusion"
+    ],
+    "link": [
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1741-4326/aec577",
+        "content-type": "text/html",
+        "content-version": "am",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1741-4326/aec577/pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1741-4326/aec577",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1741-4326/aec577/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1741-4326/aec577/pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1741-4326/aec577/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1741-4326/aec577/pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "similarity-checking"
+      },
+      {
+        "URL": "https://iopscience.iop.org/article/10.1088/1741-4326/aec577/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2026-12-11T07:57:38Z",
+      "timestamp": 1796975858000
+    },
+    "score": 6.159334,
+    "resource": {
+      "primary": {
+        "URL": "https://iopscience.iop.org/article/10.1088/1741-4326/aec577"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ]
+    },
+    "references-count": 24,
+    "journal-issue": {
+      "issue": "2",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2027,
+            2,
+            1
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.1088/1741-4326/aec577",
+    "ISSN": [
+      "0029-5515",
+      "1741-4326"
+    ],
+    "issn-type": [
+      {
+        "value": "0029-5515",
+        "type": "print"
+      },
+      {
+        "value": "1741-4326",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Parameter scan of multi-fluid equilibria in rotating\n                      \n                        \n                          p\n                          \n                            -\n                            \n                              11\n                            \n                          \n                          B\n                        \n                      \n                      plasmas: effects on fusion power and bremsstrahlung losses",
+        "name": "article_title",
+        "label": "Article Title"
+      },
+      {
+        "value": "Nuclear Fusion",
+        "name": "journal_title",
+        "label": "Journal Title"
+      },
+      {
+        "value": "paper",
+        "name": "article_type",
+        "label": "Article Type"
+      },
+      {
+        "value": "© 2026 The Author(s). Published by IOP Publishing Ltd on behalf of the IAEA",
+        "name": "copyright_information",
+        "label": "Copyright Information"
+      },
+      {
+        "value": "2026-07-13",
+        "name": "date_received",
+        "label": "Date Received",
+        "group": {
+          "name": "publication_dates",
+          "label": "Publication dates"
+        }
+      },
+      {
+        "value": "2026-11-23",
+        "name": "date_accepted",
+        "label": "Date Accepted",
+        "group": {
+          "name": "publication_dates",
+          "label": "Publication dates"
+        }
+      },
+      {
+        "value": "2026-12-11",
+        "name": "date_epub",
+        "label": "Online publication date",
+        "group": {
+          "name": "publication_dates",
+          "label": "Publication dates"
+        }
+      }
+    ]
+  },
+  "10.1140/epja/s10050-026-01985-3": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2026-12-11T11:12:50Z",
+      "timestamp": 1796987570708,
+      "version": "4.11.3"
+    },
+    "reference-count": 70,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "12",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              11
+            ]
+          ],
+          "date-time": "2026-12-11T00:00:00Z",
+          "timestamp": 1796947200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              11
+            ]
+          ],
+          "date-time": "2026-12-11T00:00:00Z",
+          "timestamp": 1796947200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/100006168",
+        "name": "National Nuclear Security Administration",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "Contract No. 89233218CNA000001"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "Contract No. 89233218CNA000001"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100006168",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100000166",
+        "name": "Division of Physics",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "PHY-2310078"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "PHY-2310078"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100000166",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Eur. Phys. J. A"
+    ],
+    "DOI": "10.1140/epja/s10050-026-01985-3",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2026-12-11T10:37:41Z",
+      "timestamp": 1796985461000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Neutron elastic scattering cross section data of $$^{\\text {nat}}$$C with CoGNAC at LANSCE"
+    ],
+    "prefix": "10.1140",
+    "volume": "62",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-9260-5335",
+        "authenticated-orcid": false,
+        "given": "N.",
+        "family": "Mendez",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          },
+          {
+            "role": "corresponding-author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "K. J.",
+        "family": "Kelly",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "P.",
+        "family": "Guèye",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "J.",
+        "family": "Surbrook",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "P. A.",
+        "family": "Copp",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "M.",
+        "family": "Devlin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "J. M.",
+        "family": "O’Donnell",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "H.",
+        "family": "Sasaki",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "M.",
+        "family": "Paris",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "J.",
+        "family": "Svoboda",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "1985_CR1",
+        "doi-asserted-by": "publisher",
+        "first-page": "143",
+        "DOI": "10.1016/j.nds.2018.02.002.",
+        "volume": "148",
+        "author": "AD Carlson",
+        "year": "2018",
+        "unstructured": "A.D. Carlson, V.G. Pronyaev, R. Capote, G.M. Hale, Z.-P. Chen, I. Duran, F.-J. Hambsch, S. Kunieda, W. Mannhart, B. Marcinkevicius, R.O. Nelson, D. Neudecker, G. Noguere, M. Paris, S.P. Simakov, P. Schillebeeckx, D.L. Smith, X. Tao, A. Trkov, A. Wallner, W. Wang, Evaluation of the neutron data standards. Nucl. Data Sheets 148, 143–188 (2018). https://doi.org/10.1016/j.nds.2018.02.002. (Special Issue on Nuclear Reaction Data)",
+        "journal-title": "Nucl. Data Sheets"
+      },
+      {
+        "key": "1985_CR2",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1016/j.nds.2026.04.001",
+        "volume": "210",
+        "author": "GPA Nobre",
+        "year": "2026",
+        "unstructured": "G.P.A. Nobre, R. Capote, M.T. Pigni, A. Trkov, C.M. Mattoon, D. Neudecker, D.A. Brown, M.B. Chadwick, A.C. Kahler, N.A. Kleedtke, M. Zerkle, A.I. Hawari, C.W. Chapman, N.C. Fleming, J.L. Wormald, K. Ramić, Y. Danon, N.A. Gibson, P. Brain, M.W. Paris, G.M. Hale, I.J. Thompson, D.P. Barry, I. Stetcu, W. Haeck, A.E. Lovell, M.R. Mumpower, G. Potel, K. Kravvaris, G. Noguere, J.D. McDonnell, A.D. Carlson, M. Dunn, T. Kawano, D. Wiarda, I. Al-Qasir, G. Arbanas, R. Arcilla, B. Beck, D. Bernard, R. Beyer, J.M. Brown, O. Cabellos, R.J. Casperson, Y. Cheng, E.V. Chimanski, R. Coles, M. Cornock, J. Cotchen, J.P.W. Crozier, D.E. Cullen, A. Daskalakis, M.-A. Descalle, D.D. DiJulio, P. Dimitriou, A.C. Dreyfuss, I. Durán, R. Ferrer, T. Gaines, V. Gillette, G. Gert, K.H. Guber, J.D. Haverkamp, M.W. Herman, J. Holmes, M. Hursin, N. Jisrawi, A.R. Junghans, K.J. Kelly, H.I. Kim, K.S. Kim, A.J. Koning, M. Koštál, B.K. Laramee, A. Lauer-Coles, L. Leal, H.Y. Lee, A.M. Lewis, J. Malec, J.I. Márquez Damián, W.J. Marshall, A. Mattera, G. Muhrer, A. Ney, W.E. Ormand, D.K. Parsons, C.M. Percher, V.G. Pronyaev, A. Qteish, S. Quaglioni, M. Rapp, J.J. Ressler, M. Rising, D. Rochman, P.K. Romano, D. Roubtsov, G. Schnabel, M. Schulc, G.J. Siemers, A.A. Sonzogni, P. Talou, J. Thompson, T.H. Trumbull, S.C. van der Marck, M. Vorabbi, C. Wemple, K.A. Wendt, M. White, R.Q. Wright, ENDF/B-VIII1: updated nuclear reaction data library for science and applications. Nucl. Data Sheets 210, 1–224 (2026). https://doi.org/10.1016/j.nds.2026.04.001",
+        "journal-title": "Nucl. Data Sheets"
+      },
+      {
+        "key": "1985_CR3",
+        "doi-asserted-by": "publisher",
+        "first-page": "31",
+        "DOI": "10.1016/j.nima.2018.01.045",
+        "volume": "888",
+        "author": "VV Zerkin",
+        "year": "2018",
+        "unstructured": "V.V. Zerkin, B. Pritychenko, The experimental nuclear reaction data (EXFOR): extended computer database and Web retrieval system. Nucl. Instrum. Methods Phys. Res., Sect. A 888, 31–43 (2018). https://doi.org/10.1016/j.nima.2018.01.045",
+        "journal-title": "Nucl. Instrum. Methods Phys. Res., Sect. A"
+      },
+      {
+        "issue": "3",
+        "key": "1985_CR4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/physrevc.110.034609",
+        "volume": "110",
+        "author": "G Gkatis",
+        "year": "2024",
+        "unstructured": "G. Gkatis, E. Pirovano, M. Diakaki, G. Noguere, M. Nyman, A. Oprea, C. Paradela, A.J.M. Plompen, Angular distribution measurements of neutron elastic scattering on natural carbon. Phys. Rev. C 110(3), 034609 (2024). https://doi.org/10.1103/physrevc.110.034609",
+        "journal-title": "Phys. Rev. C"
+      },
+      {
+        "key": "1985_CR5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.nuclphysa.2022.122446",
+        "volume": "1023",
+        "author": "APD Ramirez",
+        "year": "2022",
+        "unstructured": "A.P.D. Ramirez, E.E. Peters, J.R. Vanhoy, S.F. Hicks, L.A. Alasagas, D.K. Alcorn-Dominguez, S.T. Block, S.T. Byrd, E.A. Chouinard, B.M. Combs, B.P. Crider, E.C. Derdyn, L. Downes, J.A. Erlanson, S.E. Evans, A.J. French, E.A. Garza, J. Girgis, T.D. Harrison, S.L. Henderson, T.J. Howard, D.T. Jackson, L.J. Kersting, A. Kumar, S.H. Liu, C.J. Lueck, E.M. Lyons, P.J. McDonough, M.T. McEllistrem, T.J. Morin, S. Mukhopadhyay, T.A. Nguyen, M. Nickel, S. Nigam, R.L. Pecha, J. Potter, F.M. Prados-Estévez, B.G. Rice, T.J. Ross, Z.C. Santonil, J. Schneiderjan, L.C. Sidwell, A.J. Sigillito, J.L. Steves, B.K. Thompson, D.W. Watts, Y. Xiao, S.W. Yates, Neutron elastic and inelastic scattering differential cross sections on carbon. Nucl. Phys. A 1023, 122446 (2022). https://doi.org/10.1016/j.nuclphysa.2022.122446",
+        "journal-title": "Nucl. Phys. A"
+      },
+      {
+        "key": "1985_CR6",
+        "doi-asserted-by": "publisher",
+        "unstructured": "E. Pirovano, Neutron scattering cross section measurements with a new scintillator array. Ph.D. thesis (2017), https://doi.org/10.61092/iaea.1etj-mb77",
+        "DOI": "10.61092/iaea.1etj-mb77"
+      },
+      {
+        "key": "1985_CR7",
+        "doi-asserted-by": "publisher",
+        "first-page": "02014",
+        "DOI": "10.1051/epjconf/20159302014",
+        "volume": "93",
+        "author": "JR Vanhoy",
+        "year": "2015",
+        "unstructured": "J.R. Vanhoy, S.F. Hicks, B.C. Combs, B.P. Crider, A.J. French, E.A. Garza, S.L. Henderson, T.J. Howard, S.H. Liu, S. Nigam, R.L. Pecha, E.E. Peters, F.M. Prados-Estévez, M.T. McEllistrem, B.J. Rice, T.J. Ross, Z.C. Santonil, L.C. Sidwell, J.L. Steves, S.W. Yates, The neutron time-of-flight cross section program at the University of Kentucky—adventures in analysis II. EPJ Web Conf. 93, 02014 (2015). https://doi.org/10.1051/epjconf/20159302014",
+        "journal-title": "EPJ Web Conf."
+      },
+      {
+        "issue": "1",
+        "key": "1985_CR8",
+        "doi-asserted-by": "publisher",
+        "first-page": "13",
+        "DOI": "10.1016/0375-9474(80)90320-6",
+        "volume": "340",
+        "author": "RM White",
+        "year": "1980",
+        "unstructured": "R.M. White, R.O. Lane, H.D. Knox, J.M. Cox, States in $$^{12}$$B from measurement and R-matrix analysis of $$\\sigma $$($$\\theta $$) for $$^{11}$$B(n, n)$$^{11}$$. Nucl. Phys. A 340(1), 13–33 (1980). https://doi.org/10.1016/0375-9474(80)90320-6",
+        "journal-title": "Nucl. Phys. A"
+      },
+      {
+        "issue": "3",
+        "key": "1985_CR9",
+        "doi-asserted-by": "publisher",
+        "first-page": "281",
+        "DOI": "10.13182/nse79-a20149",
+        "volume": "70",
+        "author": "A Smith",
+        "year": "1979",
+        "unstructured": "A. Smith, R. Holt, J. Whalen, Neutron interaction with carbon-12 in the few-MeV region. Nucl. Sci. Eng. 70(3), 281–293 (1979). https://doi.org/10.13182/nse79-a20149",
+        "journal-title": "Nucl. Sci. Eng."
+      },
+      {
+        "key": "1985_CR10",
+        "unstructured": "J.D. Brandenberger, F.D. Mcdaniel, G.P. Glasgow, R. Harper, J. Dawson, Neutron cross sections at 1.5 MeV., in Bulletin of the American Physical Society Series II, vol. 20 (1975), p. 1195 (EE4)"
+      },
+      {
+        "issue": "3",
+        "key": "1985_CR11",
+        "doi-asserted-by": "publisher",
+        "first-page": "611",
+        "DOI": "10.1016/0375-9474(73)90415-6",
+        "volume": "217",
+        "author": "HD Knox",
+        "year": "1973",
+        "unstructured": "H.D. Knox, J.M. Cox, R.W. Finlay, R.O. Lane, Differential cross section and polarization for 2.63 MeV neutrons scattered from $$^{12}$$C. Nucl. Phys. A 217(3), 611–627 (1973). https://doi.org/10.1016/0375-9474(73)90415-6",
+        "journal-title": "Nucl. Phys. A"
+      },
+      {
+        "issue": "2",
+        "key": "1985_CR12",
+        "doi-asserted-by": "publisher",
+        "first-page": "305",
+        "DOI": "10.1016/0375-9474(73)90212-1",
+        "volume": "205",
+        "author": "U Fasoli",
+        "year": "1973",
+        "unstructured": "U. Fasoli, A. Metellini, D. Toniolo, G. Zago, Neutron-carbon interaction: total and elastic scattering differential cross sections and phase shift analysis, 2.1 to 4.7 MeV. Nucl. Phys. A 205(2), 305–320 (1973). https://doi.org/10.1016/0375-9474(73)90212-1",
+        "journal-title": "Nucl. Phys. A"
+      },
+      {
+        "key": "1985_CR13",
+        "unstructured": "F. Demanins, L. Granata, G. Nardelli, G. Pauli, U. Abbondanno, F. Demanins, M. Lagonegro, G. Nardelli, Elastic scattering of fast neutrons by Li-6 and C-12 between 1.98 MeV and 4.64 MeV. Tech. Rep. 73/2, INFN Reports/Low Energy Physics Series (1973)"
+      },
+      {
+        "issue": "5",
+        "key": "1985_CR14",
+        "doi-asserted-by": "publisher",
+        "first-page": "1508",
+        "DOI": "10.1103/physrevc.5.1508",
+        "volume": "5",
+        "author": "W Galati",
+        "year": "1972",
+        "unstructured": "W. Galati, J.D. Brandenberger, J.L. Weil, Scattering of neutrons by carbon from 3 to 7 MeV. Phys. Rev. C 5(5), 1508–1529 (1972). https://doi.org/10.1103/physrevc.5.1508",
+        "journal-title": "Phys. Rev. C"
+      },
+      {
+        "issue": "2",
+        "key": "1985_CR15",
+        "doi-asserted-by": "publisher",
+        "first-page": "593",
+        "DOI": "10.1016/0375-9474(71)90388-5",
+        "volume": "161",
+        "author": "P Boschung",
+        "year": "1971",
+        "unstructured": "P. Boschung, J.T. Lindow, E.F. Shrader, Scattering of fast neutrons by $$^{12}$$C, $$^{54}$$Fe, $$^{56}$$Fe, $$^{58}$$Ni and $$^{60}$$Ni. Nucl. Phys. A 161(2), 593–609 (1971). https://doi.org/10.1016/0375-9474(71)90388-5",
+        "journal-title": "Nucl. Phys. A"
+      },
+      {
+        "key": "1985_CR16",
+        "doi-asserted-by": "crossref",
+        "unstructured": "F. G. Perey, W. E. Kinney, Elastic and inelastic scattering cross sections in the energy range 5.2–8.7 MeV. Progress Report 42, U.S. AEC Nucl. Cross Sections Advisory Comm. Repts (1971)",
+        "DOI": "10.2172/4111842"
+      },
+      {
+        "key": "1985_CR17",
+        "unstructured": "N. Ahmed, M. Coppola, H.H. Knitter, Measurements of neutron elastic scattering from carbon in the energy region of 0.50 to 2.00 MeV (1970), in Nuclear Data for Reactors Conf. (Helsinki, 1970), pp. 177–189"
+      },
+      {
+        "key": "1985_CR18",
+        "doi-asserted-by": "crossref",
+        "unstructured": "F.G. Perey, W.E. Kinney, Carbon neutron elastic-and inelastic-scattering cross sections from 4.5 to 8.5 MeV. Tech. Rep. 4441. Oak Ridge National Lab. Reports (1969)",
+        "DOI": "10.2172/4752725"
+      },
+      {
+        "key": "1985_CR19",
+        "doi-asserted-by": "publisher",
+        "first-page": "1618",
+        "DOI": "10.1103/PhysRev.188.1618",
+        "volume": "188",
+        "author": "RO Lane",
+        "year": "1969",
+        "unstructured": "R.O. Lane, R.D. Koshel, J.E. Monahan, Polarization and differential cross section for neutrons scattered from $$^{12}$$C. Phys. Rev. 188, 1618–1625 (1969). https://doi.org/10.1103/PhysRev.188.1618",
+        "journal-title": "Phys. Rev."
+      },
+      {
+        "key": "1985_CR20",
+        "unstructured": "G.V. Gorlov, N.S. Lebedeva, V.M. Morozov, Elastic scattering of polarized neutrons by Be9, C12, Co59, Ni62, Se80, Nb93, Cd114, In115, Sn118, I127, Pb and Bi209 nuclei. Soviet J. Nucl. Phys"
+      },
+      {
+        "issue": "3",
+        "key": "1985_CR21",
+        "doi-asserted-by": "publisher",
+        "first-page": "745",
+        "DOI": "10.1103/physrev.143.745",
+        "volume": "143",
+        "author": "D Lister",
+        "year": "1966",
+        "unstructured": "D. Lister, A. Sayres, Elastic scattering of neutrons from carbon and oxygen in the energy range 3.0 to 4.7 MeV. Phys. Rev. 143(3), 745–758 (1966). https://doi.org/10.1103/physrev.143.745",
+        "journal-title": "Phys. Rev."
+      },
+      {
+        "key": "1985_CR22",
+        "doi-asserted-by": "publisher",
+        "first-page": "511",
+        "DOI": "10.1016/0029-5582(65)90496-7",
+        "volume": "62",
+        "author": "RM Wilenzick",
+        "year": "1965",
+        "unstructured": "R.M. Wilenzick, K.K. Seth, P.R. Bevington, H.W. Lewis, Elastic and inelastic scattering of 6 Mev neutrons. Nucl. Phys. 62, 511 (1965). https://doi.org/10.1016/0029-5582(65)90496-7",
+        "journal-title": "Nucl. Phys."
+      },
+      {
+        "key": "1985_CR23",
+        "doi-asserted-by": "publisher",
+        "first-page": "135",
+        "DOI": "10.1016/0003-4916(61)90001-X",
+        "volume": "12",
+        "author": "RO Lane",
+        "year": "1961",
+        "unstructured": "R.O. Lane, A.S. Langsdorf Jr., J.E. Monahan, A.J. Elwyn, The angular distributions of neutrons scattered from various nuclei. Ann. Phys. (N. Y.) 12, 135 (1961). https://doi.org/10.1016/0003-4916(61)90001-X",
+        "journal-title": "Ann. Phys. (N. Y.)"
+      },
+      {
+        "key": "1985_CR24",
+        "doi-asserted-by": "publisher",
+        "first-page": "699",
+        "DOI": "10.1143/JPSJ.14.699",
+        "volume": "14",
+        "author": "M Hosoe",
+        "year": "1959",
+        "unstructured": "M. Hosoe, S. Suzuki, Gamma rays from neutron inelastic scattering of magnesium, aluminum, iron and bismuth. J. Phys. Soc. Jpn. 14, 699 (1959). https://doi.org/10.1143/JPSJ.14.699",
+        "journal-title": "J. Phys. Soc. Jpn."
+      },
+      {
+        "key": "1985_CR25",
+        "unstructured": "N.A. Bostrom, I.L. Morgan, J.T. Prud‘homme, P.L. Okhuysen, O.M. Hudson Jr, Neutron interactions in lithium, carbon, nitrogen, aluminum, argon, manganese, yttrium, zirconium, radiolead and bismuth. Tech. Rep. 59-107, Wright Air Devel. Centre Reports (1959)"
+      },
+      {
+        "key": "1985_CR26",
+        "unstructured": "E. Haddad, D.D. Phillips, Elastic and inelastic scattering of neutrons from C$$^{12}$$, in Bulletin of the American Physical Society Ser. II, vol. 4 (1959), p. 358 (J2)"
+      },
+      {
+        "key": "1985_CR27",
+        "doi-asserted-by": "publisher",
+        "first-page": "2105",
+        "DOI": "10.1103/PhysRev.109.2105",
+        "volume": "109",
+        "author": "RW Hill",
+        "year": "1958",
+        "unstructured": "R.W. Hill, Angular distributions of elastic scattering of 5-MeV neutrons. Phys. Rev. 109, 2105 (1958). https://doi.org/10.1103/PhysRev.109.2105",
+        "journal-title": "Phys. Rev."
+      },
+      {
+        "key": "1985_CR28",
+        "doi-asserted-by": "publisher",
+        "first-page": "891",
+        "DOI": "10.1103/PhysRev.109.891",
+        "volume": "109",
+        "author": "JE Wills Jr",
+        "year": "1958",
+        "unstructured": "J.E. Wills Jr., J.K. Bair, H.O. Cohn, H.B. Willard, Scattering of fast neutrons from C$$^{12}$$ and F$$^{19}$$. Phys. Rev. 109, 891 (1958). https://doi.org/10.1103/PhysRev.109.891",
+        "journal-title": "Phys. Rev."
+      },
+      {
+        "key": "1985_CR29",
+        "doi-asserted-by": "publisher",
+        "first-page": "1077",
+        "DOI": "10.1103/PhysRev.107.1077",
+        "volume": "107",
+        "author": "A Langsdorf Jr",
+        "year": "1957",
+        "unstructured": "A. Langsdorf Jr., R.O. Lane, J.E. Monahan, Angular distributions of scattered neutrons. Phys. Rev. 107, 1077 (1957). https://doi.org/10.1103/PhysRev.107.1077",
+        "journal-title": "Phys. Rev."
+      },
+      {
+        "key": "1985_CR30",
+        "unstructured": "R.W. Hill, Small-angle elastic scattering of 5-MeV neutrons from carbon, aluminum, iron, copper, and lead, in Bulletin of the American Physical Society Ser. II, vol. 1 (1956), p. 174 (F1)"
+      },
+      {
+        "key": "1985_CR31",
+        "doi-asserted-by": "publisher",
+        "first-page": "1319",
+        "DOI": "10.1103/PhysRev.104.1319",
+        "volume": "104",
+        "author": "JR Beyster",
+        "year": "1956",
+        "unstructured": "J.R. Beyster, M. Walt, E.W. Salmi, Interaction of 1.0-, 1.77-, 2.5-, 3.25-, and 7.0-MeV neutrons with nuclei. Phys. Rev. 104, 1319 (1956). https://doi.org/10.1103/PhysRev.104.1319",
+        "journal-title": "Phys. Rev."
+      },
+      {
+        "key": "1985_CR32",
+        "doi-asserted-by": "publisher",
+        "first-page": "669",
+        "DOI": "10.1103/PhysRev.98.669",
+        "volume": "98",
+        "author": "HB Willard",
+        "year": "1955",
+        "unstructured": "H.B. Willard, J.K. Bair, J.D. Kington, Elastic scattering angular distributions of fast neutrons on light nuclei. Phys. Rev. 98, 669 (1955). https://doi.org/10.1103/PhysRev.98.669",
+        "journal-title": "Phys. Rev."
+      },
+      {
+        "key": "1985_CR33",
+        "doi-asserted-by": "publisher",
+        "first-page": "677",
+        "DOI": "10.1103/PhysRev.98.677",
+        "volume": "98",
+        "author": "M Walt",
+        "year": "1955",
+        "unstructured": "M. Walt, J.R. Beyster, Interaction of 4.1-MeV neutrons with nuclei. Phys. Rev. 98, 677 (1955). https://doi.org/10.1103/PhysRev.98.677",
+        "journal-title": "Phys. Rev."
+      },
+      {
+        "key": "1985_CR34",
+        "first-page": "577",
+        "volume": "27",
+        "author": "RW Meier",
+        "year": "1954",
+        "unstructured": "R.W. Meier, P. Scherrer, G. Trumpy, Elastic scattering and polarization of D-D neutrons by carbon. Helv. Phys. Acta 27, 577 (1954)",
+        "journal-title": "Helv. Phys. Acta"
+      },
+      {
+        "key": "1985_CR35",
+        "unstructured": "G.P. Arnold, E.T. Jurney, W.D. Schafer, E.O. Swickard, C.W. Zabel, Inelastic collision and transport cross sections for some light elements. Tech. Rep. 1339, Los Alamos Scientific Lab. Reports (1951)"
+      },
+      {
+        "key": "1985_CR36",
+        "doi-asserted-by": "publisher",
+        "first-page": "20",
+        "DOI": "10.1103/PhysRev.71.20",
+        "volume": "71",
+        "author": "M Ageno",
+        "year": "1947",
+        "unstructured": "M. Ageno, E. Amaldi, D. Bocciarelli, G.C. Trabacchi, On the scattering of fast neutrons by protons and deuterons. Phys. Rev. 71, 20 (1947). https://doi.org/10.1103/PhysRev.71.20",
+        "journal-title": "Phys. Rev."
+      },
+      {
+        "key": "1985_CR37",
+        "doi-asserted-by": "publisher",
+        "first-page": "669",
+        "DOI": "10.1103/PhysRev.57.669",
+        "volume": "57",
+        "author": "MR MacPhail",
+        "year": "1940",
+        "unstructured": "M.R. MacPhail, Anomalous scattering fast neutrons. Phys. Rev. 57, 669 (1940). https://doi.org/10.1103/PhysRev.57.669",
+        "journal-title": "Phys. Rev."
+      },
+      {
+        "key": "1985_CR38",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Joint Evaluated Fission and Fusion Project, JEFF-4.0 evaluated data: neutron data (2025). https://doi.org/10.82555/e9ajn-a3p20",
+        "DOI": "10.82555/e9ajn-a3p20"
+      },
+      {
+        "issue": "1",
+        "key": "1985_CR39",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1080/00223131.2022.2141903",
+        "volume": "60",
+        "author": "O Iwamoto",
+        "year": "2023",
+        "unstructured": "O. Iwamoto, N. Iwamoto, S. Kunieda, F. Minato, S. Nakayama, Y. Abe, K. Tsubakihara, S. Okumura, C. Ishizuka, T. Yoshida, S. Chiba, N. Otuka, J.-C. Sublet, H. Iwamoto, K. Yamamoto, Y. Nagaya, K. Tada, C. Konno, N. Matsuda, K. Yokoyama, H. Taninaka, A. Oizumi, M. Fukushima, S. Okita, G. Chiba, S. Sato, M. Ohta, S. Kwon, Japanese evaluated nuclear data library version 5: JENDL-5. J. Nucl. Sci. Technol. 60(1), 1–60 (2023). https://doi.org/10.1080/00223131.2022.2141903",
+        "journal-title": "J. Nucl. Sci. Technol."
+      },
+      {
+        "issue": "3",
+        "key": "1985_CR40",
+        "doi-asserted-by": "publisher",
+        "first-page": "293",
+        "DOI": "10.1515/pac-2015-0503",
+        "volume": "88",
+        "author": "J Meija",
+        "year": "2016",
+        "unstructured": "J. Meija, T.B. Coplen, M. Berglund, W.A. Brand, P. De Bièvre, M. Gröning, N.E. Holden, J. Irrgeher, R.D. Loss, T. Walczyk, T. Prohaska, Isotopic compositions of the elements 2013 (IUPAC Technical Report). Pure Appl. Chem. 88(3), 293–306 (2016). https://doi.org/10.1515/pac-2015-0503",
+        "journal-title": "Pure Appl. Chem."
+      },
+      {
+        "key": "1985_CR41",
+        "doi-asserted-by": "publisher",
+        "first-page": "70",
+        "DOI": "10.1051/epjn/2025061",
+        "volume": "11",
+        "author": "D Neudecker",
+        "year": "2025",
+        "unstructured": "D. Neudecker, K.J. Kelly, A.D. Carlson, B. Pritychenko, D. Brown, M.J. Grosskopf, S.A. Van der Wiel, R.C. Haight, R. Capote, T.N. Massey, A. Trkov, N.A.W. Walton, Re-evaluating the prompt fission neutron spectrum of spontaneously fissioning $$^252$$Cf. EPJ Nucl. Sci. Technol. 11, 70 (2025). https://doi.org/10.1051/epjn/2025061",
+        "journal-title": "EPJ Nucl. Sci. Technol."
+      },
+      {
+        "key": "1985_CR42",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/w7z1-l32n",
+        "author": "KJ Kelly",
+        "year": "2026",
+        "unstructured": "K.J. Kelly, D. Neudecker, A.D. Carlson, R.C. Haight, M.J. Grosskopf, S.A. Vander Wiel, B. Pritychenko, N.A.W. Walton, P.A. Copp, N. Mendez, J. Surbrook, Measurement of the $$^{252}$$Cf(sf) prompt fission neutron spectrum utilizing $$ ^{12}$$C($$n$$,$$n$$) and $$^{9}$$Be($$n$$,$$n$$) neutron scattering reference measurements. Phys. Rev. C (2026). https://doi.org/10.1103/w7z1-l32n",
+        "journal-title": "Phys. Rev. C"
+      },
+      {
+        "issue": "2",
+        "key": "1985_CR43",
+        "doi-asserted-by": "publisher",
+        "first-page": "910",
+        "DOI": "10.1016/j.nima.2006.02.178",
+        "volume": "562",
+        "author": "PW Lisowski",
+        "year": "2006",
+        "unstructured": "P.W. Lisowski, K.F. Schoenberg, The Los Alamos Neutron Science Center. Nucl. Instrum. Methods Phys. Res. Sect. A Accel. Spectrom. Detect. Assoc. Equip. 562(2), 910–914 (2006). https://doi.org/10.1016/j.nima.2006.02.178. (Proceedings of the 7th International Conference on Accelerator Applications)",
+        "journal-title": "Nucl. Instrum. Methods Phys. Res. Sect. A Accel. Spectrom. Detect. Assoc. Equip."
+      },
+      {
+        "key": "1985_CR44",
+        "doi-asserted-by": "publisher",
+        "first-page": "374",
+        "DOI": "10.1016/j.phpro.2017.09.035",
+        "volume": "90",
+        "author": "SF Nowicki",
+        "year": "2017",
+        "unstructured": "S.F. Nowicki, S.A. Wender, M. Mocko, The Los Alamos Neutron Science Center Spallation Neutron Sources. Phys. Procedia 90, 374–380 (2017). https://doi.org/10.1016/j.phpro.2017.09.035. (Conference on the Application of Accelerators in Research and Industry, CAARI 2016, 30 October – 4 November 2016, Ft. Worth, TX, USA)",
+        "journal-title": "Phys. Procedia"
+      },
+      {
+        "issue": "2",
+        "key": "1985_CR45",
+        "doi-asserted-by": "publisher",
+        "first-page": "208",
+        "DOI": "10.13182/NSE90-A27471",
+        "volume": "106",
+        "author": "PW Lisowski",
+        "year": "1990",
+        "unstructured": "P.W. Lisowski, C.D. Bowman, G.J. Russell, S.A. Wender, The Los Alamos National Laboratory spallation neutron sources. Nucl. Sci. Eng. 106(2), 208–218 (1990). https://doi.org/10.13182/NSE90-A27471",
+        "journal-title": "Nucl. Sci. Eng."
+      },
+      {
+        "key": "1985_CR46",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.nima.2026.171453",
+        "volume": "1087",
+        "author": "EA Bennett",
+        "year": "2026",
+        "unstructured": "E.A. Bennett, P.A. Copp, K.J. Kelly, J.M. O’Donnell, M. Devlin, J. Surbrook, N. Mendez, Design and commissioning of the Correlated Gamma-Neutron Array for sCattering (CoGNAC). Nucl. Instrum. Methods Phys. Res., Sect. A 1087, 171453 (2026). https://doi.org/10.1016/j.nima.2026.171453",
+        "journal-title": "Nucl. Instrum. Methods Phys. Res., Sect. A"
+      },
+      {
+        "key": "1985_CR47",
+        "doi-asserted-by": "publisher",
+        "first-page": "01004",
+        "DOI": "10.1051/epjconf/202328401004",
+        "volume": "284",
+        "author": "KJ Kelly",
+        "year": "2023",
+        "unstructured": "K.J. Kelly, E.A. Bennett, M. Devlin, J.M. O’Donnell, M. Paris, The neutron scattering cross section and angular distribution measurement program at LANL. EPJ Web Conf. 284, 01004 (2023). https://doi.org/10.1051/epjconf/202328401004",
+        "journal-title": "EPJ Web Conf."
+      },
+      {
+        "key": "1985_CR48",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1016/j.nds.2025.04.001",
+        "volume": "202",
+        "author": "KJ Kelly",
+        "year": "2025",
+        "unstructured": "K.J. Kelly, P.A. Copp, E.A. Bennett, M. Devlin, J.M. O’Donnell, M. Paris, H. Sasaki, R.O. Nelson, J. Surbrook, C. Arnold, High-precision measurement of the $$^{16}$$O($$n$$,$$n^{\\prime }\\gamma $$) cross section using $$\\gamma $$-ray detection in liquid scintillators with H$$_2$$O and BeO targets. Nucl. Data Sheets 202, 1–11 (2025). https://doi.org/10.1016/j.nds.2025.04.001",
+        "journal-title": "Nucl. Data Sheets"
+      },
+      {
+        "key": "1985_CR49",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/q8rv-2m1v",
+        "volume": "112",
+        "author": "KJ Kelly",
+        "year": "2025",
+        "unstructured": "K.J. Kelly, P.A. Copp, J. Surbrook, E.A. Bennett, M. Devlin, J.M. O’Donnell, N. Mendez, M. Paris, H. Sasaki, Measurement of the $$^{28}\\rm Si (n,{n^{\\prime }}\\gamma )$$ cross section with $$n, \\gamma $$, and correlated $$n{-}\\gamma $$ angular distributions. Phys. Rev. C 112, 014618 (2025). https://doi.org/10.1103/q8rv-2m1v",
+        "journal-title": "Phys. Rev. C"
+      },
+      {
+        "issue": "4",
+        "key": "1985_CR50",
+        "doi-asserted-by": "publisher",
+        "first-page": "299",
+        "DOI": "10.1016/S0022-2313(99)00047-2",
+        "volume": "82",
+        "author": "CM Combes",
+        "year": "1999",
+        "unstructured": "C.M. Combes, P. Dorenbos, C.W.E. van Eijk, K.W. Krämer, H.U. Güdel, Optical and scintillation properties of pure and Ce$$^{3+}$$-doped Cs$$_{2}$$LiYCl$$_{6}$$ and Li$$_{3}$$YCl$$_{6}$$:Ce$$^{3+}$$ crystals. J. Lumin. 82(4), 299–305 (1999). https://doi.org/10.1016/S0022-2313(99)00047-2",
+        "journal-title": "J. Lumin."
+      },
+      {
+        "key": "1985_CR51",
+        "unstructured": "CAEN. SY4527 (2025), https://www.caen.it/products/sy4527/"
+      },
+      {
+        "key": "1985_CR52",
+        "unstructured": "CAEN. V1730 / V1730s (2025), https://www.caen.it/products/v1730/"
+      },
+      {
+        "key": "1985_CR53",
+        "unstructured": "Midas (2023), https://midas.triumf.ca"
+      },
+      {
+        "key": "1985_CR54",
+        "doi-asserted-by": "publisher",
+        "unstructured": "R.B. Oberer, Maximum alpha to minimum fission pulse amplitude for a parallel-plate and hemispherical Cf-252 ion-chamber instrumented neutron source. Tech. rep., ORNL (2000). https://doi.org/10.2172/885832. https://www.osti.gov/biblio/885832",
+        "DOI": "10.2172/885832"
+      },
+      {
+        "key": "1985_CR55",
+        "unstructured": "N. Mendez, Neutron elastic scattering cross section of $$^{12}$$C with CoGNAC at LANSCE. Ph.D. thesis (2025), https://doi.org/10.25335/2W6G-H168"
+      },
+      {
+        "key": "1985_CR56",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevC.104.064614",
+        "volume": "104",
+        "author": "KJ Kelly",
+        "year": "2021",
+        "unstructured": "K.J. Kelly, M. Devlin, J.M. O’Donnell, E.A. Bennett, Correlated $$n{-}\\gamma $$ angular distributions from the $$Q=44398 \\rm MeV $$$$^{12}\\rm C (n,{n}^{\\prime }\\gamma )$$ reaction for incident neutron energies from 65 MeV to 165 MeV. Phys. Rev. C 104, 064614 (2021). https://doi.org/10.1103/PhysRevC.104.064614",
+        "journal-title": "Phys. Rev. C"
+      },
+      {
+        "key": "1985_CR57",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1103/PhysRevC.108.014603",
+        "volume": "108",
+        "author": "KJ Kelly",
+        "year": "2023",
+        "unstructured": "K.J. Kelly, M. Devlin, J.M. O’Donnell, E.A. Bennett, M. Paris, P.A. Copp, Measurement of the cross section of the $$Q=4.4398$$ MeV $$^{12}\\rm C (n, n^{\\prime }\\gamma )$$ reaction from threshold to 16.5 MeV using $$\\gamma $$ and correlated $$n{-}\\gamma $$ detection. Phys. Rev. C 108, 014603 (2023). https://doi.org/10.1103/PhysRevC.108.014603",
+        "journal-title": "Phys. Rev. C"
+      },
+      {
+        "issue": "1",
+        "key": "1985_CR58",
+        "doi-asserted-by": "publisher",
+        "first-page": "25",
+        "DOI": "10.1016/0029-554X(80)90097-X",
+        "volume": "169",
+        "author": "H Schölermann",
+        "year": "1980",
+        "unstructured": "H. Schölermann, H. Klein, Optimizing the energy resolution of scintillation counters at high energies. Nucl. Instrum. Methods 169(1), 25–31 (1980). https://doi.org/10.1016/0029-554X(80)90097-X",
+        "journal-title": "Nucl. Instrum. Methods"
+      },
+      {
+        "key": "1985_CR59",
+        "doi-asserted-by": "publisher",
+        "first-page": "79",
+        "DOI": "10.1016/j.nima.2013.03.032",
+        "volume": "715",
+        "author": "A Enqvist",
+        "year": "2013",
+        "unstructured": "A. Enqvist, C.C. Lawrence, B.M. Wieger, S.A. Pozzi, T.N. Massey, Neutron light output response and resolution functions in EJ-309 liquid scintillation detectors. Nucl. Instrum. Methods Phys. Res., Sect. A 715, 79–86 (2013). https://doi.org/10.1016/j.nima.2013.03.032",
+        "journal-title": "Nucl. Instrum. Methods Phys. Res., Sect. A"
+      },
+      {
+        "key": "1985_CR60",
+        "doi-asserted-by": "publisher",
+        "first-page": "99",
+        "DOI": "10.1016/j.radmeas.2016.03.009",
+        "volume": "89",
+        "author": "H Wang",
+        "year": "2016",
+        "unstructured": "H. Wang, D. Carter, T.N. Massey, A. Enqvist, Neutron light output function and resolution investigation of the deuterated organic liquid scintillator EJ-315. Radiat. Meas. 89, 99–106 (2016). https://doi.org/10.1016/j.radmeas.2016.03.009",
+        "journal-title": "Radiat. Meas."
+      },
+      {
+        "key": "1985_CR61",
+        "unstructured": "W. Mannhart, Evaluation of the Cf-252 fission neutron spectrum between 0 MeV and 20 MeV. Properties of Neutron Sources (IAEA-TECDOC-410) (1987), pp. 158–171"
+      },
+      {
+        "key": "1985_CR62",
+        "doi-asserted-by": "crossref",
+        "unstructured": "W. Mannhart, Status of the Cf-252 fission neutron spectrum evaluation with regard to recent experiments (INDC(NDS)-220) (1989), pp. 305–336",
+        "DOI": "10.1520/STP10093S"
+      },
+      {
+        "key": "1985_CR63",
+        "unstructured": "IAEA Neutron Data Standards, 252Cf(sf) PFNS from the IRDFF-II library W. Mannhart 1987–1989 (2017). https://nds.iaea.org/standards/ref-spectra/PFNS-Cf252sf.txt"
+      },
+      {
+        "key": "1985_CR64",
+        "doi-asserted-by": "publisher",
+        "unstructured": "J.A. Kulesza, T.R. Adams, J. C. Armstrong, S.R. Bolding, F.B. Brown, J.S. Bull, T.P. Burke, A.R. Clark, R.A. Forster, III, J.F. Giron, T.S. Grieve, C.J. Josey, R.L. Martz, G.W. McKinney, E.J. Pearson, M.E. Rising, C.J. Solomon, Jr., S. Swaminarayan, T.J. Trahan, S.C. Wilson, A.J. Zukaitis, MCNP® Code Version 6.3.0 Theory & User Manual. Tech. Rep. LA-UR-22-30006, Rev. 1, Los Alamos National Laboratory, Los Alamos, NM, USA (2022). https://doi.org/10.2172/1889957",
+        "DOI": "10.2172/1889957"
+      },
+      {
+        "key": "1985_CR65",
+        "doi-asserted-by": "publisher",
+        "unstructured": "M.E. Rising, J.C. Armstrong, S.R. Bolding, F.B. Brown, J.S. Bull, T.P. Burke, A.R. Clark, D.A. Dixon, R.A. Forster, III, J.F. Giron, T.S. Grieve, H.G. Hughes, III, C.J. Josey, J.A. Kulesza, R.L. Martz, A.P. McCartney, G.W. McKinney, S.W. Mosher, E.J. Pearson, C.J. Solomon, Jr., S. Swaminarayan, J.E. Sweezy, S.C. Wilson, A.J. Zukaitis, MCNP® Code Version 6.3.0 Release Notes. Tech. Rep. LA-UR-22-33103, Rev. 1, Los Alamos National Laboratory, Los Alamos, NM, USA (2023). https://doi.org/10.2172/1909545",
+        "DOI": "10.2172/1909545"
+      },
+      {
+        "key": "1985_CR66",
+        "doi-asserted-by": "publisher",
+        "unstructured": "J.H. Kelley, J.E. Purcell, C.G. Sheu, Energy levels of light nuclei A=12. Nucl. Phys. A 968, 71–253 (2017). https://doi.org/10.1016/j.nuclphysa.2017.07.015",
+        "DOI": "10.1016/j.nuclphysa.2017.07.015"
+      },
+      {
+        "key": "1985_CR67",
+        "doi-asserted-by": "publisher",
+        "unstructured": "BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP, OIML. Evaluation of measurement data—guide to the expression of uncertainty in measurement. Joint Committee for Guides in Metrology, JCGM 100:2008 (2008). https://doi.org/10.59161/JCGM100-2008E",
+        "DOI": "10.59161/JCGM100-2008E"
+      },
+      {
+        "key": "1985_CR68",
+        "doi-asserted-by": "publisher",
+        "unstructured": "BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP, OIML, Evaluation of measurement data—Supplement 1 to the “Guide to the expression of uncertainty in measurement”—propagation of distributions using a Monte Carlo method. Joint Committee for Guides in Metrology, JCGM 101:2008 (2008). https://doi.org/10.59161/JCGM101-2008",
+        "DOI": "10.59161/JCGM101-2008"
+      },
+      {
+        "key": "1985_CR69",
+        "doi-asserted-by": "publisher",
+        "unstructured": "BIPM, IEC, IFCC, ILAC, ISO, IUPAC, IUPAP, OIML, Evaluation of measurement data—supplement 2 to the “Guide to the expression of uncertainty in measurement”—extension to any number of output quantities. Joint Committee for Guides in Metrology, JCGM 102:2011 (2011).https://doi.org/10.59161/jcgm102-2011",
+        "DOI": "10.59161/jcgm102-2011"
+      },
+      {
+        "key": "1985_CR70",
+        "doi-asserted-by": "publisher",
+        "first-page": "9",
+        "DOI": "10.1051/ijmqe/2022008",
+        "volume": "13",
+        "author": "V Ramnath",
+        "year": "2022",
+        "unstructured": "V. Ramnath, Determining the covariance matrix for a nonlinear implicit multivariate measurement equation uncertainty analysis. Int. J. Metrol. Qual. Eng. 13, 9 (2022). https://doi.org/10.1051/ijmqe/2022008",
+        "journal-title": "Int. J. Metrol. Qual. Eng."
+      }
+    ],
+    "container-title": [
+      "The European Physical Journal A"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1140/epja/s10050-026-01985-3.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/article/10.1140/epja/s10050-026-01985-3",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1140/epja/s10050-026-01985-3.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2026-12-11T10:37:44Z",
+      "timestamp": 1796985464000
+    },
+    "score": 9.2181835,
+    "resource": {
+      "primary": {
+        "URL": "https://link.springer.com/article/10.1140/epja/s10050-026-01985-3"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ]
+    },
+    "references-count": 70,
+    "journal-issue": {
+      "issue": "12",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "1985"
+    ],
+    "URL": "https://doi.org/10.1140/epja/s10050-026-01985-3",
+    "ISSN": [
+      "1434-601X"
+    ],
+    "issn-type": [
+      {
+        "value": "1434-601X",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "29 January 2026",
+        "order": 1,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "7 October 2026",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "11 December 2026",
+        "order": 3,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      }
+    ],
+    "article-number": "238"
+  }
+}

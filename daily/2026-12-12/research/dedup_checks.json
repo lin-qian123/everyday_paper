@@ -1,0 +1,50 @@
+{
+  "initial_works": 633,
+  "final_works": 634,
+  "new_research": 1,
+  "existing_version_updates": 1,
+  "old_objects_unchanged": 632,
+  "nearest_title_matches": [
+    {
+      "doi": "10.48550/arXiv.2607.25856",
+      "title": "Calibration of scintillator-based X-ray detectors for broadband laser-driven X-ray radiation",
+      "title_similarity": 0.5303867403314917
+    },
+    {
+      "doi": "10.1103/hdkp-2mpm",
+      "title": "Generalized multi-dimensional conservation laws for stimulated Raman and Brillouin scattering in a density gradient",
+      "title_similarity": 0.47058823529411764
+    },
+    {
+      "doi": "10.48550/arXiv.2611.17279",
+      "title": "On stimulated scattering including harmonic generation in an unmagnetized pair plasma for arbitrary pump strengths",
+      "title_similarity": 0.45320197044334976
+    },
+    {
+      "doi": "10.48550/arXiv.2609.18423",
+      "title": "K-shell x-ray spectroscopy: A reliable probe for stimulated Raman scattering in inertial confinement fusion",
+      "title_similarity": 0.4512820512820513
+    },
+    {
+      "doi": "10.48550/arXiv.2608.23466",
+      "title": "Helical jets driven by a ring of laser irradiation",
+      "title_similarity": 0.4460431654676259
+    }
+  ],
+  "new_same_work_arxiv_alias": "not verified; none added",
+  "version_alias": {
+    "arxiv": "2607.14496",
+    "doi": "10.1088/1741-4326/aec577",
+    "evidence": "same title,4same authors,physical scenario and old note; finalPDF titlepage checked"
+  },
+  "erratum": {
+    "doi": "10.1017/hpl.2026.10235",
+    "original_doi": "10.1017/hpl.2026.10188",
+    "original_in_ledger": false,
+    "count_as_new_research": false,
+    "original_fulltext_read": false
+  },
+  "retry_before": 89,
+  "retry_after": 90,
+  "old_retry_objects_unchanged": true
+}

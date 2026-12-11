@@ -2,11 +2,12 @@
 
 HEDP、惯性约束聚变、冲击、辐射输运、等离子体不稳定性与实验室天体物理。
 
-- 当前收录：154 篇
-- 索引更新时间：2026-12-11
+- 当前收录：155 篇
+- 索引更新时间：2026-12-12
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-12 | [Mitigating stimulated Raman side-scattering driven by broadband lasers via high-Z coating](../papers/10-1017-hpl-2026-10199/README.md) | High Power Laser Science and Engineering 14 (2026) e114 | [笔记](../daily/2026-12-12/notes/xu-2026-broadband-srss-coating.md) |
 | 2026-12-10 | [Spatiotemporal and spectral characterization of a DD fusion source in a small dense plasma focus](../papers/10-1088-1361-6587-aec805/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125008 | [笔记](../daily/2026-12-10/notes/klir-2026-dd-fusion-diagnostics.md) |
 | 2026-12-04 | [Discovering Interpretable Inertial Confinement Fusion Hot Spot Models with Deep Learning](../papers/10-1103-sfc1-sc68/README.md) | PRX Intelligence | [笔记](../daily/2026-12-04/notes/pokornik-2026-hotspot.md) |
 | 2026-11-30 | [Statistical analysis of crossing beam speckle fields](../papers/arxiv-2611-33483/README.md) | arXiv preprint | [笔记](../daily/2026-11-30/notes/min-roberts-2026-speckles.md) |
@@ -96,7 +97,7 @@ HEDP、惯性约束聚变、冲击、辐射输运、等离子体不稳定性与�
 | 2026-07-26 | [Plasma screening and configuration interaction effects induced large enhancement on L-shell photoionization cross sections and opacity](../papers/arxiv-2607-21238/README.md) | arXiv preprint | [笔记](../daily/2026-07-26/notes/Zhou et al. - 2026 - Plasma screening opacity.md) |
 | 2026-07-25 | [Statistical Analysis of Speckle Fields](../papers/arxiv-2607-20966/README.md) | arXiv preprint | [笔记](../daily/2026-07-25/notes/Min-Roberts et al. - 2026 - Statistical analysis of speckle fields.md) |
 | 2026-07-24 | [Parametric Decay of Broadband Lower Hybrid Waves](../papers/arxiv-2607-20281/README.md) | arXiv preprint | [笔记](../daily/2026-07-24/notes/S Jin et al. - 2026 - Parametric decay of broadband lower hybrid waves.md) |
-| 2026-07-18 | [Parameter Scan of Multi-Fluid Equilibria in Rotating p-11B Plasmas: Effects on Fusion Power and Bremsstrahlung Losses](../papers/arxiv-2607-14496/README.md) | arXiv preprint | [笔记](../daily/2026-07-18/notes/Xingyu Li et al. - 2026 - Rotating p-11B bremsstrahlung losses.md) |
+| 2026-07-18 | [Parameter Scan of Multi-Fluid Equilibria in Rotating p-11B Plasmas: Effects on Fusion Power and Bremsstrahlung Losses](../papers/10-1088-1741-4326-aec577/README.md) | Nuclear Fusion 67 (2027) 026045 | [笔记](../daily/2026-07-18/notes/Xingyu Li et al. - 2026 - Rotating p-11B bremsstrahlung losses.md) |
 | 2026-07-17 | [Neutron-source fidelity for laser-driven D--D lithium-blanket tritium-breeding tests](../papers/arxiv-2607-13585/README.md) | arXiv preprint | [笔记](../daily/2026-07-17/notes/Chengqi-Zhang et al. - 2026 - Neutron-source fidelity.md) |
 | 2026-07-15 | [Efficient hot electron generation via low-coherence lasers](../papers/arxiv-2607-11045/README.md) | arXiv preprint | [笔记](../daily/2026-07-15/notes/Huiya Liu et al. - 2026 - Efficient hot electron generation via low-coherence lasers.md) |
 | 2026-07-14 | [On the generation of astrophysically-relevant intermittent magnetic turbulence in the laboratory](../papers/arxiv-2607-09453/README.md) | arXiv preprint | [笔记](../daily/2026-07-14/notes/Itamar Cohen et al. - 2026 - On the generation of astrophysically-relevant intermittent magnetic turbulence.md) |

@@ -1,0 +1,282 @@
+{
+  "checked_at": "2026-12-12T07:17:53.118202+08:00",
+  "changed_files_including_report": 52,
+  "json_files": 20,
+  "markdown_files": 22,
+  "markdown_ast_local_links": 2853,
+  "unique_local_destinations": 1185,
+  "missing_local_destinations": 0,
+  "math_nodes": 46,
+  "works": 634,
+  "fresh_normalized_titles_unique": true,
+  "same_work_doi_arxiv_aliases_unique": 675,
+  "unchanged_old_work_objects": 632,
+  "updated_old_work_objects": 1,
+  "old_retry_objects_unchanged": 89,
+  "new_retries": 1,
+  "AGENTS_original_bytes_preserved": true,
+  "pdf_count": 3,
+  "pdf_pages": 32,
+  "pdf_bytes": 7023042,
+  "source_crop_pixel_hash_checks": 10,
+  "tests": "7 passed in7.50s",
+  "retry_constructor_checked_without_network": true,
+  "files_sha256_excluding_self": [
+    {
+      "path": "INDEX.md",
+      "bytes": 5629,
+      "sha256": "16552dd7a497383e923de9621f24319c7684de42a4c96137bc247d6926cbf191"
+    },
+    {
+      "path": "README.md",
+      "bytes": 115967,
+      "sha256": "9a59cc7d785227723453715336dbe70db0470bff0dc1b428bcc89d12c7ac3de6"
+    },
+    {
+      "path": "TODO.md",
+      "bytes": 166044,
+      "sha256": "dd53c83d7351993e9a183bc809d571d3575467e0052009921691a1b667497ad0"
+    },
+    {
+      "path": "categories/README.md",
+      "bytes": 1857,
+      "sha256": "ad9ee3c3b250405a4e102e7f3430449f2823f3020df0b5f2a6d59e14eda43824"
+    },
+    {
+      "path": "categories/ai-ml-plasma-physics.md",
+      "bytes": 31927,
+      "sha256": "dfb616b3a5fc482ba5c49c2fca9405f301142317f19da7407a9564a691e42147"
+    },
+    {
+      "path": "categories/experimental-platforms-diagnostics.md",
+      "bytes": 67780,
+      "sha256": "c4020688e53e3f17e22d209662afb79d95d8f5ed1e87ae999b1d7866ad243a9f"
+    },
+    {
+      "path": "categories/general-plasma-and-methods.md",
+      "bytes": 34334,
+      "sha256": "99e7479c723ae2248e4f961e42182feb594f7ca979d0061fc42d0332300c26ed"
+    },
+    {
+      "path": "categories/hedp-icf-laboratory-astrophysics.md",
+      "bytes": 45811,
+      "sha256": "b684b879e0746ea8cc4d88babc50108c286ab52048d2abb52f7747383f37f5a8"
+    },
+    {
+      "path": "categories/laser-accelerated-beam-applications.md",
+      "bytes": 52567,
+      "sha256": "2dd08404d14de02b17f7d6cf542fa13b0c4dba150c4507e5e40a745fb63122b5"
+    },
+    {
+      "path": "categories/laser-plasma-acceleration.md",
+      "bytes": 57605,
+      "sha256": "0bb9180c23c7217bb249cedec082521c41f583e8188cf5c856b8c4d798713cb5"
+    },
+    {
+      "path": "categories/magnetic-fusion-and-alpha-particles.md",
+      "bytes": 21231,
+      "sha256": "080e8209cb51a4e5e4098c1aa173bc492bc8c6011ade6c0451036ba6fc6f690a"
+    },
+    {
+      "path": "categories/pic-and-plasma-simulation.md",
+      "bytes": 84128,
+      "sha256": "29e7013b866993b96de04ce6a60e72e13ca4abc09d80fc3badf76cfb326192d8"
+    },
+    {
+      "path": "categories/strong-field-qed-radiation.md",
+      "bytes": 24912,
+      "sha256": "a5427421cfe6acdfb546634fefd49c058c414a53dbdfcf25c3eec4f59207d4e1"
+    },
+    {
+      "path": "daily/2026-07-18/notes/Xingyu Li et al. - 2026 - Rotating p-11B bremsstrahlung losses.md",
+      "bytes": 3458,
+      "sha256": "ee96f35173418c939c57786f7f73962b15aea36452801ba2647738af1112412a"
+    },
+    {
+      "path": "daily/2026-12-12/download_report.json",
+      "bytes": 4043,
+      "sha256": "7fc25d65e2b5f75f3a24eccaa9d598c5fa9559df867974132a40ab62d4e6c9a4"
+    },
+    {
+      "path": "daily/2026-12-12/index.md",
+      "bytes": 5270,
+      "sha256": "2245b1387a0fa78cbef50ea05a69e3fe6215852ebb4d839bcc9674ae436a96e4"
+    },
+    {
+      "path": "daily/2026-12-12/notes/erratum-fig8.png",
+      "bytes": 150807,
+      "sha256": "f59f5f6e22eea6a649cdbc5a473dbe60d4748cf639a21ea9d7c5a4df33b749eb"
+    },
+    {
+      "path": "daily/2026-12-12/notes/raman-figures/fig1.png",
+      "bytes": 133787,
+      "sha256": "88c8144ed3b962006c47410dbe34b460c349023a2ed68b4ca6a47fe7a5399bf9"
+    },
+    {
+      "path": "daily/2026-12-12/notes/raman-figures/fig2.png",
+      "bytes": 231543,
+      "sha256": "db7bbfa5e4ffb5bbbb2544ff95d7a73ce2ec1dc9e14e0687ea98d33c2ba0e683"
+    },
+    {
+      "path": "daily/2026-12-12/notes/raman-figures/fig3.png",
+      "bytes": 60310,
+      "sha256": "a094135b0c951720edc68f074e69f2af77c3ba8635eca2c8f4e48608b7e7b23a"
+    },
+    {
+      "path": "daily/2026-12-12/notes/raman-figures/fig4.png",
+      "bytes": 124016,
+      "sha256": "1ff5c4437cc51a3119e891862a5b66917db5f8484de58a8ccdd3336e02aa8391"
+    },
+    {
+      "path": "daily/2026-12-12/notes/raman-figures/fig5.png",
+      "bytes": 115262,
+      "sha256": "e0fe708fc8c001c15ba40e263d8b03f66433f2bd8e5b8a738a0a83b290d68187"
+    },
+    {
+      "path": "daily/2026-12-12/notes/raman-figures/fig6.png",
+      "bytes": 161334,
+      "sha256": "a32a21f31e5afbb8dab1e4403e0bc2b48d60133909d1b32274eb6dd53622f46e"
+    },
+    {
+      "path": "daily/2026-12-12/notes/raman-figures/fig7.png",
+      "bytes": 115174,
+      "sha256": "dd5544a266875839b15d056315074a3551fe89085e7d583f6b33f23d73ce2109"
+    },
+    {
+      "path": "daily/2026-12-12/notes/raman-figures/fig8.png",
+      "bytes": 124052,
+      "sha256": "74bc5d9f7dbc8a2f469a83f6a62407a2eb2b9cea6318a1b2edf78d93876b9a1e"
+    },
+    {
+      "path": "daily/2026-12-12/notes/raman-figures/fig9.png",
+      "bytes": 64757,
+      "sha256": "45f4e5beb4c65f1602860cd19f45d20c0d5cc6fc03d988d76078efa117b170d1"
+    },
+    {
+      "path": "daily/2026-12-12/notes/xu-2026-broadband-srss-coating.md",
+      "bytes": 10456,
+      "sha256": "f8e7c1b161a42473af63e58e67d9323f4cd963608a5c18cb57ab8d2b4c542780"
+    },
+    {
+      "path": "daily/2026-12-12/notes/zhu-2026-tnsa-erratum.md",
+      "bytes": 1679,
+      "sha256": "32fa5245ff542f0f45a8237ec7896c80d79aa106565af93d02b8e0c7810900a9"
+    },
+    {
+      "path": "daily/2026-12-12/pdf_validation.json",
+      "bytes": 3977,
+      "sha256": "25933c0a92b8c72024dd6ec194782f729cb663838656949a58215acd2df8d22c"
+    },
+    {
+      "path": "daily/2026-12-12/research/arxiv_discovery.json",
+      "bytes": 1047296,
+      "sha256": "5f9bfdd51166acbf8cbcff2f37fccb0e5d41fbe2f458a08970c093fa4cb65e46"
+    },
+    {
+      "path": "daily/2026-12-12/research/carbon_author_search.json",
+      "bytes": 335,
+      "sha256": "969234267d90333b887a6b2b4b0ea6dd9a56491ae38c7b1dd9293f9b2722c656"
+    },
+    {
+      "path": "daily/2026-12-12/research/carbon_osti_search.json",
+      "bytes": 8572,
+      "sha256": "506eac0c71a1bdf4057b330ee1c2e3c9ce0539a0bf26307802d97b8f507d704d"
+    },
+    {
+      "path": "daily/2026-12-12/research/crossref_discovery.json",
+      "bytes": 1531429,
+      "sha256": "403f666c7d5f76bbb5ee75e4dc55b1e492001cf3ef29f23e8e1bcd8a245018b8"
+    },
+    {
+      "path": "daily/2026-12-12/research/dedup_checks.json",
+      "bytes": 1778,
+      "sha256": "4bd5ddc78711638f283260a73baceac18e142502663d1efc086f9c2e8c2f52d7"
+    },
+    {
+      "path": "daily/2026-12-12/research/deferred_candidates.json",
+      "bytes": 12231,
+      "sha256": "0d3a74a230efa4d170ed2d6cc96f28aa8761e7a155c07a63558e05e70eb265c7"
+    },
+    {
+      "path": "daily/2026-12-12/research/discovery_sources.json",
+      "bytes": 1391,
+      "sha256": "7d52bbb892e123780edd702b1a8d51c3f49e011c3930d79d386fb46b1d9b0321"
+    },
+    {
+      "path": "daily/2026-12-12/research/figure_manifest.json",
+      "bytes": 3448,
+      "sha256": "1abb1a12ad0cb389618e9ea724cdd14ab9d3ff39ef03239a5093b87892505ea3"
+    },
+    {
+      "path": "daily/2026-12-12/research/fulltext_access.json",
+      "bytes": 3640,
+      "sha256": "9d24960bab49967227248c940409944143b467a884e0871ff411fe9a8f1f00a6"
+    },
+    {
+      "path": "daily/2026-12-12/research/index_rebuild_preservation.json",
+      "bytes": 1595,
+      "sha256": "c3734e9e77a505ac5dd542769c9aa688738242ebc05a7766c9e94d75c6d15152"
+    },
+    {
+      "path": "daily/2026-12-12/research/initial_state.json",
+      "bytes": 277,
+      "sha256": "7d89415b0419b3237f9b3cdfa9dae1174326f0d9510b3575705533df632e9341"
+    },
+    {
+      "path": "daily/2026-12-12/research/selected_articles.json",
+      "bytes": 1832,
+      "sha256": "fb210a1f8ae2e005ca08c72bb34c795a2669774786968bdc5bcaabb6d2706297"
+    },
+    {
+      "path": "daily/2026-12-12/research/selected_source_metadata.json",
+      "bytes": 106425,
+      "sha256": "6bcbe9f611c21cd667209cbfb956eb5c063d67f146c3df11fa2b5ac7c2ddd92b"
+    },
+    {
+      "path": "daily/2026-12-12/research/version_updates.json",
+      "bytes": 2778,
+      "sha256": "7dabc5a6ae8db07aa324016c2106c4c3deeeea495f2ad8f3b0f2b4139c9d5666"
+    },
+    {
+      "path": "daily/2026-12-12/run_results.json",
+      "bytes": 1796,
+      "sha256": "4256ed0e8b36d475324b6a0763fe68dfa4b895069791e29cd8d7ff9f181a65e0"
+    },
+    {
+      "path": "daily/README.md",
+      "bytes": 21176,
+      "sha256": "17d4e10b35c94fde6f8e081437f0951e8edd1ccca3e012d164127fe709888f9b"
+    },
+    {
+      "path": "papers/10-1017-hpl-2026-10199/README.md",
+      "bytes": 928,
+      "sha256": "fac41d5471183ebbb60fdf553bd405d5bee1f9dc3f578e04aa2e233ca7a6dea3"
+    },
+    {
+      "path": "papers/10-1088-1741-4326-aec577/README.md",
+      "bytes": 973,
+      "sha256": "e039f15a1836a0626bece98c142cf209b92c07a88d20f1d2e95ad61ed08aa469"
+    },
+    {
+      "path": "papers/README.md",
+      "bytes": 156763,
+      "sha256": "0ce5e9aa6d1e21b55dbf41612d1c66961340bd430e3c7fc957878872f0ffb5d3"
+    },
+    {
+      "path": "papers/arxiv-2607-14496/README.md",
+      "bytes": 631,
+      "sha256": "51660ceeab0a82ad62338d62255b98e21a9c68274c31fd079cf20e38dd88ffbe"
+    },
+    {
+      "path": "state/daily_retry_candidates.json",
+      "bytes": 134159,
+      "sha256": "9e572b7ca42f781f8fd40099f2ccf2e1f7f7adfa526c72fb5256a3cacf26c8a2"
+    },
+    {
+      "path": "state/processed_articles.json",
+      "bytes": 602218,
+      "sha256": "990149ba110f01c448dbbb9653acb44eabae6f733266559bc4486f82fb600fb6"
+    }
+  ],
+  "staging": "Only these paths to be staged; AGENTS excluded. Exact staged/committed blob hashes checked separately."
+}

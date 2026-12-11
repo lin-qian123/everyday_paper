@@ -1,0 +1,51 @@
+{
+  "run_date": "2026-12-12",
+  "checked_at": "2026-12-12T07:14:23.816388+08:00",
+  "status": "ingestion and checks recorded; publication verified separately after commit",
+  "completed_before": 633,
+  "completed_after": 634,
+  "new_research": 1,
+  "new_final_vors_read_scientifically": 1,
+  "existing_work_version_updates": 1,
+  "unchanged_old_objects": 632,
+  "correction_alerts_not_counted": 1,
+  "new_preprints": 0,
+  "retry_before": 89,
+  "retry_after": 90,
+  "old_retry_objects_unchanged": true,
+  "queuewide_retry": false,
+  "valid_pdf_count": 3,
+  "total_pdf_pages": 32,
+  "total_pdf_bytes": 7023042,
+  "new_scientific_maintext_pages": 10,
+  "correction_pages_read": 1,
+  "existing_finalpdf_pages_identity_reviewed": [
+    1,
+    2
+  ],
+  "source_pages_viewed_as_contacts": 13,
+  "source_crops_retained": 10,
+  "all_retained_crops_visually_reviewed": true,
+  "mineru_requests": 0,
+  "mineru_historical_failure_not_retested": "2026-11-30 HTTP401/A0211",
+  "local_extraction_fallback": true,
+  "author_code_or_experiment_rerun": false,
+  "rawdata_downloaded": false,
+  "tests": {
+    "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q",
+    "result": "7 passed",
+    "seconds": 7.5
+  },
+  "index_builder": "Indexed634papers across9categories",
+  "branch": "master",
+  "push_target": "origin/master",
+  "publication_authorized": true,
+  "preexisting_AGENTS_change_excluded": true,
+  "scientific_limits": [
+    "105degree per-sr scattered signal not fullangle loss/preheat/fusion gain",
+    "200nm experimental coating;300..400nm modelrecommendation unvalidated",
+    "source growth vs scattered-photon reabsorption separated",
+    "pBfinal identity check only;original preprint scientificnote not reaudited",
+    "TNSA correction unit confirmed, original article unread"
+  ]
+}

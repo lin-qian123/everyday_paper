@@ -2087,5 +2087,36 @@
     "attempted_at": "2026-12-09T07:13:37.011985+08:00",
     "evidence_path": "daily/2026-12-09/research/fulltext_access.json",
     "additional_evidence_path": "daily/2026-12-09/research/additional_access.json"
+  },
+  {
+    "doi": "10.1140/epja/s10050-026-01985-3",
+    "title": "Neutron elastic scattering cross section data of natural carbon with CoGNAC at LANSCE",
+    "authors": [
+      "N. Mendez",
+      "K. J. Kelly",
+      "P. Guèye",
+      "J. Surbrook",
+      "P. A. Copp",
+      "M. Devlin",
+      "J. M. O’Donnell",
+      "H. Sasaki",
+      "M. Paris",
+      "J. Svoboda"
+    ],
+    "journal": "The European Physical Journal A 62 (2026) 238",
+    "publication_date": "2026-12-11",
+    "publication_date_type": "Current publisher page explicitly Published11December2026; Crossref online agrees; final PDF not acquired",
+    "source_url": "https://link.springer.com/article/10.1140/epja/s10050-026-01985-3",
+    "pdf_hint_url": "https://link.springer.com/content/pdf/10.1140/epja/s10050-026-01985-3.pdf",
+    "output_pdf": "daily/2026-12-12/pdfs/carbon-2026.pdf",
+    "source_family": "springer",
+    "status": "download_failed",
+    "last_failure_class": "publisher_subscription_html_instead_of_pdf",
+    "stderr": "Official PDF HTTP200 redirects to article subscription preview; text/html407581B; no %PDF signature. HAL title-phrase top5 numFound0; OSTI search returned3unrelated records; bounded exact-title/DOI websearch no verified same-work authorPDF. MSU dissertation is related older work, not substituted as same-paper fulltext. No abstract-only note.",
+    "run_date": "2026-12-12",
+    "failure_count": 1,
+    "attempted_at": "2026-12-12T07:12:36.588215+08:00",
+    "evidence_path": "daily/2026-12-12/research/fulltext_access.json",
+    "additional_evidence_path": "daily/2026-12-12/research/carbon_author_search.json"
   }
 ]

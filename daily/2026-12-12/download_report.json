@@ -1,0 +1,89 @@
+{
+  "time": "2026-12-12T07:12:36.588215+08:00",
+  "attempts": [
+    {
+      "doi": "10.1017/hpl.2026.10235",
+      "page": {
+        "url": "https://www.cambridge.org/core/journals/high-power-laser-science-and-engineering/article/detailed-study-of-nonequilibrium-characteristics-of-quasineutral-target-normal-sheath-acceleration-plasmas-erratum/8E44980C09F44E47C7836634A6CEEBA8",
+        "status": 200,
+        "bytes": 1049673
+      },
+      "downloads": [
+        {
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8E44980C09F44E47C7836634A6CEEBA8/S2095471926102357a.pdf/div-class-title-detailed-study-of-non-equilibrium-characteristics-of-quasi-neutral-target-normal-sheath-acceleration-plasmas-erratum-div.pdf",
+          "final_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8E44980C09F44E47C7836634A6CEEBA8/S2095471926102357a.pdf/div-class-title-detailed-study-of-non-equilibrium-characteristics-of-quasi-neutral-target-normal-sheath-acceleration-plasmas-erratum-div.pdf",
+          "status": 200,
+          "mime": "application/pdf",
+          "bytes": 783639,
+          "pdf_magic": true,
+          "path": "daily/2026-12-12/pdfs/erratum-2026.pdf",
+          "sha256": "30a87fb7acf15a8f4a8df8948c0ceedb2ca741e297810e7f133370ee4f1274dc"
+        }
+      ]
+    },
+    {
+      "doi": "10.1017/hpl.2026.10199",
+      "page": {
+        "url": "https://www.cambridge.org/core/journals/high-power-laser-science-and-engineering/article/mitigating-stimulated-raman-sidescattering-driven-by-broadband-lasers-via-highz-coating/75DC4E9B58DC5CB4D6600929E0D24AE0",
+        "status": 200,
+        "bytes": 1767583
+      },
+      "downloads": [
+        {
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/75DC4E9B58DC5CB4D6600929E0D24AE0/S2095471926101996a.pdf/div-class-title-mitigating-stimulated-raman-side-scattering-driven-by-broadband-lasers-via-high-em-class-italic-z-em-coating-div.pdf",
+          "final_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/75DC4E9B58DC5CB4D6600929E0D24AE0/S2095471926101996a.pdf/div-class-title-mitigating-stimulated-raman-side-scattering-driven-by-broadband-lasers-via-high-em-class-italic-z-em-coating-div.pdf",
+          "status": 200,
+          "mime": "application/pdf",
+          "bytes": 3423003,
+          "pdf_magic": true,
+          "path": "daily/2026-12-12/pdfs/raman-2026.pdf",
+          "sha256": "461d6ccf9375c52ad5bb56b8972aad5817257f17dfa584b18979bcde25eb06f7"
+        }
+      ]
+    },
+    {
+      "doi": "10.1088/1741-4326/aec577",
+      "page": {
+        "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec577",
+        "status": 200,
+        "bytes": 530763
+      },
+      "downloads": [
+        {
+          "url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec577/pdf",
+          "final_url": "https://iopscience.iop.org/article/10.1088/1741-4326/aec577/pdf",
+          "status": 200,
+          "mime": "application/pdf;charset=UTF-8",
+          "bytes": 2816400,
+          "pdf_magic": true,
+          "path": "daily/2026-12-12/pdfs/pb-2026.pdf",
+          "sha256": "8b27881ff3f47b0b55a3cb70ba894abbc82ebcec46422e89ed82927012f77846"
+        }
+      ]
+    },
+    {
+      "doi": "10.1140/epja/s10050-026-01985-3",
+      "page": {
+        "url": "https://link.springer.com/article/10.1140/epja/s10050-026-01985-3",
+        "status": 200,
+        "bytes": 407581
+      },
+      "downloads": [
+        {
+          "url": "https://link.springer.com/content/pdf/10.1140/epja/s10050-026-01985-3.pdf",
+          "final_url": "https://link.springer.com/article/10.1140/epja/s10050-026-01985-3",
+          "status": 200,
+          "mime": "text/html; charset=utf-8",
+          "bytes": 407581,
+          "pdf_magic": false
+        }
+      ]
+    }
+  ],
+  "downloaded_validated": 3,
+  "new_research_fulltext": 1,
+  "existing_work_final_version": 1,
+  "correction_alert": 1,
+  "failed_main_fulltext": 1,
+  "no_invalid_pdf_saved": true
+}

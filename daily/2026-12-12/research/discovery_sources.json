@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-12",
+  "scope": "Bounded metadata search and selected relevance screening; not exhaustive or fulltext review of all candidates",
+  "crossref": {
+    "topics": 10,
+    "date_filter": "online2026-12-11..2026-12-12",
+    "maximum_rows_per_topic": 40,
+    "rows": 363,
+    "unique_dois": 311,
+    "attempts": {
+      "laser-plasma": [
+        200
+      ],
+      "qed": [
+        429,
+        200
+      ],
+      "hedp": [
+        200
+      ],
+      "pic": [
+        200
+      ],
+      "ml": [
+        429,
+        200
+      ],
+      "converter": [
+        200
+      ],
+      "photonuclear": [
+        200
+      ],
+      "beam-applications": [
+        200
+      ],
+      "target-diagnostics": [
+        200
+      ],
+      "nuclear-materials": [
+        200
+      ]
+    }
+  },
+  "arxiv": {
+    "categories": [
+      "physics.plasm-ph",
+      "physics.acc-ph",
+      "physics.comp-ph",
+      "physics.ins-det",
+      "physics.med-ph",
+      "nucl-ex",
+      "nucl-th",
+      "hep-ph",
+      "cs.LG",
+      "physics.app-ph"
+    ],
+    "announcement": "2026-12-11",
+    "rows": 571,
+    "unique_ids": 539,
+    "nonempty_abstracts": 571,
+    "groups_checked": 29,
+    "group_counts_match": true
+  },
+  "formal_preference": true,
+  "new_preprints": 0,
+  "queuewide_retry": false,
+  "web_search": "bounded currentdate/exacttitle/DOI searches; news not used as scientific fulltext"
+}
