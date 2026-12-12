@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-13",
+  "checked_at": "2026-12-13T07:11:39.056772+08:00",
+  "scope": "Bounded metadata search and selected relevance screening, not exhaustive or fulltext review of all candidates",
+  "crossref": {
+    "date_filter": [
+      "2026-12-12",
+      "2026-12-13"
+    ],
+    "themes": 10,
+    "maximum_rows_per_theme": 40,
+    "rows": 358,
+    "unique_dois": 242,
+    "queries": [
+      {
+        "query": "laser plasma acceleration",
+        "attempts": [
+          200
+        ],
+        "returned": 40,
+        "url": "https://api.crossref.org/works?query=laser+plasma+acceleration&filter=from-online-pub-date%3A2026-12-12%2Cuntil-online-pub-date%3A2026-12-13&rows=40&sort=relevance&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ccreated%2Ctype%2Ccontainer-title%2Clink%2Cresource%2CURL%2Cabstract%2Crelation%2Cvolume%2Cissue%2Cpage%2Carticle-number"
+      },
+      {
+        "query": "strong field QED gamma radiation",
+        "attempts": [
+          429,
+          200
+        ],
+        "returned": 40,
+        "url": "https://api.crossref.org/works?query=strong+field+QED+gamma+radiation&filter=from-online-pub-date%3A2026-12-12%2Cuntil-online-pub-date%3A2026-12-13&rows=40&sort=relevance&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ccreated%2Ctype%2Ccontainer-title%2Clink%2Cresource%2CURL%2Cabstract%2Crelation%2Cvolume%2Cissue%2Cpage%2Carticle-number"
+      },
+      {
+        "query": "high energy density inertial confinement fusion",
+        "attempts": [
+          200
+        ],
+        "returned": 40,
+        "url": "https://api.crossref.org/works?query=high+energy+density+inertial+confinement+fusion&filter=from-online-pub-date%3A2026-12-12%2Cuntil-online-pub-date%3A2026-12-13&rows=40&sort=relevance&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ccreated%2Ctype%2Ccontainer-title%2Clink%2Cresource%2CURL%2Cabstract%2Crelation%2Cvolume%2Cissue%2Cpage%2Carticle-number"
+      },
+      {
+        "query": "particle in cell plasma simulation",
+        "attempts": [
+          200
+        ],
+        "returned": 40,
+        "url": "https://api.crossref.org/works?query=particle+in+cell+plasma+simulation&filter=from-online-pub-date%3A2026-12-12%2Cuntil-online-pub-date%3A2026-12-13&rows=40&sort=relevance&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ccreated%2Ctype%2Ccontainer-title%2Clink%2Cresource%2CURL%2Cabstract%2Crelation%2Cvolume%2Cissue%2Cpage%2Carticle-number"
+      },
+      {
+        "query": "machine learning plasma physics",
+        "attempts": [
+          200
+        ],
+        "returned": 40,
+        "url": "https://api.crossref.org/works?query=machine+learning+plasma+physics&filter=from-online-pub-date%3A2026-12-12%2Cuntil-online-pub-date%3A2026-12-13&rows=40&sort=relevance&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ccreated%2Ctype%2Ccontainer-title%2Clink%2Cresource%2CURL%2Cabstract%2Crelation%2Cvolume%2Cissue%2Cpage%2Carticle-number"
+      },
+      {
+        "query": "laser electron ion converter bremsstrahlung gamma source",
+        "attempts": [
+          429,
+          200
+        ],
+        "returned": 40,
+        "url": "https://api.crossref.org/works?query=laser+electron+ion+converter+bremsstrahlung+gamma+source&filter=from-online-pub-date%3A2026-12-12%2Cuntil-online-pub-date%3A2026-12-13&rows=40&sort=relevance&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ccreated%2Ctype%2Ccontainer-title%2Clink%2Cresource%2CURL%2Cabstract%2Crelation%2Cvolume%2Cissue%2Cpage%2Carticle-number"
+      },
+      {
+        "query": "photonuclear neutron isotope",
+        "attempts": [
+          429,
+          429,
+          200
+        ],
+        "returned": 2,
+        "url": "https://api.crossref.org/works?query=photonuclear+neutron+isotope&filter=from-online-pub-date%3A2026-12-12%2Cuntil-online-pub-date%3A2026-12-13&rows=40&sort=relevance&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ccreated%2Ctype%2Ccontainer-title%2Clink%2Cresource%2CURL%2Cabstract%2Crelation%2Cvolume%2Cissue%2Cpage%2Carticle-number"
+      },
+      {
+        "query": "laser beam irradiation radiotherapy shielding",
+        "attempts": [
+          200
+        ],
+        "returned": 36,
+        "url": "https://api.crossref.org/works?query=laser+beam+irradiation+radiotherapy+shielding&filter=from-online-pub-date%3A2026-12-12%2Cuntil-online-pub-date%3A2026-12-13&rows=40&sort=relevance&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ccreated%2Ctype%2Ccontainer-title%2Clink%2Cresource%2CURL%2Cabstract%2Crelation%2Cvolume%2Cissue%2Cpage%2Carticle-number"
+      },
+      {
+        "query": "nuclear reaction radiation materials",
+        "attempts": [
+          200
+        ],
+        "returned": 40,
+        "url": "https://api.crossref.org/works?query=nuclear+reaction+radiation+materials&filter=from-online-pub-date%3A2026-12-12%2Cuntil-online-pub-date%3A2026-12-13&rows=40&sort=relevance&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ccreated%2Ctype%2Ccontainer-title%2Clink%2Cresource%2CURL%2Cabstract%2Crelation%2Cvolume%2Cissue%2Cpage%2Carticle-number"
+      },
+      {
+        "query": "laser plasma target beam diagnostics",
+        "attempts": [
+          200
+        ],
+        "returned": 40,
+        "url": "https://api.crossref.org/works?query=laser+plasma+target+beam+diagnostics&filter=from-online-pub-date%3A2026-12-12%2Cuntil-online-pub-date%3A2026-12-13&rows=40&sort=relevance&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ccreated%2Ctype%2Ccontainer-title%2Clink%2Cresource%2CURL%2Cabstract%2Crelation%2Cvolume%2Cissue%2Cpage%2Carticle-number"
+      }
+    ],
+    "initial_failed_request": "Invalid select subtype returned400; diagnostic response identified unsupported field. Removed field and reran corrected query. Initial failures also had429; preserved in crossref_initial_failed_requests.json. Corrected queries four429 total recovered within3attempts."
+  },
+  "arxiv": {
+    "categories": [
+      "physics.plasm-ph",
+      "physics.acc-ph",
+      "physics.comp-ph",
+      "physics.optics",
+      "physics.ins-det",
+      "nucl-ex",
+      "nucl-th",
+      "hep-ph",
+      "physics.med-ph",
+      "cond-mat.mtrl-sci",
+      "cs.LG",
+      "physics.app-ph"
+    ],
+    "announcement_headings": [
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026"
+    ],
+    "rows": 654,
+    "unique_ids": 602,
+    "nonempty_abstracts": 654,
+    "groups_checked": 35,
+    "group_counts_match": true
+  },
+  "supplementary_discovery": "Publisher subject page and bounded date/title/DOI websearch identified12-06Electrum Article in Press outside2dayCrossref window; older patent/conference leads not downloaded or counted as new papers.",
+  "new_preprints": 0,
+  "queuewide_retry": false
+}

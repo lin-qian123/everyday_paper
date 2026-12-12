@@ -1,0 +1,42 @@
+[
+  {
+    "url": "https://www.nature.com/articles/s41467-026-80537-1_reference.pdf",
+    "final_url": "https://www.nature.com/articles/s41467-026-80537-1_reference.pdf",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 4459530,
+    "sha256": "f8f3680fdfdca9bee023ff4da2db5e60dbaab2bd5dd482da033b218831f2d48b",
+    "valid_signature": true,
+    "output": "daily/2026-12-13/pdfs/electrum-2026.pdf"
+  },
+  {
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-80537-1/MediaObjects/41467_2026_80537_MOESM1_ESM.pdf",
+    "final_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-80537-1/MediaObjects/41467_2026_80537_MOESM1_ESM.pdf",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 5078697,
+    "sha256": "5f7fe1e2d59fa47e5b7a7878c7f36b610674294fd06e2530dcfe4443a5d28036",
+    "valid_signature": true,
+    "output": "daily/2026-12-13/pdfs/electrum-2026-supplement.pdf"
+  },
+  {
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-80537-1/MediaObjects/41467_2026_80537_MOESM3_ESM.xlsx",
+    "final_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-80537-1/MediaObjects/41467_2026_80537_MOESM3_ESM.xlsx",
+    "http_status": 200,
+    "content_type": "application/octet-stream",
+    "bytes": 1379143,
+    "sha256": "c50f421b2a13daa87b7b4e9f3f073c7e6714b5f9e8486f54c030ae01c9cc46fb",
+    "valid_signature": true,
+    "output": "daily/2026-12-13/research/electrum-source-data.xlsx"
+  },
+  {
+    "url": "https://link.springer.com/content/pdf/10.1134/S1063780X26602440.pdf",
+    "http": 200,
+    "final_url": "https://link.springer.com/content/pdf/10.1134/S1063780X26602440.pdf",
+    "content_type": "application/pdf",
+    "bytes": 5230582,
+    "pdf_magic": true,
+    "output": "daily/2026-12-13/pdfs/xpinch-2026.pdf",
+    "sha256": "f6fb6857c28008bb8166cbe9f2955121b0435236ca27514862f8a839db11af0f"
+  }
+]

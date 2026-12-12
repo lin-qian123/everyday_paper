@@ -2,11 +2,12 @@
 
 HEDP、惯性约束聚变、冲击、辐射输运、等离子体不稳定性与实验室天体物理。
 
-- 当前收录：155 篇
-- 索引更新时间：2026-12-12
+- 当前收录：156 篇
+- 索引更新时间：2026-12-13
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-13 | [Diagnostics of the X-Pinch Plasma Using Time-Resolved X-Ray Spectroscopy](../papers/10-1134-s1063780x26602440/README.md) | Plasma Physics Reports 52(12) (2026) 1685–1694 | [笔记](../daily/2026-12-13/notes/tilikin-2026-xpinch-spectroscopy.md) |
 | 2026-12-12 | [Mitigating stimulated Raman side-scattering driven by broadband lasers via high-Z coating](../papers/10-1017-hpl-2026-10199/README.md) | High Power Laser Science and Engineering 14 (2026) e114 | [笔记](../daily/2026-12-12/notes/xu-2026-broadband-srss-coating.md) |
 | 2026-12-10 | [Spatiotemporal and spectral characterization of a DD fusion source in a small dense plasma focus](../papers/10-1088-1361-6587-aec805/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125008 | [笔记](../daily/2026-12-10/notes/klir-2026-dd-fusion-diagnostics.md) |
 | 2026-12-04 | [Discovering Interpretable Inertial Confinement Fusion Hot Spot Models with Deep Learning](../papers/10-1103-sfc1-sc68/README.md) | PRX Intelligence | [笔记](../daily/2026-12-04/notes/pokornik-2026-hotspot.md) |

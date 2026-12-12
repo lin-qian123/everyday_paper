@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：634 篇
-- 索引更新时间：2026-12-12
+- 当前入库论文：636 篇
+- 索引更新时间：2026-12-13
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-13 | [Diagnostics of the X-Pinch Plasma Using Time-Resolved X-Ray Spectroscopy](./10-1134-s1063780x26602440/README.md) | Plasma Physics Reports 52(12) (2026) 1685–1694 | [10.1134/S1063780X26602440](https://doi.org/10.1134/S1063780X26602440) |
+| 2026-12-13 | [Electrum gratings for Extreme lasers](./10-1038-s41467-026-80537-1/README.md) | Nature Communications (2026), Article in Press | [10.1038/s41467-026-80537-1](https://doi.org/10.1038/s41467-026-80537-1) |
 | 2026-12-12 | [Mitigating stimulated Raman side-scattering driven by broadband lasers via high-Z coating](./10-1017-hpl-2026-10199/README.md) | High Power Laser Science and Engineering 14 (2026) e114 | [10.1017/hpl.2026.10199](https://doi.org/10.1017/hpl.2026.10199) |
 | 2026-12-11 | [Enhanced proton acceleration from microchannel targets via a current-sustained structured sheath](./10-1017-hpl-2026-10217/README.md) | High Power Laser Science and Engineering 14 (2026) e113 | [10.1017/hpl.2026.10217](https://doi.org/10.1017/hpl.2026.10217) |
 | 2026-12-11 | [Multidimensional Pareto mapping of a laser wakefield accelerator using localised self-truncated ionisation injection](./10-1088-1361-6587-aec7fe/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125011 | [10.1088/1361-6587/aec7fe](https://doi.org/10.1088/1361-6587/aec7fe) |

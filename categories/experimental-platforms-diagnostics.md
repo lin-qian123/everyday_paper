@@ -2,11 +2,13 @@
 
 高功率激光平台、靶设计、光学元件、诊断、重复频率、束线与实验工程问题。
 
-- 当前收录：233 篇
-- 索引更新时间：2026-12-12
+- 当前收录：235 篇
+- 索引更新时间：2026-12-13
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-13 | [Diagnostics of the X-Pinch Plasma Using Time-Resolved X-Ray Spectroscopy](../papers/10-1134-s1063780x26602440/README.md) | Plasma Physics Reports 52(12) (2026) 1685–1694 | [笔记](../daily/2026-12-13/notes/tilikin-2026-xpinch-spectroscopy.md) |
+| 2026-12-13 | [Electrum gratings for Extreme lasers](../papers/10-1038-s41467-026-80537-1/README.md) | Nature Communications (2026), Article in Press | [笔记](../daily/2026-12-13/notes/han-2026-electrum-gratings.md) |
 | 2026-12-12 | [Mitigating stimulated Raman side-scattering driven by broadband lasers via high-Z coating](../papers/10-1017-hpl-2026-10199/README.md) | High Power Laser Science and Engineering 14 (2026) e114 | [笔记](../daily/2026-12-12/notes/xu-2026-broadband-srss-coating.md) |
 | 2026-12-11 | [Enhanced proton acceleration from microchannel targets via a current-sustained structured sheath](../papers/10-1017-hpl-2026-10217/README.md) | High Power Laser Science and Engineering 14 (2026) e113 | [笔记](../daily/2026-12-11/notes/chintalwad-2026-microchannel-protons.md) |
 | 2026-12-10 | [Spatiotemporal and spectral characterization of a DD fusion source in a small dense plasma focus](../papers/10-1088-1361-6587-aec805/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125008 | [笔记](../daily/2026-12-10/notes/klir-2026-dd-fusion-diagnostics.md) |

@@ -1,0 +1,87 @@
+[
+  {
+    "doi": "10.1134/s1063780x26601604",
+    "title": "On Runaway Electron Losses from the Ohmic Plasma of the FT-2 Tokamak",
+    "status": "metadata_only_unread",
+    "pdf_requested": false,
+    "reason": "Deferred after selected newest X-pinch diagnostic and recent high-field laser hardware paper; publication/access not independently audited"
+  },
+  {
+    "doi": "10.1134/s1063780x26601173",
+    "title": "Oscillations of One-Dimensional Collisionless Plasma",
+    "status": "metadata_only_unread",
+    "pdf_requested": false,
+    "reason": "Deferred after selected newest X-pinch diagnostic and recent high-field laser hardware paper; publication/access not independently audited"
+  },
+  {
+    "doi": "10.1007/s41365-026-02098-8",
+    "title": "Global impurity detection in the HL-3 tokamak using in situ fibered laser-induced breakdown spectroscopy",
+    "status": "metadata_only_unread",
+    "pdf_requested": false,
+    "reason": "Deferred after selected newest X-pinch diagnostic and recent high-field laser hardware paper; publication/access not independently audited"
+  },
+  {
+    "doi": "10.1007/s10894-026-00616-5",
+    "title": "Preliminary Design of Balance of Plant Layout for Spherical Tokamak with SCYLLA Breeding Blanket",
+    "status": "metadata_only_unread",
+    "pdf_requested": false,
+    "reason": "Deferred after selected newest X-pinch diagnostic and recent high-field laser hardware paper; publication/access not independently audited"
+  },
+  {
+    "doi": "10.1038/s41598-026-79353-w",
+    "title": "Structural, luminescence, and radiation shielding properties of CeO₂-doped zinc phosphate glasses for optoelectronic and radiation protection applications",
+    "status": "metadata_only_unread",
+    "pdf_requested": false,
+    "reason": "Deferred after selected newest X-pinch diagnostic and recent high-field laser hardware paper; publication/access not independently audited"
+  },
+  {
+    "id": "2612.16053",
+    "title": "A Synthetic-Diagnostic Framework and Neural Network for Local Plasma Profile Reconstruction from X-Ray Crystal Spectra: Validation on EAST",
+    "authors": "Zichao Lin",
+    "url": "https://arxiv.org/abs/2612.16053",
+    "abstract": "X-ray crystal spectra combine emission from different radii along each line of sight (LOS), so reconstruction of a local ion-temperature \\(T_i\\) profile requires an inversion. A synthetic diagnostic for the EAST combines argon transport, local emission and a ray-traced instrument response to generate detector spectra from prescribed plasma profiles. A neural-network surrogate approximates this forward calculation during Bayesian sampling. In a zero-rotation synthetic benchmark, the surrogate and the full forward model yield similar posterior mean\\(T_i\\) profiles, and the full-model mean follows the prescribed core \\(T_i\\) more closely than Abel inversion. For direct inversion, the synthetic spectra and their generating profiles provide training pairs for a convolutional neural network that reconstructs local profiles from each spectrum and the corresponding plasma this http URL 5,200 held-out synthetic realizations, the network reconstructs the local \\(T_i\\), toroidal velocity (\\(V_t\\)), electron temperature (\\(T_e\\)), and line-integrated ion temperature (LineTi) profiles with \\(R^2\\) values of 0.9944, 0.9895, 0.9814, and 0.9988, respectively. On 756 experimental spectra from 338 EAST discharges, the frozen network gives \\(R^2 = 0.8682\\) and a RMSE of \\(289.5\\,\\mathrm{eV}\\) relative to Abel-inverted \\(T_i\\) this http URL , the network tends to underestimate \\(T_e\\) on experimental spectra.",
+    "status": "metadata_only_unread",
+    "pdf_requested": false,
+    "reason": "Formal sources prioritised; arxiv listing metadata only, fulltext not read"
+  },
+  {
+    "id": "2612.16379",
+    "title": "Quantum Effects in Plasmas II: Nonequilibrium",
+    "authors": "Michael Bonitz , Hanno Kählert , Daniels Krimans , Christopher Makait , Jan-Philip Joost , Erik Schroedter , Dirk O. Gericke , Alina Kononov , Andrew D. Baczewski , Ulf Zastrau , Yifan Yao , André Schleife , Jan Vorberger , Zhandos Moldabekov , Tobias Dornheim",
+    "url": "https://arxiv.org/abs/2612.16379",
+    "abstract": "In a recent article [M. Bonitz \\textit{et al.}, Phys. Plasmas \\textbf{33}, 100502 (2026), ``paper I''] an overview on quantum effects in plasmas in equilibrium was given that included a historical overview and a basic introduction to important equilibrium properties. Here we extend this analysis to nonequilibrium phenomena in dense plasmas. Nonequilibrium processes are of particular importance for plasmas exposed to strong time-dependent fields, such as x-rays or laser fields, e.g. in inertial fusion. The large variety of physical processes include shock waves, chemical and temperature relaxation, thermalization of the electron and ion momentum distribution, formation of plasmon spectra and so on. This field has seen dramatic progress over the recent decade. Here, we present an overview on the relevant physical processes and time scales. This is followed by an overview on recent experimental results and diagnostics tools. Finally, we summarize theoretical and simulation approaches which include quantum kinetic equations, time-dependent density functional theory and quantum hydrodynamics.",
+    "status": "metadata_only_unread",
+    "pdf_requested": false,
+    "reason": "Formal sources prioritised; arxiv listing metadata only, fulltext not read"
+  },
+  {
+    "id": "2612.16347",
+    "title": "Human-AI co-design of a few-picometer-emittance synchrotron light source",
+    "authors": "Jinyu Wan , Yu Zhao , Yi Jiao",
+    "url": "https://arxiv.org/abs/2612.16347",
+    "abstract": "Ultralow-emittance synchrotron light sources can deliver diffraction-limited hard x-rays, yet intrabeam scattering and chromatic nonlinearity constrain emittance, dynamic aperture, and lifetime. Through human-AI co-design with Brilliance, an accelerator-physics agent, we diagnosed and bypassed these bottlenecks using horizontal-field wigglers, harmonic RF, and a high-\\b{eta}straight. The resulting 1.45 km, 3.5 GeV ring reaches the 10 keV diffraction limit at 1 nC across 40 user straights, with multi-millimeter local dynamic aperture and hour-level beam lifetime.",
+    "status": "metadata_only_unread",
+    "pdf_requested": false,
+    "reason": "Formal sources prioritised; arxiv listing metadata only, fulltext not read"
+  },
+  {
+    "id": "2612.17314",
+    "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+    "authors": "Axel Huebl , Chad E. Mitchell",
+    "url": "https://arxiv.org/abs/2612.17314",
+    "abstract": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive for inverse problems and digital twins of particle accelerators. Today's implementations store all intermediate simulation states on a so-called tape, whose memory grows linearly with the number of tracking steps and limits the length and fidelity of simulated beamlines. This work introduces a tape-free adjoint method for particle tracking. With reversible maps, the backward pass recovers each simulation state from the next one by tracking each element in reverse, and the required memory stays constant in the number of tracking steps. Maps that are also symplectic bound the round-off error that each backward step adds. The method extends the beam dynamics code ImpactX, with element-wise vector-Jacobian products derived symbolically from its existing high-performance implementation, which supports distributed-memory parallelism on many CPUs and GPUs. The additional memory does not depend on the lattice length and amounts to six adjoint values per particle, plus temporary values for the parameters of the current element. In a test on a FODO lattice, the memory stays constant beyond the lattice length at which a tape-based code runs out of memory, and with 200 parameters, the forward and backward pass together take only 3.6 times as long as a gradient-free simulation. Benchmarked on the Integrable Optics Test Accelerator ring, the implementation tunes 39 quadrupoles for the conservation of both invariants of the nonlinear insert over 1,000 turns with 1M particles in 6.7s per gradient evaluation on four GPUs, where a tape would need about 37TiB of memory. This work also describes how to extend the method to collective effects with well-known particle-in-cell primitives.",
+    "status": "metadata_only_unread",
+    "pdf_requested": false,
+    "reason": "Formal sources prioritised; arxiv listing metadata only, fulltext not read"
+  },
+  {
+    "id": "2612.15614",
+    "title": "Grazing-incidence parametric x-ray radiation from a continuous-wave electron beam: Absorption- and evanescence-limited regimes",
+    "authors": "Jyotirmoy De , Ze-an Peng",
+    "url": "https://arxiv.org/abs/2612.15614",
+    "abstract": "Parametric x-ray radiation (PXR), emitted when relativistic charged particles traverse a crystal, is a tunable source complementary to synchrotron and undulator radiation. We study PXR from a continuous-wave (CW) electron beam (CW-PXR) in grazing-incidence geometry, where electrons move parallel and close to a crystal surface. We cover all accessible lattice-plane cutting angles up to grazing diffraction (GD), including extremely asymmetric diffraction (EAD). Using dynamical diffraction theory and averaging over the CW-beam phase space, we identify absorption-limited and evanescence-limited regimes, distinguished by whether radiation exits above or below the critical angle of total external reflection. Since the PXR emission direction is fixed by the lattice, the critical cutting angle separating both regimes is set by the crystal and Bragg reflection and, away from absorption edges, is independent of photon energy. In the absorption-limited regime, CW-PXR is generated tens of micrometers below the surface, achieving photon rates comparable to or exceeding EAD for the same angular acceptance across broad cutting angles and photon energies. In the evanescence-limited regime, emission originates from a nanometer-thin surface layer, dropping photon rates by orders of magnitude. The photon rate peaks at the lowest accessible cutting angle for a beam centered a few micrometers inside the crystal, while the single-electron GD peak averages out. These features reflect the interplay between generation depth and CW-beam length scales, differing qualitatively from microbunched XFEL beams. Near an absorption edge, both regimes leave distinct imprints on the Bragg-energy dependence, broadband suppression above the edge versus a localized dip, enabling experimental identification and applications like K-edge subtraction imaging.",
+    "status": "metadata_only_unread",
+    "pdf_requested": false,
+    "reason": "Formal sources prioritised; arxiv listing metadata only, fulltext not read"
+  }
+]
