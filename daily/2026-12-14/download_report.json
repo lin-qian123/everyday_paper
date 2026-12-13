@@ -1,0 +1,27 @@
+[
+  {
+    "url": "https://link.springer.com/content/pdf/10.1134/S1063780X26602166.pdf",
+    "http": 200,
+    "final_url": "https://link.springer.com/content/pdf/10.1134/S1063780X26602166.pdf",
+    "content_type": "application/pdf",
+    "bytes": 1351558,
+    "pdf_magic": true,
+    "output": "daily/2026-12-14/pdfs/doublelayer-2026.pdf"
+  },
+  {
+    "url": "https://www.degruyterbrill.com/document/doi/10.1515/kern-2026-0079/pdf",
+    "http": 202,
+    "final_url": "https://www.degruyterbrill.com/document/doi/10.1515/kern-2026-0079/pdf",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 0,
+    "pdf_magic": false
+  },
+  {
+    "url": "https://www.degruyter.com/document/doi/10.1515/kern-2026-0079/pdf",
+    "http": 202,
+    "final_url": "https://www.degruyterbrill.com:443/document/doi/10.1515/kern-2026-0079/pdf",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 0,
+    "pdf_magic": false
+  }
+]

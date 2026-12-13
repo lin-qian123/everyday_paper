@@ -1,0 +1,11 @@
+{
+  "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22Development+and+demonstration+of+a+neutron+transport-burnup+coupling+code+based+on+MCNP+and+FISPACT%22&rows=5&wt=json&fl=title_s%2CdoiId_s%2CfileMain_s%2Curi_s",
+  "http": 200,
+  "response": {
+    "numFound": 0,
+    "start": 0,
+    "maxScore": 0.0,
+    "numFoundExact": true,
+    "docs": []
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "initial_rows": 654,
+  "initial_nonempty_abstracts": 0,
+  "failure": "Wrong .list-abstract selector; live source uses p.mathjax. Initial rows not used for abstract screening.",
+  "correction": "Refetch12categories with p.mathjax; require per-group counts and all nonempty abstracts before reporting coverage"
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "issue": "12",
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          12
+        ]
+      ]
+    },
+    "abstract": "<jats:sec>\n                    <jats:title>Abstract</jats:title>\n                    <jats:p>A new theoretical model of a nonlinear stationary electric double layer at the target-vacuum interface is proposed for the irradiation of plane targets with high-power ultrashort laser pulses. This model, encompassing the fundamental physical processes, is described by an integrable system, allowing for an analytical solution for the electron density and electrostatic field distributions of the double layer. The obtained results characterize the nonlinear double layer formed during laser irradiation of a dense target as a function of three control parameters: the total charge of laser-heated (hot) electrons, the magnitude of charge lost by the target, and the temperature of the hot electrons. Based on the proposed theory, an estimate is given of the maximum energy of ions accelerated in a double layer by the so-called TNSA (Target Normal Sheath Acceleration, English) mechanism—a virtual cathode (Russian), which, in the case of significant losses, demonstrates a non-trivial dependence of the ion energy on the duration and focusing sharpness of the laser pulse.</jats:p>\n                  </jats:sec>",
+    "DOI": "10.1134/s1063780x26602166",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ],
+      "date-time": "2026-12-12T12:50:08Z",
+      "timestamp": 1797079808000
+    },
+    "page": "1675-1684",
+    "title": [
+      "Analytical Model of a Stationary Electric Double Layer Under Laser Irradiation of a Target"
+    ],
+    "volume": "52",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-6080-6976",
+        "authenticated-orcid": false,
+        "given": "V. Yu.",
+        "family": "Bychenkov",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2989-3001",
+        "authenticated-orcid": false,
+        "given": "V. F.",
+        "family": "Kovalev",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          },
+          {
+            "role": "corresponding-author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "container-title": [
+      "Plasma Physics Reports"
+    ],
+    "link": [
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1134/S1063780X26602166.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/article/10.1134/S1063780X26602166",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1134/S1063780X26602166.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "resource": {
+      "primary": {
+        "URL": "https://link.springer.com/article/10.1134/S1063780X26602166"
+      }
+    },
+    "URL": "https://doi.org/10.1134/s1063780x26602166",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12
+        ]
+      ]
+    }
+  }
+]

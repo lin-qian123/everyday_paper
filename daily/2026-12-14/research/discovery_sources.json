@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-14",
+  "checked_at": "2026-12-14T07:00:43.379334+08:00",
+  "scope": "Bounded metadata discovery; not exhaustive or fulltext review of all candidates",
+  "crossref": {
+    "date_filter": [
+      "2026-12-13",
+      "2026-12-14"
+    ],
+    "themes": 10,
+    "maximum_rows_per_theme": 40,
+    "rows": 262,
+    "unique_dois": 209,
+    "all_queries_http200": true,
+    "attempts": [
+      {
+        "query": "laser plasma acceleration",
+        "attempts": [
+          200
+        ],
+        "rows": 12
+      },
+      {
+        "query": "strong field QED gamma radiation",
+        "attempts": [
+          200
+        ],
+        "rows": 21
+      },
+      {
+        "query": "high energy density inertial confinement fusion",
+        "attempts": [
+          200
+        ],
+        "rows": 40
+      },
+      {
+        "query": "particle in cell plasma simulation",
+        "attempts": [
+          200
+        ],
+        "rows": 40
+      },
+      {
+        "query": "machine learning plasma physics",
+        "attempts": [
+          200
+        ],
+        "rows": 40
+      },
+      {
+        "query": "laser electron ion converter bremsstrahlung gamma source",
+        "attempts": [
+          200
+        ],
+        "rows": 33
+      },
+      {
+        "query": "photonuclear neutron isotope",
+        "attempts": [
+          200
+        ],
+        "rows": 1
+      },
+      {
+        "query": "laser beam irradiation radiotherapy shielding",
+        "attempts": [
+          200
+        ],
+        "rows": 10
+      },
+      {
+        "query": "nuclear reaction radiation materials",
+        "attempts": [
+          200
+        ],
+        "rows": 40
+      },
+      {
+        "query": "laser plasma target beam diagnostics",
+        "attempts": [
+          200
+        ],
+        "rows": 25
+      }
+    ]
+  },
+  "queuewide_retry": false,
+  "arxiv": {
+    "categories": [
+      "physics.plasm-ph",
+      "physics.acc-ph",
+      "physics.comp-ph",
+      "physics.optics",
+      "physics.ins-det",
+      "nucl-ex",
+      "nucl-th",
+      "hep-ph",
+      "physics.med-ph",
+      "cond-mat.mtrl-sci",
+      "cs.LG",
+      "physics.app-ph"
+    ],
+    "announcement_headings": [
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026",
+      "Showing new listings for Friday, 11 December 2026"
+    ],
+    "rows": 654,
+    "unique_ids": 602,
+    "nonempty_abstracts": 654,
+    "groups_checked": 35,
+    "group_counts_match": true,
+    "parser_correction": "Initial .list-abstract yielded0abstracts; diagnostic live DOM showed p.mathjax; refetched12categories; all654 final abstracts nonempty. See arxiv_parser_diagnostic.json."
+  },
+  "supplementary_discovery": "Selected highly relevant12-12 double-layer theoretical VOR from previous-day Crossref candidates, outside12-13..14 window; publisher identity/status/PDF rechecked. Exact title/author websearch for aliases. One12-14 transport/burnup metadata candidate has empty official routes and enters retry.",
+  "new_preprints": 0
+}

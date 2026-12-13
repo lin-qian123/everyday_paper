@@ -1,10 +1,11 @@
 # 论文总索引
 
-- 当前入库论文：636 篇
-- 索引更新时间：2026-12-13
+- 当前入库论文：637 篇
+- 索引更新时间：2026-12-14
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Analytical Model of a Stationary Electric Double Layer Under Laser Irradiation of a Target](./10-1134-s1063780x26602166/README.md) | Plasma Physics Reports 52(12) (2026) 1675–1684 | [10.1134/S1063780X26602166](https://doi.org/10.1134/S1063780X26602166) |
 | 2026-12-13 | [Diagnostics of the X-Pinch Plasma Using Time-Resolved X-Ray Spectroscopy](./10-1134-s1063780x26602440/README.md) | Plasma Physics Reports 52(12) (2026) 1685–1694 | [10.1134/S1063780X26602440](https://doi.org/10.1134/S1063780X26602440) |
 | 2026-12-13 | [Electrum gratings for Extreme lasers](./10-1038-s41467-026-80537-1/README.md) | Nature Communications (2026), Article in Press | [10.1038/s41467-026-80537-1](https://doi.org/10.1038/s41467-026-80537-1) |
 | 2026-12-12 | [Mitigating stimulated Raman side-scattering driven by broadband lasers via high-Z coating](./10-1017-hpl-2026-10199/README.md) | High Power Laser Science and Engineering 14 (2026) e114 | [10.1017/hpl.2026.10199](https://doi.org/10.1017/hpl.2026.10199) |

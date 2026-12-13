@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-14",
+  "checked_at": "2026-12-14T07:08:41.582774+08:00",
+  "status": "ingestion recorded; final verification and publication tracked separately",
+  "completed_before": 636,
+  "completed_after": 637,
+  "new_research": 1,
+  "new_final_vors": 1,
+  "new_preprints": 0,
+  "unchanged_old_completed_objects": 636,
+  "retry_before": 90,
+  "retry_after": 91,
+  "unchanged_old_retry_objects": 90,
+  "queuewide_retry": false,
+  "valid_pdf_count": 1,
+  "total_pdf_pages": 10,
+  "total_pdf_bytes": 1351558,
+  "scientific_reading": "Main text all6figures, equations and post-conclusion Mora comparison; references structure/key links only",
+  "source_pages_viewed_as_contacts": 10,
+  "retained_source_regions": 6,
+  "all_retained_regions_visually_reviewed": true,
+  "mineru_requests": 0,
+  "mineru_status": "Historical11-30 HTTP401/A0211 not retested; local fallback",
+  "author_model_or_experiment_rerun": false,
+  "static_arithmetic": "Printed critical density / Eq17 a0 / Eq32 coefficient only; not solvingG or regeneratingfigure6",
+  "branch": "master",
+  "push_target": "origin/master",
+  "preexisting_AGENTS_change_excluded": true,
+  "scientific_limits": [
+    "1D stationary isothermal immobile-ion sheath; finite hot-spot cutoff and test-ion energy estimates, no new experiment/PIC",
+    "Printed0.8um nc0=2.7e21 vs standard1.74196e21cm-3; input/code needed before correcting parameter maps",
+    "Old experimental comparisons overestimated by2..2.5x; no calibrated cooling, ion loading or full3D energy budget",
+    "No gamma/neutron/isotope/dose/shield qualification"
+  ],
+  "tests": {
+    "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q",
+    "result": "7 passed",
+    "seconds": 4.16
+  },
+  "index_builder": "Indexed637papers across9categories"
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "path": "daily/2026-12-14/notes/figures/doublelayer-fig1.png",
+    "source_pdf": "daily/2026-12-14/pdfs/doublelayer-2026.pdf",
+    "source_sha256": "825bab5dbc39163f435f3bed947be2c551cfd2b4d0341494260d42fd273add1f",
+    "pdf_page": 2,
+    "printed_page": 1676,
+    "clip_points": [
+      310,
+      50,
+      560,
+      222
+    ],
+    "scale": 2,
+    "width": 500,
+    "height": 344,
+    "sha256": "9951bdc060f8c0eb380d8606505fe69a66551b01987662d99bb6178c6536ca09",
+    "contains": "Fig1 geometry",
+    "modification": "crop and render only; no data redrawing",
+    "visually_reviewed": true
+  },
+  {
+    "path": "daily/2026-12-14/notes/figures/doublelayer-fig2.png",
+    "source_pdf": "daily/2026-12-14/pdfs/doublelayer-2026.pdf",
+    "source_sha256": "825bab5dbc39163f435f3bed947be2c551cfd2b4d0341494260d42fd273add1f",
+    "pdf_page": 3,
+    "printed_page": 1677,
+    "clip_points": [
+      310,
+      50,
+      555,
+      257
+    ],
+    "scale": 2,
+    "width": 490,
+    "height": 414,
+    "sha256": "c567edb2458f3f71342189c805fe28ddb4839e798f7b862c08f62ee87fd16a4f",
+    "contains": "Fig2 dimensionless profiles",
+    "modification": "crop and render only; no data redrawing",
+    "visually_reviewed": true
+  },
+  {
+    "path": "daily/2026-12-14/notes/figures/doublelayer-fig3-4.png",
+    "source_pdf": "daily/2026-12-14/pdfs/doublelayer-2026.pdf",
+    "source_sha256": "825bab5dbc39163f435f3bed947be2c551cfd2b4d0341494260d42fd273add1f",
+    "pdf_page": 4,
+    "printed_page": 1678,
+    "clip_points": [
+      48,
+      500,
+      552,
+      725
+    ],
+    "scale": 2,
+    "width": 1008,
+    "height": 450,
+    "sha256": "3ac40736e84e5f423c78253f7b97633dee213b63f2fb3663d087f3aaf27d0cbb",
+    "contains": "Fig3 density / Fig4 field profiles",
+    "modification": "crop and render only; no data redrawing",
+    "visually_reviewed": true
+  },
+  {
+    "path": "daily/2026-12-14/notes/figures/doublelayer-fig5.png",
+    "source_pdf": "daily/2026-12-14/pdfs/doublelayer-2026.pdf",
+    "source_sha256": "825bab5dbc39163f435f3bed947be2c551cfd2b4d0341494260d42fd273add1f",
+    "pdf_page": 6,
+    "printed_page": 1680,
+    "clip_points": [
+      310,
+      48,
+      552,
+      282
+    ],
+    "scale": 2,
+    "width": 484,
+    "height": 468,
+    "sha256": "744313056379529a8ed524cc2adb8ee6915d88eb53d8bc9d48f1d28a7c8d7b8e",
+    "contains": "Fig5 cutoff enhancement",
+    "modification": "crop and render only; no data redrawing",
+    "visually_reviewed": true
+  },
+  {
+    "path": "daily/2026-12-14/notes/figures/doublelayer-fig6.png",
+    "source_pdf": "daily/2026-12-14/pdfs/doublelayer-2026.pdf",
+    "source_sha256": "825bab5dbc39163f435f3bed947be2c551cfd2b4d0341494260d42fd273add1f",
+    "pdf_page": 7,
+    "printed_page": 1681,
+    "clip_points": [
+      59,
+      470,
+      552,
+      726
+    ],
+    "scale": 2,
+    "width": 986,
+    "height": 512,
+    "sha256": "47b097bb147f2b2fbca7fec381a04a0d0e722cba10212cd4fe2f3a811933f105",
+    "contains": "Fig6 constant-energy contours",
+    "modification": "crop and render only; no data redrawing",
+    "visually_reviewed": true
+  },
+  {
+    "path": "daily/2026-12-14/notes/figures/doublelayer-eq32.png",
+    "source_pdf": "daily/2026-12-14/pdfs/doublelayer-2026.pdf",
+    "source_sha256": "825bab5dbc39163f435f3bed947be2c551cfd2b4d0341494260d42fd273add1f",
+    "pdf_page": 7,
+    "printed_page": 1681,
+    "clip_points": [
+      303,
+      82,
+      553,
+      236
+    ],
+    "scale": 2,
+    "width": 500,
+    "height": 308,
+    "sha256": "8a338df85367cd7957820cd7e7f112a3f3f8632ce5a83f0b1c3c08a482e3fdb2",
+    "contains": "Printed nc0 / Eq32 / strong-field restriction",
+    "modification": "crop and render only; no data redrawing",
+    "visually_reviewed": true
+  }
+]

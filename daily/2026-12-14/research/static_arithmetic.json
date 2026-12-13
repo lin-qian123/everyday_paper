@@ -1,0 +1,25 @@
+{
+  "scope": "Static SI-unit arithmetic of printed definitions only; no author model/figure/regression rerun",
+  "lambda_m": 8e-07,
+  "nc0_SI_m3": 1.7419597163199114e+27,
+  "nc0_cm3": 1.7419597163199115e+21,
+  "printed_nc0_cm3": 2.7e+21,
+  "printed_over_standard": 1.5499784379078856,
+  "a0_from_Eq17_with_standard_nc0": 4.880962225024879,
+  "a0_from_Eq17_with_printed_nc0": 3.920510472041616,
+  "printed_example_a0": 4.0,
+  "Eq32_coefficient_using_standard_nc0": 132.04921507905382,
+  "Eq32_coefficient_using_printed_nc0": 106.06521965854131,
+  "printed_Eq32_coefficient": 100.0,
+  "reproducible_formulas_SI": {
+    "nc0": "epsilon_0*m_e*(2*pi*c/lambda_m)**2/e**2",
+    "a0_Eq17": "sqrt(2*W_J/(pi*nc0_m3*m_e*c**3*tau_s*r_m**2))",
+    "Eq32_coefficient": "2/sqrt(pi*nc0_m3*m_e*c**2*lambda_m**3)"
+  },
+  "example_inputs": {
+    "W_J": 1,
+    "tau_s": 2.5e-14,
+    "r_m": 5e-06
+  },
+  "constants_source": "scipy.constants SI"
+}

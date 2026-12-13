@@ -1,0 +1,19 @@
+{
+  "required_fields_present": true,
+  "constructed_command": [
+    "/Users/yuxiangzhang/anaconda3/envs/python312/bin/python",
+    "/Volumes/PHILIPS/programs/everyday_paper/scripts/safe_pdf_download.py",
+    "--url",
+    "https://www.degruyterbrill.com/document/doi/10.1515/kern-2026-0079/pdf",
+    "--url",
+    "https://www.degruyterbrill.com/document/doi/10.1515/kern-2026-0079/html",
+    "--doi",
+    "10.1515/kern-2026-0079",
+    "--output",
+    "/Volumes/PHILIPS/programs/everyday_paper/daily/2026-12-14/pdfs/mcnp-fispact-2026.pdf",
+    "--report-json",
+    "/tmp/everyday-paper-unused-report.json"
+  ],
+  "executed": false,
+  "old_retry_objects_unchanged": 90
+}

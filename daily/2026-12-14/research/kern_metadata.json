@@ -1,0 +1,100 @@
+{
+  "DOI": "10.1515/kern-2026-0079",
+  "title": [
+    "Development and demonstration of a neutron transport-burnup coupling code based on MCNP and FISPACT"
+  ],
+  "author": [
+    {
+      "given": "Zhong",
+      "family": "Chen",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "School of Physics and Electronic Engineering, Sichuan University of Science & Engineering , Yibin 644000 , China"
+        },
+        {
+          "name": "Key Laboratory of Nuclear Power System and Equipment, Ministry of Education, Shanghai Jiao Tong University , Shanghai 200030 , China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0002-1387-552X",
+      "authenticated-orcid": false,
+      "given": "Qiyong",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Physics and Electronic Engineering, Sichuan University of Science & Engineering , Yibin 644000 , China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Long",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Physics and Electronic Engineering, Sichuan University of Science & Engineering , Yibin 644000 , China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Neutron transport and burnup calculations are typically performed using separate codes, making the manual exchange of neutron flux and material data time-consuming and error-prone. This paper presents an automated Python-based coupling framework linking MCNP neutron transport calculations with FISPACT burnup calculations. The framework automates the bidirectional transfer and conversion of neutron flux, material composition, and nuclide number-density data, iteratively executes the transport-burnup sequence, and provides a graphical user interface for multi-cell calculations. The operation of the framework is demonstrated using the FDS-EM and IAEA-ADS model problems under constant-source conditions. Sensitivity tests are performed to examine the influence of the nuclide number-density filtering threshold. Ten coupling steps are performed for each model, producing physically plausible trends in the effective multiplication factor, actinide inventories, and neutron flux spectra. Because quantitative comparisons with external benchmark reference data are unavailable, these calculations are presented as a consistency assessment rather than a rigorous benchmark validation. The results demonstrate the feasibility of the automated coupling workflow and provide a basis for its further development and quantitative evaluation.</jats:p>",
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        14
+      ]
+    ]
+  },
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        14
+      ]
+    ]
+  },
+  "link": [
+    {
+      "URL": "https://www.degruyterbrill.com/document/doi/10.1515/kern-2026-0079/xml",
+      "content-type": "application/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.degruyterbrill.com/document/doi/10.1515/kern-2026-0079/pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "URL": "https://doi.org/10.1515/kern-2026-0079",
+  "resource": {
+    "primary": {
+      "URL": "https://www.degruyterbrill.com/document/doi/10.1515/kern-2026-0079/html"
+    }
+  }
+}
