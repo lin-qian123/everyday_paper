@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-12-15T07:14:42.155303+08:00",
+  "status": "passed; publication checked separately after commit",
+  "files_audited": 57,
+  "markdown_files": 20,
+  "json_files": 24,
+  "pandoc_math_nodes": 49,
+  "local_markdown_AST_links": 2896,
+  "missing_local_links": [],
+  "fresh_nfkc_unique_titles": 639,
+  "unique_primary_and_explicit_same_work_aliases": 680,
+  "alias_field_boundary": "doi,doi_aliases,identifier_aliases,previous_doi,arxiv_doi,arxiv_id only; related_arxiv_ids are distinct cited antecedents, excluded",
+  "old_completed_objects_unchanged": 637,
+  "old_retry_objects_unchanged": 91,
+  "unchanged_legacy_completed_retry_doi_overlap": [
+    "10.1016/j.jcp.2026.114707"
+  ],
+  "new_research": 2,
+  "new_retry": 1,
+  "valid_pdf_pages": 34,
+  "retained_source_pages_pixel_and_sha_verified": 12,
+  "additional_formula_pages_viewed": [
+    5,
+    6
+  ],
+  "preexisting_agents_sha256": "34e18320c8191458fa513b47c4d55f6fc9c63da79e6b02f22d201ce5dfbb8e8d",
+  "preexisting_agents_preserved": true,
+  "tests": "7passed13.33s",
+  "builder": "639works9categories",
+  "pdf_and_layout_gitignored": true,
+  "publication": "Not asserted here; exact staged/committed/remote checks performed after report creation"
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "doi": "10.1007/s10894-026-00619-2",
+    "nfkc_title_no_match": true,
+    "doi_no_match": true,
+    "closest_lexical_titles": [
+      {
+        "ratio": 0.49,
+        "title": "Pulse-Shape Discrimination with Machine Learning for CZT Detectors at DAΦNE Beam Test Facility",
+        "doi": "10.3390/condmat11040038"
+      },
+      {
+        "ratio": 0.4367816091954023,
+        "title": "Multi-PW laser-driven proton acceleration using a plasma-lens target",
+        "doi": "10.1038/s41598-025-29793-7"
+      },
+      {
+        "ratio": 0.43333333333333335,
+        "title": "Photon Acceleration in Magnetized Plasma: A Mechanism for Fast Radio Bursts",
+        "doi": "10.48550/arXiv.2607.08464"
+      }
+    ],
+    "same_work_alias": "No additional same-work journal/arXiv alias verified. Official primary identity and author/scenario checked. Existing silicon-PMT gamma spectrometry and dual-SiPM positioning works are distinct from HXRM optical-chain calibration."
+  },
+  {
+    "doi": "10.48550/arXiv.2612.18431",
+    "nfkc_title_no_match": true,
+    "doi_no_match": true,
+    "closest_lexical_titles": [
+      {
+        "ratio": 0.4603174603174603,
+        "title": "Laser-Wakefield-Driven Photonuclear and Laser-Driven DD Fusion Neutron Sources for Fast Neutron Capture: A Start-to-End Simulation Study",
+        "doi": "10.48550/arXiv.2605.18968"
+      },
+      {
+        "ratio": 0.44680851063829785,
+        "title": "Antimuon acceleration via electron driven coherent transition radiation",
+        "doi": "10.1038/s41598-026-81462-5"
+      },
+      {
+        "ratio": 0.4406779661016949,
+        "title": "Numerical thermalization in $n$-D particle-in-cell simulations",
+        "doi": "10.48550/arXiv.2606.25528"
+      }
+    ],
+    "same_work_alias": "Earlier fixed-source and D1S methods in references are distinct methodological antecedents; this coupled-transport work not in ledger by ID/title/authors."
+  }
+]

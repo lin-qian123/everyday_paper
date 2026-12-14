@@ -1,0 +1,207 @@
+{
+  "checked_at": "2026-12-15T07:04:56.839479+08:00",
+  "name": "openmc",
+  "requests": [
+    {
+      "kind": "article",
+      "url": "https://arxiv.org/abs/2612.18431",
+      "final_url": "https://arxiv.org/abs/2612.18431",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "bytes": 40278,
+      "pdf_magic": false
+    },
+    {
+      "kind": "pdf",
+      "url": "https://arxiv.org/pdf/2612.18431",
+      "final_url": "https://arxiv.org/pdf/2612.18431",
+      "status": 200,
+      "mime": "application/pdf",
+      "bytes": 360084,
+      "pdf_magic": true,
+      "path": "daily/2026-12-15/pdfs/openmc-2026.pdf",
+      "sha256": "fbc4baf7d953866a04e44f026031e2276fa1b7eded79787c4c046499bc8db29c"
+    }
+  ],
+  "meta": [
+    {
+      "name": "citation_title",
+      "content": "Sensitivity Analysis of Nuclear Heating and Shutdown Dose Rate in OpenMC Neutron-Photon Coupled Transport Simulations"
+    },
+    {
+      "name": "citation_author",
+      "content": "Ebiwonjumi, Bamidele"
+    },
+    {
+      "name": "citation_author",
+      "content": "Peterson, Ethan E."
+    },
+    {
+      "name": "citation_date",
+      "content": "2026/12/11"
+    },
+    {
+      "name": "citation_online_date",
+      "content": "2026/12/11"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "https://arxiv.org/pdf/2612.18431"
+    },
+    {
+      "name": "citation_arxiv_id",
+      "content": "2612.18431"
+    },
+    {
+      "name": "citation_abstract",
+      "content": "Sensitivity analysis capabilities are important applications in fusion reactor designs and engineering workflows where they can help understand the impact of modeling parameter uncertainties in nuclear data and material compositions on critical responses like the tritium breeding ratio (TBR), shutdown dose rates (SDR), nuclear heating, and radiation damage. Uncertainties exists in nuclear data for fusion applications, and the goal of this work is to implemented adjoint- and perturbation theory-based fixed-source and generalized response sensitivity methods within the OpenMC Monte Carlo code for neutron-photon coupled transport simulations. This paper derives the coupled sensitivity analysis methodology. The adjoint-based sensitivity coefficients are verified with direct perturbation estimates for a nuclear heating calculation in the Fusion Neutron Source (FNS) Clean Benchmark Experiment on iron assembly and a SDR calculation in the Frascati Neutron Generator (FNG) ITER dose rate benchmark. The OpenMC sensitivities are found to be in good agreement with reference results."
+    }
+  ],
+  "links": [
+    {
+      "text": "",
+      "url": "https://arxiv.org/IgnoreMe"
+    },
+    {
+      "text": "",
+      "url": "https://arxiv.org/"
+    },
+    {
+      "text": "Search",
+      "url": "https://arxiv.org/search"
+    },
+    {
+      "text": "Submit",
+      "url": "https://arxiv.org/submit"
+    },
+    {
+      "text": "Donate",
+      "url": "https://info.arxiv.org/about/donate.html"
+    },
+    {
+      "text": "Log in",
+      "url": "https://arxiv.org/login"
+    },
+    {
+      "text": "Advanced search",
+      "url": "https://arxiv.org/search/advanced"
+    },
+    {
+      "text": "Bamidele Ebiwonjumi",
+      "url": "https://arxiv.org/search/physics?searchtype=author&query=Ebiwonjumi,+B"
+    },
+    {
+      "text": "Ethan E. Peterson",
+      "url": "https://arxiv.org/search/physics?searchtype=author&query=Peterson,+E+E"
+    },
+    {
+      "text": "View PDF",
+      "url": "/pdf/2612.18431"
+    },
+    {
+      "text": "HTML (experimental)",
+      "url": "https://arxiv.org/html/2612.18431v1"
+    },
+    {
+      "text": "arXiv:2612.18431",
+      "url": "https://arxiv.org/abs/2612.18431"
+    },
+    {
+      "text": "arXiv:2612.18431v1",
+      "url": "https://arxiv.org/abs/2612.18431v1"
+    },
+    {
+      "text": "https://doi.org/10.48550/arXiv.2612.18431",
+      "url": "https://doi.org/10.48550/arXiv.2612.18431"
+    },
+    {
+      "text": "View PDF",
+      "url": "/pdf/2612.18431"
+    },
+    {
+      "text": "HTML (experimental)",
+      "url": "https://arxiv.org/html/2612.18431v1"
+    },
+    {
+      "text": "view license",
+      "url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    {
+      "text": "SciX",
+      "url": "https://scixplorer.org/abs/arXiv:2612.18431"
+    },
+    {
+      "text": "Google Scholar",
+      "url": "https://scholar.google.com/scholar_lookup?arxiv_id=2612.18431"
+    },
+    {
+      "text": "Semantic Scholar",
+      "url": "https://api.semanticscholar.org/arXiv:2612.18431"
+    },
+    {
+      "text": "",
+      "url": "http://www.bibsonomy.org/BibtexHandler?requTask=upload&url=https://arxiv.org/abs/2612.18431&description=Sensitivity Analysis of Nuclear Heating and Shutdown Dose Rate in OpenMC Neutron-Photon Coupled Transport Simulations"
+    },
+    {
+      "text": "",
+      "url": "https://reddit.com/submit?url=https://arxiv.org/abs/2612.18431&title=Sensitivity Analysis of Nuclear Heating and Shutdown Dose Rate in OpenMC Neutron-Photon Coupled Transport Simulations"
+    },
+    {
+      "text": "What is the Explorer?",
+      "url": "https://info.arxiv.org/labs/showcase.html#arxiv-bibliographic-explorer"
+    },
+    {
+      "text": "What is Replicate?",
+      "url": "https://replicate.com/docs/arxiv/about"
+    },
+    {
+      "text": "Learn more about arXivLabs",
+      "url": "https://info.arxiv.org/labs/index.html"
+    },
+    {
+      "text": "What is MathJax?",
+      "url": "https://info.arxiv.org/help/mathjax.html"
+    },
+    {
+      "text": "major funders",
+      "url": "https://info.arxiv.org/about/major_funders.html"
+    },
+    {
+      "text": "member institutions",
+      "url": "https://info.arxiv.org/about/ourmembers.html"
+    },
+    {
+      "text": "About",
+      "url": "https://info.arxiv.org/about"
+    },
+    {
+      "text": "Help",
+      "url": "https://info.arxiv.org/help"
+    },
+    {
+      "text": "Contact",
+      "url": "https://info.arxiv.org/help/contact.html"
+    },
+    {
+      "text": "Subscribe",
+      "url": "https://info.arxiv.org/help/subscribe.html"
+    },
+    {
+      "text": "Copyright",
+      "url": "https://info.arxiv.org/help/license/index.html"
+    },
+    {
+      "text": "Privacy",
+      "url": "https://info.arxiv.org/help/policies/privacy_policy.html"
+    },
+    {
+      "text": "Accessibility",
+      "url": "https://info.arxiv.org/help/web_accessibility.html"
+    },
+    {
+      "text": "Operational Status (opens in new tab)",
+      "url": "https://status.arxiv.org/"
+    }
+  ],
+  "article_text": "[2612.18431] Sensitivity Analysis of Nuclear Heating and Shutdown Dose Rate in OpenMC Neutron-Photon Coupled Transport Simulations Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Physics > Computational Physics arXiv:2612.18431 (physics) [Submitted on 11 Dec 2026] Title: Sensitivity Analysis of Nuclear Heating and Shutdown Dose Rate in OpenMC Neutron-Photon Coupled Transport Simulations Authors: Bamidele Ebiwonjumi , Ethan E. Peterson View a PDF of the paper titled Sensitivity Analysis of Nuclear Heating and Shutdown Dose Rate in OpenMC Neutron-Photon Coupled Transport Simulations, by Bamidele Ebiwonjumi and 1 other authors View PDF HTML (experimental) Abstract: Sensitivity analysis capabilities are important applications in fusion reactor designs and engineering workflows where they can help understand the impact of modeling parameter uncertainties in nuclear data and material compositions on critical responses like the tritium breeding ratio (TBR), shutdown dose rates (SDR), nuclear heating, and radiation damage. Uncertainties exists in nuclear data for fusion applications, and the goal of this work is to implemented adjoint- and perturbation theory-based fixed-source and generalized response sensitivity methods within the OpenMC Monte Carlo code for neutron-photon coupled transport simulations. This paper derives the coupled sensitivity analysis methodology. The adjoint-based sensitivity coefficients are verified with direct perturbation estimates for a nuclear heating calculation in the Fusion Neutron Source (FNS) Clean Benchmark Experiment on iron assembly and a SDR calculation in the Frascati Neutron Generator (FNG) ITER dose rate benchmark. The OpenMC sensitivities are found to be in good agreement with reference results. Subjects: Computational Physics (physics.comp-ph) Cite as: arXiv:2612.18431 [physics.comp-ph] (or arXiv:2612.18431v1 [physics.comp-ph] for this version) https://doi.org/10.48550/arXiv.2612.18431 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Bamidele Ebiwonjumi [ view email ] [v1] Fri, 11 Dec 2026 12:38:46 UTC (70 KB) Full-text links: Access Paper: View a PDF of the paper titled Sensitivity Analysis of Nuclear Heating and Shutdown Dose Rate in OpenMC Neutron-Photon Coupled Transport Simulations, by Bamidele Ebiwonjumi and 1 other authors View PDF HTML (experimental) TeX Source view license Current browse context: physics.comp-ph < prev | next > new | recent | 2026-12 Change to browse by: physics References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? ) We gratefully acknowledge support from our major funders , member institutions , ,\n        and all contributors. About · Help · Contact · Subscribe · Copyright · Privacy · Accessibility · Operational Status (opens in new tab)"
+}

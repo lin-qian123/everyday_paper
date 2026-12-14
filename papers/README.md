@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：637 篇
-- 索引更新时间：2026-12-14
+- 当前入库论文：639 篇
+- 索引更新时间：2026-12-15
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-15 | [Photomultiplier Tube Pulse Discrimination using Machine Learning Methods in ITER Hard X-Ray Monitor System](./10-1007-s10894-026-00619-2/README.md) | Journal of Fusion Energy 46 (2027) 3 | [10.1007/s10894-026-00619-2](https://doi.org/10.1007/s10894-026-00619-2) |
+| 2026-12-15 | [Sensitivity Analysis of Nuclear Heating and Shutdown Dose Rate in OpenMC Neutron-Photon Coupled Transport Simulations](./arxiv-2612-18431/README.md) | arXiv:2612.18431v1 [physics.comp-ph] | [10.48550/arXiv.2612.18431](https://doi.org/10.48550/arXiv.2612.18431) |
 | 2026-12-14 | [Analytical Model of a Stationary Electric Double Layer Under Laser Irradiation of a Target](./10-1134-s1063780x26602166/README.md) | Plasma Physics Reports 52(12) (2026) 1675–1684 | [10.1134/S1063780X26602166](https://doi.org/10.1134/S1063780X26602166) |
 | 2026-12-13 | [Diagnostics of the X-Pinch Plasma Using Time-Resolved X-Ray Spectroscopy](./10-1134-s1063780x26602440/README.md) | Plasma Physics Reports 52(12) (2026) 1685–1694 | [10.1134/S1063780X26602440](https://doi.org/10.1134/S1063780X26602440) |
 | 2026-12-13 | [Electrum gratings for Extreme lasers](./10-1038-s41467-026-80537-1/README.md) | Nature Communications (2026), Article in Press | [10.1038/s41467-026-80537-1](https://doi.org/10.1038/s41467-026-80537-1) |

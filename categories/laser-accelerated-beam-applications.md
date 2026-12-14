@@ -2,11 +2,12 @@
 
 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。
 
-- 当前收录：181 篇
-- 索引更新时间：2026-12-14
+- 当前收录：182 篇
+- 索引更新时间：2026-12-15
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-15 | [Sensitivity Analysis of Nuclear Heating and Shutdown Dose Rate in OpenMC Neutron-Photon Coupled Transport Simulations](../papers/arxiv-2612-18431/README.md) | arXiv:2612.18431v1 [physics.comp-ph] | [笔记](../daily/2026-12-15/notes/ebiwonjumi-2026-openmc-coupled-sensitivity.md) |
 | 2026-12-14 | [Analytical Model of a Stationary Electric Double Layer Under Laser Irradiation of a Target](../papers/10-1134-s1063780x26602166/README.md) | Plasma Physics Reports 52(12) (2026) 1675–1684 | [笔记](../daily/2026-12-14/notes/bychenkov-2026-stationary-double-layer.md) |
 | 2026-12-11 | [Enhanced proton acceleration from microchannel targets via a current-sustained structured sheath](../papers/10-1017-hpl-2026-10217/README.md) | High Power Laser Science and Engineering 14 (2026) e113 | [笔记](../daily/2026-12-11/notes/chintalwad-2026-microchannel-protons.md) |
 | 2026-12-11 | [Multidimensional Pareto mapping of a laser wakefield accelerator using localised self-truncated ionisation injection](../papers/10-1088-1361-6587-aec7fe/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125011 | [笔记](../daily/2026-12-11/notes/vainala-2026-lwfa-pareto.md) |

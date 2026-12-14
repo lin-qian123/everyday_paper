@@ -1,0 +1,69 @@
+{
+  "scope": "Printed Table V static arithmetic only; no MC, code or input rerun",
+  "source": "arXiv2612.18431v1 PDF page20, visual check",
+  "formulas": {
+    "relative_difference": "100*abs(OpenMC-direct)/abs(direct)",
+    "absolute_sigma": "abs(S)*relative_error_percent/100",
+    "combined_sigma": "hypot(sigma_direct,sigma_openmc)"
+  },
+  "caveat": "Independence is a diagnostic assumption; raw batches/covariances unavailable. Not a completed statistical rejection test.",
+  "rows": [
+    {
+      "parameter": "neutron",
+      "direct": -0.2337,
+      "direct_relative_1sigma_percent": 6.93,
+      "openmc": -0.2414,
+      "openmc_relative_1sigma_percent": 5.43,
+      "relative_difference_percent_using_direct_denominator": 3.294822421908435,
+      "independent_combined_absolute_1sigma": 0.020835342411117223,
+      "difference_over_independent_combined_sigma": 0.3695643607897455
+    },
+    {
+      "parameter": "photon",
+      "direct": -0.6236,
+      "direct_relative_1sigma_percent": 4.12,
+      "openmc": -0.7493,
+      "openmc_relative_1sigma_percent": 1.09,
+      "relative_difference_percent_using_direct_denominator": 20.157152020525967,
+      "independent_combined_absolute_1sigma": 0.026959251467711418,
+      "difference_over_independent_combined_sigma": 4.6625923627942125
+    },
+    {
+      "parameter": "total",
+      "direct": -0.8573,
+      "direct_relative_1sigma_percent": 3.57,
+      "openmc": -0.9907,
+      "openmc_relative_1sigma_percent": 1.88,
+      "relative_difference_percent_using_direct_denominator": 15.560480578560606,
+      "independent_combined_absolute_1sigma": 0.035827363125098946,
+      "difference_over_independent_combined_sigma": 3.7234110569121506
+    },
+    {
+      "parameter": "density",
+      "direct": -0.9046,
+      "direct_relative_1sigma_percent": 3.16,
+      "openmc": -0.9907,
+      "openmc_relative_1sigma_percent": 1.88,
+      "relative_difference_percent_using_direct_denominator": 9.518019013928816,
+      "independent_combined_absolute_1sigma": 0.03411772840262376,
+      "difference_over_independent_combined_sigma": 2.523614672815635
+    }
+  ],
+  "FNS_table_I": {
+    "gamma_fraction_of_nuclear_heating_percent": 83.3463366196184,
+    "electron_fraction_of_gamma_heating_percent": 90.85184239639179
+  },
+  "FNG_direct_density_vs_sum_percent_using_density_denominator": 5.228830422286094,
+  "PMT_transmission": {
+    "ND09_percent_from_stated_attenuation": 2.3100000000000023,
+    "ND15_percent_from_stated_attenuation": 0.20000000000000284,
+    "target_optical_chain_percent": [
+      0.05,
+      0.1
+    ],
+    "ND15_to_target_transmission_factor": [
+      2,
+      4
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "issue": "12",
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        1
+      ]
+    ]
+  },
+  "abstract": "<jats:p>Physics-informed neural networks (PINNs) have emerged as promising tools for solving complex partial differential equations. However, inertial confinement fusion (ICF) implosion dynamics represent a uniquely challenging and extreme multi-scale problem, characterized by disparate spatiotemporal regimes and sharp shock discontinuities, which conventionally cause severe spectral bias and gradient pathologies in standard PINNs. In this work, we present an enhanced framework incorporating positional encoding and aleatoric uncertainty-based adaptive loss weighting (PE-AUAW-PINN) to tackle this formidable multi-scale challenge. Positional encoding effectively maps high-frequency multi-scale components into lower-frequency representations, mitigating spectral decay, while the uncertainty-based weighting dynamically balances the extreme disparities—spanning up to twenty orders of magnitude—among different loss components during training. By reconstructing the extreme multi-scale radiation-hydrodynamic fields inherent to ICF from simulation data under governing physical constraints, the proposed PE-AUAW-PINN provides a physics-informed surrogate model for fusion dynamics and offers a mesh-free approximation framework for extreme multi-scale systems. The reconstructed density field further enables a snapshot comparison of isodensity contours with the MULTI-2D reference. These results provide a proof-of-concept demonstration for the ICF case considered here and suggest that the proposed encoding and weighting strategy can in principle be extended to other coupled multi-scale systems with analogous spectral bias and gradient imbalance.</jats:p>",
+  "DOI": "10.1063/5.0348697",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        14
+      ]
+    ],
+    "date-time": "2026-12-14T09:09:28Z",
+    "timestamp": 1797239368000
+  },
+  "title": [
+    "A physics-informed neural network with positional encoding and adaptive weighting for extreme multi-scale inertial confinement fusion implosion modeling"
+  ],
+  "volume": "33",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0009-0007-3857-1094",
+      "given": "Chenlei",
+      "family": "Sun"
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0002-0712-8288",
+      "given": "Rui",
+      "family": "Li"
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0005-8127-6766",
+      "given": "Yangyi",
+      "family": "Lei"
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0482-3365",
+      "given": "Fuyuan",
+      "family": "Wu"
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4290-9330",
+      "given": "Min",
+      "family": "Chen"
+    }
+  ],
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        14
+      ]
+    ]
+  },
+  "container-title": [
+    "Physics of Plasmas"
+  ],
+  "link": [
+    {
+      "URL": "https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/5.0348697/21225889/123903_1_5.0348697.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "syndication"
+    },
+    {
+      "URL": "https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/5.0348697/21225889/123903_1_5.0348697.pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "resource": {
+    "primary": {
+      "URL": "https://pubs.aip.org/pop/article/33/12/123903/3410309/A-physics-informed-neural-network-with-positional"
+    }
+  },
+  "URL": "https://doi.org/10.1063/5.0348697",
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        1
+      ]
+    ]
+  },
+  "article-number": "123903"
+}

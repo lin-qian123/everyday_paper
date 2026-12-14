@@ -1,0 +1,101 @@
+{
+  "issue": "6",
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        12
+      ]
+    ]
+  },
+  "abstract": "<jats:p>Stellarator optimisation is a multi-objective, non-convex problem characterised by a complex objective landscape containing many local minima. The solution resulting from a single optimisation is highly sensitive to factors such as the initial guess, objective weights and the optimisation method employed. However, merely varying these factors does not guarantee that a physically distinct minimum will be found; optimisations often fail to converge to good minima or simply return to the same or very similar local minima despite large-scale parameter scans. This paper presents a novel application of deflation methods to effectively explore this landscape. By modifying the objective function to penalise and ‘deflate’ away already-found solutions, this technique encourages the optimiser towards attractive, distinct new minima while using a single initial guess and optimisation set-up. We provide a primer on deflation for nonlinear systems and non-convex optimisation before applying it to non-axisymmetric equilibrium and stellarator optimisation problems. Key results include the discovery of families of global equilibria with similar core characteristics and the convergence to helical core equilibria without prescient initial guesses. Furthermore, we demonstrate that augmenting stage-one stellarator and stage-two coil optimisation with deflation constraints readily produces multiple high-quality, distinct solutions, establishing the method’s efficacy and ease of use.</jats:p>",
+  "DOI": "10.1017/s0022377826102682",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        14
+      ]
+    ],
+    "date-time": "2026-12-14T07:42:15Z",
+    "timestamp": 1797234135000
+  },
+  "title": [
+    "Deflation techniques for stellarator equilibrium and optimisation"
+  ],
+  "volume": "92",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0003-0736-4360",
+      "given": "Dario Giovanni",
+      "family": "Panici"
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1097-352X",
+      "given": "Byoungchan",
+      "family": "Jang"
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8366-2111",
+      "given": "Rory",
+      "family": "Conlin"
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4557-3529",
+      "given": "Daniel William",
+      "family": "Dudt"
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0002-7747-2834",
+      "given": "Yigit Gunsur",
+      "family": "Elmacioglu"
+    },
+    {
+      "given": "Egemen",
+      "family": "Kolemen"
+    }
+  ],
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        14
+      ]
+    ]
+  },
+  "container-title": [
+    "Journal of Plasma Physics"
+  ],
+  "link": [
+    {
+      "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0022377826102682",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0022377826102682",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "resource": {
+    "primary": {
+      "URL": "https://www.cambridge.org/core/product/identifier/S0022377826102682/type/journal_article"
+    }
+  },
+  "URL": "https://doi.org/10.1017/s0022377826102682",
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        12
+      ]
+    ]
+  },
+  "article-number": "E171"
+}

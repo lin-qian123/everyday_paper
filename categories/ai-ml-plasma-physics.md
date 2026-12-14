@@ -2,11 +2,12 @@
 
 代理模型、Bayesian optimization、神经算子、数据驱动诊断与物理约束机器学习。
 
-- 当前收录：110 篇
-- 索引更新时间：2026-12-14
+- 当前收录：111 篇
+- 索引更新时间：2026-12-15
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-15 | [Photomultiplier Tube Pulse Discrimination using Machine Learning Methods in ITER Hard X-Ray Monitor System](../papers/10-1007-s10894-026-00619-2/README.md) | Journal of Fusion Energy 46 (2027) 3 | [笔记](../daily/2026-12-15/notes/pietrzak-2026-hxrm-pulse-discrimination.md) |
 | 2026-12-11 | [Multidimensional Pareto mapping of a laser wakefield accelerator using localised self-truncated ionisation injection](../papers/10-1088-1361-6587-aec7fe/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125011 | [笔记](../daily/2026-12-11/notes/vainala-2026-lwfa-pareto.md) |
 | 2026-12-09 | [Real-time virtual circuits for plasma shape control via neural network emulators](../papers/10-1088-1361-6587-aec7fc/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125006 | [笔记](../daily/2026-12-09/notes/ross-2026-neural-virtual-circuits.md) |
 | 2026-12-08 | [Deep-Learning based surrogate models for plasma exhaust simulations—SOLPS-NN](../papers/10-1088-1741-4326-aec614/README.md) | Nuclear Fusion 67 (2027) 026035 | [笔记](../daily/2026-12-08/notes/dasbach-2026-solps-nn.md) |

@@ -1,0 +1,101 @@
+{
+  "checked_at": "2026-12-15T07:04:00.829411+08:00",
+  "scope": "Bounded metadata discovery; not exhaustive or fulltext review of all candidates",
+  "crossref": {
+    "dates": [
+      "2026-12-14",
+      "2026-12-15"
+    ],
+    "themes": 10,
+    "max_rows_each": 40,
+    "rows": 375,
+    "unique_dois": 288,
+    "attempts": [
+      {
+        "query": "laser plasma acceleration",
+        "attempts": [
+          429,
+          200
+        ]
+      },
+      {
+        "query": "strong field QED gamma radiation",
+        "attempts": [
+          200
+        ]
+      },
+      {
+        "query": "high energy density inertial confinement fusion",
+        "attempts": [
+          200
+        ]
+      },
+      {
+        "query": "particle in cell plasma simulation",
+        "attempts": [
+          200
+        ]
+      },
+      {
+        "query": "machine learning plasma physics",
+        "attempts": [
+          429,
+          200
+        ]
+      },
+      {
+        "query": "laser electron ion converter bremsstrahlung gamma source",
+        "attempts": [
+          200
+        ]
+      },
+      {
+        "query": "photonuclear neutron isotope",
+        "attempts": [
+          200
+        ]
+      },
+      {
+        "query": "laser beam irradiation radiotherapy shielding",
+        "attempts": [
+          200
+        ]
+      },
+      {
+        "query": "nuclear reaction radiation materials",
+        "attempts": [
+          429,
+          200
+        ]
+      },
+      {
+        "query": "laser plasma target beam diagnostics",
+        "attempts": [
+          200
+        ]
+      }
+    ]
+  },
+  "arxiv": {
+    "categories": [
+      "physics.plasm-ph",
+      "physics.acc-ph",
+      "physics.comp-ph",
+      "physics.optics",
+      "physics.ins-det",
+      "nucl-ex",
+      "nucl-th",
+      "hep-ph",
+      "physics.med-ph",
+      "cond-mat.mtrl-sci",
+      "cs.LG",
+      "physics.app-ph"
+    ],
+    "rows": 655,
+    "unique_ids": 602,
+    "groups": 36,
+    "all_group_counts_match": true,
+    "nonempty_abstracts": 655
+  },
+  "queuewide_retry": false
+}

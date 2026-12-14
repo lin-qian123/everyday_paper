@@ -1,0 +1,40 @@
+{
+  "run_date": "2026-12-15",
+  "checked_at": "2026-12-15T07:11:06.181279+08:00",
+  "status": "ingestion recorded; final verification/publication separately tracked",
+  "completed_before": 637,
+  "completed_after": 639,
+  "new_research": 2,
+  "new_final_vors": 1,
+  "new_preprints": 1,
+  "unchanged_old_completed_objects": 637,
+  "retry_before": 91,
+  "retry_after": 92,
+  "unchanged_old_retry_objects": 91,
+  "queuewide_retry": false,
+  "valid_pdf_count": 2,
+  "total_pdf_pages": 34,
+  "total_pdf_bytes": 2025117,
+  "scientific_reading": "PMT main text14figures3tables; OpenMC main text25equations5figures5tables; reference structure/keylinks only",
+  "source_pages_viewed_as_contacts": 34,
+  "retained_source_pages": 12,
+  "all_retained_pages_individually_viewed": true,
+  "additional_formula_pages_viewed": [
+    5,
+    6
+  ],
+  "mineru_requests": 0,
+  "mineru_status": "Historical2026-11-30 HTTP401/A0211 not retested; local fallback",
+  "author_code_acquired": false,
+  "author_model_or_experiment_rerun": false,
+  "static_arithmetic": "Printed OpenMC TableV differences and independent-error diagnostic; FNS heating fractions; stated PMT transmission only",
+  "branch": "master",
+  "push_target": "origin/master",
+  "preexisting_AGENTS_change_excluded": true,
+  "tests": {
+    "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q",
+    "result": "7 passed",
+    "seconds": 13.33
+  },
+  "index_builder": "Indexed639papers across9categories"
+}

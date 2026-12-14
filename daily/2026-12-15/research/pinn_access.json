@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-12-15T07:04:56.839223+08:00",
+  "name": "pinn",
+  "requests": [
+    {
+      "kind": "article",
+      "url": "https://pubs.aip.org/pop/article/33/12/123903/3410309/A-physics-informed-neural-network-with-positional",
+      "final_url": "https://pubs.aip.org/pop/article/33/12/123903/3410309/A-physics-informed-neural-network-with-positional",
+      "status": 403,
+      "mime": "text/html; charset=UTF-8",
+      "bytes": 5372,
+      "pdf_magic": false
+    },
+    {
+      "kind": "pdf",
+      "url": "https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/5.0348697/21225889/123903_1_5.0348697.pdf",
+      "final_url": "https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/5.0348697/21225889/123903_1_5.0348697.pdf",
+      "status": 403,
+      "mime": "text/html; charset=UTF-8",
+      "bytes": 5325,
+      "pdf_magic": false
+    }
+  ],
+  "meta": [],
+  "links": [],
+  "article_text": "Just a moment... Enable JavaScript and cookies to continue"
+}

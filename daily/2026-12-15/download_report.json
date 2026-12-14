@@ -1,0 +1,75 @@
+[
+  {
+    "name": "pmt",
+    "requests": [
+      {
+        "kind": "article",
+        "url": "https://link.springer.com/article/10.1007/s10894-026-00619-2",
+        "final_url": "https://link.springer.com/article/10.1007/s10894-026-00619-2",
+        "status": 200,
+        "mime": "text/html; charset=utf-8",
+        "bytes": 334833,
+        "pdf_magic": false
+      },
+      {
+        "kind": "pdf",
+        "url": "https://link.springer.com/content/pdf/10.1007/s10894-026-00619-2.pdf",
+        "final_url": "https://link.springer.com/content/pdf/10.1007/s10894-026-00619-2.pdf",
+        "status": 200,
+        "mime": "application/pdf",
+        "bytes": 1665033,
+        "pdf_magic": true,
+        "path": "daily/2026-12-15/pdfs/pmt-2026.pdf",
+        "sha256": "dd95f47be339d57320be28060c0edeffbf0b0cd0327f31f963abdef0462d2d55"
+      }
+    ]
+  },
+  {
+    "name": "openmc",
+    "requests": [
+      {
+        "kind": "article",
+        "url": "https://arxiv.org/abs/2612.18431",
+        "final_url": "https://arxiv.org/abs/2612.18431",
+        "status": 200,
+        "mime": "text/html; charset=utf-8",
+        "bytes": 40278,
+        "pdf_magic": false
+      },
+      {
+        "kind": "pdf",
+        "url": "https://arxiv.org/pdf/2612.18431",
+        "final_url": "https://arxiv.org/pdf/2612.18431",
+        "status": 200,
+        "mime": "application/pdf",
+        "bytes": 360084,
+        "pdf_magic": true,
+        "path": "daily/2026-12-15/pdfs/openmc-2026.pdf",
+        "sha256": "fbc4baf7d953866a04e44f026031e2276fa1b7eded79787c4c046499bc8db29c"
+      }
+    ]
+  },
+  {
+    "name": "pinn",
+    "requests": [
+      {
+        "kind": "article",
+        "url": "https://pubs.aip.org/pop/article/33/12/123903/3410309/A-physics-informed-neural-network-with-positional",
+        "final_url": "https://pubs.aip.org/pop/article/33/12/123903/3410309/A-physics-informed-neural-network-with-positional",
+        "status": 403,
+        "mime": "text/html; charset=UTF-8",
+        "bytes": 5372,
+        "pdf_magic": false
+      },
+      {
+        "kind": "pdf",
+        "url": "https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/5.0348697/21225889/123903_1_5.0348697.pdf",
+        "final_url": "https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/5.0348697/21225889/123903_1_5.0348697.pdf",
+        "status": 403,
+        "mime": "text/html; charset=UTF-8",
+        "bytes": 5325,
+        "pdf_magic": false
+      }
+    ]
+  }
+]

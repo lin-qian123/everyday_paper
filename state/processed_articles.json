@@ -11515,5 +11515,61 @@
     "arxiv_id": null,
     "processed_date": "2026-12-14",
     "pdf_sha256": "825bab5dbc39163f435f3bed947be2c551cfd2b4d0341494260d42fd273add1f"
+  },
+  {
+    "title": "Photomultiplier Tube Pulse Discrimination using Machine Learning Methods in ITER Hard X-Ray Monitor System",
+    "doi": "10.1007/s10894-026-00619-2",
+    "authors": [
+      "P. Pietrzak",
+      "P. Nowak vel Nowakowski",
+      "P. Perek",
+      "D. Makowski"
+    ],
+    "journal": "Journal of Fusion Energy 46 (2027) 3",
+    "publication_date": "2026-12-14",
+    "publication_date_type": "Publisher history explicitly Published and Version of record14December2026; PDF first page online date agrees;2027 volume year separate",
+    "publication_status": "published version of record",
+    "acceptance_date": "2026-12-08",
+    "source_url": "https://doi.org/10.1007/s10894-026-00619-2",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10894-026-00619-2.pdf",
+    "fulltext_version": "publisher final VOR8pages; scientific main text14figures/3tables read",
+    "categories": [
+      "ai-ml-plasma-physics",
+      "experimental-platforms-diagnostics",
+      "magnetic-fusion-and-alpha-particles"
+    ],
+    "pdf_path": "daily/2026-12-15/pdfs/pmt-2026.pdf",
+    "note_path": "daily/2026-12-15/notes/pietrzak-2026-hxrm-pulse-discrimination.md",
+    "arxiv_id": null,
+    "processed_date": "2026-12-15",
+    "pdf_sha256": "dd95f47be339d57320be28060c0edeffbf0b0cd0327f31f963abdef0462d2d55",
+    "normalized_title": "photomultiplier tube pulse discrimination using machine learning methods in iter hard x ray monitor system"
+  },
+  {
+    "title": "Sensitivity Analysis of Nuclear Heating and Shutdown Dose Rate in OpenMC Neutron-Photon Coupled Transport Simulations",
+    "doi": "10.48550/arXiv.2612.18431",
+    "authors": [
+      "Bamidele Ebiwonjumi",
+      "Ethan E. Peterson"
+    ],
+    "journal": "arXiv:2612.18431v1 [physics.comp-ph]",
+    "publication_date": "2026-12-11",
+    "publication_date_type": "Official arXiv v1 submission11December2026 12:38:46UTC; discovered in14December announcement; no journal publication verified",
+    "publication_status": "arXiv preprint v1; journal publication unverified",
+    "source_url": "https://arxiv.org/abs/2612.18431",
+    "pdf_url": "https://arxiv.org/pdf/2612.18431v1",
+    "fulltext_version": "official arXiv v1 26pages; scientific main text5figures/5tables/25equations read",
+    "categories": [
+      "laser-accelerated-beam-applications",
+      "pic-and-plasma-simulation",
+      "magnetic-fusion-and-alpha-particles"
+    ],
+    "pdf_path": "daily/2026-12-15/pdfs/openmc-2026.pdf",
+    "note_path": "daily/2026-12-15/notes/ebiwonjumi-2026-openmc-coupled-sensitivity.md",
+    "arxiv_id": "2612.18431",
+    "arxiv_version": "v1",
+    "processed_date": "2026-12-15",
+    "pdf_sha256": "fbc4baf7d953866a04e44f026031e2276fa1b7eded79787c4c046499bc8db29c",
+    "normalized_title": "sensitivity analysis of nuclear heating and shutdown dose rate in openmc neutron photon coupled transport simulations"
   }
 ]

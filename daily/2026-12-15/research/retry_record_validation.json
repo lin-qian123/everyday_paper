@@ -1,0 +1,26 @@
+{
+  "required_fields": {
+    "doi": true,
+    "title": true,
+    "journal": true,
+    "source_url": true,
+    "pdf_hint_url": true,
+    "output_pdf": true
+  },
+  "command_constructed": [
+    "/Users/yuxiangzhang/anaconda3/envs/python312/bin/python",
+    "/Volumes/PHILIPS/programs/everyday_paper/scripts/safe_pdf_download.py",
+    "--url",
+    "https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/5.0348697/21225889/123903_1_5.0348697.pdf",
+    "--url",
+    "https://pubs.aip.org/pop/article/33/12/123903/3410309/A-physics-informed-neural-network-with-positional",
+    "--doi",
+    "10.1063/5.0348697",
+    "--output",
+    "/Volumes/PHILIPS/programs/everyday_paper/daily/2026-12-15/pdfs/pinn-2026.pdf",
+    "--report-json",
+    "/tmp/not-executed-report.json"
+  ],
+  "executed": false,
+  "queuewide_retry": false
+}
