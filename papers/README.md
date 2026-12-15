@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：639 篇
-- 索引更新时间：2026-12-15
+- 当前入库论文：641 篇
+- 索引更新时间：2026-12-16
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-16 | [Heavy-ion acceleration from nanostructures in the enhanced TNSA regime](./arxiv-2612-19577/README.md) | arXiv:2612.19577v1 [physics.plasm-ph] | [10.48550/arXiv.2612.19577](https://doi.org/10.48550/arXiv.2612.19577) |
+| 2026-12-16 | [A high-power positron converter based on a recirculated liquid metal in-vacuum target](./10-1140-epjp-s13360-026-08548-x/README.md) | The European Physical Journal Plus 141 (2026) 1357 | [10.1140/epjp/s13360-026-08548-x](https://doi.org/10.1140/epjp/s13360-026-08548-x) |
 | 2026-12-15 | [Photomultiplier Tube Pulse Discrimination using Machine Learning Methods in ITER Hard X-Ray Monitor System](./10-1007-s10894-026-00619-2/README.md) | Journal of Fusion Energy 46 (2027) 3 | [10.1007/s10894-026-00619-2](https://doi.org/10.1007/s10894-026-00619-2) |
 | 2026-12-15 | [Sensitivity Analysis of Nuclear Heating and Shutdown Dose Rate in OpenMC Neutron-Photon Coupled Transport Simulations](./arxiv-2612-18431/README.md) | arXiv:2612.18431v1 [physics.comp-ph] | [10.48550/arXiv.2612.18431](https://doi.org/10.48550/arXiv.2612.18431) |
 | 2026-12-14 | [Analytical Model of a Stationary Electric Double Layer Under Laser Irradiation of a Target](./10-1134-s1063780x26602166/README.md) | Plasma Physics Reports 52(12) (2026) 1675–1684 | [10.1134/S1063780X26602166](https://doi.org/10.1134/S1063780X26602166) |
@@ -246,9 +248,9 @@
 | 2026-10-02 | [FIREWALL: A surrogate model for the rapid assessment of tokamak wall loading and melting by runaway electrons](./arxiv-2609-40132/README.md) | arXiv preprint | [10.48550/arXiv.2609.40132](https://doi.org/10.48550/arXiv.2609.40132) |
 | 2026-10-02 | [Phase-Space Non-Integrability of Alpha Particles in Near-Omnigeneous Stellarators](./arxiv-2609-39376/README.md) | arXiv preprint (under consideration for Journal of Plasma Physics) | [10.48550/arXiv.2609.39376](https://doi.org/10.48550/arXiv.2609.39376) |
 | 2026-10-02 | [Damping dynamics of the centroid oscillation of a relativistic laser pulse in a plasma channel](./10-1103-79h1-q62n/README.md) | Physical Review Applied Accepted Paper (local full text: corresponding arXiv:2605.03918v1 author preprint; not VOR) | [10.1103/79h1-q62n](https://doi.org/10.1103/79h1-q62n) |
+| 2026-10-01 | [Laser-Polarization Dependence of Betatron X-Ray Production and Angular Collection in Laser-Wakefield Acceleration](./10-1140-epjp-s13360-026-08498-4/README.md) | The European Physical Journal Plus141(2026)1377 | [10.1140/epjp/s13360-026-08498-4](https://doi.org/10.1140/epjp/s13360-026-08498-4) |
 | 2026-10-01 | [Experimental demonstration of broadband-laser suppression of cross-beam energy transfer](./arxiv-2609-36528/README.md) | arXiv preprint | [10.48550/arXiv.2609.36528](https://doi.org/10.48550/arXiv.2609.36528) |
 | 2026-10-01 | [Electron Rephasing in a Truncated Tunable Plasma Channel](./arxiv-2609-36964/README.md) | arXiv preprint | [10.48550/arXiv.2609.36964](https://doi.org/10.48550/arXiv.2609.36964) |
-| 2026-10-01 | [Laser-Polarization Dependence of Betatron X-Ray Production and Angular Collection in Laser-Wakefield Acceleration](./arxiv-2609-37228/README.md) | arXiv preprint | [10.48550/arXiv.2609.37228](https://doi.org/10.48550/arXiv.2609.37228) |
 | 2026-10-01 | [Diffusion prior for KSTAR equilibrium reconstruction under sensor dropout](./arxiv-2609-36536/README.md) | arXiv preprint | [10.48550/arXiv.2609.36536](https://doi.org/10.48550/arXiv.2609.36536) |
 | 2026-10-01 | [A portable neutron scatter camera with isotropic sensitivity](./arxiv-2609-36342/README.md) | arXiv preprint | [10.48550/arXiv.2609.36342](https://doi.org/10.48550/arXiv.2609.36342) |
 | 2026-09-30 | [A high-flux electron detection system to measure non-linear Compton scattering at LUXE](./arxiv-2609-35519/README.md) | arXiv preprint | [10.48550/arXiv.2609.35519](https://doi.org/10.48550/arXiv.2609.35519) |
@@ -368,9 +370,9 @@
 | 2026-08-21 | [Comparative study of nonperturbative electron-positron pair production by intense laser fields colliding with either bremsstrahlung gamma-rays or relativistic ions](./arxiv-2608-18718/README.md) | arXiv preprint | [10.48550/arXiv.2608.18718](https://doi.org/10.48550/arXiv.2608.18718) |
 | 2026-08-21 | [Bright dual-pulse betatron X-ray generation from a laser wakefield accelerator](./arxiv-2608-17555/README.md) | arXiv preprint | [10.48550/arXiv.2608.17555](https://doi.org/10.48550/arXiv.2608.17555) |
 | 2026-08-21 | [Relative and absolute dosimetric commissioning of the ELIMAIA--ELIMED laser-driven proton beamline at 23.45 MeV](./arxiv-2608-15272/README.md) | arXiv preprint | [10.48550/arXiv.2608.15272](https://doi.org/10.48550/arXiv.2608.15272) |
+| 2026-08-20 | [Bayesian Optimization of Molybdenum-99 Production by Laser Wakefield Acceleration Using Coupled PIC and Monte Carlo Simulations](./10-1063-5-0357156/README.md) | Physics of Plasmas33(12)123106 | [10.1063/5.0357156](https://doi.org/10.1063/5.0357156) |
 | 2026-08-20 | [Field deployment of a laser wakefield accelerator for on-site application](./arxiv-2608-17554/README.md) | arXiv preprint | [10.48550/arXiv.2608.17554](https://doi.org/10.48550/arXiv.2608.17554) |
 | 2026-08-20 | [Tunable high-charge relativistic electron beams via direct laser acceleration in hohlraum-preheated foam targets](./arxiv-2608-17772/README.md) | arXiv preprint | [10.48550/arXiv.2608.17772](https://doi.org/10.48550/arXiv.2608.17772) |
-| 2026-08-20 | [Bayesian Optimization of Molybdenum-99 Production by Laser Wakefield Acceleration Using Coupled PIC and Monte Carlo Simulations](./arxiv-2608-17119/README.md) | arXiv preprint | [10.48550/arXiv.2608.17119](https://doi.org/10.48550/arXiv.2608.17119) |
 | 2026-08-19 | [Microcoulomb-level electron beam and multi-Joule hard X-rays driven by a high-efficiency laser-plasma accelerator](./arxiv-2608-16459/README.md) | arXiv preprint | [10.48550/arXiv.2608.16459](https://doi.org/10.48550/arXiv.2608.16459) |
 | 2026-08-18 | [Limitations of post accelerating ion beams using the snowplow field in a near-critical density target](./arxiv-2608-14521/README.md) | arXiv preprint | [10.48550/arXiv.2608.14521](https://doi.org/10.48550/arXiv.2608.14521) |
 | 2026-08-17 | [Ultrafast Tracking of the Spallation Layer in Bulk Gold, Aluminum, and Steel](./arxiv-2608-13198/README.md) | arXiv preprint | [10.48550/arXiv.2608.13198](https://doi.org/10.48550/arXiv.2608.13198) |

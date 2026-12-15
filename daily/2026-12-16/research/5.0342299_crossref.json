@@ -1,0 +1,207 @@
+{
+  "issue": "12",
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        1
+      ]
+    ]
+  },
+  "abstract": "<jats:p>The spin dynamics of phase-locked acceleration electrons were investigated for the case triggered by ultra-intense laser irradiation on a solid target using the Thomas–Bargmann–Michel–Telegdi equation. In the acceleration stage, the electron spin rotated around the laser magnetic field first, then its precession frequency decreased when the electron velocity was nearly the speed of light in vacuum. After that, the electron spin rotates in the reverse direction dominated by the longitudinal electric field, which caused the net effect of the laser to appear to be minor. Besides, considering the electrons can be accelerated with similar initial parameters, the depolarization process of phase-locked electron beam is relatively limited. Under the assumption of an initially 100% spin-polarized electron beam, an electron beam with kinetic energy Ek&amp;gt;8.6 GeV and 81.66% of polarization can be achieved by employing a linearly polarized laser with a0 = 100. This study provides a solid foundation for future work on polarized electron acceleration via the phase-locked mechanism.</jats:p>",
+  "DOI": "10.1063/5.0342299",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        15
+      ]
+    ],
+    "date-time": "2026-12-15T12:18:04Z",
+    "timestamp": 1797337084000
+  },
+  "title": [
+    "Electron spin depolarization during phase-locked acceleration triggered by laser–solid interaction"
+  ],
+  "volume": "33",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0009-0004-3779-928X",
+      "authenticated-orcid": false,
+      "given": "H. C.",
+      "family": "Zhu",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "School of Physical Sciences, University of Science and Technology of China 1 , Hefei 230026,",
+          "place": [
+            "China"
+          ]
+        },
+        {
+          "name": "State Key Laboratory of Ultra-intense Laser Science and Technology, Shanghai Institute of Optics and Fine Mechanics, Chinese Academy of Sciences 2 , Shanghai 201800,",
+          "place": [
+            "China"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-7710-9800",
+      "authenticated-orcid": false,
+      "given": "X. F.",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "State Key Laboratory of Ultra-intense Laser Science and Technology, Shanghai Institute of Optics and Fine Mechanics, Chinese Academy of Sciences 2 , Shanghai 201800,",
+          "place": [
+            "China"
+          ]
+        },
+        {
+          "name": "University of Chinese Academy of Sciences 3 , Beijing 100049,",
+          "place": [
+            "China"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0267-9494",
+      "authenticated-orcid": false,
+      "given": "C. L.",
+      "family": "Zhou",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "State Key Laboratory of Ultra-intense Laser Science and Technology, Shanghai Institute of Optics and Fine Mechanics, Chinese Academy of Sciences 2 , Shanghai 201800,",
+          "place": [
+            "China"
+          ]
+        },
+        {
+          "name": "University of Chinese Academy of Sciences 3 , Beijing 100049,",
+          "place": [
+            "China"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6955-5619",
+      "authenticated-orcid": false,
+      "given": "Y.",
+      "family": "Tian",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "State Key Laboratory of Ultra-intense Laser Science and Technology, Shanghai Institute of Optics and Fine Mechanics, Chinese Academy of Sciences 2 , Shanghai 201800,",
+          "place": [
+            "China"
+          ]
+        },
+        {
+          "name": "University of Chinese Academy of Sciences 3 , Beijing 100049,",
+          "place": [
+            "China"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "R. X.",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "State Key Laboratory of Ultra-intense Laser Science and Technology, Shanghai Institute of Optics and Fine Mechanics, Chinese Academy of Sciences 2 , Shanghai 201800,",
+          "place": [
+            "China"
+          ]
+        },
+        {
+          "name": "School of Physical Science and Technology, ShanghaiTech University 4 , Shanghai 201210,",
+          "place": [
+            "China"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        15
+      ]
+    ]
+  },
+  "container-title": [
+    "Physics of Plasmas"
+  ],
+  "link": [
+    {
+      "URL": "https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/5.0342299/21227746/123105_1_5.0342299.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "syndication"
+    },
+    {
+      "URL": "https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/5.0342299/21227746/123105_1_5.0342299.pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "resource": {
+    "primary": {
+      "URL": "https://pubs.aip.org/pop/article/33/12/123105/3410442/Electron-spin-depolarization-during-phase-locked"
+    }
+  },
+  "URL": "https://doi.org/10.1063/5.0342299",
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        1
+      ]
+    ]
+  },
+  "article-number": "123105"
+}

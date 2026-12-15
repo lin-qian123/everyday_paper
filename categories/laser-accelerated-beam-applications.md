@@ -2,11 +2,13 @@
 
 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。
 
-- 当前收录：182 篇
-- 索引更新时间：2026-12-15
+- 当前收录：184 篇
+- 索引更新时间：2026-12-16
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-16 | [Heavy-ion acceleration from nanostructures in the enhanced TNSA regime](../papers/arxiv-2612-19577/README.md) | arXiv:2612.19577v1 [physics.plasm-ph] | [笔记](../daily/2026-12-16/notes/rajawat-2026-nanostructure-heavy-ion.md) |
+| 2026-12-16 | [A high-power positron converter based on a recirculated liquid metal in-vacuum target](../papers/10-1140-epjp-s13360-026-08548-x/README.md) | The European Physical Journal Plus 141 (2026) 1357 | [笔记](../daily/2026-12-16/notes/kostroun-2026-liquid-metal-converter.md) |
 | 2026-12-15 | [Sensitivity Analysis of Nuclear Heating and Shutdown Dose Rate in OpenMC Neutron-Photon Coupled Transport Simulations](../papers/arxiv-2612-18431/README.md) | arXiv:2612.18431v1 [physics.comp-ph] | [笔记](../daily/2026-12-15/notes/ebiwonjumi-2026-openmc-coupled-sensitivity.md) |
 | 2026-12-14 | [Analytical Model of a Stationary Electric Double Layer Under Laser Irradiation of a Target](../papers/10-1134-s1063780x26602166/README.md) | Plasma Physics Reports 52(12) (2026) 1675–1684 | [笔记](../daily/2026-12-14/notes/bychenkov-2026-stationary-double-layer.md) |
 | 2026-12-11 | [Enhanced proton acceleration from microchannel targets via a current-sustained structured sheath](../papers/10-1017-hpl-2026-10217/README.md) | High Power Laser Science and Engineering 14 (2026) e113 | [笔记](../daily/2026-12-11/notes/chintalwad-2026-microchannel-protons.md) |
@@ -98,7 +100,7 @@
 | 2026-10-04 | [New measurement of the 197Au(n, γ) cross section at the CSNS Back-n white neutron facility](../papers/10-1007-s41365-026-02072-4/README.md) | Nuclear Science and Techniques (formal version of record) | [笔记](../daily/2026-10-04/notes/Cui et al. - 2026 - Au197 neutron capture cross section.md) |
 | 2026-10-03 | [Thick-target Yield of 65Cu(α,n)68Ga Near Threshold and Implications for Nuclear Medicine, Deep Underground Detector Backgrounds, and Nucleosynthesis](../papers/arxiv-2610-01719/README.md) | Accepted to Applied Radiation and Isotopes (local full text: arXiv accepted manuscript; not VOR) | [笔记](../daily/2026-10-03/notes/Meisel et al. - 2026 - Cu65 alpha n Ga68 thick target yield.md) |
 | 2026-10-02 | [Compact ultrafast intense LWFA-driven crystal-based source of γ-radiation, positrons and neutrons](../papers/arxiv-2609-40005/README.md) | arXiv preprint | [笔记](../daily/2026-10-02/notes/Sytov et al. - 2026 - LWFA crystal gamma positron neutron source.md) |
-| 2026-10-01 | [Laser-Polarization Dependence of Betatron X-Ray Production and Angular Collection in Laser-Wakefield Acceleration](../papers/arxiv-2609-37228/README.md) | arXiv preprint | [笔记](../daily/2026-10-01/notes/Berceanu et al. - 2026 - Polarization dependent betatron x rays.md) |
+| 2026-10-01 | [Laser-Polarization Dependence of Betatron X-Ray Production and Angular Collection in Laser-Wakefield Acceleration](../papers/10-1140-epjp-s13360-026-08498-4/README.md) | The European Physical Journal Plus141(2026)1377 | [笔记](../daily/2026-10-01/notes/Berceanu et al. - 2026 - Polarization dependent betatron x rays.md) |
 | 2026-09-30 | [Generating Vector-Vortex gamma Photons by Nonlinear Compton Scattering](../papers/arxiv-2609-35208/README.md) | arXiv preprint | [笔记](../daily/2026-09-30/notes/Ren et al. - 2026 - Vector-vortex gamma photons.md) |
 | 2026-09-30 | [Electrons with Anomalous Energy Generated in Vacuum Diodes with Different Pulse Duration](../papers/arxiv-2609-34350/README.md) | arXiv preprint | [笔记](../daily/2026-09-30/notes/Kozhevnikov et al. - 2026 - Anomalous-energy electrons in vacuum diodes.md) |
 | 2026-09-29 | [Photoneutron cross section of 209Bi in the giant dipole resonance region measured with quasimonoenergetic gamma rays at the Shanghai Laser Electron Gamma Source](../papers/10-1103-rm6z-cgrb/README.md) | Physical Review C | [笔记](../daily/2026-09-29/notes/Wang et al. - 2026 - Bi-209 photoneutron cross sections at SLEGS.md) |
@@ -133,9 +135,9 @@
 | 2026-08-26 | [Helical jets driven by a ring of laser irradiation](../papers/arxiv-2608-23466/README.md) | arXiv preprint | [笔记](../daily/2026-08-26/notes/Orr et al. - 2026 - Helical laser driven jets.md) |
 | 2026-08-21 | [Comparative study of nonperturbative electron-positron pair production by intense laser fields colliding with either bremsstrahlung gamma-rays or relativistic ions](../papers/arxiv-2608-18718/README.md) | arXiv preprint | [笔记](../daily/2026-08-21/notes/Remme et al. - 2026 - Nonperturbative pair production comparison.md) |
 | 2026-08-21 | [Relative and absolute dosimetric commissioning of the ELIMAIA--ELIMED laser-driven proton beamline at 23.45 MeV](../papers/arxiv-2608-15272/README.md) | arXiv preprint | [笔记](../daily/2026-08-21/notes/Cirrone et al. - 2026 - ELIMAIA ELIMED dosimetry.md) |
+| 2026-08-20 | [Bayesian Optimization of Molybdenum-99 Production by Laser Wakefield Acceleration Using Coupled PIC and Monte Carlo Simulations](../papers/10-1063-5-0357156/README.md) | Physics of Plasmas33(12)123106 | [笔记](../daily/2026-08-20/notes/Nunes et al. - 2026 - Mo-99 production laser wakefield.md) |
 | 2026-08-20 | [Field deployment of a laser wakefield accelerator for on-site application](../papers/arxiv-2608-17554/README.md) | arXiv preprint | [笔记](../daily/2026-08-20/notes/Guo et al. - 2026 - Field deployment laser wakefield accelerator.md) |
 | 2026-08-20 | [Tunable high-charge relativistic electron beams via direct laser acceleration in hohlraum-preheated foam targets](../papers/arxiv-2608-17772/README.md) | arXiv preprint | [笔记](../daily/2026-08-20/notes/Wang et al. - 2026 - Tunable high-charge DLA electron beams.md) |
-| 2026-08-20 | [Bayesian Optimization of Molybdenum-99 Production by Laser Wakefield Acceleration Using Coupled PIC and Monte Carlo Simulations](../papers/arxiv-2608-17119/README.md) | arXiv preprint | [笔记](../daily/2026-08-20/notes/Nunes et al. - 2026 - Mo-99 production laser wakefield.md) |
 | 2026-08-19 | [Microcoulomb-level electron beam and multi-Joule hard X-rays driven by a high-efficiency laser-plasma accelerator](../papers/arxiv-2608-16459/README.md) | arXiv preprint | [笔记](../daily/2026-08-19/notes/Mahieu et al. - 2026 - Microcoulomb electron beam hard X-rays.md) |
 | 2026-08-18 | [Limitations of post accelerating ion beams using the snowplow field in a near-critical density target](../papers/arxiv-2608-14521/README.md) | arXiv preprint | [笔记](../daily/2026-08-18/notes/Terzani et al. - 2026 - Limitations post accelerating ion beams snowplow.md) |
 | 2026-08-14 | [Measurements of Laser-Driven Plasma Expansion into Hohlraum-Relevant Background Gas](../papers/arxiv-2608-11664/README.md) | arXiv preprint | [笔记](../daily/2026-08-14/notes/Hilsabeck et al. - 2026 - Laser driven plasma expansion hohlraum gas.md) |

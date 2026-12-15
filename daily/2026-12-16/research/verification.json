@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-12-16T07:14:20.660366+08:00",
+  "base_head": "ca8f17d1b4b15afedd05eee7b35628f37adb8366",
+  "completed": 641,
+  "old_completed_unchanged": 637,
+  "old_completed_updated": 2,
+  "new_completed": 2,
+  "fresh_NFKC_titles_unique": 641,
+  "primary_and_explicit_same_work_identifiers_unique": 684,
+  "retry_file_byteexact": true,
+  "retry_count": 92,
+  "AGENTS_original_sha_preserved": true,
+  "changed_or_untracked_nonignored_files": 76,
+  "markdown_files": 26,
+  "json_files_parsed": 30,
+  "AST_local_links_valid": 2944,
+  "math_nodes": 53,
+  "preexisting_bare_space_destinations_preserved": 1134,
+  "new_bare_space_destinations": 0,
+  "link_scope": "AST-recognized local links checked; preexisting bare-space destinations separately compared to base, not claimed parsed by AST",
+  "new_pdf_pages": 28,
+  "retained_images_source_pixels_SHA_match": 18,
+  "old_notes_original_bytes_prefix_preserved": true,
+  "tests": {
+    "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q",
+    "result": "7 passed",
+    "seconds": 1.36
+  },
+  "publication": "Not asserted by this report; commit/push and remote parity checked after commit",
+  "verification_report_self_included": true
+}

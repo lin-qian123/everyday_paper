@@ -1,0 +1,180 @@
+{
+  "issue": "12",
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        1
+      ]
+    ]
+  },
+  "abstract": "<jats:p>This work applies Bayesian optimization to a loop composed of particle-in-cell (PIC) simulations of laser electron acceleration and Monte Carlo (MC) simulations of bremsstrahlung-induced nuclear reactions, to maximize the production of molybdenum-99, the precursor of the most used radiopharmaceutical in nuclear medicine, and metastable technetium-99. PIC and MC simulations are computationally intensive, and besides reducing the time spent, the Bayesian optimization coupling both simulations resulted in an improvement of an order of magnitude in the 99Mo yield over a previous work, in which the output of an optimization loop based solely on PIC simulations was used a posteriori to estimate 99Mo production through a MC simulation.</jats:p>",
+  "DOI": "10.1063/5.0357156",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        15
+      ]
+    ],
+    "date-time": "2026-12-15T12:24:00Z",
+    "timestamp": 1797337440000
+  },
+  "title": [
+    "Bayesian optimization of molybdenum-99 production by laser wakefield acceleration using coupled PIC and Monte Carlo simulations"
+  ],
+  "volume": "33",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-6938-1097",
+      "authenticated-orcid": false,
+      "given": "B. S.",
+      "family": "Nunes",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Instituto de Pesquisas Energéticas e Nucleares IPEN-CNEN 1 , São Paulo 05508-000,",
+          "place": [
+            "Brazil"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0092-9357",
+      "authenticated-orcid": false,
+      "suffix": "Jr.",
+      "given": "N. D.",
+      "family": "Vieira",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Instituto de Pesquisas Energéticas e Nucleares IPEN-CNEN 1 , São Paulo 05508-000,",
+          "place": [
+            "Brazil"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3936-3629",
+      "authenticated-orcid": false,
+      "given": "M. S.",
+      "family": "Alva-Sánchez",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Graduate Program in Information Technology and Healthcare Management, Federal University of Health Sciences of Porto Alegre (UFCSPA) 2 , Porto Alegre 90050-170,",
+          "place": [
+            "Brazil"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1992-7116",
+      "authenticated-orcid": false,
+      "given": "A.",
+      "family": "Bonatto",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Graduate Program in Information Technology and Healthcare Management, Federal University of Health Sciences of Porto Alegre (UFCSPA) 2 , Porto Alegre 90050-170,",
+          "place": [
+            "Brazil"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-7762-8961",
+      "authenticated-orcid": false,
+      "given": "R. E.",
+      "family": "Samad",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Instituto de Pesquisas Energéticas e Nucleares IPEN-CNEN 1 , São Paulo 05508-000,",
+          "place": [
+            "Brazil"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        15
+      ]
+    ]
+  },
+  "container-title": [
+    "Physics of Plasmas"
+  ],
+  "link": [
+    {
+      "URL": "https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/5.0357156/21228014/123106_1_5.0357156.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "syndication"
+    },
+    {
+      "URL": "https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/5.0357156/21228014/123106_1_5.0357156.pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "resource": {
+    "primary": {
+      "URL": "https://pubs.aip.org/pop/article/33/12/123106/3410461/Bayesian-optimization-of-molybdenum-99-production"
+    }
+  },
+  "URL": "https://doi.org/10.1063/5.0357156",
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        1
+      ]
+    ]
+  },
+  "article-number": "123106"
+}

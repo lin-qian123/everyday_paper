@@ -1,0 +1,46 @@
+{
+  "scope": "Printed table and equation arithmetic only; no physical rerun",
+  "heavy": {
+    "Si12_NT6_over_SiSiO2_PSL": 57.608695652173914,
+    "Si12_NT6_over_bareSiO2_PSL": 18.27586206896552,
+    "Si12_NT6_over_rotated06_PSL": 72.6027397260274,
+    "Si12_NT6_over_rotated12_PSL": 64.63414634146342,
+    "Si9_grating06_over_pillar06": 1.1688311688311688,
+    "printed_peak_ratios": [
+      6.111111111111112,
+      3.1818181818181817,
+      8.75
+    ],
+    "Si74_4_over_A28_MeVu": 2.6571428571428575,
+    "C40_over_A12_MeVu": 3.3333333333333335,
+    "pond_temperature_a10_MeV": 3.138263478485546,
+    "fade_to30min": {
+      "5": 0.7199847969346971,
+      "10": 0.7894088054053706,
+      "20": 0.9092090748268259
+    },
+    "printed_Lx_um": 18,
+    "coordinate_range_length_um": 22,
+    "figure9_calibration_labels_MeV": [
+      0.6,
+      0.97,
+      1.43,
+      2.08
+    ]
+  },
+  "liquid": {
+    "thickness_relative_std": 0.01798107255520505,
+    "LDV_relative_std": 0.041550387596899226,
+    "beam_power_W_at_10MeV_10mA": 100000,
+    "deposited_fraction": 0.41827,
+    "peak_T_K_from_fig15": 687.6,
+    "prototype_heat_exchanger_W": 16000,
+    "fig15_heat_to_exchanger_rating": 2.6141875,
+    "velocity_expected_m_s": 13.34,
+    "geometry_ratio_fig4": 4.0,
+    "temperature_colourbar_fig13_K_approx": [
+      293,
+      344
+    ]
+  }
+}

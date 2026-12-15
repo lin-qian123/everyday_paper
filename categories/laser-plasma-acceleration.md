@@ -2,11 +2,12 @@
 
 LWFA、PWFA、wakefield、电子束品质、注入、去相位、波导与高梯度加速。
 
-- 当前收录：203 篇
-- 索引更新时间：2026-12-15
+- 当前收录：204 篇
+- 索引更新时间：2026-12-16
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-16 | [Heavy-ion acceleration from nanostructures in the enhanced TNSA regime](../papers/arxiv-2612-19577/README.md) | arXiv:2612.19577v1 [physics.plasm-ph] | [笔记](../daily/2026-12-16/notes/rajawat-2026-nanostructure-heavy-ion.md) |
 | 2026-12-14 | [Analytical Model of a Stationary Electric Double Layer Under Laser Irradiation of a Target](../papers/10-1134-s1063780x26602166/README.md) | Plasma Physics Reports 52(12) (2026) 1675–1684 | [笔记](../daily/2026-12-14/notes/bychenkov-2026-stationary-double-layer.md) |
 | 2026-12-11 | [Enhanced proton acceleration from microchannel targets via a current-sustained structured sheath](../papers/10-1017-hpl-2026-10217/README.md) | High Power Laser Science and Engineering 14 (2026) e113 | [笔记](../daily/2026-12-11/notes/chintalwad-2026-microchannel-protons.md) |
 | 2026-12-11 | [Multidimensional Pareto mapping of a laser wakefield accelerator using localised self-truncated ionisation injection](../papers/10-1088-1361-6587-aec7fe/README.md) | Plasma Physics and Controlled Fusion 68 (2026) 125011 | [笔记](../daily/2026-12-11/notes/vainala-2026-lwfa-pareto.md) |
@@ -81,9 +82,9 @@ LWFA、PWFA、wakefield、电子束品质、注入、去相位、波导与高梯
 | 2026-10-03 | [Quantitative schlieren imaging of a laser-ionized plasma channel in atomic vapor using symbolic regression](../papers/arxiv-2610-01485/README.md) | arXiv preprint | [笔记](../daily/2026-10-03/notes/Demeter - 2026 - AWAKE plasma channel schlieren symbolic regression.md) |
 | 2026-10-02 | [Compact ultrafast intense LWFA-driven crystal-based source of γ-radiation, positrons and neutrons](../papers/arxiv-2609-40005/README.md) | arXiv preprint | [笔记](../daily/2026-10-02/notes/Sytov et al. - 2026 - LWFA crystal gamma positron neutron source.md) |
 | 2026-10-02 | [Damping dynamics of the centroid oscillation of a relativistic laser pulse in a plasma channel](../papers/10-1103-79h1-q62n/README.md) | Physical Review Applied Accepted Paper (local full text: corresponding arXiv:2605.03918v1 author preprint; not VOR) | [笔记](../daily/2026-10-02/notes/Xia et al. - 2026 - Laser centroid oscillation damping.md) |
+| 2026-10-01 | [Laser-Polarization Dependence of Betatron X-Ray Production and Angular Collection in Laser-Wakefield Acceleration](../papers/10-1140-epjp-s13360-026-08498-4/README.md) | The European Physical Journal Plus141(2026)1377 | [笔记](../daily/2026-10-01/notes/Berceanu et al. - 2026 - Polarization dependent betatron x rays.md) |
 | 2026-10-01 | [Experimental demonstration of broadband-laser suppression of cross-beam energy transfer](../papers/arxiv-2609-36528/README.md) | arXiv preprint | [笔记](../daily/2026-10-01/notes/Xu et al. - 2026 - Broadband laser CBET suppression.md) |
 | 2026-10-01 | [Electron Rephasing in a Truncated Tunable Plasma Channel](../papers/arxiv-2609-36964/README.md) | arXiv preprint | [笔记](../daily/2026-10-01/notes/Mohanty et al. - 2026 - Electron rephasing in plasma channel.md) |
-| 2026-10-01 | [Laser-Polarization Dependence of Betatron X-Ray Production and Angular Collection in Laser-Wakefield Acceleration](../papers/arxiv-2609-37228/README.md) | arXiv preprint | [笔记](../daily/2026-10-01/notes/Berceanu et al. - 2026 - Polarization dependent betatron x rays.md) |
 | 2026-09-26 | [Imaging with GeV muons produced via laser-wakefield-accelerated electrons](../papers/arxiv-2609-28788/README.md) | arXiv preprint | [笔记](../daily/2026-09-26/notes/Dobre et al. - 2026 - Laser-driven GeV muon imaging.md) |
 | 2026-09-25 | [Experimental tuning of electron energy gain via laser focus shift in a laser-driven plasma wakefield accelerator](../papers/10-1088-2058-6272-aeabfd/README.md) | Plasma Science and Technology | [笔记](../daily/2026-09-25/notes/Chang et al. - 2026 - Plasma telescope LWFA focus tuning.md) |
 | 2026-09-25 | [High-energy high-density attosecond electron bunch from short-wavelength laser–nanofoil interaction](../papers/10-1364-oe-612056/README.md) | Optics Express | [笔记](../daily/2026-09-25/notes/Li et al. - 2026 - Attosecond electron bunch from laser nanofoil.md) |
@@ -116,9 +117,9 @@ LWFA、PWFA、wakefield、电子束品质、注入、去相位、波导与高梯
 | 2026-08-26 | [Wavefront-Guided Electron Injection for Direct Laser Acceleration in Relativistic Laser-Driven Plasma Channel](../papers/arxiv-2608-22211/README.md) | arXiv preprint | [笔记](../daily/2026-08-26/notes/Wang et al. - 2026 - Wavefront guided DLA injection.md) |
 | 2026-08-24 | [Electron energy gain in a dielectric laser accelerator as a function of the base angle of a triangular grating structure](../papers/arxiv-2608-20027/README.md) | arXiv preprint | [笔记](../daily/2026-08-24/notes/Svystunov et al. - 2026 - Dielectric laser accelerator triangular grating.md) |
 | 2026-08-21 | [Bright dual-pulse betatron X-ray generation from a laser wakefield accelerator](../papers/arxiv-2608-17555/README.md) | arXiv preprint | [笔记](../daily/2026-08-21/notes/Guo et al. - 2026 - Bright dual-pulse betatron X-rays.md) |
+| 2026-08-20 | [Bayesian Optimization of Molybdenum-99 Production by Laser Wakefield Acceleration Using Coupled PIC and Monte Carlo Simulations](../papers/10-1063-5-0357156/README.md) | Physics of Plasmas33(12)123106 | [笔记](../daily/2026-08-20/notes/Nunes et al. - 2026 - Mo-99 production laser wakefield.md) |
 | 2026-08-20 | [Field deployment of a laser wakefield accelerator for on-site application](../papers/arxiv-2608-17554/README.md) | arXiv preprint | [笔记](../daily/2026-08-20/notes/Guo et al. - 2026 - Field deployment laser wakefield accelerator.md) |
 | 2026-08-20 | [Tunable high-charge relativistic electron beams via direct laser acceleration in hohlraum-preheated foam targets](../papers/arxiv-2608-17772/README.md) | arXiv preprint | [笔记](../daily/2026-08-20/notes/Wang et al. - 2026 - Tunable high-charge DLA electron beams.md) |
-| 2026-08-20 | [Bayesian Optimization of Molybdenum-99 Production by Laser Wakefield Acceleration Using Coupled PIC and Monte Carlo Simulations](../papers/arxiv-2608-17119/README.md) | arXiv preprint | [笔记](../daily/2026-08-20/notes/Nunes et al. - 2026 - Mo-99 production laser wakefield.md) |
 | 2026-08-19 | [Microcoulomb-level electron beam and multi-Joule hard X-rays driven by a high-efficiency laser-plasma accelerator](../papers/arxiv-2608-16459/README.md) | arXiv preprint | [笔记](../daily/2026-08-19/notes/Mahieu et al. - 2026 - Microcoulomb electron beam hard X-rays.md) |
 | 2026-08-18 | [Limitations of post accelerating ion beams using the snowplow field in a near-critical density target](../papers/arxiv-2608-14521/README.md) | arXiv preprint | [笔记](../daily/2026-08-18/notes/Terzani et al. - 2026 - Limitations post accelerating ion beams snowplow.md) |
 | 2026-08-16 | [Reconstructive AI Spectroscopy of Charged Particle Beams](../papers/arxiv-2608-11628/README.md) | arXiv preprint | [笔记](../daily/2026-08-16/notes/Kozhevnikov et al. - 2026 - Reconstructive AI spectroscopy charged particle beams.md) |

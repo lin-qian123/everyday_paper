@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-16",
+  "time": "2026-12-16T07:09:51.790869+08:00",
+  "crossref_queries": 10,
+  "window": "2026-12-15..2026-12-16 online dates",
+  "rows_per_query": 40,
+  "returned_rows": 400,
+  "unique_dois": 303,
+  "attempts": [
+    {
+      "query": "laser plasma acceleration",
+      "attempts": [
+        200
+      ]
+    },
+    {
+      "query": "strong field QED radiation reaction",
+      "attempts": [
+        429,
+        200
+      ]
+    },
+    {
+      "query": "high energy density inertial confinement fusion",
+      "attempts": [
+        200
+      ]
+    },
+    {
+      "query": "particle in cell plasma kinetic",
+      "attempts": [
+        200
+      ]
+    },
+    {
+      "query": "machine learning plasma physics",
+      "attempts": [
+        200
+      ]
+    },
+    {
+      "query": "laser electron ion beam converter bremsstrahlung gamma",
+      "attempts": [
+        200
+      ]
+    },
+    {
+      "query": "photonuclear photoneutron isotope production",
+      "attempts": [
+        429,
+        200
+      ]
+    },
+    {
+      "query": "laser nuclear diagnostics irradiation radiotherapy",
+      "attempts": [
+        200
+      ]
+    },
+    {
+      "query": "neutron shielding target materials",
+      "attempts": [
+        200
+      ]
+    },
+    {
+      "query": "laser plasma diagnostics target design",
+      "attempts": [
+        200
+      ]
+    }
+  ],
+  "arxiv_categories": [
+    "physics.plasm-ph",
+    "physics.acc-ph",
+    "physics.comp-ph",
+    "physics.ins-det",
+    "hep-ph",
+    "nucl-ex",
+    "nucl-th",
+    "cs.LG",
+    "physics.app-ph",
+    "physics.optics",
+    "cond-mat.mtrl-sci",
+    "physics.med-ph"
+  ],
+  "arxiv_announcement_dates": [
+    "Showing new listings for Tuesday, 15 December 2026"
+  ],
+  "arxiv_rows": 1448,
+  "arxiv_unique_ids": 1333,
+  "arxiv_nonempty_abstract_rows": 1448,
+  "groups": 35,
+  "group_counts_match": true,
+  "coverage": "Bounded top40 Crossref relevance + selected thematic arXiv metadata screening, not exhaustive/all-record fulltext review",
+  "retry_queue": "92 unchanged; no queuewide retry; blocked final versions have existing author fulltexts and are recorded as version access gaps",
+  "gap_fill": "Liquid converter Dec1 final VOR discovered by bounded web search; not in this Crossref time window",
+  "external_same_project": "2024 IPAC10.18429/JACoW-IPAC2024-TUPC83 same-title prior conference project, not in ledger; not separately ingested or treated as identical-version DOI alias"
+}

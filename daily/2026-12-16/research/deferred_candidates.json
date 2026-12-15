@@ -1,0 +1,43 @@
+[
+  {
+    "doi": "10.1088/2058-6272/aec9a1",
+    "title": [
+      "Laser plasma acceleration: from physics to applications"
+    ],
+    "reason": "Two-page Preface, not new research; metadata/search excerpt only; no PDF requested"
+  },
+  {
+    "doi": "10.1063/5.0342299",
+    "title": [
+      "Electron spin depolarization during phase-locked acceleration triggered by laser–solid interaction"
+    ],
+    "reason": "Spin/PIC formal lead; official HTML403 challenge; no PDF request/scientific note this run"
+  },
+  {
+    "doi": "10.1088/1361-6587/aec804",
+    "title": [
+      "Optical emission spectroscopy of helium plasmas in a 14.5 GHz minimum-B ECR ion source: collisional-radiative modeling, plasma-state reconstruction, and correlations with extracted beam response"
+    ],
+    "reason": "ECR source diagnostic, lower priority than selected laser-ion and converter papers; metadata only"
+  },
+  {
+    "arxiv_id": "2612.19933",
+    "title": "Finding self-consistent solutions by physics-informed neural network",
+    "reason": "PINN equilibrium; metadata only, no PDF requested"
+  },
+  {
+    "arxiv_id": "2612.20118",
+    "title": "XCoil: Stellarator coil optimization with thousand-fold speedups",
+    "reason": "XCoil method; metadata only, no PDF requested"
+  },
+  {
+    "arxiv_id": "2612.19575",
+    "title": "Clean accuracy does not predict how a virtual sensor responds to one faulty sensor",
+    "reason": "Virtual sensor fault study; metadata only, no PDF requested"
+  },
+  {
+    "arxiv_id": "2612.20126",
+    "title": "The ability to build vacuum stellarators is predetermined",
+    "reason": "Related but distinct XCoil design-feasibility companion; metadata only, no PDF requested"
+  }
+]

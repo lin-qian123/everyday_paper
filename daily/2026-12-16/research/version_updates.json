@@ -1,0 +1,105 @@
+[
+  {
+    "before": {
+      "title": "Bayesian Optimization of Molybdenum-99 Production by Laser Wakefield Acceleration Using Coupled PIC and Monte Carlo Simulations",
+      "doi": "10.48550/arXiv.2608.17119",
+      "journal": "arXiv preprint",
+      "publication_date": "2026-08-17",
+      "processed_date": "2026-08-20",
+      "source_url": "https://arxiv.org/abs/2608.17119",
+      "pdf_path": "daily/2026-08-20/pdfs/Nunes et al. - 2026 - Mo-99 production laser wakefield.pdf",
+      "note_path": "daily/2026-08-20/notes/Nunes et al. - 2026 - Mo-99 production laser wakefield.md",
+      "normalized_title": "bayesian optimization of molybdenum 99 production by laser wakefield acceleration using coupled pic and monte carlo simulations"
+    },
+    "after": {
+      "title": "Bayesian Optimization of Molybdenum-99 Production by Laser Wakefield Acceleration Using Coupled PIC and Monte Carlo Simulations",
+      "doi": "10.1063/5.0357156",
+      "journal": "Physics of Plasmas33(12)123106",
+      "publication_date": "2026-12-15",
+      "processed_date": "2026-08-20",
+      "source_url": "https://doi.org/10.1063/5.0357156",
+      "pdf_path": "daily/2026-08-20/pdfs/Nunes et al. - 2026 - Mo-99 production laser wakefield.pdf",
+      "note_path": "daily/2026-08-20/notes/Nunes et al. - 2026 - Mo-99 production laser wakefield.md",
+      "normalized_title": "bayesian optimization of molybdenum 99 production by laser wakefield acceleration using coupled pic and monte carlo simulations",
+      "arxiv_id": "2608.17119",
+      "arxiv_doi": "10.48550/arXiv.2608.17119",
+      "arxiv_url": "https://arxiv.org/abs/2608.17119",
+      "preprint_submission_date": "2026-08-17",
+      "metadata_updated_date": "2026-12-16",
+      "fulltext_version": "Original arXiv author preprint retained; existing scientific note not reaudited in this run",
+      "note_basis": "Original arXiv preprint; final journal text not acquired or scientifically compared",
+      "publisher_pdf_access_evidence": "daily/2026-12-16/research/mo_pdf_access.json",
+      "pdf_sha256": "dc6733b1b64534d9438438341b019337f47e65f02c97b0c2a97254c46a7e24af",
+      "publication_date_type": "Crossref published-online15December2026 only; publisher HTML/PDF403 JS-cookie challenge; final VOR/date history not independently verified",
+      "publication_status": "journal DOI registered; final VOR status unverified",
+      "pdf_url": "https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/5.0357156/21228014/123106_1_5.0357156.pdf"
+    },
+    "old_pdf_rechecked_pages": 12,
+    "scope": "Identity/metadata/format only; old science note not reaudited; final PDF unavailable; no duplicate retry",
+    "source_evidence": [
+      "daily/2026-12-16/research/mo_page_access.json",
+      "daily/2026-12-16/research/mo_pdf_access.json"
+    ],
+    "old_pdf_identity_keywords_checked": [
+      "Bayesian",
+      "Molybdenum"
+    ]
+  },
+  {
+    "before": {
+      "title": "Laser-Polarization Dependence of Betatron X-Ray Production and Angular Collection in Laser-Wakefield Acceleration",
+      "doi": "10.48550/arXiv.2609.37228",
+      "journal": "arXiv preprint",
+      "publication_date": "2026-09-29",
+      "processed_date": "2026-10-01",
+      "source_url": "https://arxiv.org/abs/2609.37228",
+      "pdf_path": "daily/2026-10-01/pdfs/Berceanu et al. - 2026 - Polarization dependent betatron x rays.pdf",
+      "note_path": "daily/2026-10-01/notes/Berceanu et al. - 2026 - Polarization dependent betatron x rays.md",
+      "categories": [
+        "laser-plasma-acceleration",
+        "laser-accelerated-beam-applications",
+        "pic-and-plasma-simulation"
+      ],
+      "normalized_title": "laser polarization dependence of betatron x ray production and angular collection in laser wakefield acceleration"
+    },
+    "after": {
+      "title": "Laser-Polarization Dependence of Betatron X-Ray Production and Angular Collection in Laser-Wakefield Acceleration",
+      "doi": "10.1140/epjp/s13360-026-08498-4",
+      "journal": "The European Physical Journal Plus141(2026)1377",
+      "publication_date": "2026-12-15",
+      "processed_date": "2026-10-01",
+      "source_url": "https://doi.org/10.1140/epjp/s13360-026-08498-4",
+      "pdf_path": "daily/2026-10-01/pdfs/Berceanu et al. - 2026 - Polarization dependent betatron x rays.pdf",
+      "note_path": "daily/2026-10-01/notes/Berceanu et al. - 2026 - Polarization dependent betatron x rays.md",
+      "categories": [
+        "laser-plasma-acceleration",
+        "laser-accelerated-beam-applications",
+        "pic-and-plasma-simulation"
+      ],
+      "normalized_title": "laser polarization dependence of betatron x ray production and angular collection in laser wakefield acceleration",
+      "arxiv_id": "2609.37228",
+      "arxiv_doi": "10.48550/arXiv.2609.37228",
+      "arxiv_url": "https://arxiv.org/abs/2609.37228",
+      "preprint_submission_date": "2026-09-29",
+      "metadata_updated_date": "2026-12-16",
+      "fulltext_version": "Original arXiv author preprint retained; existing scientific note not reaudited in this run",
+      "note_basis": "Original arXiv preprint; final journal text not acquired or scientifically compared",
+      "publisher_pdf_access_evidence": "daily/2026-12-16/research/betatron_pdf_access.json",
+      "pdf_sha256": "3e330ec8e143a0657e0e2be2eeb15ff4232f583bb8419be4cd681cf4bbe73900",
+      "publication_date_type": "Publisher history explicitly Published and Version of record15December2026; Crossref online agrees",
+      "publication_status": "published version of record metadata verified; final text not acquired",
+      "acceptance_date": "2026-10-24",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1140/epjp/s13360-026-08498-4.pdf"
+    },
+    "old_pdf_rechecked_pages": 16,
+    "scope": "Identity/metadata/format only; old science note not reaudited; final PDF unavailable; no duplicate retry",
+    "source_evidence": [
+      "daily/2026-12-16/research/betatron_page_access.json",
+      "daily/2026-12-16/research/betatron_pdf_access.json"
+    ],
+    "old_pdf_identity_keywords_checked": [
+      "Betatron",
+      "Polarization"
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "builder": "python scripts/build_indexes.py",
+  "result": "Indexed641papers across9categories",
+  "unrelated_legacy_pages_restored_byteexact": [
+    "papers/10-1088-1741-4326-aebda4/README.md",
+    "papers/10-1088-1741-4326-aec577/README.md",
+    "papers/10-1088-2058-6272-aec41f/README.md",
+    "papers/10-1103-33h4-lf1m/README.md",
+    "papers/10-1103-bvnj-1wmg/README.md",
+    "papers/10-1103-gg1s-rxrg/README.md",
+    "papers/10-1103-p838-2l32/README.md",
+    "papers/10-1103-wb14-xvj2/README.md",
+    "papers/10-1103-yp1k-gjh9/README.md"
+  ],
+  "updated_canonical_pages_manual_space_links": "Two new canonical pages with historical space filenames wrapped in angle brackets; status boundaries added",
+  "old_preprint_pages": "Two retained with canonical pointer, preserving historical links",
+  "generator_global_space_fix": "Deferred existing TODO; no code change"
+}

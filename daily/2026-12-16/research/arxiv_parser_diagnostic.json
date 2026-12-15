@@ -1,0 +1,5 @@
+{
+  "error": "find_previous h3 selected preceding block; headers enclosed in each dl",
+  "fix": "dl.find h3 on refetched official pages; item data retained from original capture",
+  "all_counts_match": true
+}
