@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-12-17T07:12:31.742398+08:00",
+  "scope": "Static arithmetic on printed numbers, not physics/ML/experiment rerun",
+  "TNSA_experimental_baseline_MeV_from_32percent": 2.4999999999999996,
+  "TNSA_PIC_baseline_MeV_from_39percent": 2.8057553956834536,
+  "TNSA_grid_cells": 1331200000,
+  "NMI_validation_unique_spectra": 10,
+  "NMI_validation_pairs_from_10_spectra": 45,
+  "NMI_optimization_shots": 60,
+  "NMI_AUC_difference_vs_reference1": 0.18399999999999994,
+  "NMI_AUC_difference_vs_reference2": 0.131,
+  "limits": "AUC differences not significance tests; shared-spectrum pairs not independent; inferred baselines not reconstructed measurements"
+}

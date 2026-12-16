@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：641 篇
-- 索引更新时间：2026-12-16
+- 当前入库论文：643 篇
+- 索引更新时间：2026-12-17
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-17 | [User-aligned optimization of a compact particle accelerator](./10-1038-s42256-026-01341-6/README.md) | Nature Machine Intelligence | [10.1038/s42256-026-01341-6](https://doi.org/10.1038/s42256-026-01341-6) |
+| 2026-12-17 | [Role of temporal asymmetry in laser proton acceleration](./arxiv-2612-23421/README.md) | arXiv:2612.23421v1 [physics.plasm-ph] | [10.48550/arXiv.2612.23421](https://doi.org/10.48550/arXiv.2612.23421) |
 | 2026-12-16 | [Heavy-ion acceleration from nanostructures in the enhanced TNSA regime](./arxiv-2612-19577/README.md) | arXiv:2612.19577v1 [physics.plasm-ph] | [10.48550/arXiv.2612.19577](https://doi.org/10.48550/arXiv.2612.19577) |
 | 2026-12-16 | [A high-power positron converter based on a recirculated liquid metal in-vacuum target](./10-1140-epjp-s13360-026-08548-x/README.md) | The European Physical Journal Plus 141 (2026) 1357 | [10.1140/epjp/s13360-026-08548-x](https://doi.org/10.1140/epjp/s13360-026-08548-x) |
 | 2026-12-15 | [Photomultiplier Tube Pulse Discrimination using Machine Learning Methods in ITER Hard X-Ray Monitor System](./10-1007-s10894-026-00619-2/README.md) | Journal of Fusion Energy 46 (2027) 3 | [10.1007/s10894-026-00619-2](https://doi.org/10.1007/s10894-026-00619-2) |

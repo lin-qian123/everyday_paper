@@ -1,0 +1,35 @@
+{
+  "run_date": "2026-12-17",
+  "checked_at": "2026-12-17T07:14:51.300698+08:00",
+  "status": "completed_and_verified",
+  "completed_before": 641,
+  "completed_after": 643,
+  "new_research": 2,
+  "new_final_vors": 1,
+  "new_preprints": 1,
+  "existing_completed_objects_unchanged": 641,
+  "retry_before": 92,
+  "retry_after": 93,
+  "old_retry_objects_unchanged": 92,
+  "queuewide_retry": false,
+  "valid_pdf_count": 2,
+  "pdf_pages": 29,
+  "pdf_bytes": 12293962,
+  "retained_source_pages": 12,
+  "mineru": {
+    "requests": 0,
+    "status": "historical2026-11-30HTTP401/A0211not_retested; local fallback"
+  },
+  "author_models_or_experiments_rerun": false,
+  "author_code_data_archive_downloaded": false,
+  "evidence_limits": [
+    "NMI FEL offline; AUC45pairs/10spectra not independent45samples; full pretraining data nonpublic",
+    "TNSA3.3MeV32percent experiment; PIC3.9MeV39percent;1DLagrangian about3xabsoluteenergy;15/20/25kfs3optima distinct"
+  ],
+  "validation": {
+    "indexes": "643works9categories",
+    "tests": "7 passed1.34s",
+    "verification_report": "daily/2026-12-17/research/verification.json",
+    "publication_boundary": "Scoped commit/push and live parity checked after this report is committed; consult git history and automation memory"
+  }
+}

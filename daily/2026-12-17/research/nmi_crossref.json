@@ -1,0 +1,834 @@
+{
+  "url": "https://api.crossref.org/works/10.1038/s42256-026-01341-6",
+  "status": 200,
+  "response": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            14
+          ]
+        ],
+        "date-time": "2026-12-14T11:00:31Z",
+        "timestamp": 1797246031524,
+        "version": "4.11.3"
+      },
+      "reference-count": 51,
+      "publisher": "Springer Science and Business Media LLC",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                14
+              ]
+            ],
+            "date-time": "2026-12-14T00:00:00Z",
+            "timestamp": 1797206400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                14
+              ]
+            ],
+            "date-time": "2026-12-14T00:00:00Z",
+            "timestamp": 1797206400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "funder": [
+        {
+          "DOI": "10.13039/501100001659",
+          "name": "Deutsche Forschungsgemeinschaft",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "453619281"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "453619281"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001659",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100002347",
+          "name": "Bundesministerium für Bildung und Forschung",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "05K22WMB"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "05K22WMB"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100002347",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100002347",
+          "name": "Bundesministerium für Bildung und Forschung",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "05K22WMC"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "05K22WMC"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100002347",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100002347",
+          "name": "Bundesministerium für Bildung und Forschung",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "05K22WMC"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "05K22WMC"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100002347",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100002347",
+          "name": "Bundesministerium für Bildung und Forschung",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "05K22WMB"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "05K22WMB"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100002347",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "link.springer.com"
+        ],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Nat Mach Intell"
+      ],
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>The automation of experimental science promises to accelerate discovery by delegating complex tuning tasks to autonomous agents. However, the efficacy of these agents is fundamentally limited by the difficulty of defining ‘utility’: explicit objective functions are prone to reward hacking and fail to capture the tacit, intuition-driven judgement of human experts. Here we introduce a preference-aligned Bayesian optimization framework that transcends the need for rigid scalar objectives by learning a probabilistic digital twin of the expert’s intent. Rather than forcing scientists to articulate opaque decision rules, our method infers a utility landscape directly from sparse, pairwise comparisons of experimental outcomes. We achieve this by decoupling learning the scope of possible features from inferring valuation: a deep generative model first captures the low-dimensional manifold of outcomes the user considers through self-supervision, upon which a Bayesian preference model discriminates decision-relevant features based on human feedback. Our doubly stochastic approach then combines this ‘honest’ preference model with a ‘humble’ Bayesian optimizer that more faithfully pursues the user’s goals while avoiding excessive exploitation. We demonstrate this approach on a laser wakefield acceleration experiment. The system successfully navigated the complex control space to produce electron energy spectra aligned with expert intuition, effectively cloning the researcher’s nuanced criteria and autonomously tuned the accelerator to regimes aligned with their unwritten preferences. In generalizing common single- and multi-objective methodologies, this work provides a blueprint for human-centric automation, opening up avenues for future self-driving laboratories that are effectively guided by the experience of human experts.</jats:p>",
+      "DOI": "10.1038/s42256-026-01341-6",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            14
+          ]
+        ],
+        "date-time": "2026-12-14T10:03:54Z",
+        "timestamp": 1797242634000
+      },
+      "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "User-aligned optimization of a compact particle accelerator"
+      ],
+      "prefix": "10.1038",
+      "author": [
+        {
+          "given": "Christoph",
+          "family": "Eberle",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Faran",
+          "family": "Irshad",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Nils",
+          "family": "Weiße",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0000-4567-308X",
+          "authenticated-orcid": false,
+          "given": "Shingo",
+          "family": "Sato",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Kai",
+          "family": "Huang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Zhan",
+          "family": "Jin",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "corresponding-author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Tomonao",
+          "family": "Hosokai",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9821-6779",
+          "authenticated-orcid": false,
+          "given": "Masaki",
+          "family": "Kando",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2913-5729",
+          "authenticated-orcid": false,
+          "given": "Andreas",
+          "family": "Döpp",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "corresponding-author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "member": "297",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            14
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "1341_CR1",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Amodei, D. et al. Concrete problems in AI safety. Preprint at https://doi.org/10.48550/arXiv.1606.06565 (2016).",
+          "DOI": "10.48550/arXiv.1606.06565"
+        },
+        {
+          "key": "1341_CR2",
+          "doi-asserted-by": "publisher",
+          "first-page": "6435",
+          "DOI": "10.1007/s11229-021-03141-4",
+          "volume": "198",
+          "author": "T Everitt",
+          "year": "2021",
+          "unstructured": "Everitt, T., Hutter, M., Kumar, R. & Krakovna, V. Reward tampering problems and solutions in reinforcement learning: a causal influence diagram perspective. Synthese 198, 6435–6467 https://doi.org/10.1007/s11229-021-03141-4 (2021).",
+          "journal-title": "Synthese"
+        },
+        {
+          "key": "1341_CR3",
+          "unstructured": "Pan, A., Bhatia, K. & Steinhardt, J. The effects of reward misspecification: mapping and mitigating misaligned models. In Proc. 10th International Conference on Learning Representations 20941–20959 (OpenReview, 2022)."
+        },
+        {
+          "key": "1341_CR4",
+          "doi-asserted-by": "publisher",
+          "first-page": "6765",
+          "DOI": "10.1364/AO.51.006765",
+          "volume": "51",
+          "author": "AH Carrieri",
+          "year": "2012",
+          "unstructured": "Carrieri, A. H., Buican, T. N., Roese, D., Sutter, L. V. & Samuels, W. D. Thermal luminescence spectroscopy chemical imaging sensor. Appl. Opt. 51, 6765–6780 https://doi.org/10.1364/AO.51.006765 (2012).",
+          "journal-title": "Appl. Opt."
+        },
+        {
+          "key": "1341_CR5",
+          "unstructured": "Arora, A. Using the OpticStudio non-sequential optimization wizards. Ansys Zemax Knowledge Base https://optics.ansys.com/hc/en-us/articles/42661763574419-Using-the-OpticStudio-Non-Sequential-Optimization-Wizards (2025)."
+        },
+        {
+          "key": "1341_CR6",
+          "unstructured": "Golovin, D. & Zhang, Q. R. Random hypervolume scalarizations for provable multi-objective black box optimization. In Proc. 37th International Conference on Machine Learning (eds Daumé, H. III & Singh, A.) 11096–11105 (PMLR, 2020)."
+        },
+        {
+          "key": "1341_CR7",
+          "doi-asserted-by": "publisher",
+          "first-page": "333",
+          "DOI": "10.1016/j.jcps.2014.08.002",
+          "volume": "25",
+          "author": "A Chernev",
+          "year": "2015",
+          "unstructured": "Chernev, A., Böckenholt, U. & Goodman, J. Choice overload: a conceptual review and meta-analysis. J. Consum. Psychol. 25, 333–358 https://doi.org/10.1016/j.jcps.2014.08.002 (2015).",
+          "journal-title": "J. Consum. Psychol."
+        },
+        {
+          "key": "1341_CR8",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Rafailov, R. et al. Direct preference optimization: your language model is secretly a reward model. In Proc. Advances in Neural Information Processing Systems Vol. 36 (eds Oh, A et al.), 53728–53741 (Curran Associates, 2023).",
+          "DOI": "10.52202/075280-2338"
+        },
+        {
+          "key": "1341_CR9",
+          "unstructured": "Christiano, P. F. et al. Deep reinforcement learning from human preferences. In Proc. Advances in Neural Information Processing Systems Vol. 30 (eds Guyon, I. et al.) 4299–4307 https://proceedings.neurips.cc/paper_files/paper/2017/file/d5e2c0adad503c91f91df240d0cd4e49-Paper.pdf (Curran Associates, 2017)."
+        },
+        {
+          "key": "1341_CR10",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Kaufmann, T., Weng, P., Bengs, V. & Hüllermeier, E. A survey of reinforcement learning from human feedback. In Transactions on Machine Learning Research https://doi.org/10.5282/ubm/epub.130905 (2025).",
+          "DOI": "10.5282/ubm/epub"
+        },
+        {
+          "key": "1341_CR11",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Chu, W. & Ghahramani, Z. Preference learning with Gaussian processes. In Proc. 22nd International Conference on Machine Learning (eds De Raedt, L. & Wrobel, S.) 137–144 https://doi.org/10.1145/1102351.1102369 (ACM, 2005).",
+          "DOI": "10.1145/1102351.1102369"
+        },
+        {
+          "key": "1341_CR12",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Houlsby, N., Huszár, F., Ghahramani, Z. & Lengyel, M. Bayesian active learning for classification and preference learning. Preprint at https://doi.org/10.48550/arXiv.1112.5745 (2011).",
+          "DOI": "10.48550/arXiv.1112.5745"
+        },
+        {
+          "key": "1341_CR13",
+          "doi-asserted-by": "publisher",
+          "first-page": "448",
+          "DOI": "10.1162/neco.1992.4.3.448",
+          "volume": "4",
+          "author": "DJC MacKay",
+          "year": "1992",
+          "unstructured": "MacKay, D. J. C. A practical Bayesian framework for backpropagation networks. Neural Comput. 4, 448–472 https://doi.org/10.1162/neco.1992.4.3.448 (1992).",
+          "journal-title": "Neural Comput."
+        },
+        {
+          "key": "1341_CR14",
+          "unstructured": "Daxberger, E. et al. Laplace redux—effortless Bayesian deep learning. In Proc. Advances in Neural Information Processing Systems Vol. 34 (eds Ranzato, M. et al.) 20089–20103 https://proceedings.neurips.cc/paper_files/paper/2021/file/a7c9585703d275249f30a088cebba0ad-Paper.pdf (Curran Associates, 2021)."
+        },
+        {
+          "key": "1341_CR15",
+          "unstructured": "Zhu, Y., Song, C., Ouyang, W., Yu, S. & Huang, T. Neural representational consistency emerges from probabilistic neural-behavioral representation alignment. In Proc. International Conference on Machine Learning (eds Singh, A. et al.) 80107–80133 (PMLR, 2025)."
+        },
+        {
+          "key": "1341_CR16",
+          "doi-asserted-by": "publisher",
+          "first-page": "719",
+          "DOI": "10.1109/TASLPRO.2025.3530321",
+          "volume": "33",
+          "author": "H Hu",
+          "year": "2025",
+          "unstructured": "Hu, H., Siniscalchi, S. M., Yang, C.-H. H. & Lee, C.-H. Variational Bayesian adaptive learning of deep latent variables for acoustic knowledge transfer. IEEE Trans. Audio Speech Lang. Process. 33, 719–730 https://doi.org/10.1109/TASLPRO.2025.3530321 (2025).",
+          "journal-title": "IEEE Trans. Audio Speech Lang. Process."
+        },
+        {
+          "key": "1341_CR17",
+          "unstructured": "Lin, Z. J., Astudillo, R., Frazier, P. & Bakshy, E. Preference exploration for efficient Bayesian optimization with multiple outcomes. In Proc. 25th International Conference on Artificial Intelligence and Statistics Vol. 151 (eds Camps-Valls, G. et al.) 4235–4258 https://proceedings.mlr.press/v151/jerry-lin22a.html (PMLR, 2022)."
+        },
+        {
+          "key": "1341_CR18",
+          "unstructured": "González, J., Dai, Z., Damianou, A. & Lawrence, N. D. Preferential Bayesian optimization. In Proc. 34th International Conference on Machine Learning Vol. 70 (eds Precup, D. & Teh, Y. W.) 1282–1291 https://proceedings.mlr.press/v70/gonzalez17a.html (PMLR, 2017)."
+        },
+        {
+          "key": "1341_CR19",
+          "unstructured": "Keeney, R. L. & Raiffa, H. Decisions with Multiple Objectives: Preferences and Value Tradeoffs. (Cambridge Univ. Press, 1976)."
+        },
+        {
+          "key": "1341_CR20",
+          "doi-asserted-by": "publisher",
+          "first-page": "341",
+          "DOI": "10.1037/0003-066X.39.4.341",
+          "volume": "39",
+          "author": "D Kahneman",
+          "year": "1984",
+          "unstructured": "Kahneman, D. & Tversky, A. Choices, values, and frames. Am. Psychol. 39, 341–350 https://doi.org/10.1037/0003-066X.39.4.341 (1984).",
+          "journal-title": "Am. Psychol."
+        },
+        {
+          "key": "1341_CR21",
+          "unstructured": "Kingma, D. P. & Welling, M. Auto-encoding variational Bayes. In Proc. 2nd International Conference on Learning Representations (eds Bengio, Y. & LeCun, Y.) (OpenReview, 2014)."
+        },
+        {
+          "key": "1341_CR22",
+          "doi-asserted-by": "publisher",
+          "first-page": "1229",
+          "DOI": "10.1103/RevModPhys.81.1229",
+          "volume": "81",
+          "author": "E Esarey",
+          "year": "2009",
+          "unstructured": "Esarey, E., Schroeder, C. B. & Leemans, W. P. Physics of laser-driven plasma-based electron accelerators. Rev. Mod. Phys. 81, 1229–1285 (2009).",
+          "journal-title": "Rev. Mod. Phys."
+        },
+        {
+          "key": "1341_CR23",
+          "doi-asserted-by": "publisher",
+          "first-page": "516",
+          "DOI": "10.1038/s41586-021-03678-x",
+          "volume": "595",
+          "author": "W Wang",
+          "year": "2021",
+          "unstructured": "Wang, W. et al. Free-electron lasing at 27 nanometres based on a laser wakefield accelerator. Nature 595, 516–520 https://doi.org/10.1038/s41586-021-03678-x (2021).",
+          "journal-title": "Nature"
+        },
+        {
+          "key": "1341_CR24",
+          "doi-asserted-by": "publisher",
+          "first-page": "150",
+          "DOI": "10.1038/s41566-022-01104-w",
+          "volume": "17",
+          "author": "M Labat",
+          "year": "2023",
+          "unstructured": "Labat, M. et al. Seeded free-electron laser driven by a compact laser plasma accelerator. Nat. Photon. 17, 150–156 https://doi.org/10.1038/s41566-022-01104-w (2023).",
+          "journal-title": "Nat. Photon."
+        },
+        {
+          "key": "1341_CR25",
+          "doi-asserted-by": "publisher",
+          "first-page": "055001",
+          "DOI": "10.1103/vh62-gz1p",
+          "volume": "135",
+          "author": "SK Barber",
+          "year": "2025",
+          "unstructured": "Barber, S. K. et al. Greater than 1000-fold gain in a free-electron laser driven by a laser-plasma accelerator with high reliability. Phys. Rev. Lett. 135, 055001 https://doi.org/10.1103/vh62-gz1p (2025).",
+          "journal-title": "Phys. Rev. Lett."
+        },
+        {
+          "key": "1341_CR26",
+          "doi-asserted-by": "publisher",
+          "first-page": "013207",
+          "DOI": "10.1103/qvg7-ng8n",
+          "volume": "8",
+          "author": "Z Jin",
+          "year": "2026",
+          "unstructured": "Jin, Z. et al. Optimized laser wakefield acceleration: generating stable, high-energy, monoenergetic electron beams and demonstrating extreme-ultraviolet free-electron lasers. Phys. Rev. Res. 8, 013207 https://doi.org/10.1103/qvg7-ng8n (2026).",
+          "journal-title": "Phys. Rev. Res."
+        },
+        {
+          "key": "1341_CR27",
+          "doi-asserted-by": "publisher",
+          "first-page": "104801",
+          "DOI": "10.1103/PhysRevLett.126.104801",
+          "volume": "126",
+          "author": "S Jalas",
+          "year": "2021",
+          "unstructured": "Jalas, S. et al. Bayesian optimization of a laser-plasma accelerator. Phys. Rev. Lett. 126, 104801 https://doi.org/10.1103/PhysRevLett.126.104801 (2021).",
+          "journal-title": "Phys. Rev. Lett."
+        },
+        {
+          "key": "1341_CR28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-020-20245-6",
+          "volume": "11",
+          "author": "RJ Shalloo",
+          "year": "2020",
+          "unstructured": "Shalloo, R. J. et al. Automation and control of laser wakefield accelerators using Bayesian optimization. Nat. Commun. 11, 6355 https://doi.org/10.1038/s41467-020-20245-6 (2020).",
+          "journal-title": "Nat. Commun."
+        },
+        {
+          "key": "1341_CR29",
+          "doi-asserted-by": "publisher",
+          "first-page": "013063",
+          "DOI": "10.1103/PhysRevResearch.5.013063",
+          "volume": "5",
+          "author": "F Irshad",
+          "year": "2023",
+          "unstructured": "Irshad, F., Karsch, S. & Döpp, A. Multi-objective and multi-fidelity Bayesian optimization of laser-plasma acceleration. Phys. Rev. Res. 5, 013063 https://doi.org/10.1103/PhysRevResearch.5.013063 (2023).",
+          "journal-title": "Phys. Rev. Res."
+        },
+        {
+          "key": "1341_CR30",
+          "doi-asserted-by": "publisher",
+          "first-page": "085001",
+          "DOI": "10.1103/PhysRevLett.133.085001",
+          "volume": "133",
+          "author": "F Irshad",
+          "year": "2024",
+          "unstructured": "Irshad, F. et al. Pareto optimization and tuning of a laser wakefield accelerator. Phys. Rev. Lett. 133, 085001 https://doi.org/10.1103/PhysRevLett.133.085001 (2024).",
+          "journal-title": "Phys. Rev. Lett."
+        },
+        {
+          "key": "1341_CR31",
+          "doi-asserted-by": "publisher",
+          "first-page": "041015",
+          "DOI": "10.1103/PhysRevX.10.041015",
+          "volume": "10",
+          "author": "J Götzfried",
+          "year": "2020",
+          "unstructured": "Götzfried, J. et al. Physics of high-charge electron beams in laser-plasma wakefields. Phys. Rev. X 10, 041015 https://doi.org/10.1103/PhysRevX.10.041015 (2020).",
+          "journal-title": "Phys. Rev. X"
+        },
+        {
+          "key": "1341_CR32",
+          "unstructured": "Finn, C., Abbeel, P. & Levine, S. Model-agnostic meta-learning for fast adaptation of deep networks. In Proc. Machine Learning Research Vol. 70 (eds Precup, D. & Teh, Y. W.), 1126–1135 (2017)."
+        },
+        {
+          "key": "1341_CR33",
+          "doi-asserted-by": "publisher",
+          "first-page": "3521",
+          "DOI": "10.1073/pnas.1611835114",
+          "volume": "114",
+          "author": "J Kirkpatrick",
+          "year": "2017",
+          "unstructured": "Kirkpatrick, J. et al. Overcoming catastrophic forgetting in neural networks. Proc. Natl Acad. Sci. USA 114, 3521–3526 https://doi.org/10.1073/pnas.1611835114 (2017).",
+          "journal-title": "Proc. Natl Acad. Sci. USA"
+        },
+        {
+          "key": "1341_CR34",
+          "doi-asserted-by": "publisher",
+          "first-page": "324",
+          "DOI": "10.2307/2334029",
+          "volume": "39",
+          "author": "RA Bradley",
+          "year": "1952",
+          "unstructured": "Bradley, R. A. & Terry, M. E. Rank analysis of incomplete block designs: I. The method of paired comparisons. Biometrika 39, 324 https://doi.org/10.2307/2334029 (1952).",
+          "journal-title": "Biometrika"
+        },
+        {
+          "key": "1341_CR35",
+          "unstructured": "Mas-Colell, A., Whinston, M. D. & Green, J. R. Microeconomic Theory (Oxford Univ. Press, 1995)."
+        },
+        {
+          "key": "1341_CR36",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Mokyr, J. The Gifts of Athena: Historical Origins of the Knowledge Economy Ch. 1 (Princeton Univ. Press, 2011).",
+          "DOI": "10.1515/9781400829439"
+        },
+        {
+          "key": "1341_CR37",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Zondervan-Zwijnenburg, M., van de Schoot-Hubeek, W., Lek, K., Hoijtink, H. & van de Schoot, R. Application and evaluation of an expert judgment elicitation procedure for correlations. Front. Psychol. 8, 90 https://doi.org/10.3389/fpsyg.2017.00090 (2017).",
+          "DOI": "10.3389/fpsyg.2017.00090"
+        },
+        {
+          "key": "1341_CR38",
+          "unstructured": "Polanyi, M. The Tacit Dimension (Univ. Chicago Press, 2009)."
+        },
+        {
+          "key": "1341_CR39",
+          "doi-asserted-by": "publisher",
+          "first-page": "99",
+          "DOI": "10.2307/1884852",
+          "volume": "69",
+          "author": "HA Simon",
+          "year": "1955",
+          "unstructured": "Simon, H. A. A behavioral model of rational choice. Q. J. Econ. 69, 99 https://doi.org/10.2307/1884852 (1955).",
+          "journal-title": "Q. J. Econ."
+        },
+        {
+          "key": "1341_CR40",
+          "doi-asserted-by": "publisher",
+          "first-page": "650",
+          "DOI": "10.1037/0033-295X.103.4.650",
+          "volume": "103",
+          "author": "G Gigerenzer",
+          "year": "1996",
+          "unstructured": "Gigerenzer, G. & Goldstein, D. G. Reasoning the fast and frugal way: models of bounded rationality. Psychol. Rev. 103, 650–669 https://doi.org/10.1037/0033-295X.103.4.650 (1996).",
+          "journal-title": "Psychol. Rev."
+        },
+        {
+          "key": "1341_CR41",
+          "unstructured": "Duncan Luce, R. Individual Choice Behavior: a Theoretical Analysis (Dover Publications, 2012)."
+        },
+        {
+          "key": "1341_CR42",
+          "unstructured": "Kingma, D. P. et al. Improved variational inference with inverse autoregressive flow. In Proc. Advances in Neural Information Processing Systems Vol. 29 (eds Lee, D. et al.) 4743–4751 (Curran Associates 2016)."
+        },
+        {
+          "key": "1341_CR43",
+          "unstructured": "von Neumann, J. and Morgenstern, O. Theory of Games and Economic Behavior (Princeton Univ. Press, 1944)."
+        },
+        {
+          "key": "1341_CR44",
+          "first-page": "1809",
+          "volume": "13",
+          "author": "P Hennig",
+          "year": "2012",
+          "unstructured": "Hennig, P. & Schuler, C. J. Entropy search for information-efficient global optimization. J. Mach. Learn. Res. 13, 1809–1837 (2012).",
+          "journal-title": "J. Mach. Learn. Res."
+        },
+        {
+          "key": "1341_CR45",
+          "unstructured": "Hernández-Lobato, J. M., Hoffman, M. W. & Ghahramani, Z. Predictive entropy search for efficient global optimization of black-box functions. In Proc. Advances in Neural Information Processing Systems Vol. 27 (eds Ghahramani, Z. et al.) 918–926 https://proceedings.neurips.cc/paper_files/paper/2014/file/6488484c982e9af5c35689523ba1abfe-Paper.pdf (Curran Associates, 2014)."
+        },
+        {
+          "key": "1341_CR46",
+          "unstructured": "Wang, Z. & Jegelka, S. Max-value entropy search for efficient Bayesian optimization. In Proc. 34th International Conference on Machine Learning Vol. 70 (eds Precup, D. & Teh, Y. W.) 3627–3635 https://proceedings.mlr.press/v70/wang17e.html (PMLR, 2017)."
+        },
+        {
+          "key": "1341_CR47",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Ansel, J. et al. PyTorch 2: faster machine learning through dynamic python bytecode transformation and graph compilation. In Proc. 29th ACM International Conference on Architectural Support for Programming Languages and Operating Systems Vol. 2 (eds Gupta et al.) 929–947 https://doi.org/10.1145/3620665.3640366 (ACM, 2024).",
+          "DOI": "10.1145/3620665.3640366"
+        },
+        {
+          "key": "1341_CR48",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Balandat, M. et al. BoTorch: a framework for efficient Monte-Carlo Bayesian optimization. Preprint at https://doi.org/10.48550/arXiv.1910.06403 (2019).",
+          "DOI": "10.48550/arXiv.1910.06403"
+        },
+        {
+          "key": "1341_CR49",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Ament, S., Daulton, S., Eriksson, D., Balandat, M. & Bakshy, E. Unexpected improvements to expected improvement for Bayesian optimization. In Proc. Advances in Neural Information Processing Systems Vol. 36 (eds Oh, A. et al.) 20577–20612 https://proceedings.neurips.cc/paper_files/paper/2023/file/419f72cbd568ad62183f8132a3605a2a-Paper-Conference.pdf (Curran Associates, 2023).",
+          "DOI": "10.52202/075280-0904"
+        },
+        {
+          "key": "1341_CR50",
+          "doi-asserted-by": "publisher",
+          "first-page": "495",
+          "DOI": "10.1214/18-BA1110",
+          "volume": "14",
+          "author": "B Letham",
+          "year": "2019",
+          "unstructured": "Letham, B., Karrer, B., Ottoni, G. & Bakshy, E. Constrained Bayesian optimization with noisy experiments. Bayesian Anal. 14, 495–519 (2019).",
+          "journal-title": "Bayesian Anal."
+        },
+        {
+          "key": "1341_CR51",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Eberle, C. et al. Code from: user-aligned optimization of a compact particle accelerator. Zenodo https://doi.org/10.5281/zenodo.23190983 (2026).",
+          "DOI": "10.5281/zenodo.23190983"
+        }
+      ],
+      "container-title": [
+        "Nature Machine Intelligence"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://www.nature.com/articles/s42256-026-01341-6.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/s42256-026-01341-6",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/s42256-026-01341-6.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            14
+          ]
+        ],
+        "date-time": "2026-12-14T10:04:13Z",
+        "timestamp": 1797242653000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://www.nature.com/articles/s42256-026-01341-6"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            14
+          ]
+        ]
+      },
+      "references-count": 51,
+      "alternative-id": [
+        "1341"
+      ],
+      "URL": "https://doi.org/10.1038/s42256-026-01341-6",
+      "relation": {},
+      "ISSN": [
+        "2522-5839"
+      ],
+      "issn-type": [
+        {
+          "value": "2522-5839",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            14
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "11 March 2026",
+          "order": 1,
+          "name": "received",
+          "label": "Received",
+          "group": {
+            "name": "ArticleHistory",
+            "label": "Article History"
+          }
+        },
+        {
+          "value": "8 October 2026",
+          "order": 2,
+          "name": "accepted",
+          "label": "Accepted",
+          "group": {
+            "name": "ArticleHistory",
+            "label": "Article History"
+          }
+        },
+        {
+          "value": "14 December 2026",
+          "order": 3,
+          "name": "first_online",
+          "label": "First Online",
+          "group": {
+            "name": "ArticleHistory",
+            "label": "Article History"
+          }
+        },
+        {
+          "value": "The authors declare no competing interests.",
+          "order": 1,
+          "name": "Ethics",
+          "label": "Competing interests",
+          "group": {
+            "name": "EthicsHeading",
+            "label": "Ethics"
+          }
+        }
+      ]
+    }
+  }
+}

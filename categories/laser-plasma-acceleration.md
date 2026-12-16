@@ -2,11 +2,13 @@
 
 LWFA、PWFA、wakefield、电子束品质、注入、去相位、波导与高梯度加速。
 
-- 当前收录：204 篇
-- 索引更新时间：2026-12-16
+- 当前收录：206 篇
+- 索引更新时间：2026-12-17
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-17 | [User-aligned optimization of a compact particle accelerator](../papers/10-1038-s42256-026-01341-6/README.md) | Nature Machine Intelligence | [笔记](../daily/2026-12-17/notes/eberle-2026-user-aligned-lwfa.md) |
+| 2026-12-17 | [Role of temporal asymmetry in laser proton acceleration](../papers/arxiv-2612-23421/README.md) | arXiv:2612.23421v1 [physics.plasm-ph] | [笔记](../daily/2026-12-17/notes/glenn-2026-temporal-asymmetry-tnsa.md) |
 | 2026-12-16 | [Heavy-ion acceleration from nanostructures in the enhanced TNSA regime](../papers/arxiv-2612-19577/README.md) | arXiv:2612.19577v1 [physics.plasm-ph] | [笔记](../daily/2026-12-16/notes/rajawat-2026-nanostructure-heavy-ion.md) |
 | 2026-12-14 | [Analytical Model of a Stationary Electric Double Layer Under Laser Irradiation of a Target](../papers/10-1134-s1063780x26602166/README.md) | Plasma Physics Reports 52(12) (2026) 1675–1684 | [笔记](../daily/2026-12-14/notes/bychenkov-2026-stationary-double-layer.md) |
 | 2026-12-11 | [Enhanced proton acceleration from microchannel targets via a current-sustained structured sheath](../papers/10-1017-hpl-2026-10217/README.md) | High Power Laser Science and Engineering 14 (2026) e113 | [笔记](../daily/2026-12-11/notes/chintalwad-2026-microchannel-protons.md) |

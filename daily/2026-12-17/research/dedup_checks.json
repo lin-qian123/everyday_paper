@@ -1,0 +1,59 @@
+[
+  {
+    "title": "User-aligned optimization of a compact particle accelerator",
+    "new_identifier_and_normalized_title": true,
+    "closest_existing_titles": [
+      [
+        0.631578947368421,
+        "SensOFormer: Foundation Models for Particle Accelerators",
+        "10.48550/arXiv.2611.02031"
+      ],
+      [
+        0.5660377358490566,
+        "Recovery time of a plasma-wakefield accelerator",
+        "10.1038/s41586-021-04348-8"
+      ],
+      [
+        0.56,
+        "Batch Bayesian optimization of attosecond betatron pulses from laser wakefield acceleration",
+        "10.1038/s42005-026-02542-6"
+      ],
+      [
+        0.5546218487394958,
+        "Numerical thermalization in $n$-D particle-in-cell simulations",
+        "10.48550/arXiv.2606.25528"
+      ]
+    ],
+    "same_work_aliases": "none independently verified; referenced antecedents not treated as aliases"
+  },
+  {
+    "title": "Role of temporal asymmetry in laser proton acceleration",
+    "new_identifier_and_normalized_title": true,
+    "closest_existing_titles": [
+      [
+        0.5398773006134969,
+        "Multi-Objective Design of C-Shaped Targets for Energy--Divergence Control in Laser-Driven Proton Acceleration",
+        "10.48550/arXiv.2610.14824"
+      ],
+      [
+        0.5294117647058824,
+        "Inverse modelling of a laser-plasma accelerator",
+        "10.48550/arXiv.2611.00108"
+      ],
+      [
+        0.527027027027027,
+        "A Surrogate Model for Proton Spectrum Prediction to Map Transitions in Laser-Ion Acceleration",
+        "10.48550/arXiv.2606.06210"
+      ],
+      [
+        0.5263157894736842,
+        "Simulation Design for Velocity-Controlled Spatio-Temporal Drivers in Laser Wakefield Acceleration",
+        "10.48550/arXiv.2603.28473"
+      ]
+    ],
+    "same_work_aliases": "none independently verified; referenced antecedents not treated as aliases"
+  },
+  {
+    "related_work_boundary": "Existing Glenn-coauthored2610.38931 is a heavy-water fast-neutron experiment; present2612.23421 uses light-water TNSA temporal shaping, different works. Existing Abedi-Varaki beam-shape record processed2026-04-26 is not asserted to be the same work as the Bessel dual-stage candidate; the latter remains an unprocessed retry."
+  }
+]

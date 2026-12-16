@@ -1,0 +1,80 @@
+[
+  {
+    "path": "daily/2026-12-17/pdfs/nmi_pdf.pdf",
+    "bytes": 8506897,
+    "sha256": "2cc0683772bc7599a0b8f9e1191d4976092efb30e0cee4ad1e4341db08451ff5",
+    "magic": "%PDF-",
+    "pymupdf_pages": 22,
+    "pypdf_pages": 22,
+    "per_page_chars": [
+      3993,
+      5966,
+      5927,
+      8857,
+      6635,
+      5646,
+      7586,
+      8116,
+      7924,
+      7816,
+      7714,
+      2985,
+      1515,
+      830,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "file": "daily/2026-12-17/pdfs/nmi_pdf.pdf: PDF document, version 1.4, 23 pages",
+    "pdfinfo": "Title:           User-aligned optimization of a compact particle accelerator\nSubject:         Nature Machine Intelligence, doi:10.1038/s42256-026-01341-6\nKeywords:        \nAuthor:          Christoph Eberle\nCreator:         Springer\nCreationDate:    Tue Dec  8 14:02:15 2026 CST\nModDate:         Tue Dec  8 14:03:34 2026 CST\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            AcroForm\nJavaScript:      no\nPages:           22\nEncrypted:       no\nPage size:       595.276 x 790.866 pts\nPage rot:        0\nFile size:       8506897 bytes\nOptimized:       no\nPDF version:     1.4\n",
+    "extraction": "PyMuPDF sort=True full page text; MinerU historical 2026-11-30 HTTP401/A0211 unavailable; no new requests/credentials not retested; locally extracted as fallback",
+    "pdfinfo_pages": 22,
+    "nonempty_text_pages": 14,
+    "blank_text_pages_1indexed": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "visual_text_gap_review": "Pages15-22 non-text-extractable ReportingSummary all visually inspected; substantive information on15/16, mostly unfilled generic templates17-22. Page14 vector table cells and page1 rendered publication date visually checked; text-layer placeholder not used.",
+    "source_pages_visual_review": "All29source pages viewed in contacts;12retained full source pages individually viewed. NMI methods/extended/reporting audit in parallel as permitted by long-paper skill.",
+    "reporting_summary_structure_check": {
+      "page15_embedded_images": 1,
+      "page15_vector_drawings": 3208,
+      "note": "Visible content not extractable as text; no blanket claim of raster encoding"
+    }
+  },
+  {
+    "path": "daily/2026-12-17/pdfs/temporal_pdf.pdf",
+    "bytes": 3787065,
+    "sha256": "b260343a7ddd6d394b816c11c3c9db1544dd159f58cd4659824de1f6b2139e39",
+    "magic": "%PDF-",
+    "pymupdf_pages": 7,
+    "pypdf_pages": 7,
+    "per_page_chars": [
+      5397,
+      5292,
+      4503,
+      3109,
+      5434,
+      6472,
+      5753
+    ],
+    "file": "daily/2026-12-17/pdfs/temporal_pdf.pdf: PDF document, version 1.7",
+    "pdfinfo": "Title:           Role of temporal asymmetry in laser proton acceleration\nAuthor:          G. D. Glenn; G. Jain; T. Meir; A. Marret; N. Popper; R. Halifa Levi; T. Catabi; M. Elkind; J. Gama; A. Levanon; A. Levinson; S. H. Glenzer; M. Gauthier; I. Pomerantz\nCreator:         arXiv GenPDF (tex2pdf:e5c83c7)\nProducer:        pikepdf 8.15.1\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           7\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       3787065 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "extraction": "PyMuPDF sort=True full page text; MinerU historical 2026-11-30 HTTP401/A0211 unavailable; no new requests/credentials not retested; locally extracted as fallback",
+    "pdfinfo_pages": 7,
+    "nonempty_text_pages": 7,
+    "blank_text_pages_1indexed": [],
+    "source_pages_visual_review": "All29source pages viewed in contacts;12retained full source pages individually viewed. NMI methods/extended/reporting audit in parallel as permitted by long-paper skill."
+  }
+]

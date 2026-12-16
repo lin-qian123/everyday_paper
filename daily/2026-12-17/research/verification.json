@@ -1,0 +1,38 @@
+{
+  "checked_at": "2026-12-17T07:18:18.295603+08:00",
+  "base_head": "7844fab0e25053cf1e8d4ba84daab0cfb7dc7775",
+  "completed": 643,
+  "new_completed": 2,
+  "old_completed_objects_unchanged": 641,
+  "retry_count": 93,
+  "new_retry": 1,
+  "old_retry_objects_unchanged": 92,
+  "queuewide_retry": false,
+  "fresh_NFKC_primary_titles_unique": 643,
+  "primary_and_explicit_same_work_identifiers_unique": 686,
+  "AGENTS_original_sha_preserved": true,
+  "new_PDF_pages": 29,
+  "PDF_text_gap_exception": "NMI15-22non-text-extractableReportingSummary visually checked; page14vector table and page1rendered date checked; not29nonempty text pages",
+  "retained_source_images_pixel_and_SHA_match": 12,
+  "existing_paper_pages_restored_byteexact": 11,
+  "changed_or_new_nonignored_files": 60,
+  "Markdown_files": 20,
+  "JSON_files_parsed": 26,
+  "AST_local_links_valid": 2927,
+  "math_nodes": 57,
+  "preexisting_bare_space_destinations_preserved": 1130,
+  "new_bare_space_destinations": 0,
+  "link_scope": "AST-recognized local links checked; preexisting bare-space destinations separately compared to base, not claimed AST-parsed",
+  "tests": {
+    "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q",
+    "result": "7 passed",
+    "seconds": 1.34
+  },
+  "publication": "Not asserted here; commit/push remote parity checked separately",
+  "final_metadata_compaction": {
+    "checked_at": "2026-12-17T07:19:18.329408+08:00",
+    "scope": "Crossref bibliographic/version/access fields only; exact row DOI sequences retained, JSON reparsed;400rows327DOIs unchanged",
+    "bytes_before": 8225059,
+    "bytes_after": 2074366
+  }
+}

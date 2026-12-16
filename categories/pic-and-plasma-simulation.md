@@ -2,11 +2,12 @@
 
 PIC 算法、动理学求解、能量守恒格式、谱方法、数值稳定性与多物理耦合。
 
-- 当前收录：293 篇
-- 索引更新时间：2026-12-16
+- 当前收录：294 篇
+- 索引更新时间：2026-12-17
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-17 | [Role of temporal asymmetry in laser proton acceleration](../papers/arxiv-2612-23421/README.md) | arXiv:2612.23421v1 [physics.plasm-ph] | [笔记](../daily/2026-12-17/notes/glenn-2026-temporal-asymmetry-tnsa.md) |
 | 2026-12-16 | [Heavy-ion acceleration from nanostructures in the enhanced TNSA regime](../papers/arxiv-2612-19577/README.md) | arXiv:2612.19577v1 [physics.plasm-ph] | [笔记](../daily/2026-12-16/notes/rajawat-2026-nanostructure-heavy-ion.md) |
 | 2026-12-16 | [A high-power positron converter based on a recirculated liquid metal in-vacuum target](../papers/10-1140-epjp-s13360-026-08548-x/README.md) | The European Physical Journal Plus 141 (2026) 1357 | [笔记](../daily/2026-12-16/notes/kostroun-2026-liquid-metal-converter.md) |
 | 2026-12-15 | [Sensitivity Analysis of Nuclear Heating and Shutdown Dose Rate in OpenMC Neutron-Photon Coupled Transport Simulations](../papers/arxiv-2612-18431/README.md) | arXiv:2612.18431v1 [physics.comp-ph] | [笔记](../daily/2026-12-15/notes/ebiwonjumi-2026-openmc-coupled-sensitivity.md) |
