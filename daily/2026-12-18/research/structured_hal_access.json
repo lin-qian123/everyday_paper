@@ -1,0 +1,14 @@
+{
+  "url": "https://api.archives-ouvertes.fr/search/?q=title_t:%22Generation%20of%20Ultrashort%20Pulses%20by%20Structured%20Relativistic%20Laser%E2%80%92Plasma%20Targets%22&rows=5&wt=json",
+  "final_url": "https://api.archives-ouvertes.fr/search/?q=title_t:%22Generation%20of%20Ultrashort%20Pulses%20by%20Structured%20Relativistic%20Laser%E2%80%92Plasma%20Targets%22&rows=5&wt=json",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 116,
+  "pdf_signature": false,
+  "sha256": "316b596864c92e18c8f6688107ad49ecfc3fe632ebdc85efe82c65ed28ba8064",
+  "checked_at": "2026-12-18T07:07:30.519332+08:00",
+  "local_pdf": null,
+  "text": "{\n  \"response\":{\n    \"numFound\":0,\n    \"start\":0,\n    \"maxScore\":0.0,\n    \"numFoundExact\":true,\n    \"docs\":[ ]\n  }\n}",
+  "meta": {},
+  "pdf_links": []
+}

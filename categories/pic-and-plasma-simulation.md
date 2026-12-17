@@ -2,11 +2,12 @@
 
 PIC 算法、动理学求解、能量守恒格式、谱方法、数值稳定性与多物理耦合。
 
-- 当前收录：294 篇
-- 索引更新时间：2026-12-17
+- 当前收录：296 篇
+- 索引更新时间：2026-12-18
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-18 | [Resonant Excitation of Structured Plasma Waves](../papers/arxiv-2612-26872/README.md) | arXiv:2612.26872v1 [physics.plasm-ph] | [笔记](../daily/2026-12-18/notes/palastro-2026-resonant-structured-plasma.md) |
 | 2026-12-17 | [Role of temporal asymmetry in laser proton acceleration](../papers/arxiv-2612-23421/README.md) | arXiv:2612.23421v1 [physics.plasm-ph] | [笔记](../daily/2026-12-17/notes/glenn-2026-temporal-asymmetry-tnsa.md) |
 | 2026-12-16 | [Heavy-ion acceleration from nanostructures in the enhanced TNSA regime](../papers/arxiv-2612-19577/README.md) | arXiv:2612.19577v1 [physics.plasm-ph] | [笔记](../daily/2026-12-16/notes/rajawat-2026-nanostructure-heavy-ion.md) |
 | 2026-12-16 | [A high-power positron converter based on a recirculated liquid metal in-vacuum target](../papers/10-1140-epjp-s13360-026-08548-x/README.md) | The European Physical Journal Plus 141 (2026) 1357 | [笔记](../daily/2026-12-16/notes/kostroun-2026-liquid-metal-converter.md) |
@@ -229,6 +230,7 @@ PIC 算法、动理学求解、能量守恒格式、谱方法、数值稳定性�
 | 2026-07-14 | [Tens of MeV, collimated, bright fluxes of protons from ordered nanostructured targets in ultrarelativistic laser-matter interaction](../papers/10-1103-bvnj-1wmg/README.md) | Physical Review Research | [笔记](../daily/2026-07-14/notes/Sagar Dam et al. - 2026 - Tens of MeV collimated bright fluxes of protons.md) |
 | 2026-07-13 | [Dependence of Particle Acceleration Efficiency on Shock Velocity in Weakly Magnetized Electron-Ion Shocks](../papers/arxiv-2607-05778/README.md) | arXiv preprint | [笔记](../daily/2026-07-13/notes/Taiki Jikei et al. - 2026 - Dependence of Particle Acceleration Efficiency.md) |
 | 2026-07-12 | [Enhanced fast-electron generation by optimizing the crossing point of two picosecond laser pulses with large angles](../papers/10-1017-hpl-2026-10180/README.md) | High Power Laser Science and Engineering（正式期刊 accepted manuscript） | [笔记](../daily/2026-07-12/notes/Zhiwei Wang and Weimin Wang - 2026 - Enhanced fast-electron generation.md) |
+| 2026-07-09 | [Exact 1D Nonlinear Solutions for Proton-Driven Plasma Wakefields](../papers/10-3390-plasma9040059/README.md) | Plasma 9(4),59 (2026) | [笔记](../daily/2026-07-09/notes/D.%20Tsiklauri%20-%202026%20-%20Exact%201D%20Nonlinear%20Solutions%20for%20Proton-Driven%20Plasma%20Wakefields.md) |
 | 2026-07-08 | [Hyper Boris integrators for kinetic plasma simulations and their connection to 3D rotation representations](../papers/arxiv-2607-04465/README.md) | arXiv preprint | [笔记](../daily/2026-07-08/notes/S. Zenitani and T. N. Kato - 2026 - Hyper Boris integrators for kinetic plasma simulations.md) |
 | 2026-07-07 | [Two-and-a-half dimensional symplectic space-charge solver](../papers/arxiv-2606-26484/README.md) | arXiv preprint | [笔记](../daily/2026-07-07/notes/Ji Qiang - 2026 - Two-and-a-half dimensional symplectic space-charge solver.md) |
 | 2026-07-06 | [A toroidally spectral field solver in the X-point Gyrokinetic Code for accurate simulation of reduced magneto-hydrodynamic modes](../papers/arxiv-2606-25213/README.md) | arXiv preprint | [笔记](../daily/2026-07-06/notes/Robert Hager et al. - 2026 - A toroidally spectral field solver in the X-point Gyrokinetic Code.md) |

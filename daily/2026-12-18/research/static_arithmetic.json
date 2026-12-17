@@ -1,0 +1,29 @@
+{
+  "scope": "Static arithmetic from printed rounded numbers; not independent physics validation",
+  "resonant": {
+    "em_gamma_over2": 2.547770700636943,
+    "lw_2p3_vs2p7_relative_difference": -0.14814814814814828,
+    "dx_over_critical_debye": 1.102313211785892,
+    "reported_cdt_over_dx": 2.7490399261327383,
+    "reported_2d_yee_cfl_ratio": 3.8877295470420505,
+    "conditional_cfl_note": "If printed0.19 denotes actual EM timestep and standard2D explicit Yee solver/no subcycling, exceeds CFL. Need author input/solver; not code-error finding."
+  },
+  "pwfa": {
+    "wp_rad_per_s": 1492590078774.8838,
+    "lambda_p_mm": 1.262001934821215,
+    "E0_GVm": 2.5441332619077657,
+    "Eres_GVm_from_H": 0.6323591513352691,
+    "H_exit99": 0.03089014957216569,
+    "H_window200pi": 0.03089012957231079,
+    "table2_CII": 0.030384912,
+    "table2_CIII": 0.0710714175,
+    "table2_CIV": 0.11067202879999999,
+    "table3_work_k57": 0.0004987656000000001,
+    "table3_work_k58": -0.00013408289999999998,
+    "table3_work_k78": -0.0014490432,
+    "table3_work_k90": 7.1505e-06,
+    "table3_work_k99": 4.59687e-05,
+    "Epeak_from_H57_GVm": 1.0422752287304553,
+    "not_verified": "All99cell sum/1e-11 field agreement require author code; table3 lists9milestones only"
+  }
+}

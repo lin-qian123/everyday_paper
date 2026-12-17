@@ -1,0 +1,79 @@
+{
+  "time": "2026-12-18T07:05:14.409085+08:00",
+  "crossref_rows": 400,
+  "crossref_unique_dois": 331,
+  "attempts": [
+    {
+      "query": "laser plasma acceleration",
+      "attempts": [
+        200
+      ]
+    },
+    {
+      "query": "strong field QED radiation reaction",
+      "attempts": [
+        200
+      ]
+    },
+    {
+      "query": "high energy density inertial confinement fusion",
+      "attempts": [
+        200
+      ]
+    },
+    {
+      "query": "particle in cell plasma kinetic",
+      "attempts": [
+        200
+      ]
+    },
+    {
+      "query": "machine learning plasma physics",
+      "attempts": [
+        429,
+        200
+      ]
+    },
+    {
+      "query": "laser electron ion beam converter bremsstrahlung gamma",
+      "attempts": [
+        200
+      ]
+    },
+    {
+      "query": "photonuclear photoneutron isotope production",
+      "attempts": [
+        200
+      ]
+    },
+    {
+      "query": "laser nuclear diagnostics irradiation radiotherapy",
+      "attempts": [
+        429,
+        200
+      ]
+    },
+    {
+      "query": "neutron shielding target materials",
+      "attempts": [
+        200
+      ]
+    },
+    {
+      "query": "laser plasma diagnostics target design",
+      "attempts": [
+        200
+      ]
+    }
+  ],
+  "arxiv_rows": 759,
+  "arxiv_unique_ids": 695,
+  "scope": "Bounded Crossref10themes top40 onlineDec17..18; arXiv12categories new/cross/replacements; metadata screening, not exhaustive",
+  "arxiv_nonempty_abstract_rows": 759,
+  "arxiv_dates": [
+    "Showing new listings for Thursday, 17 December 2026"
+  ],
+  "arxiv_groups": 34,
+  "arxiv_groups_counts_match": true,
+  "arxiv_parser_correction": "Initial list-abstract selector gave0; official refetch p.mathjax recovered759/759. Current34enclosing-dl group counts match; both passes had759rows/695IDs. No exhaustive screening claim."
+}

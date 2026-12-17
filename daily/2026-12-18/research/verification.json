@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-12-18T07:19:03.063615+08:00",
+  "base_head": "4b85a9fabf460426a0d9b642c2c9ec0854d9a5d7",
+  "completed": 644,
+  "new_completed": 1,
+  "existing_version_and_note_updated": 1,
+  "other_old_completed_objects_unchanged": 642,
+  "retry_count": 96,
+  "new_retry": 3,
+  "old_retry_objects_unchanged": 93,
+  "queuewide_retry": false,
+  "historical_completed_retry_overlap": [
+    "10.1016/j.jcp.2026.114707"
+  ],
+  "fresh_NFKC_primary_titles_unique": 644,
+  "primary_and_explicit_samework_identifiers_unique": 688,
+  "AGENTS_original_sha_preserved": true,
+  "PDF_pages": 21,
+  "PDF_bytes": 2454191,
+  "all21pages_nonempty_text": true,
+  "retained_source_images_pixel_and_SHA_match": 12,
+  "existing_paper_pages_restored_byteexact": 11,
+  "changed_or_new_nonignored_files": 75,
+  "Markdown_files": 21,
+  "JSON_files_parsed": 39,
+  "AST_local_links_valid": 2944,
+  "math_nodes": 60,
+  "preexisting_bare_space_destinations_preserved": 1129,
+  "new_bare_space_destinations": 0,
+  "link_scope": "AST-recognized local links checked; preexisting bare-space destinations compared separately to base, not claimed AST-parsed",
+  "tests": {
+    "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q",
+    "result": "7 passed",
+    "seconds": 3.29
+  },
+  "publication": "Scoped commit/push/remote parity verified separately after report commit"
+}

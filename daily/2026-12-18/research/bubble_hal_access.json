@@ -1,0 +1,14 @@
+{
+  "url": "https://api.archives-ouvertes.fr/search/?q=title_t:%22High-charge%20electron%20acceleration%20from%20resonant%20bubble%20dynamics%20in%20dense,%20millimeter-scale%20gas%20jets%22&rows=5&wt=json",
+  "final_url": "https://api.archives-ouvertes.fr/search/?q=title_t:%22High-charge%20electron%20acceleration%20from%20resonant%20bubble%20dynamics%20in%20dense,%20millimeter-scale%20gas%20jets%22&rows=5&wt=json",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 116,
+  "pdf_signature": false,
+  "sha256": "316b596864c92e18c8f6688107ad49ecfc3fe632ebdc85efe82c65ed28ba8064",
+  "checked_at": "2026-12-18T07:07:31.962702+08:00",
+  "local_pdf": null,
+  "text": "{\n  \"response\":{\n    \"numFound\":0,\n    \"start\":0,\n    \"maxScore\":0.0,\n    \"numFoundExact\":true,\n    \"docs\":[ ]\n  }\n}",
+  "meta": {},
+  "pdf_links": []
+}

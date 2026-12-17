@@ -2,11 +2,12 @@
 
 LWFA、PWFA、wakefield、电子束品质、注入、去相位、波导与高梯度加速。
 
-- 当前收录：206 篇
-- 索引更新时间：2026-12-17
+- 当前收录：207 篇
+- 索引更新时间：2026-12-18
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-18 | [Resonant Excitation of Structured Plasma Waves](../papers/arxiv-2612-26872/README.md) | arXiv:2612.26872v1 [physics.plasm-ph] | [笔记](../daily/2026-12-18/notes/palastro-2026-resonant-structured-plasma.md) |
 | 2026-12-17 | [User-aligned optimization of a compact particle accelerator](../papers/10-1038-s42256-026-01341-6/README.md) | Nature Machine Intelligence | [笔记](../daily/2026-12-17/notes/eberle-2026-user-aligned-lwfa.md) |
 | 2026-12-17 | [Role of temporal asymmetry in laser proton acceleration](../papers/arxiv-2612-23421/README.md) | arXiv:2612.23421v1 [physics.plasm-ph] | [笔记](../daily/2026-12-17/notes/glenn-2026-temporal-asymmetry-tnsa.md) |
 | 2026-12-16 | [Heavy-ion acceleration from nanostructures in the enhanced TNSA regime](../papers/arxiv-2612-19577/README.md) | arXiv:2612.19577v1 [physics.plasm-ph] | [笔记](../daily/2026-12-16/notes/rajawat-2026-nanostructure-heavy-ion.md) |
@@ -154,7 +155,7 @@ LWFA、PWFA、wakefield、电子束品质、注入、去相位、波导与高梯
 | 2026-07-12 | [Photon Acceleration in Magnetized Plasma: A Mechanism for Fast Radio Bursts](../papers/arxiv-2607-08464/README.md) | arXiv preprint | [笔记](../daily/2026-07-12/notes/Sergei V. Bulanov et al. - 2026 - Photon Acceleration in Magnetized Plasma.md) |
 | 2026-07-11 | [Multi-GeV Electron Combs from a Plasma Wakefield Accelerator](../papers/arxiv-2607-08069/README.md) | arXiv preprint | [笔记](../daily/2026-07-11/notes/Chaojie Zhang et al. - 2026 - Multi-GeV Electron Combs from a Plasma Wakefield Accelerator.md) |
 | 2026-07-11 | [TeV Electron Beams from Plasma Acceleration via Regenerative Cascading](../papers/arxiv-2607-07979/README.md) | arXiv preprint | [笔记](../daily/2026-07-11/notes/Chaojie Zhang and Chan Joshi - 2026 - TeV Electron Beams from Plasma Acceleration.md) |
-| 2026-07-09 | [Exact 1D Nonlinear Solutions for Proton-Driven Plasma Wakefields: Benchmarking Against AWAKE Data Envelopes](../papers/arxiv-2607-06458/README.md) | arXiv preprint | [笔记](../daily/2026-07-09/notes/D. Tsiklauri - 2026 - Exact 1D Nonlinear Solutions for Proton-Driven Plasma Wakefields.md) |
+| 2026-07-09 | [Exact 1D Nonlinear Solutions for Proton-Driven Plasma Wakefields](../papers/10-3390-plasma9040059/README.md) | Plasma 9(4),59 (2026) | [笔记](../daily/2026-07-09/notes/D. Tsiklauri - 2026 - Exact 1D Nonlinear Solutions for Proton-Driven Plasma Wakefields.md) |
 | 2026-07-08 | [Quasi mono-energetic, relativistic electron acceleration in a femtosecond, high intensity laser excited solid magnet](../papers/arxiv-2607-04994/README.md) | arXiv preprint | [笔记](../daily/2026-07-08/notes/Trishul Dhalia et al. - 2026 - Quasi mono-energetic relativistic electron acceleration.md) |
 | 2026-07-04 | [Brilliant multi-GeV Compton gamma-ray source seeded by a photon accelerator](../papers/arxiv-2607-02373/README.md) | arXiv（预印本） | [笔记](../daily/2026-07-04/notes/Michael J. Quin et al. - 2026 - Brilliant multi-GeV Compton gamma-ray source seeded by a photon accelerator.md) |
 | 2026-06-29 | [Plasma Flow Generation and Particle Acceleration from Expanding Magnetic Bubbles](../papers/10-1103-yw76-d6kh/README.md) | arXiv（预印本；Phys. Rev. Research 8, 023317 (2026)） | [笔记](../daily/2026-06-29/notes/Yang Zhang et al. - 2026 - Plasma Flow Generation and Particle Acceleration from Expanding Magnetic Bubbles.md) |
