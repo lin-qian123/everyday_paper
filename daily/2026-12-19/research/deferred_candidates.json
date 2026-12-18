@@ -1,0 +1,56 @@
+[
+  {
+    "id": "2612.27863",
+    "title": "Generation and transport of electron-positron beams using flying-focus pulses with orbital angular momentum",
+    "authors": "Md Reshad Ur Rahman , Martin S. Formanek , Elias Gerstmayr , Dillon Ramsey , John P. Palastro , Antonino Di Piazza",
+    "abstract": "The decay of a photon into an electron-positron pair in an intense laser pulse is one of the most fundamental processes in strong-field quantum electrodynamics. We demonstrate the capability of a flying-focus (FF) laser pulse with $\\ell = 1$ orbital angular momentum (OAM), when colliding with a high-energy photon beam, to both produce electron-positron pairs and transversely confine them over millimeter-scale distances. In contrast to a conventional stationary-focus Laguerre-Gaussian (SFLG) laser pulse, an FF pulse features a focal plane that moves at a programmable velocity. Numerical simulations of the interaction have been carried out with $5$-$\\mathrm{GeV}$ photons colliding head-on with an SFLG laser pulse and with an FF laser pulse featuring a focal plane moving at the speed of light in the same direction as the high-energy photons. The results demonstrate that an FF pulse can transport the produced pairs over a distance more than an order of magnitude longer than that achievable with an SFLG pulse of equal energy and waist, while producing a comparable number of electron-positron pairs.",
+    "group": "New submissions (showing 45 of 45 entries)",
+    "reason": "QED flyingfocusOAMpairbeam; metadata only, no PDF request",
+    "source_url": "https://arxiv.org/abs/2612.27863",
+    "status": "metadata_only_unread_no_pdf_request"
+  },
+  {
+    "id": "2612.28424",
+    "title": "Optimization of direct-drive implosions for economically feasible IFE systems",
+    "authors": "Igor V. Morozov , Esmat Ghorbanpour , Alexander Fuerbach , Sergey Pikuz",
+    "abstract": "Advances in high-power diode-pumped lasers would enable implosions of targets with a larger deuterium-tritium (DT) fuel mass and facilitate commercial viability of an inertial fusion energy (IFE) power plant due to lower target fabrication costs per unit of output energy. In this paper, the laser direct-drive implosions are studied using 1D radiation-hydrodynamic simulations with a modified Multi-IFE code. We consider the second harmonic of a Yb-doped solid-state laser at 515 nm. The target design and laser pulse parameters are optimized in three stages using Bayesian and COBYQA methods for incident laser energies on target from 1.5 to 15 MJ. An optimal fuel mass and maximum target gain are calculated for a constrained in-flight aspect ratio parameter (IFAR), which is used to characterize susceptibility to hydrodynamic instabilities in real multi-dimensional implosions. With a soft IFAR threshold of 10, the simulated target gain reaches 354 at 15 MJ for a DT fuel mass of 35 mg and a burnup fraction of about 45%. A stability correction is applied for 1D simulation results in the form of the gain degradation factor based on IFAR and fuel adiabat, which reduces the maximum target gain to 257. A simple techno-economic model assesses the conditions under which the proposed targets and laser systems could be used for electricity generation.",
+    "group": "New submissions (showing 5 of 5 entries)",
+    "reason": "1DIFEimplosion optimization; metadata only, no PDF request",
+    "source_url": "https://arxiv.org/abs/2612.28424",
+    "status": "metadata_only_unread_no_pdf_request"
+  },
+  {
+    "id": "2612.28228",
+    "title": "Gyrokinetics in an inhomogeneous solar wind",
+    "authors": "Vincent David , Toby Adkins , Jonathan Squire , Evan L. Yerger , Muni Zhou",
+    "abstract": "How turbulent heating is partitioned in weakly collisional plasmas remains an open question. Despite extensive efforts to predict the ion-to-electron and perpendicular-to-parallel heating ratios in the solar wind and other astrophysical plasmas, most studies assume slab or other idealized geometries that can omit the effects of large-scale gradients on the turbulence itself. In this work, we focus on low-frequency turbulence and generalize existing gyrokinetic theory to arbitrary magnetic geometry. We separate plasma dynamics into a prescribed, stationary equilibrium sustained by a source term, and turbulent fluctuations evolving within that equilibrium. While our primary motivation is the solar wind, this model applies more generally to low-frequency plasma turbulence. The resulting equations make explicit how equilibrium gradients and magnetic geometry enter the turbulent dynamics, and hence how they can affect the partition of turbulent heating. In appropriate limits, they recover known slab and rotating-tokamak gyrokinetics and, for an expanding flux tube, yield a reduced model that extends inhomogeneous turbulence to the ion Larmor scale.",
+    "group": "New submissions (showing 5 of 5 entries)",
+    "reason": "Generalgyrokinetics; metadata only, no PDF request",
+    "source_url": "https://arxiv.org/abs/2612.28228",
+    "status": "metadata_only_unread_no_pdf_request"
+  },
+  {
+    "id": "2612.17892",
+    "title": "Symplectic neural network surrogate modeling of nonlinear magnetic elements for particle tracking",
+    "authors": "Ruichun Li , Qinglei Zhang , Weijie Fan , Chao Feng",
+    "abstract": "Particle tracking is a fundamental technique for accelerator beam dynamics studies. Conventional approaches to particle tracking in complex nonlinear magnetic fields face a trade-off between symplecticity and computational efficiency: some methods do not guarantee exact symplecticity, while those designed to preserve it may incur substantial computational costs. To address these challenges, this study develops a surrogate model based on symplectic neural networks (SympNets) to directly learn the phase-space transfer maps of magnetic elements. Unlike conventional neural-network-based surrogate models, the proposed model preserves the symplectic structure of the learned maps, enabling symplectic particle tracking over long-term iterations. The LA-SympNets architecture is composed of alternating linear and nonlinear symplectic maps, each of which satisfies the symplectic condition. The proposed method is first validated using a simple nonlinear magnetic lattice. It is then applied to a superconducting wiggler with a complex three-dimensional magnetic field in a storage ring coherent light source. A surrogate model is constructed to learn the wiggler's phase-space transfer map and is subsequently employed for long-term particle tracking. The results demonstrate that the SympNets model accurately reproduces the particle phase-space evolution. Furthermore, multi-particle tracking tests demonstrate that the surrogate model offers promising computational efficiency in the long-term tracking of large particle ensembles. Overall, this study demonstrates the feasibility of applying symplectic neural networks to particle tracking through complex nonlinear magnets and provides an efficient approach to long-term beam-dynamics simulations involving large particle ensembles while preserving the symplectic structure.",
+    "group": "Replacement submissions (showing 2 of 2 entries)",
+    "reason": "SymplecticNNparticletracking; metadata only, no PDF request",
+    "source_url": "https://arxiv.org/abs/2612.17892",
+    "status": "metadata_only_unread_no_pdf_request"
+  },
+  {
+    "doi": "10.1038/s41598-026-78667-z",
+    "title": "Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, 6LiH moderation-capture, and transport-based same-dose shielding mass",
+    "source_url": "https://doi.org/10.1038/s41598-026-78667-z",
+    "reason": "OfficialNaturepage identifies earlyacceptedArticleinPress18December, NOT finalVOR; neutronshielding highlyrelevant; fulltext not requested or read thisrun",
+    "status": "metadata_only_unread_no_pdf_request"
+  },
+  {
+    "doi": "10.1017/s0022377826102761",
+    "title": "Limit of confinement efficiency in a helical multiple-mirror trap combined with short plugs",
+    "source_url": "https://doi.org/10.1017/s0022377826102761",
+    "reason": "Helicalmultiplemirrorconfinement; metadataonly noPDFrequest",
+    "status": "metadata_only_unread_no_pdf_request"
+  }
+]

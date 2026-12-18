@@ -2,11 +2,12 @@
 
 LWFA、PWFA、wakefield、电子束品质、注入、去相位、波导与高梯度加速。
 
-- 当前收录：207 篇
-- 索引更新时间：2026-12-18
+- 当前收录：208 篇
+- 索引更新时间：2026-12-19
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-19 | [Simultaneous PW-scale laser driven MeV X-ray and neutron beam characterization for dual probing capability](../papers/10-1103-dkkp-rdhv/README.md) | Physical Review Accelerators and Beams (Crossref acceptance registration; final publication unverified); actual text arXiv2604.15365v3 | [笔记](../daily/2026-12-19/notes/cohen-2026-dual-probing.md) |
 | 2026-12-18 | [Resonant Excitation of Structured Plasma Waves](../papers/arxiv-2612-26872/README.md) | arXiv:2612.26872v1 [physics.plasm-ph] | [笔记](../daily/2026-12-18/notes/palastro-2026-resonant-structured-plasma.md) |
 | 2026-12-17 | [User-aligned optimization of a compact particle accelerator](../papers/10-1038-s42256-026-01341-6/README.md) | Nature Machine Intelligence | [笔记](../daily/2026-12-17/notes/eberle-2026-user-aligned-lwfa.md) |
 | 2026-12-17 | [Role of temporal asymmetry in laser proton acceleration](../papers/arxiv-2612-23421/README.md) | arXiv:2612.23421v1 [physics.plasm-ph] | [笔记](../daily/2026-12-17/notes/glenn-2026-temporal-asymmetry-tnsa.md) |

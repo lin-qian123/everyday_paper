@@ -1,10 +1,13 @@
 # 论文总索引
 
-- 当前入库论文：644 篇
-- 索引更新时间：2026-12-18
+- 当前入库论文：647 篇
+- 索引更新时间：2026-12-19
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-19 | [Low-dimensional geometry learning for turbulence prediction in optimised stellarators](./10-1017-s0022377826102736/README.md) | Journal of Plasma Physics 92(6), E172 | [10.1017/S0022377826102736](https://doi.org/10.1017/S0022377826102736) |
+| 2026-12-19 | [A proton spectrometer for high-repetition-rate inertial fusion energy experiments](./arxiv-2612-27550/README.md) | arXiv:2612.27550v1 [physics.ins-det] | [10.48550/arXiv.2612.27550](https://doi.org/10.48550/arXiv.2612.27550) |
+| 2026-12-19 | [Simultaneous PW-scale laser driven MeV X-ray and neutron beam characterization for dual probing capability](./10-1103-dkkp-rdhv/README.md) | Physical Review Accelerators and Beams (Crossref acceptance registration; final publication unverified); actual text arXiv2604.15365v3 | [10.1103/dkkp-rdhv](https://doi.org/10.1103/dkkp-rdhv) |
 | 2026-12-18 | [Resonant Excitation of Structured Plasma Waves](./arxiv-2612-26872/README.md) | arXiv:2612.26872v1 [physics.plasm-ph] | [10.48550/arXiv.2612.26872](https://doi.org/10.48550/arXiv.2612.26872) |
 | 2026-12-17 | [User-aligned optimization of a compact particle accelerator](./10-1038-s42256-026-01341-6/README.md) | Nature Machine Intelligence | [10.1038/s42256-026-01341-6](https://doi.org/10.1038/s42256-026-01341-6) |
 | 2026-12-17 | [Role of temporal asymmetry in laser proton acceleration](./arxiv-2612-23421/README.md) | arXiv:2612.23421v1 [physics.plasm-ph] | [10.48550/arXiv.2612.23421](https://doi.org/10.48550/arXiv.2612.23421) |

@@ -2,11 +2,13 @@
 
 PIC 算法、动理学求解、能量守恒格式、谱方法、数值稳定性与多物理耦合。
 
-- 当前收录：296 篇
-- 索引更新时间：2026-12-18
+- 当前收录：298 篇
+- 索引更新时间：2026-12-19
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-19 | [Low-dimensional geometry learning for turbulence prediction in optimised stellarators](../papers/10-1017-s0022377826102736/README.md) | Journal of Plasma Physics 92(6), E172 | [笔记](../daily/2026-12-19/notes/wei-2026-geometry-learning.md) |
+| 2026-12-19 | [Simultaneous PW-scale laser driven MeV X-ray and neutron beam characterization for dual probing capability](../papers/10-1103-dkkp-rdhv/README.md) | Physical Review Accelerators and Beams (Crossref acceptance registration; final publication unverified); actual text arXiv2604.15365v3 | [笔记](../daily/2026-12-19/notes/cohen-2026-dual-probing.md) |
 | 2026-12-18 | [Resonant Excitation of Structured Plasma Waves](../papers/arxiv-2612-26872/README.md) | arXiv:2612.26872v1 [physics.plasm-ph] | [笔记](../daily/2026-12-18/notes/palastro-2026-resonant-structured-plasma.md) |
 | 2026-12-17 | [Role of temporal asymmetry in laser proton acceleration](../papers/arxiv-2612-23421/README.md) | arXiv:2612.23421v1 [physics.plasm-ph] | [笔记](../daily/2026-12-17/notes/glenn-2026-temporal-asymmetry-tnsa.md) |
 | 2026-12-16 | [Heavy-ion acceleration from nanostructures in the enhanced TNSA regime](../papers/arxiv-2612-19577/README.md) | arXiv:2612.19577v1 [physics.plasm-ph] | [笔记](../daily/2026-12-16/notes/rajawat-2026-nanostructure-heavy-ion.md) |

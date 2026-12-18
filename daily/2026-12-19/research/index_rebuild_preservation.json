@@ -1,0 +1,58 @@
+{
+  "count": 12,
+  "existing_paper_pages_restored": [
+    {
+      "path": "papers/10-1063-5-0357156/README.md",
+      "reason": "Unrelated preexisting legacy page repair overwritten by rebuild; restored byteexact"
+    },
+    {
+      "path": "papers/10-1088-1741-4326-aebda4/README.md",
+      "reason": "Unrelated preexisting legacy page repair overwritten by rebuild; restored byteexact"
+    },
+    {
+      "path": "papers/10-1088-1741-4326-aec577/README.md",
+      "reason": "Unrelated preexisting legacy page repair overwritten by rebuild; restored byteexact"
+    },
+    {
+      "path": "papers/10-1088-2058-6272-aec41f/README.md",
+      "reason": "Unrelated preexisting legacy page repair overwritten by rebuild; restored byteexact"
+    },
+    {
+      "path": "papers/10-1103-33h4-lf1m/README.md",
+      "reason": "Unrelated preexisting legacy page repair overwritten by rebuild; restored byteexact"
+    },
+    {
+      "path": "papers/10-1103-bvnj-1wmg/README.md",
+      "reason": "Unrelated preexisting legacy page repair overwritten by rebuild; restored byteexact"
+    },
+    {
+      "path": "papers/10-1103-gg1s-rxrg/README.md",
+      "reason": "Unrelated preexisting legacy page repair overwritten by rebuild; restored byteexact"
+    },
+    {
+      "path": "papers/10-1103-p838-2l32/README.md",
+      "reason": "Unrelated preexisting legacy page repair overwritten by rebuild; restored byteexact"
+    },
+    {
+      "path": "papers/10-1103-wb14-xvj2/README.md",
+      "reason": "Unrelated preexisting legacy page repair overwritten by rebuild; restored byteexact"
+    },
+    {
+      "path": "papers/10-1103-yp1k-gjh9/README.md",
+      "reason": "Unrelated preexisting legacy page repair overwritten by rebuild; restored byteexact"
+    },
+    {
+      "path": "papers/10-1140-epjp-s13360-026-08498-4/README.md",
+      "reason": "Unrelated preexisting legacy page repair overwritten by rebuild; restored byteexact"
+    },
+    {
+      "path": "papers/10-3390-plasma9040059/README.md",
+      "reason": "Unrelated preexisting legacy page repair overwritten by rebuild; restored byteexact"
+    }
+  ],
+  "regenerated_legacy_link_repair": {
+    "path": "categories/pic-and-plasma-simulation.md",
+    "old_note_path": "../daily/2026-07-09/notes/D. Tsiklauri - 2026 - Exact 1D Nonlinear Solutions for Proton-Driven Plasma Wakefields.md",
+    "action": "Percentencoded spaces to preserve prior link repair"
+  }
+}

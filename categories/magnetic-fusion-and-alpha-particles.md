@@ -2,11 +2,12 @@
 
 stellarator、tokamak、runaway electron、alpha-particle confinement 与聚变装置优化。
 
-- 当前收录：75 篇
-- 索引更新时间：2026-12-18
+- 当前收录：76 篇
+- 索引更新时间：2026-12-19
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-19 | [Low-dimensional geometry learning for turbulence prediction in optimised stellarators](../papers/10-1017-s0022377826102736/README.md) | Journal of Plasma Physics 92(6), E172 | [笔记](../daily/2026-12-19/notes/wei-2026-geometry-learning.md) |
 | 2026-12-15 | [Photomultiplier Tube Pulse Discrimination using Machine Learning Methods in ITER Hard X-Ray Monitor System](../papers/10-1007-s10894-026-00619-2/README.md) | Journal of Fusion Energy 46 (2027) 3 | [笔记](../daily/2026-12-15/notes/pietrzak-2026-hxrm-pulse-discrimination.md) |
 | 2026-12-15 | [Sensitivity Analysis of Nuclear Heating and Shutdown Dose Rate in OpenMC Neutron-Photon Coupled Transport Simulations](../papers/arxiv-2612-18431/README.md) | arXiv:2612.18431v1 [physics.comp-ph] | [笔记](../daily/2026-12-15/notes/ebiwonjumi-2026-openmc-coupled-sensitivity.md) |
 | 2026-12-09 | [Neutronics characterisation of the radiation environment for the qualification of magnetic sensors on DEMO](../papers/10-1088-1741-4326-aeba9a/README.md) | Nuclear Fusion 67 (2027) 026026 | [笔记](../daily/2026-12-09/notes/luis-2026-demo-magnetic-sensors.md) |

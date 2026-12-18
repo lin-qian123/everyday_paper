@@ -1,0 +1,90 @@
+{
+  "pdfs": [
+    {
+      "pdf": "daily/2026-12-19/pdfs/geometry_pdf.pdf",
+      "bytes": 4276122,
+      "sha256": "332a4dfef59759fccb44ca6bbb3ffdf3d6af0e3d8c8c47b93e2d88cf891bf596",
+      "pymupdf_pages": 19,
+      "pypdf_pages": 19,
+      "chars_per_page": [
+        3208,
+        4175,
+        4017,
+        2248,
+        2689,
+        1023,
+        2463,
+        1734,
+        2509,
+        2411,
+        3090,
+        3100,
+        1639,
+        3578,
+        2424,
+        1216,
+        2476,
+        3948,
+        2263
+      ],
+      "file": "PDF document, version 1.6",
+      "pdfinfo": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref package\nProducer:        Acrobat Distiller 10.0.0 (Windows)\nCreationDate:    Wed Dec 16 21:50:41 2026 CST\nModDate:         Fri Dec 18 18:14:31 2026 CST\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           19\nEncrypted:       no\nPage size:       493.2 x 700.174 pts\nPage rot:        0\nFile size:       4276122 bytes\nOptimized:       no\nPDF version:     1.6\n",
+      "pdftotext_stderr": "",
+      "pypdf_warnings": []
+    },
+    {
+      "pdf": "daily/2026-12-19/pdfs/proton_pdf.pdf",
+      "bytes": 472320,
+      "sha256": "5ff861fce6615d7ec37dcf70147d91ae575664fc116a7fd1338e613834d6afc2",
+      "pymupdf_pages": 6,
+      "pypdf_pages": 6,
+      "chars_per_page": [
+        4644,
+        6018,
+        4316,
+        4424,
+        5620,
+        4260
+      ],
+      "file": "PDF document, version 1.7",
+      "pdfinfo": "Title:           A proton spectrometer for high-repetition-rate inertial fusion energy experiments\nAuthor:          S. B. Reeve; X. Vaisseau; N. R. Schwartz; C. W. Wink; T. E. Evans; S. G. Dannhoff; M. Gatu Johnson; J. A. Frenje\nCreator:         arXiv GenPDF (tex2pdf:e5c83c7)\nProducer:        pikepdf 8.15.1\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           6\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       472320 bytes\nOptimized:       no\nPDF version:     1.7\n",
+      "pdftotext_stderr": "Syntax Warning: Mismatch between font type and embedded font file\n",
+      "pypdf_warnings": []
+    },
+    {
+      "pdf": "daily/2026-12-19/pdfs/beam_pdf.pdf",
+      "bytes": 4667408,
+      "sha256": "cc17c329fba740556505770e7a450aafe8a85ac9411df4aa09c5eed78961c7c7",
+      "pymupdf_pages": 17,
+      "pypdf_pages": 17,
+      "chars_per_page": [
+        4928,
+        4944,
+        4174,
+        3871,
+        4774,
+        3496,
+        4489,
+        4434,
+        4261,
+        5071,
+        4440,
+        5439,
+        6519,
+        6526,
+        6547,
+        6507,
+        2186
+      ],
+      "file": "PDF document, version 1.7",
+      "pdfinfo": "Title:           Simultaneous PW-scale laser driven MeV X-ray and neutron beam characterization for dual probing capability\nAuthor:          I. Cohen; W. Yao; N. Mirkovic; P. Antici; G. Auge; P. -G. Bleotu; T. Catabi; S. N. Chen; A. Ciardi; F. Condamine; E. d`Humieres; Q. Ducasse; G. Fauvel; R. Gambicchia; G. Giubega; L. Gremillet; M. Gugiu; V. Iancu; R. Leli`evre; L. T. Mix; Y. Ristic; D. Sangwan; M. Sheats; F. Trompier; L. Tudor; S. Turiel; G. Verstraeten; T. Vinchon; I. Pomerantz; O. Tesileanu; J. Fuchs\nCreator:         arXiv GenPDF (tex2pdf:0d14211)\nProducer:        pikepdf 8.15.1\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           17\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       4667408 bytes\nOptimized:       no\nPDF version:     1.7\n",
+      "pdftotext_stderr": "Syntax Warning: Mismatch between font type and embedded font file\nSyntax Warning: Mismatch between font type and embedded font file\n",
+      "pypdf_warnings": []
+    }
+  ],
+  "mineru": {
+    "requests": 0,
+    "status": "Historical2026-11-30HTTP401/A0211 token expired; not retested; local text extraction and source-page visual fallback"
+  },
+  "reading_scope": "See individual notes and run_results.json; references structure/keylinks only"
+}

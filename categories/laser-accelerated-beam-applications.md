@@ -2,11 +2,13 @@
 
 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。
 
-- 当前收录：184 篇
-- 索引更新时间：2026-12-18
+- 当前收录：186 篇
+- 索引更新时间：2026-12-19
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-19 | [A proton spectrometer for high-repetition-rate inertial fusion energy experiments](../papers/arxiv-2612-27550/README.md) | arXiv:2612.27550v1 [physics.ins-det] | [笔记](../daily/2026-12-19/notes/reeve-2026-active-proton-spectrometer.md) |
+| 2026-12-19 | [Simultaneous PW-scale laser driven MeV X-ray and neutron beam characterization for dual probing capability](../papers/10-1103-dkkp-rdhv/README.md) | Physical Review Accelerators and Beams (Crossref acceptance registration; final publication unverified); actual text arXiv2604.15365v3 | [笔记](../daily/2026-12-19/notes/cohen-2026-dual-probing.md) |
 | 2026-12-17 | [Role of temporal asymmetry in laser proton acceleration](../papers/arxiv-2612-23421/README.md) | arXiv:2612.23421v1 [physics.plasm-ph] | [笔记](../daily/2026-12-17/notes/glenn-2026-temporal-asymmetry-tnsa.md) |
 | 2026-12-16 | [Heavy-ion acceleration from nanostructures in the enhanced TNSA regime](../papers/arxiv-2612-19577/README.md) | arXiv:2612.19577v1 [physics.plasm-ph] | [笔记](../daily/2026-12-16/notes/rajawat-2026-nanostructure-heavy-ion.md) |
 | 2026-12-16 | [A high-power positron converter based on a recirculated liquid metal in-vacuum target](../papers/10-1140-epjp-s13360-026-08548-x/README.md) | The European Physical Journal Plus 141 (2026) 1357 | [笔记](../daily/2026-12-16/notes/kostroun-2026-liquid-metal-converter.md) |

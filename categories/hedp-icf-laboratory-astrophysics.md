@@ -2,11 +2,12 @@
 
 HEDP、惯性约束聚变、冲击、辐射输运、等离子体不稳定性与实验室天体物理。
 
-- 当前收录：157 篇
-- 索引更新时间：2026-12-18
+- 当前收录：158 篇
+- 索引更新时间：2026-12-19
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-19 | [A proton spectrometer for high-repetition-rate inertial fusion energy experiments](../papers/arxiv-2612-27550/README.md) | arXiv:2612.27550v1 [physics.ins-det] | [笔记](../daily/2026-12-19/notes/reeve-2026-active-proton-spectrometer.md) |
 | 2026-12-18 | [Resonant Excitation of Structured Plasma Waves](../papers/arxiv-2612-26872/README.md) | arXiv:2612.26872v1 [physics.plasm-ph] | [笔记](../daily/2026-12-18/notes/palastro-2026-resonant-structured-plasma.md) |
 | 2026-12-13 | [Diagnostics of the X-Pinch Plasma Using Time-Resolved X-Ray Spectroscopy](../papers/10-1134-s1063780x26602440/README.md) | Plasma Physics Reports 52(12) (2026) 1685–1694 | [笔记](../daily/2026-12-13/notes/tilikin-2026-xpinch-spectroscopy.md) |
 | 2026-12-12 | [Mitigating stimulated Raman side-scattering driven by broadband lasers via high-Z coating](../papers/10-1017-hpl-2026-10199/README.md) | High Power Laser Science and Engineering 14 (2026) e114 | [笔记](../daily/2026-12-12/notes/xu-2026-broadband-srss-coating.md) |

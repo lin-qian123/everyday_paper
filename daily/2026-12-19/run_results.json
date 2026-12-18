@@ -1,0 +1,38 @@
+{
+  "run_date": "2026-12-19",
+  "status": "completed_and_verified",
+  "completed_before": 644,
+  "completed_after": 647,
+  "new_research": 3,
+  "new_final_vors": 1,
+  "new_author_preprints": 2,
+  "author_preprint_scope": "One newly announced v1; one September v3 gap-fill prompted by December Crossref acceptance registration; NOT a new accepted manuscript",
+  "old_completed_unchanged": 644,
+  "retry_before": 96,
+  "retry_after": 96,
+  "old_retry_file_byteexact": true,
+  "queuewide_retry": false,
+  "pdf_count": 3,
+  "pdf_pages": 42,
+  "pdf_bytes": 9415850,
+  "retained_source_pages": 28,
+  "reading_scope": "All science sections/figures/tables/important equations/geometryAppendix; references structure/keylinks only; agents read the two long papers under research-paper-explainer skill",
+  "mineru": {
+    "requests": 0,
+    "status": "Historical2026-11-30HTTP401/A0211notretested; localfallback"
+  },
+  "author_code_data_inputs_downloaded": false,
+  "author_models_experiments_rerun": false,
+  "evidence_limits": [
+    "Geometry RH theoretical labels/GTC electrostaticadiabaticelectronITG; no newexperiment; three-dimensionalgeometry not equalaccuracyofallphysicalresponses",
+    "Beam actualarxivv3September; journalfinalpublicationunverified; activationconstrainedneutronyield; NRTAandToFonlyMonteCarlo",
+    "ProtonWRF conceptualSRIMGeant4RL; no activeprototype/repetitionrateverification;319keVsecondarywidthbias"
+  ],
+  "validation": {
+    "indexes": "647works9categories",
+    "tests": "7passed5.81s",
+    "verification_report": "daily/2026-12-19/research/verification.json",
+    "publication_boundary": "Commit/push/fresh remote parity checked after content audit; git history and automation memory authoritative"
+  },
+  "checked_at": "2026-12-19T07:12:59.477067+08:00"
+}
