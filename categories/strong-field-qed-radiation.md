@@ -2,11 +2,12 @@
 
 强场量子效应、辐射反作用、非线性 Compton、pair production 与极端场实验。
 
-- 当前收录：85 篇
-- 索引更新时间：2026-12-19
+- 当前收录：86 篇
+- 索引更新时间：2026-12-20
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-20 | [Generation and transport of electron-positron beams using flying-focus pulses with orbital angular momentum](../papers/arxiv-2612-27863/README.md) | arXiv:2612.27863v1 [hep-ph] | [笔记](../daily/2026-12-20/notes/rahman-2026-flying-focus-pair-transport.md) |
 | 2026-12-07 | [Implementation of spin- and polarisation-resolved QED processes in the particle-in-cell code EPOCH](../papers/arxiv-2612-03815/README.md) | arXiv preprint (not peer reviewed) | [笔记](../daily/2026-12-07/notes/chen-2026-epoch-qed.md) |
 | 2026-12-03 | [Effect of strong field space-time features on vacuum pair creation](../papers/10-1140-epjc-s10052-026-16685-x/README.md) | The European Physical Journal C | [笔记](../daily/2026-12-03/notes/an-2026-pair.md) |
 | 2026-11-26 | [Extremely High-Energy Bremsstrahlung in Matter](../papers/10-1103-rk4d-45t9/README.md) | Physical Review Letters | [笔记](../daily/2026-11-26/notes/arnold-2026-bremsstrahlung.md) |

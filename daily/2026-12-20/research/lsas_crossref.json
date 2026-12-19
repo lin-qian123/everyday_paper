@@ -1,0 +1,254 @@
+{
+  "url": "https://api.crossref.org/works/10.1038/s41598-026-78667-z",
+  "http": 200,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ],
+      "date-time": "2026-12-18T04:02:05Z",
+      "timestamp": 1797566525857,
+      "version": "4.11.3"
+    },
+    "reference-count": 0,
+    "publisher": "Springer Science and Business Media LLC",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              18
+            ]
+          ],
+          "date-time": "2026-12-18T00:00:00Z",
+          "timestamp": 1797552000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              18
+            ]
+          ],
+          "date-time": "2026-12-18T00:00:00Z",
+          "timestamp": 1797552000000
+        },
+        "content-version": "am",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Sci Rep"
+    ],
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Compact deuterium–deuterium (D+D) fusion sources are of interest for future space power and other mass-limited applications because they avoid the need for an externally supplied tritium fuel inventory and a dedicated tritium-breeding cycle, but roughly half of their low-energy reactions produce a 2.45 MeV neutron. Unlike charged reaction products, these neutrons cannot be confined or deflected electromagnetically and therefore appear as radiation dose, displacement damage, thermal load, and, above all, shielding mass. This paper treats the neutron branch as a neutron-management problem and asks how much shielding mass a material-conditioned source term and a\n                    <jats:inline-formula>\n                      <jats:tex-math>$${}^6$$</jats:tex-math>\n                    </jats:inline-formula>\n                    Li-enriched lithium hydride layer can save for the same downstream dose. The framework, Lattice-Structured Active Shielding (LSAS), combines two physically distinct stages that are treated here as separable modules. The first stage acts at the source by using the experimentally reported material dependence of the D+D neutron-to-proton branching ratio. In strontium environments below 20 keV, the neutron-channel fraction is reduced by 23.5% relative to standard metallic targets; this reported suppression is used as a conditional input, and its physical basis is discussed in terms of a coherent, phase-sensitive description in which the common entrance-channel penetration factor cancels in the branching ratio. The second stage acts after neutron production by using a\n                    <jats:inline-formula>\n                      <jats:tex-math>$${}^6$$</jats:tex-math>\n                    </jats:inline-formula>\n                    Li-enriched lithium hydride (\n                    <jats:sup>6</jats:sup>\n                    LiH) layer for hydrogen-rich moderation and\n                    <jats:inline-formula>\n                      <jats:tex-math>$${}^6$$</jats:tex-math>\n                    </jats:inline-formula>\n                    Li capture. Same-dose shielding masses are obtained from continuous-energy OpenMC neutron–photon transport for a finite shadow shield, using ICRP-74 ambient dose equivalent coefficients and an explicit decomposition into a material effect and a source-term effect. For a 100-fold dose reduction, 95 at.%\n                    <jats:sup>6</jats:sup>\n                    LiH requires\n                    <jats:inline-formula>\n                      <jats:tex-math>$$17.19\\pm 0.11~{\\mathrm {g\\,cm}}^{-2}$$</jats:tex-math>\n                    </jats:inline-formula>\n                    compared with\n                    <jats:inline-formula>\n                      <jats:tex-math>$$20.85\\pm 0.15~{\\mathrm {g\\,cm}}^{-2}$$</jats:tex-math>\n                    </jats:inline-formula>\n                    for 10 wt% borated polyethylene (17.6% lighter), and the Sr-conditioned source term removes a further\n                    <jats:inline-formula>\n                      <jats:tex-math>$$0.98\\pm 0.08~{\\mathrm {g\\,cm}}^{-2}$$</jats:tex-math>\n                    </jats:inline-formula>\n                    (5.7%). The source-term benefit is an almost constant areal-mass shift of about 1 g cm\n                    <jats:inline-formula>\n                      <jats:tex-math>$$^{-2}$$</jats:tex-math>\n                    </jats:inline-formula>\n                    , reproduced by the closed form\n                    <jats:inline-formula>\n                      <jats:tex-math>$$\\textrm{TVL}_m\\log _{10}[f_n(1)/f_n(R)]$$</jats:tex-math>\n                    </jats:inline-formula>\n                    ; it therefore amounts to 10.8%, 5.7%, and 3.7% of the shield at 10-, 100-, and 1000-fold reduction. Enriched\n                    <jats:sup>6</jats:sup>\n                    LiH suppresses secondary capture-gamma dose by about two orders of magnitude relative to borated polyethylene, at the price of a higher shield heat load. Secondary 14.1 MeV neutrons from triton burn-up are bounded with SRIM-2013 stopping powers to\n                    <jats:inline-formula>\n                      <jats:tex-math>$$y\\le 6.2\\times 10^{-5}$$</jats:tex-math>\n                    </jats:inline-formula>\n                    per triton and change the source-term benefit by less than 0.05 percentage points. Homogenized transport shows no intrinsic porosity advantage, and the one-group capture closure used in earlier scaling estimates overestimates\n                    <jats:inline-formula>\n                      <jats:tex-math>$${}^6$$</jats:tex-math>\n                    </jats:inline-formula>\n                    Li capture by a factor of about 3.6. The results define what a material-conditioned D+D source term can and cannot contribute to the shielding mass of compact fusion systems.\n                  </jats:p>",
+    "DOI": "10.1038/s41598-026-78667-z",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ],
+      "date-time": "2026-12-18T03:25:15Z",
+      "timestamp": 1797564315000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, 6LiH moderation-capture, and transport-based same-dose shielding mass"
+    ],
+    "prefix": "10.1038",
+    "author": [
+      {
+        "given": "A. I.",
+        "family": "Kilic",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          },
+          {
+            "role": "corresponding-author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "E. F. K.",
+        "family": "Kustan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "O.",
+        "family": "Hasekioglu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "container-title": [
+      "Scientific Reports"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.nature.com/articles/s41598-026-78667-z",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ],
+      "date-time": "2026-12-18T03:25:18Z",
+      "timestamp": 1797564318000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.nature.com/articles/s41598-026-78667-z"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "references-count": 0,
+    "alternative-id": [
+      "78667"
+    ],
+    "URL": "https://doi.org/10.1038/s41598-026-78667-z",
+    "relation": {},
+    "ISSN": [
+      "2045-2322"
+    ],
+    "issn-type": [
+      {
+        "value": "2045-2322",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2 July 2026",
+        "order": 1,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "27 October 2026",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "18 December 2026",
+        "order": 3,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "The authors declare no competing interests.",
+        "order": 1,
+        "name": "Ethics",
+        "label": "Competing interests",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Declarations"
+        }
+      },
+      {
+        "value": "Not applicable.",
+        "order": 2,
+        "name": "Ethics",
+        "label": "Ethics approval",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Declarations"
+        }
+      }
+    ]
+  }
+}

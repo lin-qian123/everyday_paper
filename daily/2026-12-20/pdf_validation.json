@@ -1,0 +1,94 @@
+{
+  "pdfs": [
+    {
+      "pdf": "daily/2026-12-20/pdfs/ff.pdf",
+      "bytes": 1602944,
+      "sha256": "7ba5fb475e7dfae99e9956dcd019ced32516d9bb00c187a9753b1525e3202d26",
+      "pymupdf_pages": 16,
+      "pypdf_pages": 16,
+      "chars_per_page": [
+        5378,
+        5058,
+        4424,
+        5187,
+        5007,
+        6379,
+        3175,
+        4627,
+        4495,
+        5114,
+        5849,
+        4460,
+        3983,
+        3831,
+        5847,
+        6204
+      ],
+      "pdftotext_stderr": "Syntax Warning: Mismatch between font type and embedded font file\n",
+      "file": "PDF document, version 1.7",
+      "pdfinfo": "Title:           Generation and transport of electron-positron beams using flying-focus pulses with orbital angular momentum\nAuthor:          Md Reshad Ur Rahman; Martin S. Formanek; Elias Gerstmayr; Dillon Ramsey; John P. Palastro; Antonino Di Piazza\nCreator:         arXiv GenPDF (tex2pdf:e5c83c7)\nProducer:        pikepdf 8.15.1\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           16\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       1602944 bytes\nOptimized:       no\nPDF version:     1.7\n"
+    },
+    {
+      "pdf": "daily/2026-12-20/pdfs/lsas.pdf",
+      "bytes": 3074524,
+      "sha256": "01b8fa659807540b83b552f4893977806cc1714a7140f9614eba04503a7f5bb1",
+      "pymupdf_pages": 26,
+      "pypdf_pages": 26,
+      "chars_per_page": [
+        3374,
+        3853,
+        5130,
+        4322,
+        4346,
+        3228,
+        4002,
+        4398,
+        4384,
+        3293,
+        3159,
+        3872,
+        4157,
+        3334,
+        3623,
+        3034,
+        4894,
+        5121,
+        4076,
+        4313,
+        4791,
+        3632,
+        4073,
+        3581,
+        4516,
+        3893
+      ],
+      "pdftotext_stderr": "",
+      "file": "PDF document, version 1.7, 25 pages",
+      "pdfinfo": "Creator:         Adobe InDesign 21.3 (Windows)\nProducer:        Adobe PDF Library 18.0\nCreationDate:    Thu Dec 17 18:38:48 2026 CST\nModDate:         Thu Dec 17 18:39:06 2026 CST\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       595.276 x 790.866 pts\nPage rot:        0\nFile size:       3074524 bytes\nOptimized:       no\nPDF version:     1.7\n"
+    }
+  ],
+  "mineru": {
+    "http": 401,
+    "response": {
+      "traceId": "cd2c8831f86c",
+      "msgCode": "A0211",
+      "msg": "user token expired",
+      "data": null,
+      "success": false,
+      "total": 0
+    },
+    "files_uploaded": false
+  },
+  "advisories": [
+    {
+      "pdf": "daily/2026-12-20/pdfs/lsas.pdf",
+      "observation": "file(1) description reports25pages; pdfinfo/PyMuPDF/pypdfflattenedpages/rootPagesCount all26",
+      "resolution": "Actual26pages retained; originalPDFnotrewritten; causeoffileadvisorydifferenceundetermined"
+    },
+    {
+      "pdf": "daily/2026-12-20/pdfs/ff.pdf",
+      "observation": "pdftotext fonttype/embeddedfont mismatchwarning retained",
+      "resolution": "OriginalPDFnotrewritten; textreadwithoriginalpagevisualcrosscheck"
+    }
+  ]
+}

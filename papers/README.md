@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：647 篇
-- 索引更新时间：2026-12-19
+- 当前入库论文：649 篇
+- 索引更新时间：2026-12-20
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-20 | [Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, 6LiH moderation-capture, and transport-based same-dose shielding mass](./10-1038-s41598-026-78667-z/README.md) | Scientific Reports | [10.1038/s41598-026-78667-z](https://doi.org/10.1038/s41598-026-78667-z) |
+| 2026-12-20 | [Generation and transport of electron-positron beams using flying-focus pulses with orbital angular momentum](./arxiv-2612-27863/README.md) | arXiv:2612.27863v1 [hep-ph] | [10.48550/arXiv.2612.27863](https://doi.org/10.48550/arXiv.2612.27863) |
 | 2026-12-19 | [Low-dimensional geometry learning for turbulence prediction in optimised stellarators](./10-1017-s0022377826102736/README.md) | Journal of Plasma Physics 92(6), E172 | [10.1017/S0022377826102736](https://doi.org/10.1017/S0022377826102736) |
 | 2026-12-19 | [A proton spectrometer for high-repetition-rate inertial fusion energy experiments](./arxiv-2612-27550/README.md) | arXiv:2612.27550v1 [physics.ins-det] | [10.48550/arXiv.2612.27550](https://doi.org/10.48550/arXiv.2612.27550) |
 | 2026-12-19 | [Simultaneous PW-scale laser driven MeV X-ray and neutron beam characterization for dual probing capability](./10-1103-dkkp-rdhv/README.md) | Physical Review Accelerators and Beams (Crossref acceptance registration; final publication unverified); actual text arXiv2604.15365v3 | [10.1103/dkkp-rdhv](https://doi.org/10.1103/dkkp-rdhv) |

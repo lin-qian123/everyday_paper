@@ -1,0 +1,26 @@
+{
+  "lsas": {
+    "official_page": "https://www.nature.com/articles/s41598-026-78667-z",
+    "official_pdf": "https://www.nature.com/articles/s41598-026-78667-z.pdf",
+    "accepted_date_from_pdf_and_publisher": "2026-10-27",
+    "early_published_date": "2026-12-18",
+    "version": "Article in Press, peer-reviewed accepted version; finalVORpending",
+    "crossref_link_content_version": "vor",
+    "decision": "Official page explicitly says subjecttofurtheredits/replacedbyfinalVOR and PDF repeatsArticleinPress; therefore do not treat Crossref link content-version as finalversionproof"
+  },
+  "ff": {
+    "actual_version": "arxiv2612.27863v1",
+    "submitted": "2026-12-17T04:01:53Z",
+    "announced": "2026-12-18",
+    "journal": "unverified",
+    "arxiv_doi": "pending registration per official page; Crossref404 not a PDFfailure"
+  },
+  "web_discovery_exclusions": [
+    {
+      "doi": "10.1088/2058-6272/aec9a1",
+      "title": "Laser plasma acceleration: from physics to applications",
+      "official_url": "https://iopscience.iop.org/article/10.1088/2058-6272/aec9a1/meta",
+      "reason": "Official search identifies2pagePreface15December; not prioritized as original research; PDF not requested"
+    }
+  ]
+}

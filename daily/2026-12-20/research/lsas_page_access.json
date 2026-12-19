@@ -1,0 +1,106 @@
+{
+  "url": "https://www.nature.com/articles/s41598-026-78667-z",
+  "final_url": "https://www.nature.com/articles/s41598-026-78667-z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 238325,
+  "sha256": "c83c1936a177ef3f68277aaa19ad7256e3ae689fe93392a9a4b26b931756a9f6",
+  "pdf_magic": false,
+  "metadata": [
+    {
+      "name": "citation_pdf_url",
+      "content": "https://www.nature.com/articles/s41598-026-78667-z.pdf"
+    },
+    {
+      "name": "citation_fulltext_html_url",
+      "content": "https://www.nature.com/articles/s41598-026-78667-z"
+    },
+    {
+      "name": "citation_journal_title",
+      "content": "Scientific Reports"
+    },
+    {
+      "name": "citation_journal_abbrev",
+      "content": "Sci Rep"
+    },
+    {
+      "name": "citation_publisher",
+      "content": "Nature Publishing Group"
+    },
+    {
+      "name": "citation_issn",
+      "content": "2045-2322"
+    },
+    {
+      "name": "citation_title",
+      "content": "Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, 6LiH moderation-capture, and transport-based same-dose shielding mass"
+    },
+    {
+      "name": "citation_online_date",
+      "content": "2026/12/18"
+    },
+    {
+      "name": "citation_firstpage",
+      "content": ""
+    },
+    {
+      "name": "citation_lastpage",
+      "content": ""
+    },
+    {
+      "name": "citation_article_type",
+      "content": "Article"
+    },
+    {
+      "name": "citation_fulltext_world_readable",
+      "content": ""
+    },
+    {
+      "name": "citation_language",
+      "content": "en"
+    },
+    {
+      "name": "citation_doi",
+      "content": "10.1038/s41598-026-78667-z"
+    },
+    {
+      "name": "citation_springer_api_url",
+      "content": "http://api.springer.com/xmldata/jats?q=doi:10.1038/s41598-026-78667-z&api_key="
+    },
+    {
+      "name": "citation_author",
+      "content": "Kilic, A. I."
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "Department of Physics, Faculty of Science, Eskisehir Osmangazi University, Eskisehir, Turkey"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "Research Institute for Fundamental Sciences, TUBITAK, Gebze, Turkey"
+    },
+    {
+      "name": "citation_author",
+      "content": "Kustan, E. F. K."
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "Graduate School of Natural and Applied Sciences, Gazi University, Ankara, Turkey"
+    },
+    {
+      "name": "citation_author",
+      "content": "Hasekioglu, O."
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "Research Institute for Fundamental Sciences, TUBITAK, Gebze, Turkey"
+    }
+  ],
+  "text_excerpt": "Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, 6LiH moderation-capture, and transport-based same-dose shielding mass | Scientific Reports Skip to main content Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain\n            the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in\n            Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles\n            and JavaScript. Advertisement View all journals Saved research Search Log in Content Explore content About the journal Publish with us Sign up for alerts RSS feed nature scientific reports articles article Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, 6 LiH moderation-capture, and transport-based same-dose shielding mass Download PDF Download PDF Article Open access Published: 18 December 2026 Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, 6 LiH moderation-capture, and transport-based same-dose shielding mass A. I. Kilic 1 , 2 , E. F. K. Kustan 3 & O. Hasekioglu 2 Scientific Reports ( 2026 ) Cite this article Save article View saved research We’re sharing this article early to provide faster access to peer-reviewed, accepted research. It is citable and carries a permanent DOI. This version is subject to further edits and will be replaced automatically by the final Version of Record. All legal disclaimers apply. Abstract Compact deuterium–deuterium (D+D) fusion sources are of interest for future space power and other mass-limited applications because they avoid the need for an externally supplied tritium fuel inventory and a dedicated tritium-breeding cycle, but roughly half of their low-energy reactions produce a 2.45 MeV neutron. Unlike charged reaction products, these neutrons cannot be confined or deflected electromagnetically and therefore appear as radiation dose, displacement damage, thermal load, and, above all, shielding mass. This paper treats the neutron branch as a neutron-management problem and asks how much shielding mass a material-conditioned source term and a \\({}^6\\) Li-enriched lithium hydride layer can save for the same downstream dose. The framework, Lattice-Structured Active Shielding (LSAS), combines two physically distinct stages that are treated here as separable modules. The first stage acts at the source by using the experimentally reported material dependence of the D+D neutron-to-proton branching ratio. In strontium environments below 20 keV, the neutron-channel fraction is reduced by 23.5% relative to standard metallic targets; this reported suppression is used as a conditional input, and its physical basis is discussed in terms of a coherent, phase-sensitive description in which the common entrance-channel penetration factor cancels in the branching ratio. The second stage acts after neutron production by using a \\({}^6\\) Li-enriched lithium hydride ( 6 LiH) layer for hydrogen-rich moderation and \\({}^6\\) Li capture. Same-dose shielding masses are obtained from continuous-energy OpenMC neutron–photon transport for a finite shadow shield, using ICRP-74 ambient dose equivalent coefficients and an explicit decomposition into a material effect and a source-term effect. For a 100-fold dose reduction, 95 at.% 6 LiH requires \\(17.19\\pm 0.11~{\\mathrm {g\\,cm}}^{-2}\\) compared with \\(20.85\\pm 0.15~{\\mathrm {g\\,cm}}^{-2}\\) for 10 wt% borated polyethylene (17.6% lighter), and the Sr-conditioned source term removes a further \\(0.98\\pm 0.08~{\\mathrm {g\\,cm}}^{-2}\\) (5.7%). The source-term benefit is an almost constant areal-mass shift of about 1 g cm \\(^{-2}\\) , reproduced by the closed form \\(\\textrm{TVL}_m\\log _{10}[f_n(1)/f_n(R)]\\) ; it therefore amounts to 10.8%, 5.7%, and 3.7% of the shield at 10-, 100-, and 1000-fold reduction. Enriched 6 LiH suppresses secondary capture-gamma dose by about two orders of magnitude relative to borated polyethylene, at the price of a higher shield heat load. Secondary 14.1 MeV neutrons from triton burn-up are bounded with SRIM-2013 stopping powers to \\(y\\le 6.2\\times 10^{-5}\\) per triton and change the source-term benefit by less than 0.05 percentage points. Homogenized transport shows no intrinsic porosity advantage, and the one-group capture closure used in earlier scaling estimates overestimates \\({}^6\\) Li capture by a factor of about 3.6. The results define what a material-conditioned D+D source term can and cannot contribute to the shielding mass of compact fusion systems. Similar content being viewed by others Demonstration of non-destructive and isotope-sensitive material analysis using a short-pulsed laser-driven epi-thermal neutron source Article Open access 04 March 2022 Simulation and experimental validation of spent nuclear fuel cask shields Article Open access 09 July 2026 Metal fiber reinforced composites for compact tritium breeding Article Open access 25 June 2026 Explore related subjects Discover the latest articles and news in related subjects. Engineering Materials science Physics Article PDF Acknowledgements The authors acknowledge the experimental heritage of D+D branching ratio measurements in metallic lattice environments provided by Ref. 19 , which underpins the Stage-1 component of this framework. Funding Not applicable. Author information Authors and Affiliations Department of Physics, Faculty of Science, Eskisehir Osmangazi University, Eskisehir, 26480, Turkey A. I. Kilic Research Institute for Fundamental Sciences, TUBITAK, Gebze, Kocaeli, 41470, Turkey A. I. Kilic & O. Hasekioglu Graduate School of Natural and Applied Sciences, Gazi University, Ankara, 06500, Turkey E. F. K. Kustan Authors A. I. Kilic View author publications Search author on: PubMed Google Scholar E. F. K. Kustan View author publications Search author on: PubMed Google Scholar O. Hasekioglu View author publications Search author on: PubMed Google Scholar Corresponding author Correspondence to A. I. Kilic . Ethics declarations Competing interests The authors declare no competing interests. Ethics approval Not applicable. Additional information Publisher's note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations. Appendix 1: Effective diffusion closure for neutron capture Appendix 1: Effective diffusion closure for neutron capture Reduced scaling estimates of LSAS used the factor $$ P_{\\textrm{cap}}(\\tau )=1-e^{-\\tau }, \\qquad \\tau =\\frac{T}{L_d}, $$ as a bounded representation of the probability that a neutron entering the lattice layer is moderated and captured before it escapes. This expression should not be read as a complete neutron-transport solution. It is an effective one-group closure chosen because it has the correct engineering limits: for a very thin layer, the capture probability grows approximately linearly with thickness, while for a very thick layer it saturates rather than producing an unbounded gain. The origin of the length scale \\(L_d\\) can be understood from the standard one-group diffusion equation in an absorbing medium, $$\\begin{aligned} D\\nabla ^2\\Phi (\\textbf{r})-\\Sigma _a\\Phi (\\textbf{r})+S(\\textbf{r})=0, \\end{aligned}$$ (35) where \\(D\\) is the diffusion coefficient, \\(\\Sigma _a\\) is the macroscopic absorption cross section, \\(S\\) is the neutron source term, and $$\\begin{aligned} L_d=\\sqrt{\\frac{D}{\\Sigma _a}} \\end{aligned}$$ (36) is the diffusion length 20 . In a homogeneous absorbing medium, the survival probability of a diffusing neutron over a characteristic path length \\(\\ell \\) decreases approximately as \\(\\exp (-\\ell /L_d)\\) . If the geometrical thickness of the layer is \\(T\\) , and the effect of the porous topology is represented separately through the labyrinth factor \\(\\chi \\) (which transport shows to be \\(\\simeq 1\\) for neutrons, Sec. Porosity and the labyrinth hypothesis), the effective transport depth is $$\\begin{aligned} \\tau _\\textrm{eff} = \\chi \\,\\frac{T}{L_d}. \\end{aligned}$$ (37) The corresponding effective capture factor is therefore written as $$\\begin{aligned} P_{\\textrm{cap}}= 1-\\exp (-\\tau _\\textrm{eff}). \\end{aligned}$$ (38) In the main analytical derivation, the simpler notation \\(\\tau =T/L_d\\) is used unless the labyrinth enhancement is being discussed explicitly. Thus the capture term appears as $$\\begin{aligned} P_{\\textrm{cap}}= 1-e^{-\\tau }. \\end{aligned}$$ (39) For \\(\\tau \\ll 1\\) , this gives $$\\begin{aligned} P_{\\textrm{cap}}\\simeq \\tau , \\end{aligned}$$ (40) which is the expected thin-layer behaviour. For \\(\\tau \\gg 1,\\) $$\\begin{aligned} P_{\\textrm{cap}}\\rightarrow 1, \\end{aligned}$$ (41) which expresses saturation in a sufficiently thick absorbing region. This closure deliberately over-simplifies the real physics of 2.45 MeV D+D neutron transport. A fast neutron must first undergo several elastic collisions before the \\({}^6\\) Li capture channel becomes efficient, and the true capture probability depends on energy-dependent scattering, leakage, capture-location distributions, and the detailed shield geometry. The transport calculations of Sec. Neutron–photon transport model allow the closure to be tested directly. Figure 7 compares Eq. ( 39 ) with the number of \\({}^6\\) Li(n,t) reactions per neutron entering the front face of the \\(20\\times 20~\\textrm{cm}^2\\) shield (6.41% of the isotropically emitted source neutrons). For \\(L_d=3\\) cm the closure gives \\(P_{\\textrm{cap}}=0.86\\) at \\(T=6\\) cm ( \\(\\tau =2\\) ), whereas transport gives 0.24 for 95 at.% \\({}^6\\) LiH and 0.09 for natural LiH. With increasing thickness the transport capture probability does not approach unity but saturates at about 0.45 (95 at.% \\({}^6\\) Li) and 0.29 (natural Li), because a large fraction of the neutrons leaves the finite shield through its faces before being captured. A saturating form \\(P_\\infty [1-\\exp (-T/L)]\\) describes the transport results with \\(P_\\infty =0.45\\) , \\(L=7.1\\) cm (95 at.% \\({}^6\\) Li) and \\(P_\\infty =0.29\\) , \\(L=10.5\\) cm (natural Li). The one-group closure with \\(L_d\\simeq 3\\) cm therefore overestimates capture by a factor of about 3.6 at \\(\\tau =2\\) and should be regarded at most as an upper bound. The length \\(L_d\\simeq 3\\) cm also cannot be interpreted as a thermal diffusion length \\(\\sqrt{D/\\Sigma _a}\\) , which is below 1 mm in LiH, particularly when enriched in \\({}^6\\) Li; it is an effective slowing-down and capture length. Figure 7 Full size image \\({}^6\\) Li(n,t) captures per neutron entering the shield front face from OpenMC transport (symbols, \\(2\\sigma \\) uncertainties) compared with the one-group closure \\(1-\\exp (-T/L_d)\\) with \\(L_d=3\\) cm (dashed). Solid lines are saturating fits \\(P_\\infty [1-\\exp (-T/L)]\\) . Rights and permissions Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/ . Reprints and permissions About this article Cite this article Kilic, A.I., Kustan, E.F.K. & Hasekioglu, O. Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, 6 LiH moderation-capture, and",
+  "pdf_links": [
+    "/articles/s41598-026-78667-z_reference.pdf",
+    "/articles/s41598-026-78667-z_reference.pdf",
+    "/articles/s41598-026-78667-z_reference.pdf"
+  ],
+  "history": null
+}

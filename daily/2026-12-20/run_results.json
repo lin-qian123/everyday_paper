@@ -1,0 +1,40 @@
+{
+  "run_date": "2026-12-20",
+  "status": "completed_and_verified",
+  "completed_before": 647,
+  "completed_after": 649,
+  "new_research": 2,
+  "new_final_vors": 0,
+  "new_publisher_accepted_articles": 1,
+  "new_author_preprints": 1,
+  "old_completed_unchanged": 647,
+  "retry_before": 96,
+  "retry_after": 96,
+  "old_retry_file_byteexact": true,
+  "queuewide_retry": false,
+  "pdf_count": 2,
+  "pdf_pages": 42,
+  "pdf_bytes": 4677468,
+  "retained_source_pages": 25,
+  "reading_scope": "Allscientificbody/16figures/2tables/FFappendicesA-B/LSASAppendix1; referencesstructure/keyentriesonly; longpaperdelegationunderresearch-paper-explainer; rootreviewednotes/criticaloriginalpages",
+  "mineru": {
+    "requests": 1,
+    "http": 401,
+    "code": "A0211",
+    "files_uploaded": false,
+    "fallback": "Localtextandoriginalpagevisualinspection"
+  },
+  "author_code_data_inputs_downloaded": false,
+  "author_models_experiments_rerun": false,
+  "evidence_limits": [
+    "LSASofficialpeerreviewedacceptedArticleinPressNOTfinalVOR; conditionalSrbranchingpreviousmeasurement; perDDreactionnotfixedbeampower; transportstatsnottotaluncertainty",
+    "FFexternallyprescribedfieldparticleQEDsimulationnotselfconsistentPIC/experiment; longerconfinementwithradiativecooling; comparisonbeamradius/acceptanceandprimarydecaysvstotalpairsdistinguished"
+  ],
+  "validation": {
+    "indexes": "649works9categories",
+    "tests": "7passed4.24s",
+    "verification_report": "daily/2026-12-20/research/verification.json",
+    "publication_boundary": "Commit/push/freshremoteparitycheckedaftercontentaudit; githistoryandautomationmemoryauthoritative"
+  },
+  "checked_at": "2026-12-20T07:13:19.534183+08:00"
+}

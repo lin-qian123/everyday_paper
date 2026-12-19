@@ -1,0 +1,21 @@
+{
+  "scope": "Static printed-number arithmetic and linear sensitivities only; no author simulation/experiment rerun; not total uncertainty or confidence interval",
+  "R": 0.62,
+  "reported_R_sigma": 0.05,
+  "f_n": 0.38271604938271603,
+  "relative_neutron_reduction": 0.23456790123456794,
+  "linear_f_n_sigma": 0.01905197378448407,
+  "linear_reduction_sigma": 0.03810394756896814,
+  "TVL_m_g_cm2": 8.11,
+  "closed_form_mass_shift_g_cm2": 0.941516901275011,
+  "linear_mass_shift_sigma_from_R_only_g_cm2": 0.1753349386815697,
+  "cone_fraction_40deg": 0.116977778440511,
+  "square_front_isotropic_fraction": 0.06409421684897494,
+  "capture_per_entering_from_table2_24cm_enriched": 0.436856886261304,
+  "material_saving_F100": 0.1755395683453237,
+  "source_saving_F100": 0.057009889470622466,
+  "combined_saving_F100": 0.22254196642685853,
+  "heat_ratio_24cm": 1.4268292682926829,
+  "closure_overestimate_at_T6": 3.6027696531807805,
+  "H_collisions_2p45MeV_to_p025eV": 18.400478036634848
+}
