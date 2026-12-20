@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：649 篇
-- 索引更新时间：2026-12-20
+- 当前入库论文：651 篇
+- 索引更新时间：2026-12-21
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-21 | [Optimization of direct-drive implosions for economically feasible IFE systems](./arxiv-2612-28424/README.md) | arXiv:2612.28424v1 [physics.plasm-ph] | [10.48550/arXiv.2612.28424](https://doi.org/10.48550/arXiv.2612.28424) |
+| 2026-12-21 | [Symplectic neural network surrogate modeling of nonlinear magnetic elements for particle tracking](./arxiv-2612-17892/README.md) | arXiv:2612.17892v2 [physics.acc-ph] | [10.48550/arXiv.2612.17892](https://doi.org/10.48550/arXiv.2612.17892) |
 | 2026-12-20 | [Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, 6LiH moderation-capture, and transport-based same-dose shielding mass](./10-1038-s41598-026-78667-z/README.md) | Scientific Reports | [10.1038/s41598-026-78667-z](https://doi.org/10.1038/s41598-026-78667-z) |
 | 2026-12-20 | [Generation and transport of electron-positron beams using flying-focus pulses with orbital angular momentum](./arxiv-2612-27863/README.md) | arXiv:2612.27863v1 [hep-ph] | [10.48550/arXiv.2612.27863](https://doi.org/10.48550/arXiv.2612.27863) |
 | 2026-12-19 | [Low-dimensional geometry learning for turbulence prediction in optimised stellarators](./10-1017-s0022377826102736/README.md) | Journal of Plasma Physics 92(6), E172 | [10.1017/S0022377826102736](https://doi.org/10.1017/S0022377826102736) |

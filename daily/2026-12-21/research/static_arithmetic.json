@@ -1,0 +1,15 @@
+{
+  "scope": "Static printed-number arithmetic and algebra only; no author model/optimization/training/economic scan rerun",
+  "sympnet_table1_ftable_over_network": [
+    0.37037037037037035,
+    1.625,
+    2.641025641025641,
+    5.73404255319149
+  ],
+  "ife_tableV_row1_target_dollars": 4.32,
+  "ife_tableV_row1_energy_relation_MJ": 7.167999999999999,
+  "ife_tableV_row1_fusion_yield_GJ_from_rounded_EL_gain": 1.2888,
+  "ife_tableV_row1_net_MW_from_rounded_gain": 929.0502793296089,
+  "ife_tableV_row1_repetition_Hz_from_rounded_yield": 2.232142857142857,
+  "warning": "Rounded input relations need not exactly reproduce table entries; these calculations do not validate the cost/fusion model."
+}

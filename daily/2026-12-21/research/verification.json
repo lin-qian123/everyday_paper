@@ -1,0 +1,44 @@
+{
+  "checked_at": "2026-12-21T07:14:37.495747+08:00",
+  "tracked_and_untracked_task_files": 64,
+  "markdown_files": 20,
+  "json_files": 14,
+  "parsed_local_links_and_images": 3006,
+  "parsed_image_occurrences": 30,
+  "math_nodes_xelatex_compiled": 86,
+  "new_bare_whitespace_markdown_destinations": 0,
+  "legacy_bare_whitespace_destinations": "Base-compared, no new; not asserted AST-parsed",
+  "pdf_validation": "2PDF53pages2831028B; HTTP/MIME/magic/SHA/file/pdfinfo/pypdf/PyMuPDF/nonemptyperpagetext",
+  "source_images": 30,
+  "source_images_SHA_and_pixels_pass": true,
+  "fresh_NFKC_titles_unique": 651,
+  "primary_explicit_samework_identifiers_unique": 697,
+  "old649completed_unchanged": true,
+  "old96retry_objects_unchanged": true,
+  "new_completed_retry_overlap": false,
+  "historical_overlap_unchanged": [
+    "10.1016/j.jcp.2026.114707"
+  ],
+  "user_AGENTS_SHA_preserved": "34e18320c8191458fa513b47c4d55f6fc9c63da79e6b02f22d201ce5dfbb8e8d",
+  "legacy_generated_paper_pages_restored": [
+    "papers/10-1063-5-0357156/README.md",
+    "papers/10-1088-1741-4326-aebda4/README.md",
+    "papers/10-1088-1741-4326-aec577/README.md",
+    "papers/10-1088-2058-6272-aec41f/README.md",
+    "papers/10-1103-33h4-lf1m/README.md",
+    "papers/10-1103-bvnj-1wmg/README.md",
+    "papers/10-1103-gg1s-rxrg/README.md",
+    "papers/10-1103-p838-2l32/README.md",
+    "papers/10-1103-wb14-xvj2/README.md",
+    "papers/10-1103-yp1k-gjh9/README.md",
+    "papers/10-1140-epjp-s13360-026-08498-4/README.md",
+    "papers/10-3390-plasma9040059/README.md"
+  ],
+  "tests": "7passed17.44s",
+  "limitations": [
+    "Boundeddiscovery,notexhaustive",
+    "IndependentIFEdata/supplement/codeandSympNetweights/fieldmapsunacquired",
+    "Noauthormodel/training/experimentrerun",
+    "MathcompilationchecksTeXsyntaxonly,notphysicalderivations"
+  ]
+}

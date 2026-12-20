@@ -11976,5 +11976,64 @@
     "pdf_sha256": "7ba5fb475e7dfae99e9956dcd019ced32516d9bb00c187a9753b1525e3202d26",
     "arxiv_id": "2612.27863",
     "arxiv_version": "v1"
+  },
+  {
+    "title": "Optimization of direct-drive implosions for economically feasible IFE systems",
+    "doi": "10.48550/arXiv.2612.28424",
+    "authors": [
+      "Igor V. Morozov",
+      "Esmat Ghorbanpour",
+      "Alexander Fuerbach",
+      "Sergey Pikuz"
+    ],
+    "journal": "arXiv:2612.28424v1 [physics.plasm-ph]",
+    "publication_date": "2026-12-17",
+    "publication_date_type": "Officialv1submitted17December11:21:45UTC; announced18December; journalunverified",
+    "publication_status": "Author preprint v1; journal unverified; arXiv DOI pending registration per source",
+    "source_url": "https://arxiv.org/abs/2612.28424v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28424v1",
+    "fulltext_version": "OfficialarXivv1 45pages; allscientificbody/figures/tables/AppendicesA-Dread; referencesstructure/keyentriesonly; independentdata/codeunacquired",
+    "categories": [
+      "hedp-icf-laboratory-astrophysics",
+      "ai-ml-plasma-physics",
+      "experimental-platforms-diagnostics"
+    ],
+    "pdf_path": "daily/2026-12-21/pdfs/ife.pdf",
+    "note_path": "daily/2026-12-21/notes/morozov-2026-direct-drive-ife-optimization.md",
+    "normalized_title": "optimization of direct drive implosions for economically feasible ife systems",
+    "processed_date": "2026-12-21",
+    "pdf_sha256": "fdd03867c94c75c9d4346629b81d6cc0bacde741538f8b320a7a24006da2327a",
+    "arxiv_id": "2612.28424",
+    "arxiv_version": "v1"
+  },
+  {
+    "title": "Symplectic neural network surrogate modeling of nonlinear magnetic elements for particle tracking",
+    "doi": "10.48550/arXiv.2612.17892",
+    "authors": [
+      "Ruichun Li",
+      "Qinglei Zhang",
+      "Weijie Fan",
+      "Chao Feng"
+    ],
+    "journal": "arXiv:2612.17892v2 [physics.acc-ph]",
+    "publication_date": "2026-12-17",
+    "publication_date_type": "Officialv2revised17December09:22:16UTC; replacementannounced18December; originalv1submitted11December; journalunverified",
+    "publication_status": "Author preprint v2; journal unverified",
+    "source_url": "https://arxiv.org/abs/2612.17892v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.17892v2",
+    "fulltext_version": "OfficialarXivv2 8pages; allscientificbody/figures/tablesread; referencesstructure/keyentriesonly; independentdata/codeunacquired",
+    "categories": [
+      "ai-ml-plasma-physics",
+      "pic-and-plasma-simulation",
+      "laser-plasma-acceleration"
+    ],
+    "pdf_path": "daily/2026-12-21/pdfs/sympnet.pdf",
+    "note_path": "daily/2026-12-21/notes/li-2026-sympnet-magnet-tracking.md",
+    "normalized_title": "symplectic neural network surrogate modeling of nonlinear magnetic elements for particle tracking",
+    "processed_date": "2026-12-21",
+    "pdf_sha256": "4ef580dea3c0cafe8694124942149bb9b950d4dc5d4d722767655157747f1a9f",
+    "arxiv_id": "2612.17892",
+    "arxiv_version": "v2",
+    "arxiv_first_submission_date": "2026-12-11"
   }
 ]
