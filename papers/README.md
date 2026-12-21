@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：651 篇
-- 索引更新时间：2026-12-21
+- 当前入库论文：653 篇
+- 索引更新时间：2026-12-22
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-22 | [Demonstration of a laser-driven nano-size Gamma Flash](./10-1038-s41566-026-02057-0/README.md) | Nature Photonics | [10.1038/s41566-026-02057-0](https://doi.org/10.1038/s41566-026-02057-0) |
+| 2026-12-22 | [Impact of profile effects on yield ratios from shock driven DT³He-gas-filled inertial confinement fusion implosions](./arxiv-2612-30965/README.md) | arXiv:2612.30965v1 [physics.plasm-ph] | [10.48550/arXiv.2612.30965](https://doi.org/10.48550/arXiv.2612.30965) |
 | 2026-12-21 | [Optimization of direct-drive implosions for economically feasible IFE systems](./arxiv-2612-28424/README.md) | arXiv:2612.28424v1 [physics.plasm-ph] | [10.48550/arXiv.2612.28424](https://doi.org/10.48550/arXiv.2612.28424) |
 | 2026-12-21 | [Symplectic neural network surrogate modeling of nonlinear magnetic elements for particle tracking](./arxiv-2612-17892/README.md) | arXiv:2612.17892v2 [physics.acc-ph] | [10.48550/arXiv.2612.17892](https://doi.org/10.48550/arXiv.2612.17892) |
 | 2026-12-20 | [Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, 6LiH moderation-capture, and transport-based same-dose shielding mass](./10-1038-s41598-026-78667-z/README.md) | Scientific Reports | [10.1038/s41598-026-78667-z](https://doi.org/10.1038/s41598-026-78667-z) |

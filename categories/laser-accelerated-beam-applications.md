@@ -2,11 +2,13 @@
 
 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。
 
-- 当前收录：188 篇
-- 索引更新时间：2026-12-21
+- 当前收录：190 篇
+- 索引更新时间：2026-12-22
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-22 | [Demonstration of a laser-driven nano-size Gamma Flash](../papers/10-1038-s41566-026-02057-0/README.md) | Nature Photonics | [笔记](../daily/2026-12-22/notes/pirozhkov-2026-nano-gamma-flash.md) |
+| 2026-12-22 | [Impact of profile effects on yield ratios from shock driven DT³He-gas-filled inertial confinement fusion implosions](../papers/arxiv-2612-30965/README.md) | arXiv:2612.30965v1 [physics.plasm-ph] | [笔记](../daily/2026-12-22/notes/gatu-johnson-2026-icf-yield-profiles.md) |
 | 2026-12-20 | [Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, 6LiH moderation-capture, and transport-based same-dose shielding mass](../papers/10-1038-s41598-026-78667-z/README.md) | Scientific Reports | [笔记](../daily/2026-12-20/notes/kilic-2026-neutron-management.md) |
 | 2026-12-20 | [Generation and transport of electron-positron beams using flying-focus pulses with orbital angular momentum](../papers/arxiv-2612-27863/README.md) | arXiv:2612.27863v1 [hep-ph] | [笔记](../daily/2026-12-20/notes/rahman-2026-flying-focus-pair-transport.md) |
 | 2026-12-19 | [A proton spectrometer for high-repetition-rate inertial fusion energy experiments](../papers/arxiv-2612-27550/README.md) | arXiv:2612.27550v1 [physics.ins-det] | [笔记](../daily/2026-12-19/notes/reeve-2026-active-proton-spectrometer.md) |

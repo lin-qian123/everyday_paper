@@ -1,0 +1,36 @@
+{
+  "scope": "Printeddefinitions/numbersstaticarithmeticonly; nomodel/fit/experimentrerun",
+  "gamma": {
+    "9.5J_over_34.5fs_TW": 275.3623188405797,
+    "280TW_over_pi_1.5um2_Wcm2": 3.9611896947316165e+21,
+    "local_effective_over_simulated_vacuum_irradiance": 104.0,
+    "rms_duration_fit_at20MeV_fs": 4.928881054122398,
+    "rms_duration_fit_at50MeV_fs": 1.4987565611649663,
+    "two_power_levels_only": [
+      122,
+      280
+    ]
+  },
+  "profiles": {
+    "DT_flow_temperature_differences_keV": [
+      1.3000000000000007,
+      1.75,
+      2.1400000000000006
+    ],
+    "D3He_flow_temperature_differences_keV": [
+      0.9100000000000001,
+      1.2899999999999991,
+      1.6600000000000001
+    ],
+    "DD_residual_percent": [
+      -1.2,
+      0.8,
+      -1.4
+    ],
+    "D3He_residual_percent": [
+      5.5,
+      23,
+      0.9
+    ]
+  }
+}

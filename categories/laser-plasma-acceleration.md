@@ -2,11 +2,12 @@
 
 LWFA、PWFA、wakefield、电子束品质、注入、去相位、波导与高梯度加速。
 
-- 当前收录：210 篇
-- 索引更新时间：2026-12-21
+- 当前收录：211 篇
+- 索引更新时间：2026-12-22
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-22 | [Demonstration of a laser-driven nano-size Gamma Flash](../papers/10-1038-s41566-026-02057-0/README.md) | Nature Photonics | [笔记](../daily/2026-12-22/notes/pirozhkov-2026-nano-gamma-flash.md) |
 | 2026-12-21 | [Symplectic neural network surrogate modeling of nonlinear magnetic elements for particle tracking](../papers/arxiv-2612-17892/README.md) | arXiv:2612.17892v2 [physics.acc-ph] | [笔记](../daily/2026-12-21/notes/li-2026-sympnet-magnet-tracking.md) |
 | 2026-12-20 | [Generation and transport of electron-positron beams using flying-focus pulses with orbital angular momentum](../papers/arxiv-2612-27863/README.md) | arXiv:2612.27863v1 [hep-ph] | [笔记](../daily/2026-12-20/notes/rahman-2026-flying-focus-pair-transport.md) |
 | 2026-12-19 | [Simultaneous PW-scale laser driven MeV X-ray and neutron beam characterization for dual probing capability](../papers/10-1103-dkkp-rdhv/README.md) | Physical Review Accelerators and Beams (Crossref acceptance registration; final publication unverified); actual text arXiv2604.15365v3 | [笔记](../daily/2026-12-19/notes/cohen-2026-dual-probing.md) |

@@ -1,0 +1,47 @@
+{
+  "run_date": "2026-12-22",
+  "status": "completed_and_verified",
+  "completed_before": 651,
+  "completed_after": 653,
+  "new_research": 2,
+  "new_final_vors": 1,
+  "new_author_preprints": 1,
+  "old_completed_unchanged": 651,
+  "retry_before": 98,
+  "retry_after": 99,
+  "new_retries": 1,
+  "old_retry_objects_unchanged": 98,
+  "queuewide_retry": false,
+  "pdf_count": 2,
+  "pdf_pages": 43,
+  "pdf_bytes": 6365843,
+  "source_page_images": 24,
+  "main_figures_read": 14,
+  "extended_data_figures_read": 10,
+  "tables_read": 5,
+  "reading_scope": "Scientificbodies/Methods/allfigures/tablesread; referencesstructure/keyentriesonly; longpapersectionsdelegated/rootreviewedcriticalpagesandnotes",
+  "mineru": {
+    "requests": 0,
+    "files_uploaded": false,
+    "historical_failure": "2026-12-20 HTTP401/A0211 expired; notretried",
+    "fallback": "Localtextandoriginalpagevisualinspection"
+  },
+  "source_data": {
+    "gamma_official_xlsx_obtained": true,
+    "sheets": 17,
+    "scope": "Structure/headers/first7rowsperworksheetonly; nofullrefit",
+    "external_edata_archive_code_inputs_obtained": false,
+    "profiles_data_inputs_obtained": false
+  },
+  "author_models_experiments_rerun": false,
+  "validation": {
+    "report": "daily/2026-12-22/research/verification.json",
+    "publication_boundary": "Commit/push/freshremoteparityaftercontentaudit; githistoryandautomationmemoryauthoritative",
+    "indexes": "653works9categories",
+    "tests": "7passed6.50s",
+    "parsed_local_links": 3028,
+    "math_nodes_xelatex_compiled": 61,
+    "source_images_pixel_checked": 24
+  },
+  "checked_at": "2026-12-21T23:12:03.873123+00:00"
+}

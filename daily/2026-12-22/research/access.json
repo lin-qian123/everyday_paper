@@ -1,0 +1,41 @@
+[
+  {
+    "requested_url": "https://www.nature.com/articles/s41566-026-02057-0.pdf",
+    "final_url": "https://www.nature.com/articles/s41566-026-02057-0.pdf",
+    "http": 200,
+    "content_type": "application/pdf",
+    "bytes": 5169999,
+    "sha256": "d86242e5830b9da06d57265664ebb5125d8f256f370eeefe83363c276eac492b",
+    "pdf_magic": true
+  },
+  {
+    "name": "reduced-pic-candidate",
+    "requested_url": "https://link.springer.com/content/pdf/10.1134/S1063776126602703.pdf",
+    "final_url": "https://link.springer.com/article/10.1134/S1063776126602703",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 296977,
+    "sha256": "5d9aa8ae98af2d38eac9da2be85f5b25cfe7e1e33cff2595b6126efcab14dd42",
+    "pdf_magic": false
+  },
+  {
+    "name": "gamma-source-data",
+    "requested_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41566-026-02057-0/MediaObjects/41566_2026_2057_MOESM4_ESM.xlsx",
+    "final_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41566-026-02057-0/MediaObjects/41566_2026_2057_MOESM4_ESM.xlsx",
+    "http": 200,
+    "content_type": "application/octet-stream",
+    "bytes": 1924831,
+    "sha256": "5d91865b29f91d681509d514bcbd4c17e59e7fab98fdd3c331784b37ad334f79",
+    "pdf_magic": false
+  },
+  {
+    "name": "profiles",
+    "requested_url": "https://arxiv.org/pdf/2612.30965v1",
+    "final_url": "https://arxiv.org/pdf/2612.30965v1",
+    "http": 200,
+    "content_type": "application/pdf",
+    "bytes": 1195844,
+    "sha256": "a3ec88a108d0195f4083c11ded6a1447086642a224bd3885cd539915c06fcbba",
+    "pdf_magic": true
+  }
+]

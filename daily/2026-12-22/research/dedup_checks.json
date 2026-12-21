@@ -1,0 +1,30 @@
+{
+  "completed_before": 651,
+  "completed_after": 653,
+  "old_objects_unchanged": 651,
+  "fresh_NFKC_normalized_titles_unique": 653,
+  "primary_and_explicit_samework_identifiers_unique": 701,
+  "new_titles_checked_against_existing_nearest_titles": true,
+  "retry_before": 98,
+  "retry_after": 99,
+  "old_retry_objects_unchanged": 98,
+  "historical_retry_completed_overlap": [
+    "10.1016/j.jcp.2026.114707"
+  ],
+  "no_new_overlap": true,
+  "new_retry_constructor_checked_not_executed": [
+    "/Users/yuxiangzhang/anaconda3/envs/python312/bin/python",
+    "/Volumes/PHILIPS/programs/everyday_paper/scripts/safe_pdf_download.py",
+    "--url",
+    "https://link.springer.com/content/pdf/10.1134/S1063776126602703.pdf",
+    "--url",
+    "https://link.springer.com/article/10.1134/S1063776126602703",
+    "--doi",
+    "10.1134/s1063776126602703",
+    "--output",
+    "/Volumes/PHILIPS/programs/everyday_paper/daily/2026-12-22/pdfs/reduced-pic-pending.pdf",
+    "--report-json",
+    "/tmp/not-executed.json"
+  ],
+  "initial_user_AGENTS_sha256_unchanged": "34e18320c8191458fa513b47c4d55f6fc9c63da79e6b02f22d201ce5dfbb8e8d"
+}
