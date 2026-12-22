@@ -2,11 +2,12 @@
 
 代理模型、Bayesian optimization、神经算子、数据驱动诊断与物理约束机器学习。
 
-- 当前收录：115 篇
-- 索引更新时间：2026-12-22
+- 当前收录：116 篇
+- 索引更新时间：2026-12-23
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-23 | [Deterministic Description of Shot-to-Shot Fluctuations and Drifts in a 1 Hz Laser-Driven Multi-Species Ion Source](../papers/arxiv-2612-34495/README.md) | arXiv:2612.34495v1 [physics.plasm-ph] | [笔记](../daily/2026-12-23/notes/bachhammer-2026-hz-ion-source-fluctuations.md) |
 | 2026-12-21 | [Optimization of direct-drive implosions for economically feasible IFE systems](../papers/arxiv-2612-28424/README.md) | arXiv:2612.28424v1 [physics.plasm-ph] | [笔记](../daily/2026-12-21/notes/morozov-2026-direct-drive-ife-optimization.md) |
 | 2026-12-21 | [Symplectic neural network surrogate modeling of nonlinear magnetic elements for particle tracking](../papers/arxiv-2612-17892/README.md) | arXiv:2612.17892v2 [physics.acc-ph] | [笔记](../daily/2026-12-21/notes/li-2026-sympnet-magnet-tracking.md) |
 | 2026-12-19 | [Low-dimensional geometry learning for turbulence prediction in optimised stellarators](../papers/10-1017-s0022377826102736/README.md) | Journal of Plasma Physics 92(6), E172 | [笔记](../daily/2026-12-19/notes/wei-2026-geometry-learning.md) |

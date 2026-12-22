@@ -1,0 +1,22 @@
+{
+  "before": 653,
+  "after": 655,
+  "all_old_objects_unchanged": true,
+  "retry_before": 99,
+  "retry_after": 101,
+  "all_old_retry_objects_unchanged": true,
+  "new_works": [
+    {
+      "doi": "10.48550/arXiv.2612.34495",
+      "arxiv_id": "2612.34495",
+      "normalized_title": "deterministic description of shot to shot fluctuations and drifts in a 1 hz laser driven multi species ion source"
+    },
+    {
+      "doi": "10.48550/arXiv.2612.32554",
+      "arxiv_id": "2612.32554",
+      "normalized_title": "deterministic model of radiation reaction with photon statistics"
+    }
+  ],
+  "method": "primary DOI/arXiv ID and fresh NFKC title; authors, abstract and physical scenario compared; no inferred same-work aliases",
+  "notes": "QED photon-statistics closure differs from prior field/source/PIC schemes; ions study is new1300-shot experiment, not previous2025 water-leaf papers cited in references. related_arxiv_ids are cross-work citations, not dedup aliases."
+}

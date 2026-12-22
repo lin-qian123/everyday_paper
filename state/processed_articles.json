@@ -12141,5 +12141,70 @@
     "arxiv_version": "v1",
     "normalized_title": "impact of profile effects on yield ratios from shock driven dt3he gas filled inertial confinement fusion implosions",
     "processed_date": "2026-12-22"
+  },
+  {
+    "title": "Deterministic Description of Shot-to-Shot Fluctuations and Drifts in a 1 Hz Laser-Driven Multi-Species Ion Source",
+    "doi": "10.48550/arXiv.2612.34495",
+    "authors": [
+      "Michael Bachhammer",
+      "Xiang Chen",
+      "Leonard Doyle",
+      "Sonja Gerlach",
+      "Luis Gwinner",
+      "Lianren He",
+      "Julia Liese",
+      "Timo Pohle",
+      "Alexander Praßelsperger",
+      "Anna-Katharina Schmidt",
+      "Florian Schweiger",
+      "Jörg Schreiber"
+    ],
+    "journal": "arXiv:2612.34495v1 [physics.plasm-ph]",
+    "publication_date": "2026-12-21",
+    "publication_date_type": "Official arXiv v1 submission; announced 22 December 2026, not a journal publication date",
+    "publication_status": "Author preprint v1; journal publication unverified; arXiv DOI pending registration per official page",
+    "source_url": "https://arxiv.org/abs/2612.34495v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.34495v1",
+    "fulltext_version": "Official arXiv v1; original PDF preserved, scientific body and included supplement/appendices read; bibliography structure and key entries only",
+    "categories": [
+      "laser-plasma-acceleration",
+      "laser-accelerated-beam-applications",
+      "experimental-platforms-diagnostics",
+      "ai-ml-plasma-physics"
+    ],
+    "pdf_path": "daily/2026-12-23/pdfs/ions.pdf",
+    "note_path": "daily/2026-12-23/notes/bachhammer-2026-hz-ion-source-fluctuations.md",
+    "pdf_sha256": "2fcf6592bd44da0197dc91659527ce69251fb389566ee2d8e6315d7fd1649b72",
+    "arxiv_id": "2612.34495",
+    "arxiv_version": "v1",
+    "normalized_title": "deterministic description of shot to shot fluctuations and drifts in a 1 hz laser driven multi species ion source",
+    "processed_date": "2026-12-23"
+  },
+  {
+    "title": "Deterministic model of radiation reaction with photon statistics",
+    "doi": "10.48550/arXiv.2612.32554",
+    "authors": [
+      "I. Yu. Kostyukov",
+      "I. I. Artemenko"
+    ],
+    "journal": "arXiv:2612.32554v1 [physics.plasm-ph]",
+    "publication_date": "2026-12-19",
+    "publication_date_type": "Official arXiv v1 submission; announced 22 December 2026, not a journal publication date",
+    "publication_status": "Author preprint v1; journal publication unverified; arXiv DOI pending registration per official page",
+    "source_url": "https://arxiv.org/abs/2612.32554v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.32554v1",
+    "fulltext_version": "Official arXiv v1; original PDF preserved, scientific body and included supplement/appendices read; bibliography structure and key entries only",
+    "categories": [
+      "strong-field-qed-radiation",
+      "laser-accelerated-beam-applications",
+      "pic-and-plasma-simulation"
+    ],
+    "pdf_path": "daily/2026-12-23/pdfs/qed.pdf",
+    "note_path": "daily/2026-12-23/notes/kostyukov-2026-radiation-reaction-photon-statistics.md",
+    "pdf_sha256": "9036241702bc1c1daf23f175c9d80450786eca7d9d328e7af9488bdee9ff7846",
+    "arxiv_id": "2612.32554",
+    "arxiv_version": "v1",
+    "normalized_title": "deterministic model of radiation reaction with photon statistics",
+    "processed_date": "2026-12-23"
   }
 ]

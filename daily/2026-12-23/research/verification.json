@@ -1,0 +1,42 @@
+{
+  "checked_at": "2026-12-22T23:13:00.026884+00:00",
+  "status": "passed",
+  "ledger": {
+    "before": 653,
+    "after": 655,
+    "old_objects_unchanged": true,
+    "fresh_normalized_titles_unique": 655,
+    "primary_and_explicit_samework_ids_unique": 701
+  },
+  "retry": {
+    "before": 99,
+    "after": 101,
+    "old_objects_unchanged": true,
+    "new_command_constructors_validated_without_download": true,
+    "queuewide_probe": false
+  },
+  "files_audited": 57,
+  "markdown_files": 20,
+  "json_files": 17,
+  "local_links_checked": 3038,
+  "missing_local_links": [],
+  "new_bare_space_destinations": [],
+  "new_notes_math_nodes": 38,
+  "ions_xelatex_math_nodes_passed": 7,
+  "image_count": 20,
+  "image_pixel_hash_and_link_checks": true,
+  "tests": {
+    "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q",
+    "passed": 7,
+    "seconds": 14.14
+  },
+  "builder": "Indexed655 papers across9 categories;12 unrelated old paper pages restored byte exact, PIC legacy percent-encoding retained",
+  "original_user_AGENTS_unchanged": true,
+  "artifacts_ignored": "Original PDF and one useful layoutTXT each kept locally, ignored by Git.",
+  "author_models_experiments_rerun": false,
+  "qed_xelatex_math_nodes_passed": 31,
+  "all_new_notes_math_compiled": true,
+  "historical_retry_completed_overlap_unchanged": [
+    "10.1016/j.jcp.2026.114707"
+  ]
+}

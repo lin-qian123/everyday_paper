@@ -2,11 +2,12 @@
 
 高功率激光平台、靶设计、光学元件、诊断、重复频率、束线与实验工程问题。
 
-- 当前收录：246 篇
-- 索引更新时间：2026-12-22
+- 当前收录：247 篇
+- 索引更新时间：2026-12-23
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-23 | [Deterministic Description of Shot-to-Shot Fluctuations and Drifts in a 1 Hz Laser-Driven Multi-Species Ion Source](../papers/arxiv-2612-34495/README.md) | arXiv:2612.34495v1 [physics.plasm-ph] | [笔记](../daily/2026-12-23/notes/bachhammer-2026-hz-ion-source-fluctuations.md) |
 | 2026-12-22 | [Demonstration of a laser-driven nano-size Gamma Flash](../papers/10-1038-s41566-026-02057-0/README.md) | Nature Photonics | [笔记](../daily/2026-12-22/notes/pirozhkov-2026-nano-gamma-flash.md) |
 | 2026-12-22 | [Impact of profile effects on yield ratios from shock driven DT³He-gas-filled inertial confinement fusion implosions](../papers/arxiv-2612-30965/README.md) | arXiv:2612.30965v1 [physics.plasm-ph] | [笔记](../daily/2026-12-22/notes/gatu-johnson-2026-icf-yield-profiles.md) |
 | 2026-12-21 | [Optimization of direct-drive implosions for economically feasible IFE systems](../papers/arxiv-2612-28424/README.md) | arXiv:2612.28424v1 [physics.plasm-ph] | [笔记](../daily/2026-12-21/notes/morozov-2026-direct-drive-ife-optimization.md) |

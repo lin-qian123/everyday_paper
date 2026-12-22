@@ -2399,5 +2399,55 @@
     "failure_count": 1,
     "attempted_at": "2026-12-21T23:07:05.462654+00:00",
     "evidence_path": "daily/2026-12-22/research/access.json"
+  },
+  {
+    "doi": "10.1103/qtd1-nvhc",
+    "title": "Gabor plasma lens for enhanced focusing control of laser-driven proton beams",
+    "authors": [
+      "Laura Nălbaru",
+      "Dorina Ticoş",
+      "Michaela Arnold",
+      "Cătălin M. Ticoş"
+    ],
+    "journal": "Physical Review Accelerators and Beams",
+    "publication_date": null,
+    "publication_date_type": "Crossref-only online date; publisher verification unavailable",
+    "publication_status": "Crossref acceptance registered22December; published-online mirrors acceptance; actual formal publication and VOR unverified",
+    "source_url": "https://link.aps.org/doi/10.1103/qtd1-nvhc",
+    "pdf_hint_url": "https://journals.aps.org/prab/pdf/10.1103/qtd1-nvhc",
+    "output_pdf": "daily/2026-12-23/pdfs/gabor-lens-pending.pdf",
+    "source_family": "aps",
+    "status": "download_failed",
+    "last_failure_class": "publisher_403_harvest404",
+    "stderr": "Official accepted page403 text/html95752B, PDF403 text/html95731B, harvest404 application/json52B; HAL exact-title top5=0, bounded web no verified same-work author PDF. No abstract-only note.",
+    "run_date": "2026-12-23",
+    "failure_count": 1,
+    "attempted_at": "2026-12-22T23:07:19.253031+00:00",
+    "evidence_path": "daily/2026-12-23/research/access.json",
+    "acceptance_date": "2026-12-22"
+  },
+  {
+    "doi": "10.1360/sspma-2026-0467",
+    "title": "Massively Parallel Implementation and Optimization of a Structure-preserving Particle-in-Cell Algorithm on the Deep Computing Unit (DCU)",
+    "authors": [
+      "Jianyuan Xiao",
+      "Qiang Chen",
+      "Yongqing Chen"
+    ],
+    "journal": "SCIENTIA SINICA Physica, Mechanica &amp; Astronomica",
+    "publication_date": "2026-12-22",
+    "publication_date_type": "Crossref-only online date; publisher verification unavailable",
+    "publication_status": "Crossref formal journal record and PDF link labeled VOR; publisher version and date not independently verified; print date November1 vs online December22",
+    "source_url": "https://www.sciengine.com/doi/10.1360/SSPMA-2026-0467",
+    "pdf_hint_url": "https://www.sciengine.com/sci-open/api/v1/open/file/pdf/665BC7CEF74E4645BD1C38801557C4BC",
+    "output_pdf": "daily/2026-12-23/pdfs/dcu-pic-pending.pdf",
+    "source_family": "sciengine",
+    "status": "download_failed",
+    "last_failure_class": "empty_http200_pdf_response",
+    "stderr": "Official linked PDF HTTP200 zero bytes, no MIME/PDF signature; article200 HTML3357B application shell. HAL exact-title top5=0; bounded web no verified same-work author PDF. No abstract-only note.",
+    "run_date": "2026-12-23",
+    "failure_count": 1,
+    "attempted_at": "2026-12-22T23:07:19.253291+00:00",
+    "evidence_path": "daily/2026-12-23/research/access.json"
   }
 ]

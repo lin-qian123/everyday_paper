@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：653 篇
-- 索引更新时间：2026-12-22
+- 当前入库论文：655 篇
+- 索引更新时间：2026-12-23
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-23 | [Deterministic Description of Shot-to-Shot Fluctuations and Drifts in a 1 Hz Laser-Driven Multi-Species Ion Source](./arxiv-2612-34495/README.md) | arXiv:2612.34495v1 [physics.plasm-ph] | [10.48550/arXiv.2612.34495](https://doi.org/10.48550/arXiv.2612.34495) |
+| 2026-12-23 | [Deterministic model of radiation reaction with photon statistics](./arxiv-2612-32554/README.md) | arXiv:2612.32554v1 [physics.plasm-ph] | [10.48550/arXiv.2612.32554](https://doi.org/10.48550/arXiv.2612.32554) |
 | 2026-12-22 | [Demonstration of a laser-driven nano-size Gamma Flash](./10-1038-s41566-026-02057-0/README.md) | Nature Photonics | [10.1038/s41566-026-02057-0](https://doi.org/10.1038/s41566-026-02057-0) |
 | 2026-12-22 | [Impact of profile effects on yield ratios from shock driven DT³He-gas-filled inertial confinement fusion implosions](./arxiv-2612-30965/README.md) | arXiv:2612.30965v1 [physics.plasm-ph] | [10.48550/arXiv.2612.30965](https://doi.org/10.48550/arXiv.2612.30965) |
 | 2026-12-21 | [Optimization of direct-drive implosions for economically feasible IFE systems](./arxiv-2612-28424/README.md) | arXiv:2612.28424v1 [physics.plasm-ph] | [10.48550/arXiv.2612.28424](https://doi.org/10.48550/arXiv.2612.28424) |

@@ -1,0 +1,200 @@
+{
+  "ions": {
+    "scientific_body": "I-IV pp1-11",
+    "included_supplement": "pp12-13",
+    "figures": 4,
+    "tables": 0,
+    "bibliography": "28 entries, structure and diagnostic/TNSA/liquid-target key entries only",
+    "visual_review_retained_pages": [
+      3,
+      7,
+      8,
+      12
+    ],
+    "root_reader": true
+  },
+  "qed": {
+    "paper": "arXiv:2612.32554v1",
+    "read_pdf_sha256": "9036241702bc1c1daf23f175c9d80450786eca7d9d328e7af9488bdee9ff7846",
+    "note_path": "daily/2026-12-23/notes/kostyukov-2026-radiation-reaction-photon-statistics.md",
+    "read_scope": {
+      "scientific_body_pages": [
+        2,
+        28
+      ],
+      "appendices_A_C_pages": [
+        28,
+        35
+      ],
+      "figures": 5,
+      "tables": 0,
+      "references_count": 73,
+      "references_scope": "structure and key items only; not all cited papers read",
+      "source_caption_gap": "Figure5 caption overflows bottom of page41, source has no page42; no recovery or invented continuation; panel plots fully visible"
+    },
+    "visually_reviewed_pdf_pages": [
+      1,
+      8,
+      11,
+      17,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      41
+    ],
+    "retained_original_page_images": [
+      {
+        "path": "daily/2026-12-23/notes/images/qed-p08.png",
+        "pdf_page": 8,
+        "sha256": "6873d58546af3162a9a11b90a5f2d98df58c551c4897103536d10f96d254dcda",
+        "visually_reviewed": true,
+        "origin": "Unannotated whole-page raster from validated original PDF, PyMuPDF scale1.4"
+      },
+      {
+        "path": "daily/2026-12-23/notes/images/qed-p11.png",
+        "pdf_page": 11,
+        "sha256": "74be094cb2919e0ced734e1f53ca1ec97c2073eda31b9b7856d627a406ade47a",
+        "visually_reviewed": true,
+        "origin": "Unannotated whole-page raster from validated original PDF, PyMuPDF scale1.4"
+      },
+      {
+        "path": "daily/2026-12-23/notes/images/qed-p17.png",
+        "pdf_page": 17,
+        "sha256": "76c66210483cbcfcffc5d15ca0bf9fd244cfcf1135fbccc265a9e59a5ecf5cfe",
+        "visually_reviewed": true,
+        "origin": "Unannotated whole-page raster from validated original PDF, PyMuPDF scale1.4"
+      },
+      {
+        "path": "daily/2026-12-23/notes/images/qed-p21.png",
+        "pdf_page": 21,
+        "sha256": "f3ad0a6d7ffbccc2b2bacd8cd7b8b5e01e60c3853ebf3d3a5a3bf64644b3e5fb",
+        "visually_reviewed": true,
+        "origin": "Unannotated whole-page raster from validated original PDF, PyMuPDF scale1.4"
+      },
+      {
+        "path": "daily/2026-12-23/notes/images/qed-p22.png",
+        "pdf_page": 22,
+        "sha256": "46c1fb9b585a5c658afc874a8419bfb29ee4364fbd96425df999d129fe88c4b7",
+        "visually_reviewed": true,
+        "origin": "Unannotated whole-page raster from validated original PDF, PyMuPDF scale1.4"
+      },
+      {
+        "path": "daily/2026-12-23/notes/images/qed-p23.png",
+        "pdf_page": 23,
+        "sha256": "bd100fac8238c995f91c5ba9a6b6ec03bfbb239683dddcd761e2e0c7edeb4220",
+        "visually_reviewed": true,
+        "origin": "Unannotated whole-page raster from validated original PDF, PyMuPDF scale1.4"
+      },
+      {
+        "path": "daily/2026-12-23/notes/images/qed-p24.png",
+        "pdf_page": 24,
+        "sha256": "511836bd42cb4364e40de2b9d4b4afe80a50a581c69d5e0ea81f68cce1c30860",
+        "visually_reviewed": true,
+        "origin": "Unannotated whole-page raster from validated original PDF, PyMuPDF scale1.4"
+      },
+      {
+        "path": "daily/2026-12-23/notes/images/qed-p25.png",
+        "pdf_page": 25,
+        "sha256": "a64929107a273dcd84a7a3e3936bea166a05a6aa1bdc08dc6beef0a0c0e2eb20",
+        "visually_reviewed": true,
+        "origin": "Unannotated whole-page raster from validated original PDF, PyMuPDF scale1.4"
+      },
+      {
+        "path": "daily/2026-12-23/notes/images/qed-p26.png",
+        "pdf_page": 26,
+        "sha256": "c5cae090e11c1d2e1fafe3614ce3db20f51e5a3a4cb4c9e4cedc8af4fa47a5e2",
+        "visually_reviewed": true,
+        "origin": "Unannotated whole-page raster from validated original PDF, PyMuPDF scale1.4"
+      },
+      {
+        "path": "daily/2026-12-23/notes/images/qed-p27.png",
+        "pdf_page": 27,
+        "sha256": "860c4c75bcb3e89c90d960d2ceeaf6a447e08ed30ecfe6a7706d52f6ce1fa47e",
+        "visually_reviewed": true,
+        "origin": "Unannotated whole-page raster from validated original PDF, PyMuPDF scale1.4"
+      },
+      {
+        "path": "daily/2026-12-23/notes/images/qed-p29.png",
+        "pdf_page": 29,
+        "sha256": "42f88c39c44bd8859c124838613ae70b9bb4ed1d444ed728c9e5a6f7a29d0f27",
+        "visually_reviewed": true,
+        "origin": "Unannotated whole-page raster from validated original PDF, PyMuPDF scale1.4"
+      },
+      {
+        "path": "daily/2026-12-23/notes/images/qed-p30.png",
+        "pdf_page": 30,
+        "sha256": "cb3b253fc075149d42adcfc05621353414a2b7496aec4f579d26ab054a70dd23",
+        "visually_reviewed": true,
+        "origin": "Unannotated whole-page raster from validated original PDF, PyMuPDF scale1.4"
+      },
+      {
+        "path": "daily/2026-12-23/notes/images/qed-p31.png",
+        "pdf_page": 31,
+        "sha256": "9dcc120e2406e5f209f4437a5b7c8b1df4a2760597bef8eba2f3450d07e34071",
+        "visually_reviewed": true,
+        "origin": "Unannotated whole-page raster from validated original PDF, PyMuPDF scale1.4"
+      },
+      {
+        "path": "daily/2026-12-23/notes/images/qed-p33.png",
+        "pdf_page": 33,
+        "sha256": "893b5bc664d98bf4e35732d1a2cb2329e50971f801a9bffc24c3b58bb8500c52",
+        "visually_reviewed": true,
+        "origin": "Unannotated whole-page raster from validated original PDF, PyMuPDF scale1.4"
+      },
+      {
+        "path": "daily/2026-12-23/notes/images/qed-p34.png",
+        "pdf_page": 34,
+        "sha256": "e44f69063108a0b3a5f885b1fd3456810104959acbcea5e0bb8a916d0a73f75b",
+        "visually_reviewed": true,
+        "origin": "Unannotated whole-page raster from validated original PDF, PyMuPDF scale1.4"
+      },
+      {
+        "path": "daily/2026-12-23/notes/images/qed-p41.png",
+        "pdf_page": 41,
+        "sha256": "55ad246db1a38686934c5e83ffdb931acb53753035c4a15e50c070be944edf72",
+        "visually_reviewed": true,
+        "origin": "Unannotated whole-page raster from validated original PDF, PyMuPDF scale1.4"
+      }
+    ],
+    "mineru": "No requests; earlier12-20 HTTP401/A0211 token expired inherited, local pdftotext/PyMuPDF fallback",
+    "author_models_rerun": false,
+    "author_code_inputs_outputs_acquired": false,
+    "source_issues": [
+      "Official v1 submitted19Dec20:11:16UTC but title-page date22Dec; not treated as v2",
+      "Figure5 caption truncated at source page41 bottom",
+      "Figure1 caption W0^-1 vs actual axis tW(chi0); Figure2 column headers tW(chi0)",
+      "EqA13 Cov(deltaChi^2,M0) Taylor/Gaussian contribution M0_second*V^2 absent printedA21; retained M1_secondVq1 requires truncation-order clarification",
+      "EqB2 integral not generalized to exact finite-time difference along separate drift trajectories",
+      "Figure5 caption incomplete; per-scan MC sample sizes/error bars/seeds not acquired; Figure4 1e5 not assumed elsewhere"
+    ],
+    "static_arithmetic": {
+      "Fano_from_printed_k2_N": 1.0178025338575798,
+      "k2_over_N2": 0.19443571273022858,
+      "mean_reference_difference_percent": 0.8925619834710741,
+      "four_point_seven_five_over_one_point_seven_eight": 2.6685393258426964,
+      "rectangular_over_cos2_expected": 2.6666666666666665,
+      "53GeV_eta_one_threshold_from_lambda1um_GeV": 52.65185609755543,
+      "gamma2000_to450_energy_loss_fraction": 0.775,
+      "M0_covariance_static_note": "For V=E[d^2], zero E[d^3], E[d^4]=3V^2, Taylor Cov(d^2,M0)=M0_second*V^2. This term not printed in Eq25/A21 while M1_second*V*q1 is retained; needs closure-order clarification, no code-error assertion."
+    },
+    "checked_at": "2026-12-23T07:09:43.880258+08:00",
+    "formula_validation": {
+      "display_math_nodes": 31,
+      "compiler": "XeLaTeX with amsmath/amssymb/xeCJK and Songti SC",
+      "returncode": 0,
+      "scope": "All31mathnodes compiled; validates TeX syntax, not physics. Test harness removed surrounding blank lines before wrapping each display, then passed."
+    }
+  },
+  "root_review": "Root read full QED note and source equations84/A13/A21, source Fig4/Fig5 pages23/30/41; delegated reader reviewed19 source pages,16 retained."
+}

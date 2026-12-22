@@ -1,0 +1,87 @@
+{
+  "run_date": "2026-12-23",
+  "crossref": {
+    "online_date_range": [
+      "2026-12-22",
+      "2026-12-23"
+    ],
+    "themes": 10,
+    "rows_per_theme": 40,
+    "rows": 400,
+    "unique_dois": 328,
+    "sort": "relevance",
+    "http_attempts": {
+      "laser plasma acceleration": [
+        200
+      ],
+      "strong field QED radiation reaction": [
+        429,
+        200
+      ],
+      "high energy density inertial confinement fusion": [
+        429,
+        200
+      ],
+      "particle in cell plasma kinetic": [
+        200
+      ],
+      "machine learning plasma physics": [
+        200
+      ],
+      "laser electron ion beam converter bremsstrahlung gamma": [
+        200
+      ],
+      "photonuclear photoneutron isotope production": [
+        200
+      ],
+      "laser nuclear diagnostics irradiation radiotherapy": [
+        200
+      ],
+      "neutron shielding target materials": [
+        200
+      ],
+      "laser plasma diagnostics target design": [
+        200
+      ]
+    }
+  },
+  "arxiv": {
+    "classes": [
+      "physics.plasm-ph",
+      "physics.acc-ph",
+      "physics.app-ph",
+      "physics.ins-det",
+      "physics.med-ph",
+      "physics.comp-ph",
+      "physics.optics",
+      "nucl-ex",
+      "nucl-th",
+      "hep-ph",
+      "cs.LG",
+      "physics.data-an",
+      "cond-mat.mtrl-sci"
+    ],
+    "announcement_date": "2026-12-22",
+    "rows": 1578,
+    "unique_ids": 1458,
+    "groups": 38,
+    "parsed_counts_equal_announced": true,
+    "all_abstracts_nonempty": true
+  },
+  "web": {
+    "initial_queries": [
+      "laser plasma gamma photonuclear neutron December22 2026 paper",
+      "strong field QED particle in cell December2026 22 machine learning"
+    ],
+    "targeted_queries": [
+      "laser plasma22December2026",
+      "particle-in-cell22December2026",
+      "neutron22December2026 laser",
+      "Gabor plasma lens exact title / Nălbaru / DOI",
+      "DCU structure-preserving PIC exact title / Xiao / DOI"
+    ],
+    "result": "bounded web search gave no verified same-work fulltexts for two formal restrictions; primary arXiv pages independently checked"
+  },
+  "coverage": "Bounded title/abstract metadata screening, not exhaustive global search, not all-candidate fulltext review",
+  "queuewide_retry": false
+}

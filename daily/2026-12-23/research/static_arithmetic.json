@@ -1,0 +1,23 @@
+{
+  "kind": "static checks of printed values only; no author model rerun",
+  "ions": {
+    "run_seconds": 1300,
+    "run_minutes": 21.666666666666668,
+    "fit_shots": 450,
+    "evaluation_shots": 850,
+    "angular_acceptance_sr_rectangle": 3.8870000000000003e-07,
+    "absorption_upper_bound_if_both_reflected_channels": 0.9496,
+    "absorption_upper_bound_if_fundamental_only": 0.9506,
+    "interpretation": "Printed optical fractions imply about95% absorption upper bound, not measured absorption or ion efficiency; angular product is small rectangle approximation, not total beam acceptance fraction."
+  },
+  "qed": {
+    "Fano_from_printed_k2_N": 1.0178025338575798,
+    "k2_over_N2": 0.19443571273022858,
+    "mean_reference_difference_percent": 0.8925619834710741,
+    "four_point_seven_five_over_one_point_seven_eight": 2.6685393258426964,
+    "rectangular_over_cos2_expected": 2.6666666666666665,
+    "53GeV_eta_one_threshold_from_lambda1um_GeV": 52.65185609755543,
+    "gamma2000_to450_energy_loss_fraction": 0.775,
+    "M0_covariance_static_note": "For V=E[d^2], zero E[d^3], E[d^4]=3V^2, Taylor Cov(d^2,M0)=M0_second*V^2. This term not printed in Eq25/A21 while M1_second*V*q1 is retained; needs closure-order clarification, no code-error assertion."
+  }
+}

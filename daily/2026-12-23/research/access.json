@@ -1,0 +1,101 @@
+[
+  {
+    "name": "gabor",
+    "url": "https://journals.aps.org/prab/accepted/10.1103/qtd1-nvhc",
+    "final_url": "https://journals.aps.org/prab/accepted/10.1103/qtd1-nvhc",
+    "http": 403,
+    "content_type": "text/html",
+    "bytes": 95752,
+    "pdf_magic": false,
+    "sha256": "b05f4885eede62b0f342e1a7935faf55746970156185b4be0c1902e8f9841906",
+    "saved_pdf": null
+  },
+  {
+    "name": "gabor-pdf",
+    "url": "https://journals.aps.org/prab/pdf/10.1103/qtd1-nvhc",
+    "final_url": "https://journals.aps.org/prab/pdf/10.1103/qtd1-nvhc",
+    "http": 403,
+    "content_type": "text/html",
+    "bytes": 95731,
+    "pdf_magic": false,
+    "sha256": "40a08d6bd229954e262b36e18a65c0cb44dc5ad9f58892603f04918c3e782d23",
+    "saved_pdf": null
+  },
+  {
+    "name": "gabor-harvest",
+    "url": "https://harvest.aps.org/v2/journals/articles/10.1103/qtd1-nvhc/fulltext",
+    "final_url": "https://harvest.aps.org/v2/journals/articles/10.1103/qtd1-nvhc/fulltext",
+    "http": 404,
+    "content_type": "application/json",
+    "bytes": 52,
+    "pdf_magic": false,
+    "sha256": "348b68ca93253337a325f3f6ab817385a6aed1fb8ba62b0b26d1c84062a641b3",
+    "saved_pdf": null
+  },
+  {
+    "name": "dcu",
+    "url": "https://www.sciengine.com/sci-open/api/v1/open/file/pdf/665BC7CEF74E4645BD1C38801557C4BC",
+    "final_url": "https://www.sciengine.com/sci-open/api/v1/open/file/pdf/665BC7CEF74E4645BD1C38801557C4BC",
+    "http": 200,
+    "content_type": null,
+    "bytes": 0,
+    "pdf_magic": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "saved_pdf": null
+  },
+  {
+    "name": "dcu-page",
+    "url": "https://www.sciengine.com/doi/10.1360/SSPMA-2026-0467",
+    "final_url": "https://www.sciengine.com/doi/10.1360/SSPMA-2026-0467",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 3357,
+    "pdf_magic": false,
+    "sha256": "a3a90ab2b8b1a553e2cf143fa7cb95e7e79e7dcc2d58ee1a3627ebf526a3a1ae",
+    "saved_pdf": null
+  },
+  {
+    "name": "ions-page",
+    "url": "https://arxiv.org/abs/2612.34495v1",
+    "final_url": "https://arxiv.org/abs/2612.34495v1",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 44309,
+    "pdf_magic": false,
+    "sha256": "c656988d4992bb431d9db2eefeaea2928f4ce19430b4c59859d8e984814968ac",
+    "saved_pdf": null
+  },
+  {
+    "name": "qed-page",
+    "url": "https://arxiv.org/abs/2612.32554v1",
+    "final_url": "https://arxiv.org/abs/2612.32554v1",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 40310,
+    "pdf_magic": false,
+    "sha256": "d0f9d30ceb79749572005e40c7a3bda3a4cadca29773176b3df6a6004cb0d600",
+    "saved_pdf": null
+  },
+  {
+    "name": "ions",
+    "url": "https://arxiv.org/pdf/2612.34495v1",
+    "final_url": "https://arxiv.org/pdf/2612.34495v1",
+    "http": 200,
+    "content_type": "application/pdf",
+    "bytes": 2425468,
+    "pdf_magic": true,
+    "sha256": "2fcf6592bd44da0197dc91659527ce69251fb389566ee2d8e6315d7fd1649b72",
+    "saved_pdf": "daily/2026-12-23/pdfs/ions.pdf"
+  },
+  {
+    "name": "qed",
+    "url": "https://arxiv.org/pdf/2612.32554v1",
+    "final_url": "https://arxiv.org/pdf/2612.32554v1",
+    "http": 200,
+    "content_type": "application/pdf",
+    "bytes": 1561295,
+    "pdf_magic": true,
+    "sha256": "9036241702bc1c1daf23f175c9d80450786eca7d9d328e7af9488bdee9ff7846",
+    "saved_pdf": "daily/2026-12-23/pdfs/qed.pdf"
+  }
+]

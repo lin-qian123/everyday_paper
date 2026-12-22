@@ -1,0 +1,63 @@
+{
+  "preprints": [
+    {
+      "name": "ions",
+      "title": "Deterministic Description of Shot-to-Shot Fluctuations and Drifts in a 1 Hz Laser-Driven Multi-Species Ion Source",
+      "authors": [
+        "Michael Bachhammer",
+        "Xiang Chen",
+        "Leonard Doyle",
+        "Sonja Gerlach",
+        "Luis Gwinner",
+        "Lianren He",
+        "Julia Liese",
+        "Timo Pohle",
+        "Alexander Praßelsperger",
+        "Anna-Katharina Schmidt",
+        "Florian Schweiger",
+        "Jörg Schreiber"
+      ],
+      "official_history": "Submission history From: Michael Bachhammer [ view email ] [v1] Mon, 21 Dec 2026 10:42:39 UTC (2,369 KB)",
+      "arxiv_date": "2026-12-21",
+      "announcement_date": "2026-12-22",
+      "doi_registration": "pending per official arXiv page",
+      "author_count_basis": "actual citation_author metadata and PDF; do not use link alt count",
+      "pdf_status": "author preprint, not journal VOR",
+      "pdf_date_anomaly": null
+    },
+    {
+      "name": "qed",
+      "title": "Deterministic model of radiation reaction with photon statistics",
+      "authors": [
+        "I. Yu. Kostyukov",
+        "I. I. Artemenko"
+      ],
+      "official_history": "Submission history From: Igor Kostyukov [ view email ] [v1] Sat, 19 Dec 2026 20:11:16 UTC (1,196 KB)",
+      "arxiv_date": "2026-12-19",
+      "announcement_date": "2026-12-22",
+      "doi_registration": "pending per official arXiv page",
+      "author_count_basis": "actual citation_author metadata and PDF; do not use link alt count",
+      "pdf_status": "author preprint, not journal VOR",
+      "pdf_date_anomaly": "Title page Dated December22, arXiv v1 history and watermark December19; p41 Fig5 caption truncated at physical page bottom, no p42; panels remain visible."
+    }
+  ],
+  "restricted_formal_sources": [
+    {
+      "doi": "10.1103/qtd1-nvhc",
+      "publication_status": "Crossref acceptance registered22December; published-online mirrors acceptance; actual formal publication and VOR unverified",
+      "date": null
+    },
+    {
+      "doi": "10.1360/sspma-2026-0467",
+      "publication_status": "Crossref formal journal record and PDF link labeled VOR; publisher version and date not independently verified; print date November1 vs online December22",
+      "date": "2026-12-22"
+    }
+  ],
+  "mineru": {
+    "state": "unavailable from12-20 HTTP401/A0211 user token expired",
+    "requests_this_run": 0,
+    "uploads_this_run": 0,
+    "fallback": "pdftotext -layout, PyMuPDF page extraction/rendering and manual reading"
+  },
+  "pdf_parser_warning": "pypdf reports Ignoring wrong pointing object entries for ions.pdf; reads15 pages matching PyMuPDF/pdfinfo, all pages have text; original bytes not repaired or rewritten"
+}

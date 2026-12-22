@@ -1,0 +1,32 @@
+[
+  {
+    "doi": "10.1103/qtd1-nvhc",
+    "query": "title_t:\"Gabor plasma lens for enhanced focusing control of laser-driven proton beams\"",
+    "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22Gabor+plasma+lens+for+enhanced+focusing+control+of+laser-driven+proton+beams%22&rows=5&fl=title_s%2CdoiId_s%2CarxivId_s%2CfileMain_s%2Curi_s",
+    "http": 200,
+    "result": {
+      "response": {
+        "numFound": 0,
+        "start": 0,
+        "maxScore": 0.0,
+        "numFoundExact": true,
+        "docs": []
+      }
+    }
+  },
+  {
+    "doi": "10.1360/sspma-2026-0467",
+    "query": "title_t:\"Massively Parallel Implementation and Optimization of a Structure-preserving Particle-in-Cell Algorithm on the Deep Computing Unit (DCU)\"",
+    "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22Massively+Parallel+Implementation+and+Optimization+of+a+Structure-preserving+Particle-in-Cell+Algorithm+on+the+Deep+Computing+Unit+%28DCU%29%22&rows=5&fl=title_s%2CdoiId_s%2CarxivId_s%2CfileMain_s%2Curi_s",
+    "http": 200,
+    "result": {
+      "response": {
+        "numFound": 0,
+        "start": 0,
+        "maxScore": 0.0,
+        "numFoundExact": true,
+        "docs": []
+      }
+    }
+  }
+]

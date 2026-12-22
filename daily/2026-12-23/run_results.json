@@ -1,0 +1,32 @@
+{
+  "run_date": "2026-12-23",
+  "status": "completed and content validation passed; actual Git publication recorded in history/automation memory",
+  "completed_before": 653,
+  "completed_after": 655,
+  "new_research": 2,
+  "new_final_vors": 0,
+  "new_author_preprints": 2,
+  "old_completed_unchanged": true,
+  "retry_before": 99,
+  "retry_after": 101,
+  "new_retries": 2,
+  "old_retry_objects_unchanged": true,
+  "queuewide_retry": false,
+  "pdf_count": 2,
+  "pdf_pages": 56,
+  "pdf_bytes": 3986763,
+  "main_figures_read": 9,
+  "tables_read": 0,
+  "mineru": {
+    "requests": 0,
+    "uploads": 0,
+    "status": "historical12-20 HTTP401/A0211 not repeated; validated local fallback"
+  },
+  "author_models_experiments_rerun": false,
+  "reading_scope": "scientific body, ions included supplement and QED AppendicesA-C; references structure/key entries only; Fig5 last caption physically clipped in source, limitation retained",
+  "validation": "research/verification.json",
+  "checked_at": "2026-12-22T23:13:00.062184+00:00",
+  "source_page_images": 20,
+  "new_notes_math_nodes": 38,
+  "tests_passed": 7
+}
