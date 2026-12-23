@@ -1,0 +1,43 @@
+{
+  "checked_at": "2026-12-23T23:18:17.965641+00:00",
+  "status": "passed",
+  "ledger": {
+    "before": 655,
+    "after": 658,
+    "old_objects_unchanged": true,
+    "fresh_NFKC_titles_unique": 658,
+    "primary_explicit_samework_ids_unique": 704
+  },
+  "retry": {
+    "before": 101,
+    "after": 103,
+    "old_objects_unchanged": true,
+    "new_constructors_checked_without_download": true,
+    "queuewide_probe": false
+  },
+  "historical_retry_completed_overlap_unchanged": [
+    "10.1016/j.jcp.2026.114707"
+  ],
+  "files_audited": 64,
+  "markdown_files": 22,
+  "json_files": 22,
+  "local_links_checked": 5334,
+  "missing_local_links": [],
+  "new_bare_space_destinations": [],
+  "new_notes_math_nodes": 26,
+  "all_new_notes_math_xelatex_passed": true,
+  "image_count": 20,
+  "image_pixel_hash_and_link_checks": true,
+  "pdf_count": 3,
+  "pdf_pages": 41,
+  "pdf_bytes": 5801820,
+  "tests": {
+    "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q",
+    "passed": 7,
+    "seconds": 40.34
+  },
+  "builder": "Indexed658papers;12unrelatedpaperpages restored byteexact; alloldcategoryrows preserved including existing PIC percentencoding; aggregate papersindex regenerated658",
+  "original_user_AGENTS_unchanged": true,
+  "author_models_experiments_rerun": false,
+  "artifacts": "OriginalPDFs and oneuseful layoutTXT each retained locally and Gitignored"
+}

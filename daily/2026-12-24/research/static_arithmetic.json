@@ -1,0 +1,31 @@
+{
+  "status": "static arithmetic only; no author model rerun",
+  "truncated_gaussian": {
+    "center_GeV": 4,
+    "sigma_GeV": 1.2,
+    "bounds_GeV": [
+      1,
+      5
+    ],
+    "surviving_untruncated_probability": 0.7914619537105807,
+    "actual_mean_GeV": 3.5991465055108693
+  },
+  "lindhard_urad": {
+    "1": 200.0,
+    "5": 89.44271909999159
+  },
+  "multiple_scattering_urad": {
+    "1": 1082.5290112463838,
+    "5": 216.50580224927677
+  },
+  "electrons_per_second_per_nA": 6241509074.460763,
+  "photon_rate_example": {
+    "spectrum": 0.05,
+    "relative_bandwidth": 0.01,
+    "current_nA": 1,
+    "rate_per_second": 3120754.5372303813
+  },
+  "pD_5p49MeV_Compton_max_electron_MeV": 5.24586197894004,
+  "gamma_timing_independent_quadrature_ps": 16.401219466856727,
+  "ctdb_TDB_only_timing_slope_ratio": 32.60663507109005
+}

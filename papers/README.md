@@ -1,10 +1,13 @@
 # 论文总索引
 
-- 当前入库论文：655 篇
-- 索引更新时间：2026-12-23
+- 当前入库论文：658 篇
+- 索引更新时间：2026-12-24
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-24 | [Fusion gamma-ray diagnosis with a gas Cherenkov detector on the 100-kJ laser facility](./10-1088-2058-6272-aeae09/README.md) | Plasma Science and Technology 29 (2027) 015201 | [10.1088/2058-6272/aeae09](https://doi.org/10.1088/2058-6272/aeae09) |
+| 2026-12-24 | [Crystal-based light sources driven by LWFA electron beams: the impact of beam energy spread](./arxiv-2612-37129/README.md) | arXiv:2612.37129v1 [physics.acc-ph] | [10.48550/arXiv.2612.37129](https://doi.org/10.48550/arXiv.2612.37129) |
+| 2026-12-24 | [Conservative Time Dependent Bases for Legendre representation of the Vlasov-Poisson system](./arxiv-2612-36148/README.md) | arXiv:2612.36148v1 [math.NA] | [10.48550/arXiv.2612.36148](https://doi.org/10.48550/arXiv.2612.36148) |
 | 2026-12-23 | [Deterministic Description of Shot-to-Shot Fluctuations and Drifts in a 1 Hz Laser-Driven Multi-Species Ion Source](./arxiv-2612-34495/README.md) | arXiv:2612.34495v1 [physics.plasm-ph] | [10.48550/arXiv.2612.34495](https://doi.org/10.48550/arXiv.2612.34495) |
 | 2026-12-23 | [Deterministic model of radiation reaction with photon statistics](./arxiv-2612-32554/README.md) | arXiv:2612.32554v1 [physics.plasm-ph] | [10.48550/arXiv.2612.32554](https://doi.org/10.48550/arXiv.2612.32554) |
 | 2026-12-22 | [Demonstration of a laser-driven nano-size Gamma Flash](./10-1038-s41566-026-02057-0/README.md) | Nature Photonics | [10.1038/s41566-026-02057-0](https://doi.org/10.1038/s41566-026-02057-0) |

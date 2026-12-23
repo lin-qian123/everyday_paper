@@ -1,0 +1,90 @@
+{
+  "run_date": "2026-12-24",
+  "crossref": {
+    "online_date_range": [
+      "2026-12-23",
+      "2026-12-24"
+    ],
+    "themes": 10,
+    "rows_per_theme": 40,
+    "rows": 400,
+    "unique_dois": 316,
+    "sort": "relevance",
+    "http_attempts": {
+      "laser plasma acceleration": [
+        200
+      ],
+      "strong field QED radiation reaction": [
+        200
+      ],
+      "high energy density inertial confinement fusion": [
+        200
+      ],
+      "particle in cell plasma kinetic": [
+        200
+      ],
+      "machine learning plasma physics": [
+        200
+      ],
+      "laser electron ion beam converter bremsstrahlung gamma": [
+        200
+      ],
+      "photonuclear photoneutron isotope production": [
+        200
+      ],
+      "laser nuclear diagnostics irradiation radiotherapy": [
+        200
+      ],
+      "neutron shielding target materials": [
+        200
+      ],
+      "laser plasma diagnostics target design": [
+        200
+      ]
+    }
+  },
+  "arxiv": {
+    "classes": [
+      "physics.plasm-ph",
+      "physics.acc-ph",
+      "physics.app-ph",
+      "physics.ins-det",
+      "physics.med-ph",
+      "physics.comp-ph",
+      "physics.optics",
+      "nucl-ex",
+      "nucl-th",
+      "hep-ph",
+      "cs.LG",
+      "physics.data-an",
+      "cond-mat.mtrl-sci"
+    ],
+    "announcement_date": "2026-12-23",
+    "rows": 836,
+    "unique_ids": 760,
+    "groups": 37,
+    "parsed_counts_equal_announced": true,
+    "all_abstracts_nonempty": true
+  },
+  "web": {
+    "initial_queries": [
+      "laser plasma QED December23 2026 paper",
+      "laser driven neutron photonuclear converter December2026 23",
+      "arxiv2612 plasma23Dec2026",
+      "plasma23December2026 laser",
+      "neutron23December2026",
+      "particle-in-cellDecember23,2026"
+    ],
+    "targeted_queries": [
+      "Fusion gamma-ray diagnosis with a gas Cherenkov detector",
+      "Fast electrons and high energy photons diagnostics",
+      "Updated FLUKA-based shielding parameters",
+      "Monte Carlo characterization of neutron production2766489",
+      "exact titles of twoTandFblocked candidates"
+    ],
+    "result": "Gamma primary journal public PDF recovered and verified; official authorv1s verified; bounded search no verified same-work PDFs for twoTandFrestrictions."
+  },
+  "coverage": "Bounded title/abstract metadata screening, not exhaustive global search or all-candidate fulltext review",
+  "queuewide_retry": false,
+  "screening_implementation": "Initial post-download screening hit legacy null DOI; coalesced null to empty string and reran only saved-data screening, no duplicate network query."
+}

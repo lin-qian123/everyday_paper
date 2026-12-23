@@ -1,0 +1,27 @@
+{
+  "before": 655,
+  "after": 658,
+  "all_old_objects_unchanged": true,
+  "retry_before": 101,
+  "retry_after": 103,
+  "all_old_retry_objects_unchanged": true,
+  "new_works": [
+    {
+      "doi": "10.1088/2058-6272/aeae09",
+      "arxiv_id": null,
+      "normalized_title": "fusion gamma ray diagnosis with a gas cherenkov detector on the 100 kj laser facility"
+    },
+    {
+      "doi": "10.48550/arXiv.2612.37129",
+      "arxiv_id": "2612.37129",
+      "normalized_title": "crystal based light sources driven by lwfa electron beams the impact of beam energy spread"
+    },
+    {
+      "doi": "10.48550/arXiv.2612.36148",
+      "arxiv_id": "2612.36148",
+      "normalized_title": "conservative time dependent bases for legendre representation of the vlasov poisson system"
+    }
+  ],
+  "method": "primary DOI/arXiv and explicit same-work aliases, freshly NFKC-normalized titles, author/scenario comparison",
+  "semantic_dedup": "Crystal paper explicitly cites separate2610.25336 prior monoenergetic/divergence/thickness study asRef24; new work studies finite energy spread. CTDB Ref38 is separate general method, not same-work alias. No inferred aliases. related_arxiv_ids are cross-work citations."
+}

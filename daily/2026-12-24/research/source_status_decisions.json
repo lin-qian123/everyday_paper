@@ -1,0 +1,59 @@
+{
+  "checked_at": "2026-12-23T23:11:49.727190+00:00",
+  "gamma": {
+    "doi": "10.1088/2058-6272/aeae09",
+    "status": "Final publisher VOR",
+    "read_pdf_pages": 7,
+    "read_pdf_sha256": "b24a6f47e5d71a06eb0ec4f5f546fc8e8830a23c66b9d9495702f0c1dfc38ed5",
+    "pdf_history": {
+      "received": "2026-06-01",
+      "revised": "2026-09-25",
+      "accepted": "2026-09-28",
+      "published": "2026-12-24"
+    },
+    "issue": "29(2027)015201",
+    "official_iop_page_metadata": {
+      "citation_title": "Fusion gamma-ray diagnosis with a gas Cherenkov detector on the 100-kJ laser facility",
+      "citation_online_date": "2026/12/24",
+      "citation_volume": "29",
+      "citation_issue": "1",
+      "citation_firstpage": "015201",
+      "citation_doi": "10.1088/2058-6272/aeae09",
+      "citation_pdf_url": "https://iopscience.iop.org/article/10.1088/2058-6272/aeae09/pdf"
+    },
+    "official_journal_page_metadata": {
+      "citation_date": "2026-12-24",
+      "citation_online_date": "2026-09-30",
+      "citation_publication_date": "2026-09-30",
+      "citation_pdf_url": "http://pst.hfcas.ac.cn/en/article/pdf/preview/10.1088/2058-6272/aeae09.pdf",
+      "citation_title": "Fusion gamma-ray diagnosis with a gas Cherenkov detector on the 100-kJ laser facility ",
+      "citation_volume": "",
+      "citation_issue": "",
+      "citation_firstpage": "",
+      "citation_doi": "10.1088/2058-6272/aeae09"
+    },
+    "decision": "Use explicit final PDF history and agreeing IOP/Crossref12-24 online date; preserve journal old09-30 citation_online_date/publication_date discrepancy. Search cache18page accepted manuscript is a different version, not actual read PDF. Public official HTTP anchor recovered PDF; TLS host mismatch not bypassed."
+  },
+  "crystal": {
+    "status": "officialauthorv1",
+    "submitted": "2026-12-22T14:11:33Z",
+    "announced": "2026-12-23",
+    "journal_publication": "unverified",
+    "arxiv_doi_registration": "not independently checked"
+  },
+  "ctdb": {
+    "status": "officialauthorv1",
+    "submitted": "2026-12-22T02:33:50Z",
+    "announced": "2026-12-23",
+    "pdf_title_date": "2026-12-23",
+    "journal_publication": "unverified",
+    "arxiv_doi_registration": "not independently checked; base and versioned page wording may differ; no inferred v2"
+  },
+  "new_retries": {
+    "count": 2,
+    "publisher_date_version": "Crossref-only, not independently verified",
+    "reasons": "TandF403 challengeHTML5251B both; HALtop5both0; no verified same-work author PDF"
+  },
+  "khudov": "12-23 final journal record independent page confirmed; fulltext blocked but corresponding olderauthorv1 lead available, deferred unread. Not counted completed or new retry.",
+  "queuewide_retry": false
+}

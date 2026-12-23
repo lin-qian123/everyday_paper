@@ -1,0 +1,159 @@
+[
+  {
+    "name": "gamma-official",
+    "url": "https://iopscience.iop.org/article/10.1088/2058-6272/aeae09/pdf",
+    "final_url": "https://iopscience.iop.org/article/10.1088/2058-6272/aeae09/pdf",
+    "http": 200,
+    "mime": "text/html;charset=UTF-8",
+    "bytes": 158760,
+    "magic": "<!DOCTYP",
+    "sha256": "9bdf7bc6add60edb73a7c82407b4fa3c11c8721c5639fd2f2811ffff5c4dde4e",
+    "valid_pdf_magic": false,
+    "checked_at": "2026-12-23T23:01:05.147391+00:00",
+    "page_title": "Fusion gamma-ray diagnosis with a gas Cherenkov detector on the 100-kJ laser facility - IOPscience"
+  },
+  {
+    "name": "gamma-journal",
+    "url": "https://pst.hfcas.ac.cn/article/doi/10.1088/2058-6272/aeae09",
+    "error": "HTTPSConnectionPool(host='pst.hfcas.ac.cn', port=443): Max retries exceeded with url: /article/doi/10.1088/2058-6272/aeae09 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pst.hfcas.ac.cn'. (_ssl.c:1010)\")))",
+    "checked_at": "2026-12-23T23:01:06.183314+00:00"
+  },
+  {
+    "name": "khudov-official",
+    "url": "https://iopscience.iop.org/article/10.1088/1612-202X/aecc17/pdf",
+    "final_url": "https://iopscience.iop.org/article/10.1088/1612-202X/aecc17/pdf",
+    "http": 200,
+    "mime": "text/html;charset=UTF-8",
+    "bytes": 164994,
+    "magic": "<!DOCTYP",
+    "sha256": "5b453a07c13a88a4a6d377ef4c98e75c2c04e5eae90c5160396ca3fe41b01f6f",
+    "valid_pdf_magic": false,
+    "checked_at": "2026-12-23T23:01:05.422671+00:00",
+    "page_title": "Fast electrons and high energy photons produced in strong-field ionization of atoms as diagnostics of multi-petawatt laser beams - IOPscience"
+  },
+  {
+    "name": "shield-official",
+    "url": "https://www.tandfonline.com/doi/pdf/10.1080/10420150.2026.2766484",
+    "final_url": "https://www.tandfonline.com/doi/pdf/10.1080/10420150.2026.2766484",
+    "http": 403,
+    "mime": "text/html; charset=UTF-8",
+    "bytes": 5251,
+    "magic": "<!DOCTYP",
+    "sha256": "9e566cf564d6d7c88ad936b21b434afa69616597ec8998268c944ef70cc08ef9",
+    "valid_pdf_magic": false,
+    "checked_at": "2026-12-23T23:01:06.202217+00:00",
+    "page_title": "Just a moment..."
+  },
+  {
+    "name": "activation-official",
+    "url": "https://www.tandfonline.com/doi/pdf/10.1080/10420150.2026.2766489",
+    "final_url": "https://www.tandfonline.com/doi/pdf/10.1080/10420150.2026.2766489",
+    "http": 403,
+    "mime": "text/html; charset=UTF-8",
+    "bytes": 5251,
+    "magic": "<!DOCTYP",
+    "sha256": "31a775a9d54d772e0928daffb6302248df5f87c8b056b7b4b0fb6146e43d71ee",
+    "valid_pdf_magic": false,
+    "checked_at": "2026-12-23T23:01:06.414465+00:00",
+    "page_title": "Just a moment..."
+  },
+  {
+    "name": "crystal",
+    "url": "https://arxiv.org/pdf/2612.37129v1",
+    "final_url": "https://arxiv.org/pdf/2612.37129v1",
+    "http": 200,
+    "mime": "application/pdf",
+    "bytes": 312639,
+    "magic": "%PDF-1.4",
+    "sha256": "aeca928b8c2dadcccaf7976a2298a1510083324ccf1f89e640b5ad1d5e8b0482",
+    "valid_pdf_magic": true,
+    "checked_at": "2026-12-23T23:01:08.218738+00:00",
+    "pdf_path": "daily/2026-12-24/pdfs/crystal.pdf"
+  },
+  {
+    "name": "ctdb",
+    "url": "https://arxiv.org/pdf/2612.36148v1",
+    "final_url": "https://arxiv.org/pdf/2612.36148v1",
+    "http": 200,
+    "mime": "application/pdf",
+    "bytes": 1365659,
+    "magic": "%PDF-1.7",
+    "sha256": "5b5acae663fdb89ebeff9c704f9cfde9183904b32c2d95b6d8c1f9526c19790b",
+    "valid_pdf_magic": true,
+    "checked_at": "2026-12-23T23:01:08.709858+00:00",
+    "pdf_path": "daily/2026-12-24/pdfs/ctdb.pdf"
+  },
+  {
+    "name": "crystal-abs",
+    "url": "https://arxiv.org/abs/2612.37129v1",
+    "final_url": "https://arxiv.org/abs/2612.37129v1",
+    "http": 200,
+    "mime": "text/html; charset=utf-8",
+    "bytes": 41219,
+    "magic": "<!DOCTYP",
+    "sha256": "bf222567a91a334a74e2e186e7db2cff50b1640257b84a8f08ff760b686a9f46",
+    "valid_pdf_magic": false,
+    "checked_at": "2026-12-23T23:01:07.533745+00:00",
+    "page_title": "[2612.37129v1] Crystal-based light sources driven by LWFA electron beams: the impact of beam energy spread",
+    "metadata": {
+      "citation_title": "Crystal-based light sources driven by LWFA electron beams: the impact of beam energy spread",
+      "citation_date": "2026/12/22",
+      "citation_online_date": "2026/12/22",
+      "citation_pdf_url": "https://arxiv.org/pdf/2612.37129",
+      "citation_arxiv_id": "2612.37129",
+      "citation_abstract": "We demonstrate that the energy spread of electron beams produced at the ELI-ELBA facility using the laser wakefield acceleration (LWFA) technique does not significantly alter the spectral distribution of the channelling radiation compared to that emitted by monoenergetic beams. The results of numerical simulations are presented to characterise the radiation emitted by electron beams with an average energy within the 1-5 GeV range, incident on a 600-micron-thick single silicon crystal along the (110) plane. The analysis is performed for the beams with a Gaussian energy distribution and for the distributions measured at ELI. We demonstrate that, for the LWFA beams with an average current of 1 nA, a photon flux of several units of $10^5$ ph/s up to several units of $10^6$ ph/s within a 1 per cent bandwidth and in the photon energy range of several tens of MeV can be achieved by varying the half-angle of the emission cone from 125 to 750 $\\mu$rad."
+    },
+    "authors": [
+      "Zymak, Illia",
+      "Nevrkla, Michal",
+      "Goncalves, Leonardo V. N.",
+      "Šišma, Jiři",
+      "Vitha, Filip",
+      "Korol, Andrei V.",
+      "Solov'yov, Andrey V."
+    ],
+    "history": "Submission history From: Andrei Korol V [ view email ] [v1] Tue, 22 Dec 2026 14:11:33 UTC (133 KB)"
+  },
+  {
+    "name": "ctdb-abs",
+    "url": "https://arxiv.org/abs/2612.36148v1",
+    "final_url": "https://arxiv.org/abs/2612.36148v1",
+    "http": 200,
+    "mime": "text/html; charset=utf-8",
+    "bytes": 41775,
+    "magic": "<!DOCTYP",
+    "sha256": "e476138b710e137858c7cacf7a1725e0c483d431c559bc5faf0c5d90f6a0ac45",
+    "valid_pdf_magic": false,
+    "checked_at": "2026-12-23T23:01:08.824457+00:00",
+    "page_title": "[2612.36148v1] Conservative Time Dependent Bases for Legendre representation of the Vlasov-Poisson system",
+    "metadata": {
+      "citation_title": "Conservative Time Dependent Bases for Legendre representation of the Vlasov-Poisson system",
+      "citation_date": "2026/12/22",
+      "citation_online_date": "2026/12/22",
+      "citation_pdf_url": "https://arxiv.org/pdf/2612.36148",
+      "citation_arxiv_id": "2612.36148",
+      "citation_abstract": "Numerical solutions of plasma kinetic equations, such as the six-dimensional Vlasov--Maxwell system, are fundamentally limited by the high dimensionality of phase space and the large separation of dynamically active scales characteristic of most systems of interest. Reduced-order models (ROMs) built on time-dependent low-rank bases offer a viable path, but standard low-rank integrators do not conserve mass, momentum, and energy. Here, we develop a conservative low-rank ROM for the Vlasov--Poisson system discretized with a Legendre spectral method in velocity and a Fourier spectral method in space. Following the Conservative Time Dependent Bases (CTDB) framework, the first three Legendre coefficients, which carry density, momentum, and energy, are split from the expansion and evolved exactly, while the remaining kinetic modes are approximated by a low-rank factorization whose spatial and velocity bases adapt to the dynamics without an offline training step. We show that the conserved quantities are independent of how the higher modes are approximated, so that particle number and momentum are conserved to machine precision and energy to the accuracy of the time integrator, and that the ROM inherits the $L^2$ balance of the full-order Legendre method. Model verification on several test problems is presented."
+    },
+    "authors": [
+      "Toh, Yi Han",
+      "Golden, Matthew",
+      "Kitterman, Andrew",
+      "Roytershteyn, Vadim",
+      "Delzanno, Gian Luca"
+    ],
+    "history": "Submission history From: Yi Han Toh [ view email ] [v1] Tue, 22 Dec 2026 02:33:50 UTC (1,375 KB)"
+  },
+  {
+    "name": "gamma-journal-pdf",
+    "url": "http://pst.hfcas.ac.cn/en/article/pdf/preview/10.1088/2058-6272/aeae09.pdf",
+    "final_url": "http://pst.hfcas.ac.cn/en/article/pdf/preview/10.1088/2058-6272/aeae09.pdf",
+    "http": 200,
+    "mime": "application/pdf",
+    "bytes": 4123522,
+    "magic": "%PDF-1.6",
+    "sha256": "b24a6f47e5d71a06eb0ec4f5f546fc8e8830a23c66b9d9495702f0c1dfc38ed5",
+    "valid_pdf_magic": true,
+    "checked_at": "2026-12-23T23:03:43.921081+00:00",
+    "pdf_path": "daily/2026-12-24/pdfs/gamma.pdf"
+  }
+]

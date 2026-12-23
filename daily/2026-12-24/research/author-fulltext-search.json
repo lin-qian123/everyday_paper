@@ -1,0 +1,83 @@
+[
+  {
+    "name": "gamma",
+    "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22Fusion+gamma-ray+diagnosis+with+a+gas+Cherenkov+detector+on+the+100-kJ+laser+facility%22&fl=title_s%2CdoiId_s%2Curi_s%2CfileMain_s%2CarxivId_s&rows=5&wt=json",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 116,
+    "sha256": "316b596864c92e18c8f6688107ad49ecfc3fe632ebdc85efe82c65ed28ba8064",
+    "checked_at": "2026-12-23T23:02:37.615852+00:00",
+    "response": {
+      "response": {
+        "numFound": 0,
+        "start": 0,
+        "maxScore": 0.0,
+        "numFoundExact": true,
+        "docs": []
+      }
+    }
+  },
+  {
+    "name": "shield",
+    "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22Updated+FLUKA-based+shielding+parameters+for+secondary+neutron+fields+in+proton+and+light-ion+therapy+facilities%22&fl=title_s%2CdoiId_s%2Curi_s%2CfileMain_s%2CarxivId_s&rows=5&wt=json",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 116,
+    "sha256": "316b596864c92e18c8f6688107ad49ecfc3fe632ebdc85efe82c65ed28ba8064",
+    "checked_at": "2026-12-23T23:02:37.628458+00:00",
+    "response": {
+      "response": {
+        "numFound": 0,
+        "start": 0,
+        "maxScore": 0.0,
+        "numFoundExact": true,
+        "docs": []
+      }
+    }
+  },
+  {
+    "name": "activation",
+    "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22Monte+Carlo+characterization+of+neutron+production%2C+induced+activation%2C+and+normalized+dose-equivalent+indicators+for+proton+beams+incident+on+clinically+relevant+materials%22&fl=title_s%2CdoiId_s%2Curi_s%2CfileMain_s%2CarxivId_s&rows=5&wt=json",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 116,
+    "sha256": "316b596864c92e18c8f6688107ad49ecfc3fe632ebdc85efe82c65ed28ba8064",
+    "checked_at": "2026-12-23T23:02:37.656210+00:00",
+    "response": {
+      "response": {
+        "numFound": 0,
+        "start": 0,
+        "maxScore": 0.0,
+        "numFoundExact": true,
+        "docs": []
+      }
+    }
+  },
+  {
+    "name": "gamma-journal-http",
+    "url": "http://pst.hfcas.ac.cn/article/doi/10.1088/2058-6272/aeae09",
+    "http": 200,
+    "mime": "text/html;charset=UTF-8",
+    "bytes": 222444,
+    "sha256": "0a022bd8d3b3fa5e5aa1b0597f7a239da4f709c1eec5baaf506c08c2ac7b776f",
+    "checked_at": "2026-12-23T23:02:40.240993+00:00",
+    "title": "Fusion gamma-ray diagnosis with a gas Cherenkov detector on the 100-kJ laser facility",
+    "pdf_links": [],
+    "history": null
+  },
+  {
+    "name": "khudov-author",
+    "url": "https://arxiv.org/abs/2611.26496",
+    "http": 200,
+    "mime": "text/html; charset=utf-8",
+    "bytes": 39711,
+    "sha256": "601124f235da385d447c5b02f8d3caa2516bb6a37d0f1f7d3b98c36bac8f421a",
+    "checked_at": "2026-12-23T23:02:38.837367+00:00",
+    "title": "[2611.26496] Fast electrons and high energy photons produced in strong-field ionization of atoms as diagnostics of multi-petawatt laser beams",
+    "pdf_links": [
+      "/pdf/2611.26496",
+      "/pdf/2611.26496"
+    ],
+    "history": "Submission history From: Nickolay Makarenko [ view email ] [v1] Thu, 19 Nov 2026 17:49:15 UTC (5,523 KB)"
+  }
+]

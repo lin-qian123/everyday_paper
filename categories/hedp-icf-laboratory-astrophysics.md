@@ -2,11 +2,12 @@
 
 HEDP、惯性约束聚变、冲击、辐射输运、等离子体不稳定性与实验室天体物理。
 
-- 当前收录：160 篇
-- 索引更新时间：2026-12-23
+- 当前收录：161 篇
+- 索引更新时间：2026-12-24
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-24 | [Fusion gamma-ray diagnosis with a gas Cherenkov detector on the 100-kJ laser facility](../papers/10-1088-2058-6272-aeae09/README.md) | Plasma Science and Technology 29 (2027) 015201 | [笔记](../daily/2026-12-24/notes/song-2026-fusion-gamma-cherenkov.md) |
 | 2026-12-22 | [Impact of profile effects on yield ratios from shock driven DT³He-gas-filled inertial confinement fusion implosions](../papers/arxiv-2612-30965/README.md) | arXiv:2612.30965v1 [physics.plasm-ph] | [笔记](../daily/2026-12-22/notes/gatu-johnson-2026-icf-yield-profiles.md) |
 | 2026-12-21 | [Optimization of direct-drive implosions for economically feasible IFE systems](../papers/arxiv-2612-28424/README.md) | arXiv:2612.28424v1 [physics.plasm-ph] | [笔记](../daily/2026-12-21/notes/morozov-2026-direct-drive-ife-optimization.md) |
 | 2026-12-19 | [A proton spectrometer for high-repetition-rate inertial fusion energy experiments](../papers/arxiv-2612-27550/README.md) | arXiv:2612.27550v1 [physics.ins-det] | [笔记](../daily/2026-12-19/notes/reeve-2026-active-proton-spectrometer.md) |

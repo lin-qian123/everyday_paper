@@ -1,0 +1,35 @@
+{
+  "gamma": {
+    "pdf_pages": 7,
+    "body": "allscientificsections1-5",
+    "figures": 14,
+    "tables": 0,
+    "references": "structure/keyentriesonly",
+    "model_experiment": "Geant4responseprediction+actualDT/pDsignals; noauthorrerun"
+  },
+  "crystal": {
+    "pdf_pages": 17,
+    "body": "allscientificsectionsI-III+contributions",
+    "figures": 4,
+    "tables": 0,
+    "references": "structure/keyentriesonly",
+    "model_experiment": "Rel-MDsourcepredictionwithhistoricalelectronmeasurements; noauthorrerun"
+  },
+  "ctdb": {
+    "pdf_pages": 17,
+    "body": "allscientificsections1-5+AppendixA",
+    "figures": 9,
+    "tables": 3,
+    "references": "structure/keyentriesonly",
+    "delegation": "longpaper skill-assisted reading; root reviewed entire note and key equations/Figs4/8/9/sourcepages7/11/14",
+    "model_experiment": "1D1Vnumericalbenchmarks only; noauthorrerun"
+  },
+  "mineru": {
+    "requests": 0,
+    "uploads": 0,
+    "reason": "2026-12-20 authentication HTTP401/A0211 unavailable; not repeated",
+    "fallback": "pdftotext-layout + PyMuPDF originalpages"
+  },
+  "author_code_inputs_rawdata_acquired": false,
+  "author_models_experiments_rerun": false
+}

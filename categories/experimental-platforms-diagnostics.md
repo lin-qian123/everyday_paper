@@ -2,11 +2,13 @@
 
 高功率激光平台、靶设计、光学元件、诊断、重复频率、束线与实验工程问题。
 
-- 当前收录：247 篇
-- 索引更新时间：2026-12-23
+- 当前收录：249 篇
+- 索引更新时间：2026-12-24
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-24 | [Fusion gamma-ray diagnosis with a gas Cherenkov detector on the 100-kJ laser facility](../papers/10-1088-2058-6272-aeae09/README.md) | Plasma Science and Technology 29 (2027) 015201 | [笔记](../daily/2026-12-24/notes/song-2026-fusion-gamma-cherenkov.md) |
+| 2026-12-24 | [Crystal-based light sources driven by LWFA electron beams: the impact of beam energy spread](../papers/arxiv-2612-37129/README.md) | arXiv:2612.37129v1 [physics.acc-ph] | [笔记](../daily/2026-12-24/notes/zymak-2026-crystal-source-energy-spread.md) |
 | 2026-12-23 | [Deterministic Description of Shot-to-Shot Fluctuations and Drifts in a 1 Hz Laser-Driven Multi-Species Ion Source](../papers/arxiv-2612-34495/README.md) | arXiv:2612.34495v1 [physics.plasm-ph] | [笔记](../daily/2026-12-23/notes/bachhammer-2026-hz-ion-source-fluctuations.md) |
 | 2026-12-22 | [Demonstration of a laser-driven nano-size Gamma Flash](../papers/10-1038-s41566-026-02057-0/README.md) | Nature Photonics | [笔记](../daily/2026-12-22/notes/pirozhkov-2026-nano-gamma-flash.md) |
 | 2026-12-22 | [Impact of profile effects on yield ratios from shock driven DT³He-gas-filled inertial confinement fusion implosions](../papers/arxiv-2612-30965/README.md) | arXiv:2612.30965v1 [physics.plasm-ph] | [笔记](../daily/2026-12-22/notes/gatu-johnson-2026-icf-yield-profiles.md) |

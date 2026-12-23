@@ -1,0 +1,31 @@
+{
+  "run_date": "2026-12-24",
+  "status": "completed and content validation passed; actualGitpublication recorded in history/automationmemory",
+  "completed_before": 655,
+  "completed_after": 658,
+  "new_research": 3,
+  "new_final_vors": 1,
+  "new_author_preprints": 2,
+  "old_completed_unchanged": true,
+  "retry_before": 101,
+  "retry_after": 103,
+  "new_retries": 2,
+  "old_retry_objects_unchanged": true,
+  "queuewide_retry": false,
+  "pdf_count": 3,
+  "pdf_pages": 41,
+  "pdf_bytes": 5801820,
+  "source_page_images": 20,
+  "main_figures_read": 27,
+  "tables_read": 3,
+  "mineru": {
+    "requests": 0,
+    "uploads": 0,
+    "status": "historical12-20 HTTP401/A0211 not repeated; validatedlocalfallback"
+  },
+  "author_models_experiments_rerun": false,
+  "validation": "research/verification.json",
+  "checked_at": "2026-12-23T23:18:17.965641+00:00",
+  "new_notes_math_nodes": 26,
+  "tests_passed": 7
+}

@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "download_method": "requests direct GET to official public linked PDF",
+  "attempt": {
+    "name": "crystal",
+    "url": "https://arxiv.org/pdf/2612.37129v1",
+    "final_url": "https://arxiv.org/pdf/2612.37129v1",
+    "http": 200,
+    "mime": "application/pdf",
+    "bytes": 312639,
+    "magic": "%PDF-1.4",
+    "sha256": "aeca928b8c2dadcccaf7976a2298a1510083324ccf1f89e640b5ad1d5e8b0482",
+    "valid_pdf_magic": true,
+    "checked_at": "2026-12-23T23:01:08.218738+00:00",
+    "pdf_path": "daily/2026-12-24/pdfs/crystal.pdf"
+  },
+  "validation_file": "../pdf_validation.json",
+  "original_pdf_unmodified": true,
+  "mineru": {
+    "requests": 0,
+    "uploads": 0,
+    "status": "historical2026-12-20 HTTP401/A0211 unavailable; local fallback"
+  },
+  "checked_at": "2026-12-23T23:11:49.727190+00:00"
+}
