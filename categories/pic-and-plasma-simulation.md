@@ -2,11 +2,12 @@
 
 PIC 算法、动理学求解、能量守恒格式、谱方法、数值稳定性与多物理耦合。
 
-- 当前收录：302 篇
-- 索引更新时间：2026-12-24
+- 当前收录：303 篇
+- 索引更新时间：2026-12-25
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-25 | [High-transformer-ratio plasma-based afterburner for extending X-ray free-electron laser photon energies to ≳50 keV](../papers/10-1063-5-0353467/README.md) | Matter and Radiation at Extremes 12 (2027) 017607; Crossref formal record, actual fulltext arXiv v1 | [笔记](../daily/2026-12-25/notes/han-2026-high-tr-plasma-afterburner.md) |
 | 2026-12-24 | [Conservative Time Dependent Bases for Legendre representation of the Vlasov-Poisson system](../papers/arxiv-2612-36148/README.md) | arXiv:2612.36148v1 [math.NA] | [笔记](../daily/2026-12-24/notes/toh-2026-conservative-time-dependent-bases.md) |
 | 2026-12-23 | [Deterministic model of radiation reaction with photon statistics](../papers/arxiv-2612-32554/README.md) | arXiv:2612.32554v1 [physics.plasm-ph] | [笔记](../daily/2026-12-23/notes/kostyukov-2026-radiation-reaction-photon-statistics.md) |
 | 2026-12-22 | [Impact of profile effects on yield ratios from shock driven DT³He-gas-filled inertial confinement fusion implosions](../papers/arxiv-2612-30965/README.md) | arXiv:2612.30965v1 [physics.plasm-ph] | [笔记](../daily/2026-12-22/notes/gatu-johnson-2026-icf-yield-profiles.md) |

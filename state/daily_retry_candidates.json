@@ -2499,5 +2499,60 @@
     "failure_count": 1,
     "attempted_at": "2026-12-23T23:01:06.414465+00:00",
     "evidence_path": "daily/2026-12-24/research/access.json"
+  },
+  {
+    "doi": "10.1063/5.0344801",
+    "title": "An integrated bubble-detector array system with a high-throughput, AI-assisted workflow for neutron diagnostics in laser-plasma experiments",
+    "authors": [
+      "J. L. Li",
+      "X. Y. Li",
+      "X. Su",
+      "X. Y. Zhou",
+      "Z. L. Zhang",
+      "D. B. Zou",
+      "T. P. Yu",
+      "Z. Zhang",
+      "X. H. Yuan",
+      "J. Zhang"
+    ],
+    "journal": "Review of Scientific Instruments",
+    "publication_date": "2026-12-24",
+    "publication_date_type": "Crossref-only online date; publisher fulltext/version/date not independently verified",
+    "publication_status": "Formal Crossref journal record; PDF link labeled VOR; publisher version unverified",
+    "source_url": "https://pubs.aip.org/rsi/article/97/12/123516/3411088/An-integrated-bubble-detector-array-system-with-a",
+    "pdf_hint_url": "https://pubs.aip.org/aip/rsi/article-pdf/doi/10.1063/5.0344801/21236447/123516_1_5.0344801.pdf",
+    "output_pdf": "daily/2026-12-25/pdfs/bubble-pending.pdf",
+    "source_family": "aip",
+    "status": "download_failed",
+    "last_failure_class": "publisher_http403_challenge_html",
+    "stderr": "Official PDF HTTP403 HTML5330B, no PDF signature; HAL exact-title top5=0; bounded web search no verified same-work author PDF. No abstract-only note.",
+    "run_date": "2026-12-25",
+    "failure_count": 1,
+    "attempted_at": "2026-12-24T22:59:57.875170+00:00",
+    "evidence_path": "daily/2026-12-25/research/access.json"
+  },
+  {
+    "doi": "10.1063/5.0356874",
+    "title": "Unit gain implosion of direct-drive ICF target at minimum level of laser pulse energy",
+    "authors": [
+      "S. Yu. Gus’kov",
+      "N. N. Demchenko",
+      "R. A. Yakhin"
+    ],
+    "journal": "Matter and Radiation at Extremes",
+    "publication_date": "2026-12-24",
+    "publication_date_type": "Crossref-only online date; publisher fulltext/version/date not independently verified",
+    "publication_status": "Formal Crossref journal record; PDF link labeled VOR; publisher version unverified",
+    "source_url": "https://pubs.aip.org/mre/article/12/2/027401/3411071/Unit-gain-implosion-of-direct-drive-ICF-target-at",
+    "pdf_hint_url": "https://pubs.aip.org/aip/mre/article-pdf/doi/10.1063/5.0356874/21236187/027401_1_5.0356874.pdf",
+    "output_pdf": "daily/2026-12-25/pdfs/unitgain-pending.pdf",
+    "source_family": "aip",
+    "status": "download_failed",
+    "last_failure_class": "publisher_http403_challenge_html",
+    "stderr": "Official PDF HTTP403 HTML5333B, no PDF signature; HAL exact-title top5=0; bounded web search no verified same-work author PDF. No abstract-only note.",
+    "run_date": "2026-12-25",
+    "failure_count": 1,
+    "attempted_at": "2026-12-24T22:59:57.868284+00:00",
+    "evidence_path": "daily/2026-12-25/research/access.json"
   }
 ]

@@ -1,0 +1,42 @@
+{
+  "name": "afterburner",
+  "arxiv_id": "2611.05957",
+  "url": "https://arxiv.org/pdf/2611.05957v1",
+  "final_url": "https://arxiv.org/pdf/2611.05957v1",
+  "http": 200,
+  "mime": "application/pdf",
+  "bytes": 2557914,
+  "pdf_magic": true,
+  "path": "daily/2026-12-25/pdfs/afterburner.pdf",
+  "sha256": "b5161a7c05a1d2a8afd515855716e107ea14d50c4b9bf81a701a0930dbce7f0a",
+  "checked_at": "2026-12-24T23:01:25.776387+00:00",
+  "metadata": {
+    "citation_title": [
+      "High-transformer-ratio plasma-based afterburner for extending X-ray free-electron laser photon energies to $\\gtrsim$50 keV"
+    ],
+    "citation_author": [
+      "Han, Songtang",
+      "Liu, Letian",
+      "Yang, Zhiyan",
+      "Pan, Zhuo",
+      "Yan, Xueqing",
+      "Xu, Xinlu"
+    ],
+    "citation_date": [
+      "2026/11/04"
+    ],
+    "citation_online_date": [
+      "2026/11/04"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2611.05957"
+    ],
+    "citation_arxiv_id": [
+      "2611.05957"
+    ],
+    "citation_abstract": [
+      "Bright coherent X-rays in the $\\gtrsim$50 keV range are highly desirable for applications in materials science, high-energy-density physics, and nuclear physics, but are difficult to obtain from present X-ray free-electron laser (XFEL) facilities. Plasma-based afterburners offer a compact route to increasing the electron-beam energy, yet high transformer ratio (TR) operation is vulnerable to hosing instability, which can severely degrade the witness beam quality. We propose using a transversely elliptical driver beam to excite an elliptical nonlinear plasma wake with an axially varying focusing gradient, thereby suppressing the witness beam hosing through betatron decoherence. Three-dimensional particle-in-cell simulations show that, for a 3 kA driver and a 2.35 kA witness beam with an rms length of 4 $\\mathrm{\\mu}$m and a beam separation of 94 $\\mathrm{\\mu}$m (TR $\\approx 3$), this scheme can accelerate an 8 GeV witness beam to $\\sim30$ GeV while nearly half of the electrons meet the XFEL requirements. Start-to-end simulations show that the resulting beam can drive $\\gtrsim50$ keV XFEL radiation with peak powers of $\\sim10$ GW and durations of $\\sim10$ fs, even when quantum diffusion is included, offering a compact route to extend existing XFEL facilities to higher photon energies."
+    ]
+  },
+  "submission_history": "Submission history From: Songtang Han [ view email ] [v1] Wed, 4 Nov 2026 04:50:45 UTC (2,346 KB)"
+}

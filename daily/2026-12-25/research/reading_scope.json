@@ -1,0 +1,49 @@
+{
+  "afterburner": {
+    "actual_pdf": "2611.05957v1",
+    "scientific_body": "SectionsI-V; AppendicesA-B",
+    "figures": 6,
+    "tables": 0,
+    "source_pages_visually_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "diamond": {
+    "actual_pdf": "2612.39480v1",
+    "scientific_body": "Sections1-4; methods2.1-2.8",
+    "figures": 13,
+    "tables": 2,
+    "source_pages_visually_reviewed": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ]
+  },
+  "references": "Structure and key method entries only; not full cited-library reading",
+  "author_code_rawdata_inputs_acquired": false,
+  "author_models_experiments_rerun": false,
+  "mineru": {
+    "requests": 0,
+    "uploads": 0,
+    "status": "historical20December HTTP401/A0211 not repeated; localpdftotext/PyMuPDF/pagevisualfallback"
+  },
+  "local_extraction_warning": "Both originals retain pdftotext font mismatch warning; no originalPDF rewriting"
+}

@@ -1,0 +1,31 @@
+{
+  "scope": "Static arithmetic from printed values only; not author simulation/fit rerun",
+  "afterburner": {
+    "driver_charge_nC": 0.8026763447283787,
+    "witness_charge_nC": 0.07859539208798708,
+    "half_witness_fraction_all_charge": 0.04459203036053131,
+    "photon_counts_from_pulse_energy": [
+      3793182310.4457674,
+      2883451824.930224,
+      1958413625.7589457
+    ],
+    "grid_um": [
+      0.15625,
+      0.15625,
+      0.25390625
+    ],
+    "dipole_bend_mrad": 2.967229106484642
+  },
+  "diamond": {
+    "NRT_AIF_Rabbit_ratio": 1.7801022780102276,
+    "recoil_energy_AIF_Rabbit_ratio": 1.9151683657707756,
+    "ODMR_decrease_percentage_points": 1.17,
+    "ODMR_relative_decrease_percent": 25.324675324675322,
+    "P1_to_direct_ratios": [
+      2.814285714285714,
+      3.5526315789473686,
+      3.6708860759493667
+    ],
+    "pixel_dwell_seconds_per_sample": 2000.0
+  }
+}

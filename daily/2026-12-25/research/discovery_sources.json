@@ -1,0 +1,96 @@
+{
+  "run_date": "2026-12-25",
+  "crossref": {
+    "online_date_range": [
+      "2026-12-24",
+      "2026-12-25"
+    ],
+    "themes": 10,
+    "rows_per_theme": 40,
+    "rows": 400,
+    "unique_dois": 327,
+    "sort": "relevance",
+    "http_attempts": {
+      "laser plasma acceleration": [
+        200
+      ],
+      "strong field QED radiation reaction": [
+        200
+      ],
+      "high energy density inertial confinement fusion": [
+        429,
+        200
+      ],
+      "particle in cell plasma kinetic": [
+        200
+      ],
+      "machine learning plasma physics": [
+        200
+      ],
+      "laser electron ion beam converter bremsstrahlung gamma": [
+        429,
+        200
+      ],
+      "photonuclear photoneutron isotope production": [
+        429,
+        200
+      ],
+      "laser nuclear diagnostics irradiation radiotherapy": [
+        429,
+        200
+      ],
+      "neutron shielding target materials": [
+        429,
+        429,
+        200
+      ],
+      "laser plasma diagnostics target design": [
+        200
+      ]
+    },
+    "metadata_storage": "Retain identity, abstract, authors, dates, version/license, article/PDF links, journal and provenance fields; omit unread reference arrays and unrelated API fields."
+  },
+  "arxiv": {
+    "classes": [
+      "physics.plasm-ph",
+      "physics.acc-ph",
+      "physics.app-ph",
+      "physics.ins-det",
+      "physics.med-ph",
+      "physics.comp-ph",
+      "physics.optics",
+      "nucl-ex",
+      "nucl-th",
+      "hep-ph",
+      "cs.LG",
+      "physics.data-an",
+      "cond-mat.mtrl-sci"
+    ],
+    "announcement_date": "2026-12-24",
+    "rows": 768,
+    "unique_ids": 701,
+    "groups": 37,
+    "parsed_counts_equal_announced": true,
+    "all_abstracts_nonempty": true,
+    "parser_correction": "Initial selector incorrectly sought .list-abstract and previous h3. Before accepting discovery, retrieved lists again using enclosing dl direct child h3 and p.mathjax; all37groups/counts/768nonempty abstracts verified."
+  },
+  "web": {
+    "initial_queries": [
+      "laser plasma gamma neutron December24 2026 paper",
+      "laser24December2026 plasma",
+      "photonuclearDecember2026"
+    ],
+    "targeted_queries": [
+      "An integrated bubble-detector array system",
+      "High-transformer-ratio plasma-based afterburner",
+      "Unit gain implosion of direct-drive ICF target",
+      "5.0344801",
+      "5.0353467",
+      "5.0356874",
+      "Physics-guided virtual detector"
+    ],
+    "result": "Author afterburner v1 identified via official arXiv; new diamond v1 verified; no verified same-work author PDFs for two new blocked formal candidates. HAL exacttitle top5 each0."
+  },
+  "coverage": "Bounded metadata screening, not exhaustive global discovery or fulltext review of all candidates",
+  "queuewide_retry": false
+}
