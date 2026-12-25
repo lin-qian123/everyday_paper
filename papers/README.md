@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：660 篇
-- 索引更新时间：2026-12-25
+- 当前入库论文：662 篇
+- 索引更新时间：2026-12-26
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-26 | [Stable generation for over 10²² W/cm² by the J-KAREN-P laser system](./10-35848-1347-4065-aed34a/README.md) | Japanese Journal of Applied Physics (Accepted Manuscript, in press) | [10.35848/1347-4065/aed34a](https://doi.org/10.35848/1347-4065/aed34a) |
+| 2026-12-26 | [Anisotropy effects on neutron emission from thick targets in the 13C(α,n)16O reaction](./10-26583-gns-2026-04-07/README.md) | Global Nuclear Safety / Nuclear Safety 16(4), 71–81 (2026) | [10.26583/gns-2026-04-07](https://doi.org/10.26583/gns-2026-04-07) |
 | 2026-12-25 | [High-transformer-ratio plasma-based afterburner for extending X-ray free-electron laser photon energies to ≳50 keV](./10-1063-5-0353467/README.md) | Matter and Radiation at Extremes 12 (2027) 017607; Crossref formal record, actual fulltext arXiv v1 | [10.1063/5.0353467](https://doi.org/10.1063/5.0353467) |
 | 2026-12-25 | [Neutron Fluence-Dependent Photoluminescence Response of Nitrogen-Vacancy Centers in Diamond](./arxiv-2612-39480/README.md) | arXiv:2612.39480v1 [cond-mat.mtrl-sci]; submitted to Materials for Quantum Technology | [10.48550/arXiv.2612.39480](https://doi.org/10.48550/arXiv.2612.39480) |
 | 2026-12-24 | [Fusion gamma-ray diagnosis with a gas Cherenkov detector on the 100-kJ laser facility](./10-1088-2058-6272-aeae09/README.md) | Plasma Science and Technology 29 (2027) 015201 | [10.1088/2058-6272/aeae09](https://doi.org/10.1088/2058-6272/aeae09) |

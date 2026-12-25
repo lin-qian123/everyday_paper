@@ -1,0 +1,59 @@
+[
+  {
+    "path": "daily/2026-12-26/pdfs/jkaren.pdf",
+    "bytes": 608458,
+    "sha256": "bba92f85352d82f4872585cc81226b0fc49519626ef21871ffcc5fe0617bfdd3",
+    "pymupdf_pages": 10,
+    "pypdf_pages": 10,
+    "text_characters_per_page": [
+      2052,
+      2544,
+      3248,
+      3339,
+      3413,
+      3300,
+      2605,
+      3049,
+      970,
+      337
+    ],
+    "file": "PDF document, version 1.7, 10 pages (zip deflate encoded)",
+    "pdfinfo": "Title:            \nSubject:          \nAuthor:           \nCreator:         Appligent AppendPDF Pro 6.0\nProducer:        Microsoft® Word for Microsoft 365; modified using iText® 5.5.13.5 ©2000-2026 iText Group NV (IOP Publishing Ltd; licensed version)\nCreationDate:    Thu Dec 10 13:42:39 2026 CST\nModDate:         Sat Dec 26 07:05:39 2026 CST\nCustom Metadata: yes\nMetadata Stream: yes\nTagged:          yes\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       595 x 842 pts (A4)\nPage rot:        0\nFile size:       608458 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "pdftotext_returncode": 0,
+    "pdftotext_stderr": "",
+    "mineru": {
+      "requests": 0,
+      "uploads": 0,
+      "status": "Historical20December401/A0211 not repeated; local fallback consistent with daily radar skill"
+    }
+  },
+  {
+    "path": "daily/2026-12-26/pdfs/anisotropy.pdf",
+    "bytes": 658409,
+    "sha256": "d0d88ac836a7fdeb86ce9e01fd12d6ae8b04111d38fc2eb646cc37637853887c",
+    "pymupdf_pages": 11,
+    "pypdf_pages": 11,
+    "text_characters_per_page": [
+      3801,
+      4658,
+      3816,
+      2402,
+      3066,
+      1542,
+      3257,
+      2168,
+      4591,
+      5985,
+      4718
+    ],
+    "file": "PDF document, version 1.7, 11 pages",
+    "pdfinfo": "Title:           2026_Глобальная ядерная безопасность\nAuthor:          NILobkovskaya\nCreator:         PDF24 Creator\nProducer:        GPL Ghostscript 9.27\nCreationDate:    Thu Dec 24 21:19:42 2026 CST\nModDate:         Thu Dec 24 21:19:42 2026 CST\nCustom Metadata: no\nMetadata Stream: yes\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           11\nEncrypted:       no\nPage size:       595.32 x 841.92 pts (A4)\nPage rot:        0\nFile size:       658409 bytes\nOptimized:       no\nPDF version:     1.7\n",
+    "pdftotext_returncode": 0,
+    "pdftotext_stderr": "",
+    "mineru": {
+      "requests": 0,
+      "uploads": 0,
+      "status": "Historical20December401/A0211 not repeated; local fallback consistent with daily radar skill"
+    }
+  }
+]

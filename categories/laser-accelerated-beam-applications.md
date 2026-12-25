@@ -2,11 +2,12 @@
 
 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。
 
-- 当前收录：196 篇
-- 索引更新时间：2026-12-25
+- 当前收录：197 篇
+- 索引更新时间：2026-12-26
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-26 | [Anisotropy effects on neutron emission from thick targets in the 13C(α,n)16O reaction](../papers/10-26583-gns-2026-04-07/README.md) | Global Nuclear Safety / Nuclear Safety 16(4), 71–81 (2026) | [笔记](../daily/2026-12-26/notes/vlaskin-2026-carbon-alpha-neutron-anisotropy.md) |
 | 2026-12-25 | [High-transformer-ratio plasma-based afterburner for extending X-ray free-electron laser photon energies to ≳50 keV](../papers/10-1063-5-0353467/README.md) | Matter and Radiation at Extremes 12 (2027) 017607; Crossref formal record, actual fulltext arXiv v1 | [笔记](../daily/2026-12-25/notes/han-2026-high-tr-plasma-afterburner.md) |
 | 2026-12-25 | [Neutron Fluence-Dependent Photoluminescence Response of Nitrogen-Vacancy Centers in Diamond](../papers/arxiv-2612-39480/README.md) | arXiv:2612.39480v1 [cond-mat.mtrl-sci]; submitted to Materials for Quantum Technology | [笔记](../daily/2026-12-25/notes/shoen-2026-neutron-diamond-nv.md) |
 | 2026-12-24 | [Fusion gamma-ray diagnosis with a gas Cherenkov detector on the 100-kJ laser facility](../papers/10-1088-2058-6272-aeae09/README.md) | Plasma Science and Technology 29 (2027) 015201 | [笔记](../daily/2026-12-24/notes/song-2026-fusion-gamma-cherenkov.md) |

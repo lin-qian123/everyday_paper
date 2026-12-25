@@ -2,11 +2,13 @@
 
 高功率激光平台、靶设计、光学元件、诊断、重复频率、束线与实验工程问题。
 
-- 当前收录：250 篇
-- 索引更新时间：2026-12-25
+- 当前收录：252 篇
+- 索引更新时间：2026-12-26
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-26 | [Stable generation for over 10²² W/cm² by the J-KAREN-P laser system](../papers/10-35848-1347-4065-aed34a/README.md) | Japanese Journal of Applied Physics (Accepted Manuscript, in press) | [笔记](../daily/2026-12-26/notes/miyasaka-2026-jkaren-image-relay-wavefront.md) |
+| 2026-12-26 | [Anisotropy effects on neutron emission from thick targets in the 13C(α,n)16O reaction](../papers/10-26583-gns-2026-04-07/README.md) | Global Nuclear Safety / Nuclear Safety 16(4), 71–81 (2026) | [笔记](../daily/2026-12-26/notes/vlaskin-2026-carbon-alpha-neutron-anisotropy.md) |
 | 2026-12-25 | [Neutron Fluence-Dependent Photoluminescence Response of Nitrogen-Vacancy Centers in Diamond](../papers/arxiv-2612-39480/README.md) | arXiv:2612.39480v1 [cond-mat.mtrl-sci]; submitted to Materials for Quantum Technology | [笔记](../daily/2026-12-25/notes/shoen-2026-neutron-diamond-nv.md) |
 | 2026-12-24 | [Fusion gamma-ray diagnosis with a gas Cherenkov detector on the 100-kJ laser facility](../papers/10-1088-2058-6272-aeae09/README.md) | Plasma Science and Technology 29 (2027) 015201 | [笔记](../daily/2026-12-24/notes/song-2026-fusion-gamma-cherenkov.md) |
 | 2026-12-24 | [Crystal-based light sources driven by LWFA electron beams: the impact of beam energy spread](../papers/arxiv-2612-37129/README.md) | arXiv:2612.37129v1 [physics.acc-ph] | [笔记](../daily/2026-12-24/notes/zymak-2026-crystal-source-energy-spread.md) |

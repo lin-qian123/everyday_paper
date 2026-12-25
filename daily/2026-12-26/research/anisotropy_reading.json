@@ -1,0 +1,91 @@
+{
+  "paper": "10.26583/gns-2026-04-07",
+  "note_path": "daily/2026-12-26/notes/vlaskin-2026-carbon-alpha-neutron-anisotropy.md",
+  "actual_fulltext_version": "11-page final typeset journal article, Nuclear Safety 2026;16(4):71-81",
+  "publication_online_date": "2026-12-25",
+  "date_evidence": "Publisher article page independently agrees with Crossref: citation_date 2026/12/25, DC.Date.issued 2026-12-25, article:published_time 2026-12-25T13:50:30Z. PDF itself only received16October/revised14December/accepted17December2026.",
+  "publication_evidence_path": "daily/2026-12-26/research/publisher_metadata.json",
+  "author_identity_decision": "Use actual PDF Gennadiy N. Vlaskin/G.N. over Crossref and some publisher metadata G.V.; Aleksey/Alexey A. Orlov retained as same author transcription variation",
+  "reading_scope": {
+    "scientific_text": "All scientific body on PDF pp1-9, both abstracts, Nedis-2m description, nuclear data reassessment, thick-target spectra, isotope sources, conclusions",
+    "figures_read": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "tables_read": [
+      1
+    ],
+    "equations": "Unnumbered detector efficiency correction in original; explicitly labeled educational derivations added for thick-target yield, threshold and angle-to-energy mapping",
+    "references": "30 reference structure and key data/experiment citations only, not all cited works fetched/read",
+    "administrative": "PDFp11 author contributions/funding/conflict/identities and received-revised-accepted dates read"
+  },
+  "visual_review": {
+    "agent": "anisotropy_note",
+    "source_pages_checked": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "source_pages_embedded": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11
+    ],
+    "root_review": "Root read entire note and scientific-text portions, visually checkedPDFpages1/4/5/6/7/8; independently reviewed table1, reactionprinting and figureaxis/normalization; no claim root saw every page",
+    "manifest_path": "daily/2026-12-26/research/anisotropy_image_manifest.json"
+  },
+  "source_limitations": [
+    "Abstract about10percent is not universal: main text admits up to30percent local resonance cross-section differences; excited-channel data require new below10percent measurements.",
+    "Figure5 exact Legendre normalization and numerical tables not supplied; educational b_l expansion is explicitly not author a_l implementation.",
+    "New angular data measured roughly2.0..6.2MeV but actual coefficient augmentation2.09..5.34MeV; total library0..8.7MeV not new experimental coverage.",
+    "Cross-section absolute values from source18 excluded, angular shapes from same source used; preserved distinction.",
+    "Figure6 experimental peaks roughly0.2MeV low; environment/scattering attribution is author hypothesis without independently acquired instrument response.",
+    "Figure6 alpha current normalization and Figure7 plotted rate scaling do not suffice to connect curves directly to Table1 absolute source rates.",
+    "PDFp5 misprints high excited reaction as16O(alpha,n)13C, inconsistent with mass conservation and surrounding13C(alpha,n)16O context.",
+    "Body JENDL/AN-2005 reference points to bibliographicJENDL-5 overview; exact data library/input version unacquired.",
+    "PDFCCBYNC emblem and publisher license text contain mixed declarations; no unified permission inferred."
+  ],
+  "table1_static_checks": {
+    "residual_direction": "100*(experiment-calculation)/experiment in percent; negative means model high",
+    "ac_total_percent": 1.5384615384615385,
+    "ac_ground_original_printed_calculation": 981000.0,
+    "ac_ground_issue": "Printed ground-state value exceeds total.9.81e4 would yield9.1667percent as narrative implies, but suspected exponent typo not silently corrected.",
+    "ac_ground_percent_if_suspected_exponent": 9.166666666666666,
+    "ac_excited_percent": 11.03448275862069,
+    "ac_branch_percent": -11.111111111111121,
+    "ac_gamma_percent": -14.942528735632184,
+    "pu_total_percent": -2.64914925694594,
+    "pu_total_difference_in_listed_experimental_sigma": 6.34020618556701,
+    "pu_branch_percent": -3.7837837837837798,
+    "pu_gamma_percent": -4.476744186046512,
+    "pu_gamma_difference_in_listed_experimental_sigma": 1.013157894736842,
+    "pu_printed_partial_sum": 46677,
+    "pu_total_minus_printed_partial_sum": 983,
+    "pu_printed_gamma_over_total": 0.01885228703315149,
+    "pu_printed_n2_over_total": 0.0192,
+    "interpretation": "Pu relative differences below5percent do not establish all outputs within listed experimental2sigma: total differs6.34sigma. No calculation covariance or full experimental systematic budget acquired; no model rejection inferred from statistical sigma alone."
+  },
+  "author_code_data_acquired": false,
+  "author_models_experiments_rerun": false,
+  "checked_at": "2026-12-25T23:10:41.823552+00:00",
+  "local_note_links_checked": 17
+}

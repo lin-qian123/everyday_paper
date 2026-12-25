@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Ultra-fast X-ray Dynamics Experimental Station: A Femtosecond-Laser-Driven Multidimensional Diagnosis Platform for Materials Science",
+    "query_type": "HAL exact title top5",
+    "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22Ultra-fast+X-ray+Dynamics+Experimental+Station%3A+A+Femtosecond-Laser-Driven+Multidimensional+Diagnosis+Platform+for+Materials+Science%22&rows=5&wt=json&fl=title_s%2CdoiId_s%2CarxivId_s%2CfileMain_s%2Curi_s",
+    "http": 200,
+    "result": {
+      "response": {
+        "numFound": 0,
+        "start": 0,
+        "maxScore": 0.0,
+        "numFoundExact": true,
+        "docs": []
+      }
+    }
+  },
+  {
+    "title": "Heterogeneous acceleration of MOC neutron transport in arbitrary CSG geometries",
+    "query_type": "HAL exact title top5",
+    "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22Heterogeneous+acceleration+of+MOC+neutron+transport+in+arbitrary+CSG+geometries%22&rows=5&wt=json&fl=title_s%2CdoiId_s%2CarxivId_s%2CfileMain_s%2Curi_s",
+    "http": 200,
+    "result": {
+      "response": {
+        "numFound": 0,
+        "start": 0,
+        "maxScore": 0.0,
+        "numFoundExact": true,
+        "docs": []
+      }
+    }
+  }
+]

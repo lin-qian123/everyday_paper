@@ -1,0 +1,21 @@
+{
+  "scientific_body": "All unnumbered introduction/method/result/conclusion paragraphs read in source order; all3figures; no tables/numberedequations/appendices",
+  "references": "Structure/keyentries only, not all referenced works",
+  "visual_pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10
+  ],
+  "method_boundary": "Opticalfacilitymeasurement plus ABCDpropagationestimate; no new particle/neutronmeasurements; no author code/rawdata/modelruns",
+  "ambiguities": [
+    "TWprinted as intensity in正文p5; interpret as peakpower by units",
+    "No stated samplecount/timewindow/error-definition for stability/fluence ± values",
+    "2.1combines energy and focal-improvement factors, not full same-shot errorbudget",
+    "8.5percent is estimated pointing solid-angle reduction, not measured particleyield"
+  ]
+}

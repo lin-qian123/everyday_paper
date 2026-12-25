@@ -1,0 +1,54 @@
+[
+  {
+    "key": "jkaren",
+    "doi": "10.35848/1347-4065/aed34a",
+    "requested_url": "https://iopscience.iop.org/article/10.35848/1347-4065/aed34a/pdf",
+    "attempted_at": "2026-12-25T23:05:38.153030+00:00",
+    "http": 200,
+    "final_url": "https://iopscience.iop.org/article/10.35848/1347-4065/aed34a/pdf",
+    "mime": "application/pdf;charset=UTF-8",
+    "bytes": 608458,
+    "pdf_magic": true,
+    "sha256": "bba92f85352d82f4872585cc81226b0fc49519626ef21871ffcc5fe0617bfdd3",
+    "saved_path": "daily/2026-12-26/pdfs/jkaren.pdf"
+  },
+  {
+    "key": "secuf",
+    "doi": "10.1088/1674-1056/aed335",
+    "requested_url": "https://iopscience.iop.org/article/10.1088/1674-1056/aed335/pdf",
+    "attempted_at": "2026-12-25T23:05:38.153625+00:00",
+    "http": 200,
+    "final_url": "https://iopscience.iop.org/article/10.1088/1674-1056/aed335/pdf",
+    "mime": "text/html;charset=UTF-8",
+    "bytes": 76852,
+    "pdf_magic": false,
+    "sha256": "9b14414e57fb3fe079a0cab22dccb6d7ccedd976c6b7ea013df0e623cb243291",
+    "response_prefix": "<!DOCTYPE html><html xml:lang=\"en\"\n      lang=\"en\"><head><title >Ultra-fast X-ray Dynamics Experimental Station: A Femtosecond-Laser-Driven Multidimensional Diagnosis Platform for "
+  },
+  {
+    "key": "moc",
+    "doi": "10.1360/sspma-2026-0406",
+    "requested_url": "https://www.sciengine.com/sci-open/api/v1/open/file/pdf/5079935AD17B4311BD6A58FB6E912F30",
+    "attempted_at": "2026-12-25T23:05:38.153792+00:00",
+    "http": 200,
+    "final_url": "https://www.sciengine.com/sci-open/api/v1/open/file/pdf/5079935AD17B4311BD6A58FB6E912F30",
+    "mime": null,
+    "bytes": 0,
+    "pdf_magic": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "response_prefix": ""
+  },
+  {
+    "key": "anisotropy",
+    "doi": "10.26583/gns-2026-04-07",
+    "requested_url": "https://glonucsec.elpub.ru/jour/article/viewFile/552/393",
+    "attempted_at": "2026-12-25T23:05:38.153866+00:00",
+    "http": 200,
+    "final_url": "https://glonucsec.elpub.ru/jour/article/viewFile/552/393",
+    "mime": "application/pdf",
+    "bytes": 658409,
+    "pdf_magic": true,
+    "sha256": "d0d88ac836a7fdeb86ce9e01fd12d6ae8b04111d38fc2eb646cc37637853887c",
+    "saved_path": "daily/2026-12-26/pdfs/anisotropy.pdf"
+  }
+]

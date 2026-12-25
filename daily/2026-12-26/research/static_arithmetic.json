@@ -1,0 +1,16 @@
+{
+  "scope": "Printed-value arithmetic only, not author model rerun or digitized spectrum fit",
+  "jkaren": {
+    "same_energy_fluence_ratio": 1.3421787709497206,
+    "same_energy_peakfluence_reduction_percent": 25.4942767950052,
+    "pointing_solidangle_reduction_percent": 8.506616257088861,
+    "encircledenergy_ratio": 1.1058823529411765,
+    "FWHM_area_after_over_before": 0.6731479421579533,
+    "same_power_focus_gain_proxy": 1.642851866108331,
+    "rounded_printed_intensity_ratio": 1.625,
+    "combined_rounded_factors": 2.08,
+    "power_scaled_from300TW_TW": 390.0,
+    "conditional_intensity_extrapolation_W_per_cm2": 1.6900000000000001e+22
+  },
+  "anisotropy": "Detailed tablechecks in anisotropy_reading.json; root sourcepages5/6/8 checked independently"
+}

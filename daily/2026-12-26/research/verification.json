@@ -1,0 +1,56 @@
+{
+  "ledger": {
+    "completed": 662,
+    "old660objects_unchanged": true,
+    "retries": 107,
+    "old105objects_unchanged": true,
+    "fresh_NFKC_titles_unique": 662,
+    "canonical_primary_and_explicit_samework_ids_unique": 721,
+    "historical_completed_retry_overlap_unchanged": [
+      "10.1016/j.jcp.2026.114707"
+    ],
+    "new_artifacts_and_PDF_hashes_checked": true,
+    "fresh_titles_and_explicit_title_aliases_unique": 664,
+    "identifier_fields_checked": [
+      "primarydoi",
+      "arxiv_id",
+      "doi_aliases",
+      "arxiv_doi",
+      "identifier_aliases",
+      "previous_doi",
+      "preprint_identifier",
+      "arxiv_url",
+      "officialarxivsource/pdfurl"
+    ],
+    "newDOIs_absent_from_all_baseline_object_fields": true
+  },
+  "links": {
+    "markdown_files": 20,
+    "pandoc_AST_plus_balanced_legacy_destinations_checked": 8446,
+    "unique_local_targets": 1749,
+    "missing": [],
+    "remote_links_not_network_retested": true
+  },
+  "source_images": {
+    "retained": 17,
+    "SHA256_dimensions_and_pixels_match_unannotated_PDF_pages": true,
+    "all_linked_from_notes": true,
+    "scientific_figures_read": 10,
+    "scientific_tables_read": 1
+  },
+  "math": {
+    "note_math_AST_nodes": 10,
+    "XeLaTeX_compile": "passed",
+    "scope": "Formula syntax only, not validation of scientific assumptions"
+  },
+  "scope": {
+    "changed_or_new_files": 62,
+    "json_files": 25,
+    "unrelated_AGENTS_unchanged_from_start": true,
+    "unrelated_oldpaper_pages_restored": 14,
+    "oldcategoryrows_preserved": 1530,
+    "oldscript_tests": "2passed0.11s; relevant indexclassification tests only; downloader and builder implementation unchanged"
+  },
+  "checked_at": "2026-12-25T23:15:27.488551+00:00",
+  "status": "passed"
+}

@@ -1,0 +1,56 @@
+{
+  "checked_at": "2026-12-25T23:05:52.113163+00:00",
+  "crossref": {
+    "date_range": [
+      "2026-12-25",
+      "2026-12-26"
+    ],
+    "themes": 10,
+    "rows": 379,
+    "unique_dois": 288,
+    "attempts": {
+      "laser plasma acceleration": [
+        200
+      ],
+      "strong field QED radiation reaction": [
+        200
+      ],
+      "high energy density inertial confinement fusion": [
+        200
+      ],
+      "particle in cell plasma kinetic": [
+        200
+      ],
+      "machine learning plasma physics": [
+        200
+      ],
+      "laser electron ion beam converter bremsstrahlung gamma": [
+        200
+      ],
+      "photonuclear photoneutron isotope production": [
+        200
+      ],
+      "laser nuclear diagnostics irradiation radiotherapy": [
+        200
+      ],
+      "neutron shielding target materials": [
+        200
+      ],
+      "laser plasma diagnostics target design": [
+        200
+      ]
+    }
+  },
+  "arxiv": {
+    "classes": 13,
+    "dates": [
+      "Showing new listings for Friday, 25 December 2026"
+    ],
+    "rows": 618,
+    "unique_ids": 569,
+    "groups": 37,
+    "all_counts_and_abstracts_checked": true
+  },
+  "coverage": "Bounded top40 Crossref relevance results per theme and current official arXiv new/cross/replacement lists; not exhaustive global discovery",
+  "queuewide_retry": false
+}
