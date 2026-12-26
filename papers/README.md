@@ -1,10 +1,12 @@
 # 论文总索引
 
-- 当前入库论文：662 篇
-- 索引更新时间：2026-12-26
+- 当前入库论文：664 篇
+- 索引更新时间：2026-12-27
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-27 | [Simulation and Design of a Long 3He Neutron Detector Array](./10-3390-particles0004767882/README.md) | Particles 10(1), 2 (2027) | [10.3390/particles0004767882](https://doi.org/10.3390/particles0004767882) |
+| 2026-12-27 | [Separation of Bulk and Edge Leakage Currents in Guard-Ring-Free Silicon PIN Photodiodes Under 7 MeV Bremsstrahlung X-Ray Irradiation](./10-3390-electronics0004776162/README.md) | Electronics 16(1), 1 (2027) | [10.3390/electronics0004776162](https://doi.org/10.3390/electronics0004776162) |
 | 2026-12-26 | [Stable generation for over 10²² W/cm² by the J-KAREN-P laser system](./10-35848-1347-4065-aed34a/README.md) | Japanese Journal of Applied Physics (Accepted Manuscript, in press) | [10.35848/1347-4065/aed34a](https://doi.org/10.35848/1347-4065/aed34a) |
 | 2026-12-26 | [Anisotropy effects on neutron emission from thick targets in the 13C(α,n)16O reaction](./10-26583-gns-2026-04-07/README.md) | Global Nuclear Safety / Nuclear Safety 16(4), 71–81 (2026) | [10.26583/gns-2026-04-07](https://doi.org/10.26583/gns-2026-04-07) |
 | 2026-12-25 | [High-transformer-ratio plasma-based afterburner for extending X-ray free-electron laser photon energies to ≳50 keV](./10-1063-5-0353467/README.md) | Matter and Radiation at Extremes 12 (2027) 017607; Crossref formal record, actual fulltext arXiv v1 | [10.1063/5.0353467](https://doi.org/10.1063/5.0353467) |

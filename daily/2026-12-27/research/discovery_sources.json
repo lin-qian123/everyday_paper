@@ -1,0 +1,484 @@
+{
+  "retrieved_on": "2026-12-27",
+  "timezone": "Asia/Shanghai",
+  "crossref": {
+    "cross": {
+      "queries": 10,
+      "rows": 328,
+      "distinct_dois": 275
+    },
+    "back": {
+      "queries": 10,
+      "rows": 282,
+      "distinct_dois": 247
+    },
+    "combined_unique_dois": 518
+  },
+  "arxiv": {
+    "reference": "daily/2026-12-26/research/arxiv_discovery.json",
+    "reference_sha256": "910f722d56770fe3377b867185284191a493a3274fe906ed38972efc6479300f",
+    "same_ordered_ids_titles_abstracts": true,
+    "unique_ids": 569,
+    "rows": 618,
+    "groups": 37,
+    "group_counts_and_nonempty_abstracts_verified": true,
+    "lists": [
+      {
+        "url": "https://arxiv.org/list/physics.plasm-ph/new?show=2000",
+        "attempts": [
+          200
+        ],
+        "date": "Showing new listings for Friday, 25 December 2026",
+        "groups": [
+          {
+            "label": "New submissions (showing 2 of 2 entries)",
+            "counts": [
+              2,
+              2
+            ],
+            "verified": true
+          },
+          {
+            "label": "Replacement submissions (showing 5 of 5 entries)",
+            "counts": [
+              5,
+              5
+            ],
+            "verified": true
+          }
+        ],
+        "sha256": "ac7a13085775b2c9d49791f0c94330761827378ffa95530b6e63c0e9071edf58",
+        "count": 7
+      },
+      {
+        "url": "https://arxiv.org/list/physics.acc-ph/new?show=2000",
+        "attempts": [
+          200
+        ],
+        "date": "Showing new listings for Friday, 25 December 2026",
+        "groups": [
+          {
+            "label": "New submissions (showing 3 of 3 entries)",
+            "counts": [
+              3,
+              3
+            ],
+            "verified": true
+          },
+          {
+            "label": "Cross submissions (showing 1 of 1 entries)",
+            "counts": [
+              1,
+              1
+            ],
+            "verified": true
+          },
+          {
+            "label": "Replacement submissions (showing 2 of 2 entries)",
+            "counts": [
+              2,
+              2
+            ],
+            "verified": true
+          }
+        ],
+        "sha256": "27f3550a30a24f4e605409bb6ab3cdbe11bade61ba4d0950786b654806682111",
+        "count": 6
+      },
+      {
+        "url": "https://arxiv.org/list/physics.app-ph/new?show=2000",
+        "attempts": [
+          200
+        ],
+        "date": "Showing new listings for Friday, 25 December 2026",
+        "groups": [
+          {
+            "label": "New submissions (showing 4 of 4 entries)",
+            "counts": [
+              4,
+              4
+            ],
+            "verified": true
+          },
+          {
+            "label": "Cross submissions (showing 7 of 7 entries)",
+            "counts": [
+              7,
+              7
+            ],
+            "verified": true
+          },
+          {
+            "label": "Replacement submissions (showing 7 of 7 entries)",
+            "counts": [
+              7,
+              7
+            ],
+            "verified": true
+          }
+        ],
+        "sha256": "e0707a3296b84d48b252adbce99d2721a2afb06af17b17521ac0513339a6ed99",
+        "count": 18
+      },
+      {
+        "url": "https://arxiv.org/list/physics.ins-det/new?show=2000",
+        "attempts": [
+          200
+        ],
+        "date": "Showing new listings for Friday, 25 December 2026",
+        "groups": [
+          {
+            "label": "New submissions (showing 2 of 2 entries)",
+            "counts": [
+              2,
+              2
+            ],
+            "verified": true
+          },
+          {
+            "label": "Cross submissions (showing 2 of 2 entries)",
+            "counts": [
+              2,
+              2
+            ],
+            "verified": true
+          },
+          {
+            "label": "Replacement submissions (showing 5 of 5 entries)",
+            "counts": [
+              5,
+              5
+            ],
+            "verified": true
+          }
+        ],
+        "sha256": "f29196349aa4561f0e849f6b32e6ab625acf648aca8b4f744830c7dcd3f3622c",
+        "count": 9
+      },
+      {
+        "url": "https://arxiv.org/list/physics.med-ph/new?show=2000",
+        "attempts": [
+          200
+        ],
+        "date": "Showing new listings for Friday, 25 December 2026",
+        "groups": [
+          {
+            "label": "New submissions (showing 3 of 3 entries)",
+            "counts": [
+              3,
+              3
+            ],
+            "verified": true
+          },
+          {
+            "label": "Cross submissions (showing 1 of 1 entries)",
+            "counts": [
+              1,
+              1
+            ],
+            "verified": true
+          },
+          {
+            "label": "Replacement submissions (showing 2 of 2 entries)",
+            "counts": [
+              2,
+              2
+            ],
+            "verified": true
+          }
+        ],
+        "sha256": "dd8100dfa3d8fff5dfd4ace194d6c794a1df6bc59ff5b33dd1a866afbe4b5de1",
+        "count": 6
+      },
+      {
+        "url": "https://arxiv.org/list/physics.comp-ph/new?show=2000",
+        "attempts": [
+          200
+        ],
+        "date": "Showing new listings for Friday, 25 December 2026",
+        "groups": [
+          {
+            "label": "New submissions (showing 3 of 3 entries)",
+            "counts": [
+              3,
+              3
+            ],
+            "verified": true
+          },
+          {
+            "label": "Cross submissions (showing 8 of 8 entries)",
+            "counts": [
+              8,
+              8
+            ],
+            "verified": true
+          },
+          {
+            "label": "Replacement submissions (showing 6 of 6 entries)",
+            "counts": [
+              6,
+              6
+            ],
+            "verified": true
+          }
+        ],
+        "sha256": "570c58cb06599436e33699ee28cfd097151932a423b5ed1117a2c71eba955211",
+        "count": 17
+      },
+      {
+        "url": "https://arxiv.org/list/physics.optics/new?show=2000",
+        "attempts": [
+          200
+        ],
+        "date": "Showing new listings for Friday, 25 December 2026",
+        "groups": [
+          {
+            "label": "New submissions (showing 12 of 12 entries)",
+            "counts": [
+              12,
+              12
+            ],
+            "verified": true
+          },
+          {
+            "label": "Cross submissions (showing 9 of 9 entries)",
+            "counts": [
+              9,
+              9
+            ],
+            "verified": true
+          },
+          {
+            "label": "Replacement submissions (showing 6 of 6 entries)",
+            "counts": [
+              6,
+              6
+            ],
+            "verified": true
+          }
+        ],
+        "sha256": "55fd44e454d01a09e5c4e30267f82703220afdad8e5648f6083d6553890e68f7",
+        "count": 27
+      },
+      {
+        "url": "https://arxiv.org/list/nucl-ex/new?show=2000",
+        "attempts": [
+          200
+        ],
+        "date": "Showing new listings for Friday, 25 December 2026",
+        "groups": [
+          {
+            "label": "New submissions (showing 2 of 2 entries)",
+            "counts": [
+              2,
+              2
+            ],
+            "verified": true
+          },
+          {
+            "label": "Cross submissions (showing 4 of 4 entries)",
+            "counts": [
+              4,
+              4
+            ],
+            "verified": true
+          },
+          {
+            "label": "Replacement submissions (showing 3 of 3 entries)",
+            "counts": [
+              3,
+              3
+            ],
+            "verified": true
+          }
+        ],
+        "sha256": "8fee56465035937a60ea2400b242898aff58e447cc40f59e7f93af7fab3f0501",
+        "count": 9
+      },
+      {
+        "url": "https://arxiv.org/list/nucl-th/new?show=2000",
+        "attempts": [
+          200
+        ],
+        "date": "Showing new listings for Friday, 25 December 2026",
+        "groups": [
+          {
+            "label": "New submissions (showing 3 of 3 entries)",
+            "counts": [
+              3,
+              3
+            ],
+            "verified": true
+          },
+          {
+            "label": "Cross submissions (showing 12 of 12 entries)",
+            "counts": [
+              12,
+              12
+            ],
+            "verified": true
+          },
+          {
+            "label": "Replacement submissions (showing 10 of 10 entries)",
+            "counts": [
+              10,
+              10
+            ],
+            "verified": true
+          }
+        ],
+        "sha256": "f380575cb100cf9a1de7732d3c98252993fd4beb81646bea35ce297678f83785",
+        "count": 25
+      },
+      {
+        "url": "https://arxiv.org/list/hep-ph/new?show=2000",
+        "attempts": [
+          200
+        ],
+        "date": "Showing new listings for Friday, 25 December 2026",
+        "groups": [
+          {
+            "label": "New submissions (showing 27 of 27 entries)",
+            "counts": [
+              27,
+              27
+            ],
+            "verified": true
+          },
+          {
+            "label": "Cross submissions (showing 14 of 14 entries)",
+            "counts": [
+              14,
+              14
+            ],
+            "verified": true
+          },
+          {
+            "label": "Replacement submissions (showing 25 of 25 entries)",
+            "counts": [
+              25,
+              25
+            ],
+            "verified": true
+          }
+        ],
+        "sha256": "8b56c099aad769089e7cb6a9c7204d4dd6f7f5d3af3f100b84d100789fcbe2ee",
+        "count": 66
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/new?show=2000",
+        "attempts": [
+          200
+        ],
+        "date": "Showing new listings for Friday, 25 December 2026",
+        "groups": [
+          {
+            "label": "New submissions (showing 97 of 97 entries)",
+            "counts": [
+              97,
+              97
+            ],
+            "verified": true
+          },
+          {
+            "label": "Cross submissions (showing 80 of 80 entries)",
+            "counts": [
+              80,
+              80
+            ],
+            "verified": true
+          },
+          {
+            "label": "Replacement submissions (showing 188 of 188 entries)",
+            "counts": [
+              188,
+              188
+            ],
+            "verified": true
+          }
+        ],
+        "sha256": "ea824e9baa67f10735d1a86ef7881e511b1ea2c6bfe70d8044f61da4f3aa205c",
+        "count": 365
+      },
+      {
+        "url": "https://arxiv.org/list/physics.data-an/new?show=2000",
+        "attempts": [
+          200
+        ],
+        "date": "Showing new listings for Friday, 25 December 2026",
+        "groups": [
+          {
+            "label": "Cross submissions (showing 2 of 2 entries)",
+            "counts": [
+              2,
+              2
+            ],
+            "verified": true
+          },
+          {
+            "label": "Replacement submissions (showing 3 of 3 entries)",
+            "counts": [
+              3,
+              3
+            ],
+            "verified": true
+          }
+        ],
+        "sha256": "518c5fd756abfdd3fcd3ee76178308a934a476bfede0ea1bdf65610b08117294",
+        "count": 5
+      },
+      {
+        "url": "https://arxiv.org/list/cond-mat.mtrl-sci/new?show=2000",
+        "attempts": [
+          200
+        ],
+        "date": "Showing new listings for Friday, 25 December 2026",
+        "groups": [
+          {
+            "label": "New submissions (showing 25 of 25 entries)",
+            "counts": [
+              25,
+              25
+            ],
+            "verified": true
+          },
+          {
+            "label": "Cross submissions (showing 16 of 16 entries)",
+            "counts": [
+              16,
+              16
+            ],
+            "verified": true
+          },
+          {
+            "label": "Replacement submissions (showing 17 of 17 entries)",
+            "counts": [
+              17,
+              17
+            ],
+            "verified": true
+          }
+        ],
+        "sha256": "5bbc023d26c8e1a59fd32c8ff44eed23a225ddc943d4e1cc678aa92a28d0f2e8",
+        "count": 58
+      }
+    ]
+  },
+  "coverage": "Bounded screening by title and selected records, not exhaustive. No repeat ingestion of 25 December listings.",
+  "web_screening": {
+    "verified_journal_pages": [
+      "https://www.mdpi.com/2571-712X/10/1/2",
+      "https://www.mdpi.com/2079-9292/16/1/1"
+    ],
+    "already_processed": [
+      "10.1017/hpl.2026.10217",
+      "10.1038/s41566-026-02057-0",
+      "10.1103/dkkp-rdhv"
+    ],
+    "deferred_metadata_only": {
+      "10.1017/hpl.2026.10214": "4-PW wavefront study online 16 December, outside the focused period",
+      "10.1016/j.jcp.2026.115637": "VR-PIC, matched 2602.15041v2. Issue February 2027, no online date in checked Crossref record.",
+      "2612.40028": "Xenon capture v1 from unchanged 25 December list. Prioritized published articles."
+    }
+  }
+}

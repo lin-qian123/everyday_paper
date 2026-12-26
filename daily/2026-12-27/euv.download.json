@@ -1,0 +1,20 @@
+{
+  "ok": false,
+  "doi": "10.1088/1361-6501/aecfa4",
+  "failure_class": "html_instead_of_pdf",
+  "attempts": [
+    {
+      "requested_url": "https://iopscience.iop.org/article/10.1088/1361-6501/aecfa4/pdf",
+      "final_url": "https://iopscience.iop.org/article/10.1088/1361-6501/aecfa4/pdf",
+      "http": 200,
+      "redirects": [],
+      "at": "2026-12-27T07:09:20.854550+08:00",
+      "mime": "text/html;charset=UTF-8",
+      "bytes": 197020,
+      "sha256": "98befc1b458fc179b7821bfaaa3215696c096eda6cbe04df582103e065897649",
+      "pdf_signature": false
+    }
+  ],
+  "failure": "Subscription HTML, no PDF signature. No article saved as PDF.",
+  "author_search": "daily/2026-12-27/research/euv_author_search.json"
+}

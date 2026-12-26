@@ -1,0 +1,31 @@
+{
+  "run_date": "2026-12-27",
+  "completed_before": 662,
+  "completed_after": 664,
+  "new_research": 2,
+  "new_final_journal_vors": 2,
+  "new_author_preprints": 0,
+  "retry_before": 107,
+  "retry_after": 108,
+  "queuewide_retry": false,
+  "completed": [
+    "10.3390/particles0004767882",
+    "10.3390/electronics0004776162"
+  ],
+  "retry_added": "10.1088/1361-6501/aecfa4",
+  "pdf_count": 2,
+  "pdf_pages": 20,
+  "pdf_bytes": 1731488,
+  "retained_source_page_images": 10,
+  "figures_read": 10,
+  "tables_read": 4,
+  "reading_scope": "Scientific body, all figures and tables, data statements. References screened selectively. PIN reading delegated and cross-checked against key original passages and tables.",
+  "author_models_experiments_rerun": false,
+  "mineru": {
+    "requests": 0,
+    "uploads": 0,
+    "status": "Prior 2026-12-20 authentication failure HTTP 401/A0211 not retried. Local extraction and rendered page inspection."
+  },
+  "verification": "research/verification.json",
+  "publication": "See Git history and automation log. PDFs and text retained locally, ignored by Git."
+}

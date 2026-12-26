@@ -1,0 +1,15 @@
+{
+  "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22Physics-guided+virtual+detector+for+EUV+transmission+metrology+with+a+compact+Xe+laser-produced+plasma+EUV+source%22&fl=title_s%2CdoiId_s%2CfileMain_s%2Curi_s&rows=5&wt=json",
+  "http": 200,
+  "response": {
+    "numFound": 0,
+    "start": 0,
+    "maxScore": 0.0,
+    "numFoundExact": true,
+    "docs": []
+  },
+  "unpaywall_pdf_candidates": [],
+  "unpaywall_boundary": "No candidate URL returned by repository helper; service completeness or availability not inferred.",
+  "web_search": "Exact title and DOI with author/preprint/PDF terms produced no verified same-work PDF in the results reviewed.",
+  "publisher_page": "Subscription/login and purchase controls in the HTTP 200 response to /pdf."
+}

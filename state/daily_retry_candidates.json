@@ -2616,5 +2616,35 @@
     "failure_count": 1,
     "attempted_at": "2026-12-25T23:05:38.153792+00:00",
     "evidence_path": "daily/2026-12-26/research/access.json"
+  },
+  {
+    "doi": "10.1088/1361-6501/aecfa4",
+    "title": "Physics-guided virtual detector for EUV transmission metrology with a compact Xe laser-produced plasma EUV source",
+    "authors": [
+      "Jingjing Gao",
+      "Yichi Yao",
+      "Boyu Wang",
+      "Chengnan He",
+      "Wenhua Wang",
+      "Xingzhi Yan",
+      "Xiaoran Li",
+      "Jiaoling Zhao",
+      "Gang Xin"
+    ],
+    "journal": "Measurement Science and Technology 38(1), 015005 (2027)",
+    "publication_date": "2026-12-24",
+    "publication_date_type": "Publisher online publication and Crossref. Accepted 2026-12-16.",
+    "publication_status": "Published article. Full text not retrieved.",
+    "source_url": "https://iopscience.iop.org/article/10.1088/1361-6501/aecfa4",
+    "pdf_hint_url": "https://iopscience.iop.org/article/10.1088/1361-6501/aecfa4/pdf",
+    "output_pdf": "daily/2026-12-27/pdfs/euv-pending.pdf",
+    "source_family": "iop",
+    "status": "download_failed",
+    "last_failure_class": "html_instead_of_pdf",
+    "stderr": "Publisher PDF URL returned HTTP 200 text/html;charset=UTF-8, 197020 bytes, subscription/login page without PDF signature. HAL exact-title query returned zero results. Unpaywall helper returned no URL. No verified open same-work PDF in bounded web search.",
+    "run_date": "2026-12-27",
+    "failure_count": 1,
+    "attempted_at": "2026-12-27T07:09:20.854550+08:00",
+    "evidence_path": "daily/2026-12-27/research/access.json"
   }
 ]

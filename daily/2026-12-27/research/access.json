@@ -1,0 +1,191 @@
+{
+  "lhena": {
+    "article": {
+      "requested_url": "https://www.mdpi.com/2571-712X/10/1/2",
+      "final_url": "https://www.mdpi.com/2571-712X/10/1/2",
+      "http": 403,
+      "redirects": [],
+      "at": "2026-12-27T07:09:15.708726+08:00",
+      "mime": "text/html",
+      "bytes": 398,
+      "sha256": "f8a28aa68cdec838d7ecaead5e5e3f5d53ad6c129eb9127ddbb35fc63567f300",
+      "pdf_signature": false
+    },
+    "meta": [],
+    "dates": [],
+    "pdf": {
+      "requested_url": "https://www.mdpi.com/2571-712X/10/1/2/pdf",
+      "final_url": "https://www.mdpi.com/2571-712X/10/1/2/pdf",
+      "http": 403,
+      "redirects": [],
+      "at": "2026-12-27T07:09:16.723074+08:00",
+      "mime": "text/html",
+      "bytes": 406,
+      "sha256": "d725b6169be3310a886eef85bd9ba84be00d3fa3572513619f1ca635b14460d4",
+      "pdf_signature": false
+    },
+    "publisher_resource": {
+      "requested_url": "https://mdpi-res.com/d_attachment/particles/particles-10-00002/article_deploy/particles-10-00002.pdf",
+      "final_url": "https://mdpi-res.com/d_attachment/particles/particles-10-00002/article_deploy/particles-10-00002.pdf",
+      "http": 200,
+      "redirects": [],
+      "at": "2026-12-27T07:09:49.012239+08:00",
+      "mime": "application/pdf",
+      "bytes": 1019900,
+      "sha256": "36a8bb40c9d0de412b0c6a7746a66cb05d308b4bfe1ab27ca2461980d8181abb",
+      "pdf_signature": true
+    }
+  },
+  "pin": {
+    "article": {
+      "requested_url": "https://www.mdpi.com/2079-9292/16/1/1",
+      "final_url": "https://www.mdpi.com/2079-9292/16/1/1",
+      "http": 403,
+      "redirects": [],
+      "at": "2026-12-27T07:09:21.770103+08:00",
+      "mime": "text/html",
+      "bytes": 398,
+      "sha256": "72bcfd722b1c6b89715cecbfb3fe332eb29ee79803d8cac92b69029b9bc9fd6d",
+      "pdf_signature": false
+    },
+    "meta": [],
+    "dates": [],
+    "pdf": {
+      "requested_url": "https://www.mdpi.com/2079-9292/16/1/1/pdf",
+      "final_url": "https://www.mdpi.com/2079-9292/16/1/1/pdf",
+      "http": 403,
+      "redirects": [],
+      "at": "2026-12-27T07:09:22.715367+08:00",
+      "mime": "text/html",
+      "bytes": 406,
+      "sha256": "ef75f7279d42d09b66fd2fb7deebbd8c81e60a66416982217c0ef2fa3ed8c1dc",
+      "pdf_signature": false
+    },
+    "publisher_resource": {
+      "requested_url": "https://mdpi-res.com/d_attachment/electronics/electronics-16-00001/article_deploy/electronics-16-00001.pdf",
+      "final_url": "https://mdpi-res.com/d_attachment/electronics/electronics-16-00001/article_deploy/electronics-16-00001.pdf",
+      "http": 200,
+      "redirects": [],
+      "at": "2026-12-27T07:09:51.613682+08:00",
+      "mime": "application/pdf",
+      "bytes": 711588,
+      "sha256": "fb5bedbed364387f1a5e013efc7f4924d536d23015f5c753ac865b897374a160",
+      "pdf_signature": true
+    }
+  },
+  "euv": {
+    "article": {
+      "requested_url": "https://iopscience.iop.org/article/10.1088/1361-6501/aecfa4",
+      "final_url": "https://iopscience.iop.org/article/10.1088/1361-6501/aecfa4",
+      "http": 200,
+      "redirects": [],
+      "at": "2026-12-27T07:09:18.845742+08:00",
+      "mime": "text/html;charset=UTF-8",
+      "bytes": 196983,
+      "sha256": "dc8e5760bce65ab422022eb17eb438c7a2c280ec69439092642ad65a6cef8bf0",
+      "pdf_signature": false
+    },
+    "meta": [
+      {
+        "citation_journal_title": "Measurement Science and Technology"
+      },
+      {
+        "citation_journal_abbrev": "Meas. Sci. Technol."
+      },
+      {
+        "citation_issn": "0957-0233"
+      },
+      {
+        "citation_publisher": "IOP Publishing"
+      },
+      {
+        "citation_author": "Jingjing Gao"
+      },
+      {
+        "citation_author_orcid": "http://orcid.org/0000-0001-5087-2040"
+      },
+      {
+        "citation_author": "Yichi Yao"
+      },
+      {
+        "citation_author": "Boyu Wang"
+      },
+      {
+        "citation_author": "Chengnan He"
+      },
+      {
+        "citation_author": "Wenhua Wang"
+      },
+      {
+        "citation_author_orcid": "http://orcid.org/0000-0002-7525-2347"
+      },
+      {
+        "citation_author": "Xingzhi Yan"
+      },
+      {
+        "citation_author": "Xiaoran Li"
+      },
+      {
+        "citation_author_orcid": "http://orcid.org/0009-0004-3648-5967"
+      },
+      {
+        "citation_author": "Jiaoling Zhao"
+      },
+      {
+        "citation_author_orcid": "http://orcid.org/0000-0001-6733-090X"
+      },
+      {
+        "citation_author": "Gang Xin"
+      },
+      {
+        "citation_author_orcid": "http://orcid.org/0009-0007-9193-9388"
+      },
+      {
+        "citation_title": "Physics-guided virtual detector for EUV transmission metrology with a compact Xe laser-produced plasma EUV source"
+      },
+      {
+        "citation_online_date": "2026/12/24"
+      },
+      {
+        "citation_volume": "38"
+      },
+      {
+        "citation_issue": "1"
+      },
+      {
+        "citation_firstpage": "015005"
+      },
+      {
+        "citation_doi": "10.1088/1361-6501/aecfa4"
+      },
+      {
+        "citation_pdf_url": "https://iopscience.iop.org/article/10.1088/1361-6501/aecfa4/pdf"
+      },
+      {
+        "citation_xml_url": "https://iopscience.iop.org/article/10.1088/1361-6501/aecfa4/xml"
+      },
+      {
+        "citation_fulltext_html_url": "https://iopscience.iop.org/article/10.1088/1361-6501/aecfa4"
+      },
+      {
+        "citation_language": "en"
+      }
+    ],
+    "dates": [
+      "collections Read the very best research published in IOP journals Publishing partners Partner organisations and publica",
+      "aoran Li , Jiaoling Zhao and Gang Xin * Published 24 December 2026 • © 2026 IOP Publishing Ltd. All rights, including f",
+      "26 Revised 16 November 2026 Accepted 16 December 2026 Published 24 December 2026 Peer review information Method : Double An"
+    ],
+    "pdf": {
+      "requested_url": "https://iopscience.iop.org/article/10.1088/1361-6501/aecfa4/pdf",
+      "final_url": "https://iopscience.iop.org/article/10.1088/1361-6501/aecfa4/pdf",
+      "http": 200,
+      "redirects": [],
+      "at": "2026-12-27T07:09:20.854550+08:00",
+      "mime": "text/html;charset=UTF-8",
+      "bytes": 197020,
+      "sha256": "98befc1b458fc179b7821bfaaa3215696c096eda6cbe04df582103e065897649",
+      "pdf_signature": false
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "at": "2026-12-27T07:20:26.666974+08:00",
+  "ledger": {
+    "complete": 664,
+    "retry": 108,
+    "old_objects_unchanged": true,
+    "unique_NFKC_titles": 664,
+    "including_explicit_title_aliases": 669,
+    "unique_primary_and_samework_ids": 723,
+    "no_new_completed_retry_overlap": true
+  },
+  "pdf_and_images": {
+    "two_pdfs_hash_and_page_checks": true,
+    "rendered_pages_pixel_hash_and_link_match": 10
+  },
+  "math": {
+    "display_equations": 10,
+    "xelatex_syntax": "passed"
+  },
+  "links": {
+    "scope": "Pandoc AST plus direct targets including legacy spaces in generated indexes and daily notes. Only added lines of main README and TODO. External targets excluded.",
+    "unique_local_targets": 1741,
+    "missing": []
+  },
+  "index": {
+    "articles": 664,
+    "categories": 9,
+    "previous_category_rows_preserved": 1535,
+    "unrelated_old_pages_restored": 14,
+    "tests": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q tests/test_build_indexes.py — 2 passed"
+  },
+  "files": {
+    ".json": 18,
+    ".md": 20,
+    ".png": 10
+  },
+  "preexisting_AGENTS_unchanged": true
+}

@@ -1,0 +1,4977 @@
+{
+  "scope": "Top relevance hits only. cross uses query (26–27 December), back uses query.title for journal articles (18–27 December). Ordered DOI lists; one title and date per unique DOI.",
+  "counts": {
+    "cross": {
+      "queries": 10,
+      "rows": 328,
+      "distinct_dois": 275
+    },
+    "back": {
+      "queries": 10,
+      "rows": 282,
+      "distinct_dois": 247
+    },
+    "combined_unique_dois": 518
+  },
+  "queries": {
+    "cross": [
+      {
+        "query": "laser plasma acceleration",
+        "url": "https://api.crossref.org/works?query=laser+plasma+acceleration&filter=from-online-pub-date%3A2026-12-26%2Cuntil-online-pub-date%3A2026-12-27&rows=40&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 9,
+        "dois": [
+          "10.21608/dusj.2026.522850.1328",
+          "10.1136/oemed-2026-epicohabstracts.281",
+          "10.51298/vmj.v568i2.19459",
+          "10.1210/clinem/dgag520",
+          "10.18231/j.ijce.18194.1795581991",
+          "10.1002/jca.70228",
+          "10.51298/vmj.v568i2.19468",
+          "10.18231/j.ijce.19027.1797832211",
+          "10.18231/j.ijce.17810.1793950103"
+        ]
+      },
+      {
+        "query": "strong field QED radiation reaction",
+        "url": "https://api.crossref.org/works?query=strong+field+QED+radiation+reaction&filter=from-online-pub-date%3A2026-12-26%2Cuntil-online-pub-date%3A2026-12-27&rows=40&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 65,
+        "dois": [
+          "10.1093/tse/tdag090",
+          "10.34135/actaludologica.2026-9-2.70-84",
+          "10.58830/ozgur.pub1796.c7919",
+          "10.1002/cssc.71353",
+          "10.4240/wjgs.124926",
+          "10.58830/ozgur.pub1796.c7916",
+          "10.58830/ozgur.pub1796.c7915",
+          "10.58830/ozgur.pub1796.c7920",
+          "10.31635/ccschem.026.202608865",
+          "10.1136/oemed-2026-epicohabstracts.175",
+          "10.58830/ozgur.pub1796",
+          "10.1136/oemed-2026-epicohabstracts.314",
+          "10.1136/oemed-2026-epicohabstracts.292",
+          "10.65759/33dsfh73",
+          "10.9767/bcrec.20772",
+          "10.1093/jb/mvag112",
+          "10.12688/f1000research.177989.2",
+          "10.55088/ijesg.2092627",
+          "10.63108/ijlsi.7153",
+          "10.9767/bcrec.20737",
+          "10.1136/oemed-2026-epicohabstracts.93",
+          "10.9767/bcrec.20754",
+          "10.9767/bcrec.20797",
+          "10.52939/ijg.v22i12(a).5344",
+          "10.52363/2524-0226-2026-44-19",
+          "10.1136/oemed-2026-epicohabstracts.122",
+          "10.18196/jai.v28i3.32066",
+          "10.1029/2026jd047538",
+          "10.58830/ozgur.pub1796.c7921",
+          "10.9767/bcrec.20781",
+          "10.58830/ozgur.pub1796.c7918",
+          "10.1021/acsomega.6c10982",
+          "10.4103/tdj.tdj_147_26",
+          "10.9767/bcrec.20758",
+          "10.9767/bcrec.20790",
+          "10.9767/bcrec.20804",
+          "10.1029/2026gl124592",
+          "10.58830/ozgur.pub1796.c7917",
+          "10.9767/bcrec.20780",
+          "10.9767/bcrec.20778"
+        ]
+      },
+      {
+        "query": "high energy density inertial confinement fusion",
+        "url": "https://api.crossref.org/works?query=high+energy+density+inertial+confinement+fusion&filter=from-online-pub-date%3A2026-12-26%2Cuntil-online-pub-date%3A2026-12-27&rows=40&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 126,
+        "dois": [
+          "10.1002/adma.75979",
+          "10.1002/pc.72028",
+          "10.1021/jacs.6c20046",
+          "10.1093/mnras/stag2330",
+          "10.1002/jsee.70000",
+          "10.1002/smll.77286",
+          "10.32628/cseit2612677",
+          "10.51298/vmj.v568i2.19465",
+          "10.52939/ijg.v22i12(a).5341",
+          "10.51244/ijrsi.2026.1312000226",
+          "10.1002/aesr.70316",
+          "10.51477/mejs.2027825",
+          "10.32450/aacd.1944133",
+          "10.1021/acs.jpcc.6c06744",
+          "10.35630/2026/16/iss.6.4",
+          "10.36566/ijhsrd/vol8.iss2/422",
+          "10.1002/aesr.70313",
+          "10.1002/est2.70614",
+          "10.1002/jsee.70009",
+          "10.1002/jsee.70006",
+          "10.65801/pcp.3652",
+          "10.1002/pat.70835",
+          "10.58496/bjai/2026/026",
+          "10.1080/23789689.2026.2780980",
+          "10.1002/jsee.70001",
+          "10.1002/1545-5017.70970",
+          "10.47772/ijriss.2026.101200242",
+          "10.1177/20503121261502068",
+          "10.1080/14786451.2026.2765862",
+          "10.1093/plphys/kiag953",
+          "10.34257/gjsfri159924",
+          "10.1177/15533506261521834",
+          "10.1080/15567036.2026.2784266",
+          "10.52650/ee854j84",
+          "10.36948/ijfmr.2026.v08i06.95054",
+          "10.1080/15567036.2026.2782694",
+          "10.55088/ijesg.2080879",
+          "10.55088/ijesg.2092627",
+          "10.1136/oemed-2026-epicohabstracts.38",
+          "10.51967/tanesa.v27i2.3962"
+        ]
+      },
+      {
+        "query": "particle in cell plasma kinetic",
+        "url": "https://api.crossref.org/works?query=particle+in+cell+plasma+kinetic&filter=from-online-pub-date%3A2026-12-26%2Cuntil-online-pub-date%3A2026-12-27&rows=40&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 63,
+        "dois": [
+          "10.21608/dusj.2026.522850.1328",
+          "10.1103/m6pd-fjw4",
+          "10.1103/8zf6-g69q",
+          "10.1029/2026jd047538",
+          "10.1021/jacs.6c17087",
+          "10.1136/oemed-2026-epicohabstracts.193",
+          "10.1093/mnras/stag2330",
+          "10.54287/gujsa.2019200",
+          "10.1002/alds.70006",
+          "10.9767/jcerp.20711",
+          "10.1136/oemed-2026-epicohabstracts.281",
+          "10.9767/bcrec.20730",
+          "10.32628/ijsrst2613663",
+          "10.51298/vmj.v568i2.19459",
+          "10.53347/rid-252169",
+          "10.4252/wjsc.128682",
+          "10.1210/clinem/dgag520",
+          "10.5731/pdajpst.2026-000043.1",
+          "10.1002/jca.70228",
+          "10.1093/plphys/kiag930",
+          "10.51298/vmj.v568i2.19468",
+          "10.1111/cpr.70314",
+          "10.32515/2414-3820.2026.57.397-402",
+          "10.1093/plphys/kiag953",
+          "10.1093/ajrcmb/aanag135",
+          "10.66960/jof.3093-8899.68",
+          "10.1002/aic.70808",
+          "10.1093/brain/awag461",
+          "10.17762/jidmis.v2.7564",
+          "10.58830/ozgur.pub1784.c7863",
+          "10.17762/jidmis.v2.7562",
+          "10.1093/neuonc/noag307",
+          "10.4252/wjsc.129856",
+          "10.4252/wjsc.129974",
+          "10.4103/tdj.tdj_147_26",
+          "10.1002/1545-5017.70979",
+          "10.1002/fuce.70196",
+          "10.36566/ijhsrd/vol8.iss2/388",
+          "10.4252/wjsc.125983",
+          "10.4252/wjsc.128323"
+        ]
+      },
+      {
+        "query": "machine learning plasma physics",
+        "url": "https://api.crossref.org/works?query=machine+learning+plasma+physics&filter=from-online-pub-date%3A2026-12-26%2Cuntil-online-pub-date%3A2026-12-27&rows=40&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 149,
+        "dois": [
+          "10.68104/ijasit.v1.i4.78",
+          "10.36948/ijfmr.2026.v08i06.94916",
+          "10.52939/ijg.v22i12(a).5339",
+          "10.51477/mejs.2084350",
+          "10.52939/ijg.v22i12(a).5341",
+          "10.51967/tanesa.v27i2.3968",
+          "10.51967/tanesa.v27i2.3966",
+          "10.51967/tanesa.v27i2.3950",
+          "10.36948/ijfmr.2026.v08i06.95010",
+          "10.51967/tanesa.v27i2.3967",
+          "10.52939/ijg.v22i12(a).5336",
+          "10.47257/bilgeturk.1896220",
+          "10.1080/10408347.2026.2780077",
+          "10.66972/iscis31202747",
+          "10.59122/eijet1032",
+          "10.84066/ijarv3i82026360",
+          "10.54287/gujsa.2015598",
+          "10.1177/00405175261515991",
+          "10.58830/ozgur.pub1796.c7915",
+          "10.84066/ijarv3i82026363",
+          "10.1177/15330338261521147",
+          "10.59122/eijet1193",
+          "10.54287/gujsa.2023130",
+          "10.4330/wjc.127484",
+          "10.1002/cssc.71329",
+          "10.1002/smll.77273",
+          "10.1080/1573062x.2026.2777720",
+          "10.1136/bmjopen-2026-119373",
+          "10.1080/19439962.2026.2777410",
+          "10.1177/13505076261505859",
+          "10.1111/bdi.70260",
+          "10.1002/viw2.70237",
+          "10.46367/jas.v10i2.3205",
+          "10.25304/rlt.v34.4068",
+          "10.52650/jnkaek64",
+          "10.1136/oemed-2026-epicohabstracts.281",
+          "10.21608/dusj.2026.522850.1328",
+          "10.55681/sentri.v5i12.7601",
+          "10.66854/aij.2026.e4278",
+          "10.51298/vmj.v568i2.19459"
+        ]
+      },
+      {
+        "query": "laser electron ion beam converter bremsstrahlung gamma",
+        "url": "https://api.crossref.org/works?query=laser+electron+ion+beam+converter+bremsstrahlung+gamma&filter=from-online-pub-date%3A2026-12-26%2Cuntil-online-pub-date%3A2026-12-27&rows=40&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 21,
+        "dois": [
+          "10.1021/acsanm.6c04471",
+          "10.1002/smll.77464",
+          "10.18231/j.ijce.18194.1795581991",
+          "10.1145/3875648",
+          "10.1002/cpz1.70540",
+          "10.1002/eqe.70356",
+          "10.18231/j.ijce.20577.1797826860",
+          "10.1002/eng2.71238",
+          "10.1111/sapm.70366",
+          "10.1145/3875652",
+          "10.1002/cssc.71347",
+          "10.1080/10426507.2026.2776417",
+          "10.18231/j.ijce.19027.1797832211",
+          "10.1145/3874841",
+          "10.9767/bcrec.20730",
+          "10.18231/j.ijce.17810.1793950103",
+          "10.4103/tdj.tdj_53_25",
+          "10.1002/smll.77277",
+          "10.1002/smll.77293",
+          "10.1021/jacs.6c19084",
+          "10.1021/jacs.6c23255"
+        ]
+      },
+      {
+        "query": "photonuclear photoneutron isotope production",
+        "url": "https://api.crossref.org/works?query=photonuclear+photoneutron+isotope+production&filter=from-online-pub-date%3A2026-12-26%2Cuntil-online-pub-date%3A2026-12-27&rows=40&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 53,
+        "dois": [
+          "10.32515/2414-3820.2026.57.403-409",
+          "10.54975/isubuzfd.2041432",
+          "10.51967/tanesa.v27i2.4031",
+          "10.53913/aduveterinary.2042954",
+          "10.1080/17450101.2026.2782561",
+          "10.37859/jst.v13i2.13277",
+          "10.34135/actaludologica.2026-9-2.86-103",
+          "10.51967/tanesa.v27i2.4014",
+          "10.54287/gujsa.2027749",
+          "10.9767/jcerp.20707",
+          "10.1177/21582440261520448",
+          "10.37859/jst.v13i2.13003",
+          "10.33714/masteb.2021617",
+          "10.33422/shconf.v3i1.2275",
+          "10.52403/ijrr.20261134",
+          "10.1111/ggr.70090",
+          "10.9767/bcrec.20797",
+          "10.9767/bcrec.20737",
+          "10.51967/tanesa.v27i2.3899",
+          "10.1021/acs.oprd.6c00327",
+          "10.56879/ijbm.v5i4.237",
+          "10.21608/avmj.2026.511305.2219",
+          "10.21608/jpp.2026.559333.1637",
+          "10.32515/2414-3820.2026.57.287-296",
+          "10.32515/2414-3820.2026.57.344-350",
+          "10.62268/add.2072383",
+          "10.32515/2414-3820.2026.57.336-343",
+          "10.32515/2414-3820.2026.57.382-396",
+          "10.32515/2414-3820.2026.57.276-286",
+          "10.1021/acssynbio.6c00388",
+          "10.1021/acssynbio.6c00534",
+          "10.1021/acssynbio.6c00702",
+          "10.9767/jcerp.20705",
+          "10.32515/2414-3820.2026.57.397-402",
+          "10.32515/2414-3820.2026.57.266-275",
+          "10.1177/13548565261519031",
+          "10.9767/bcrec.20764",
+          "10.32515/2414-3820.2026.57.351-357",
+          "10.32515/2414-3820.2026.57.425-436",
+          "10.32515/2414-3820.2026.57.437-447"
+        ]
+      },
+      {
+        "query": "laser nuclear diagnostics irradiation radiotherapy",
+        "url": "https://api.crossref.org/works?query=laser+nuclear+diagnostics+irradiation+radiotherapy&filter=from-online-pub-date%3A2026-12-26%2Cuntil-online-pub-date%3A2026-12-27&rows=40&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 18,
+        "dois": [
+          "10.52939/ijg.v22i12(a).5341",
+          "10.51477/mejs.2071529",
+          "10.1080/10408347.2026.2780077",
+          "10.12998/wjcc.127695",
+          "10.1136/bmjopen-2026-126068",
+          "10.1177/15330338261522266",
+          "10.1177/15330338261521147",
+          "10.1111/all.70596",
+          "10.84066/jsssv4i82026172",
+          "10.18231/j.ijce.18194.1795581991",
+          "10.1136/oemed-2026-epicohabstracts.292",
+          "10.1136/oemed-2026-epicohabstracts.118",
+          "10.1136/oemed-2026-epicohabstracts.123",
+          "10.18231/j.ijce.19027.1797832211",
+          "10.1136/oemed-2026-epicohabstracts.119",
+          "10.18231/j.ijce.17810.1793950103",
+          "10.1093/mnras/stag2496",
+          "10.1021/acs.jafc.6c09522"
+        ]
+      },
+      {
+        "query": "neutron shielding target materials",
+        "url": "https://api.crossref.org/works?query=neutron+shielding+target+materials&filter=from-online-pub-date%3A2026-12-26%2Cuntil-online-pub-date%3A2026-12-27&rows=40&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 52,
+        "dois": [
+          "10.17762/jidmis.v2.7577",
+          "10.53898/josse2026657",
+          "10.1177/08850666261516824",
+          "10.21009/ijlecr.v12i2.74074",
+          "10.1002/mgea.70123",
+          "10.1177/00219983261521270",
+          "10.1002/adma.76255",
+          "10.1002/adma.75979",
+          "10.61336/cmejgm/2026-12-95",
+          "10.1080/07370652.2026.2783509",
+          "10.1093/tse/tdag052",
+          "10.52363/2524-0226-2026-44-17",
+          "10.1021/acsanm.6c04471",
+          "10.1155/amse/5735710",
+          "10.65074/arsf1a72",
+          "10.84066/ijarv3i8i2026372",
+          "10.52363/2524-0226-2026-44-6",
+          "10.1021/acsanm.6c05158",
+          "10.4103/tdj.tdj_12_26",
+          "10.58220/jba.v19i2.161",
+          "10.1021/acsaom.6c00683",
+          "10.61934/cajm.2026.11.7854",
+          "10.47390/ydif-y2026v2i24/n03",
+          "10.21603/2074-9414-2026-4-2667",
+          "10.62161/revvisual.v16i1s.9398",
+          "10.62710/42246f89",
+          "10.21608/dusj.2026.528888.1335",
+          "10.1080/00958972.2026.2782600",
+          "10.1021/acsapm.6c05392",
+          "10.54117/jafts.v3i2.232",
+          "10.65794/jamt.8.2.124-129",
+          "10.1111/eos.70190",
+          "10.32515/2414-3820.2026.57.287-296",
+          "10.1002/marc.70508",
+          "10.1021/acsaom.6c00704",
+          "10.66960/jof.3093-8899.66",
+          "10.1021/acsaenm.6c01098",
+          "10.1136/oemed-2026-epicohabstracts.101",
+          "10.18231/j.ijce.17619.1797066856",
+          "10.30574/wjarr.2026.32.3.3043"
+        ]
+      },
+      {
+        "query": "laser plasma diagnostics target design",
+        "url": "https://api.crossref.org/works?query=laser+plasma+diagnostics+target+design&filter=from-online-pub-date%3A2026-12-26%2Cuntil-online-pub-date%3A2026-12-27&rows=40&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 95,
+        "dois": [
+          "10.52939/ijg.v22i12(a).5341",
+          "10.1080/10408347.2026.2780077",
+          "10.1136/bmjopen-2026-126068",
+          "10.53898/josse2026657",
+          "10.1177/08850666261516824",
+          "10.1177/03093247261514119",
+          "10.1136/oemed-2026-epicohabstracts.281",
+          "10.21608/dusj.2026.522850.1328",
+          "10.1002/jomd.70034",
+          "10.1002/cae.70311",
+          "10.1111/all.70596",
+          "10.21009/ijlecr.v12i2.74074",
+          "10.51298/vmj.v568i2.19459",
+          "10.1210/clinem/dgag520",
+          "10.18231/j.ijce.18194.1795581991",
+          "10.18502/ehj.v12i2.23579",
+          "10.30574/wjarr.2026.32.3.3182",
+          "10.1002/jca.70228",
+          "10.51298/vmj.v568i2.19468",
+          "10.32515/2414-3820.2026.57.410-417",
+          "10.1093/bioinformatics/btag972",
+          "10.18231/j.ijce.19027.1797832211",
+          "10.1021/acs.langmuir.6c05974",
+          "10.1080/15397734.2026.2780765",
+          "10.1177/15245004261520460",
+          "10.18231/j.ijce.17810.1793950103",
+          "10.55088/ijesg.2092627",
+          "10.55088/ijesg.2080879",
+          "10.64169/dje.320",
+          "10.55681/jige.v7i4.7642",
+          "10.51584/ijrias.2026.11120148",
+          "10.67541/jdc2614",
+          "10.55681/sentri.v5i12.7601",
+          "10.47772/ijriss.2026.101200632",
+          "10.1093/jcde/qwag121",
+          "10.1145/3875648",
+          "10.61513/tead.1952415",
+          "10.61934/cajm.2026.11.7837",
+          "10.65322/j.srd.06202026.235",
+          "10.37859/jst.v13i2.13223"
+        ]
+      }
+    ],
+    "back": [
+      {
+        "query": "laser driven",
+        "url": "https://api.crossref.org/works?query.title=laser+driven&filter=from-online-pub-date%3A2026-12-18%2Cuntil-online-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=35&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 1118,
+        "dois": [
+          "10.1038/s41566-026-02057-0",
+          "10.1103/qtd1-nvhc",
+          "10.1088/2631-7990/aed267",
+          "10.1103/dkkp-rdhv",
+          "10.1134/s1063776126602703",
+          "10.1088/1674-1056/aed335",
+          "10.18848/2470-9247/cgp/a171",
+          "10.1142/s0217979227500512",
+          "10.3390/coatings16121497",
+          "10.3390/photonics0004710536",
+          "10.36948/ijfmr.2026.v08i06.93056",
+          "10.1002/aorn.70211",
+          "10.1103/9ttv-3nyx",
+          "10.1103/63nr-kw84",
+          "10.1080/00086495.2026.2740899",
+          "10.1002/alz71971_013179",
+          "10.3897/biss.10.228350",
+          "10.1071/wf26190",
+          "10.1021/acs.langmuir.6c06074",
+          "10.47852/bonviewjopr620210192",
+          "10.1103/5d5j-r1st",
+          "10.1186/s13321-026-01366-4",
+          "10.1002/jegt.70129",
+          "10.1080/19420862.2026.2779556",
+          "10.1360/csb-2026-1533",
+          "10.1364/ol.618336",
+          "10.29194/njes.29040700",
+          "10.1038/s41594-026-01952-y",
+          "10.1002/slct.75570",
+          "10.36948/ijfmr.2026.v08i06.94862",
+          "10.1002/lno.70599",
+          "10.24846/v35i4y202606",
+          "10.1103/24x4-x93g",
+          "10.47678/cjhe.v56i4.191397",
+          "10.36266/jodhr/214"
+        ]
+      },
+      {
+        "query": "laser wakefield",
+        "url": "https://api.crossref.org/works?query.title=laser+wakefield&filter=from-online-pub-date%3A2026-12-18%2Cuntil-online-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=35&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 300,
+        "dois": [
+          "10.3390/photonics0004710536",
+          "10.1002/aorn.70211",
+          "10.47852/bonviewjopr620210192",
+          "10.1360/csb-2026-1533",
+          "10.1364/ol.618336",
+          "10.29194/njes.29040700",
+          "10.36266/jodhr/214",
+          "10.1103/mqln-plqv",
+          "10.1364/ol.619271",
+          "10.3390/photonics13121211",
+          "10.1088/1361-6439/aec88b",
+          "10.1002/lpor.72230",
+          "10.1038/s41566-026-02057-0",
+          "10.1134/s2635167626604134",
+          "10.1364/ol.613266",
+          "10.1177/02670844261517017",
+          "10.26891/jik.v20i2.2026.229-239",
+          "10.1103/78bn-rj6r",
+          "10.1103/ywc9-t4kk",
+          "10.1142/s0218625x26501696",
+          "10.1103/x67n-t3cy",
+          "10.3390/app0004735023",
+          "10.1093/ced/llag513",
+          "10.1364/josaa.618735",
+          "10.1364/ol.624482",
+          "10.1002/open.70371",
+          "10.1088/1361-6595/aecd20",
+          "10.3390/s0004773481",
+          "10.1002/smll.77347",
+          "10.1364/prj.615821",
+          "10.62225/2583049x.2026.6.6.7384",
+          "10.1088/1612-202x/aecf31",
+          "10.3390/physics0004647461",
+          "10.1097/mao.0000000000005028",
+          "10.1021/acs.jpcb.6c05790"
+        ]
+      },
+      {
+        "query": "photonuclear",
+        "url": "https://api.crossref.org/works?query.title=photonuclear&filter=from-online-pub-date%3A2026-12-18%2Cuntil-online-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=35&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 0,
+        "dois": []
+      },
+      {
+        "query": "laser plasma",
+        "url": "https://api.crossref.org/works?query.title=laser+plasma&filter=from-online-pub-date%3A2026-12-18%2Cuntil-online-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=35&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 696,
+        "dois": [
+          "10.1364/ol.619271",
+          "10.1103/78bn-rj6r",
+          "10.1088/1361-6595/aecd20",
+          "10.62225/2583049x.2026.6.6.7384",
+          "10.1134/s106377612660282x",
+          "10.1103/qtd1-nvhc",
+          "10.1134/s1063780x26602191",
+          "10.1088/1361-6501/aecfa4",
+          "10.1134/s1063776126602703",
+          "10.1063/5.0353467",
+          "10.3390/jcs0004756026",
+          "10.1063/5.0344801",
+          "10.1063/5.0358305",
+          "10.1088/1361-6595/aec8ab",
+          "10.3390/photonics0004710536",
+          "10.1002/aorn.70211",
+          "10.61359/11.2206-2656",
+          "10.47852/bonviewjopr620210192",
+          "10.1186/s12014-026-09668-3",
+          "10.21468/scipostphys.21.6.165",
+          "10.1364/josab.620345",
+          "10.1103/yp1k-gjh9",
+          "10.1002/ctpp.70195",
+          "10.1111/aji.70373",
+          "10.1360/csb-2026-1533",
+          "10.15199/48.2026.12.6",
+          "10.1364/ol.618336",
+          "10.1186/s12873-026-01905-0",
+          "10.29194/njes.29040700",
+          "10.31281/7yfqz595",
+          "10.1128/aac.01375-26",
+          "10.1134/s2079057026600187",
+          "10.1002/alz71970_010157",
+          "10.36266/jodhr/214",
+          "10.1103/mqln-plqv"
+        ]
+      },
+      {
+        "query": "neutron yield",
+        "url": "https://api.crossref.org/works?query.title=neutron+yield&filter=from-online-pub-date%3A2026-12-18%2Cuntil-online-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=35&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 345,
+        "dois": [
+          "10.9734/jeai/2026/v48i124721",
+          "10.1038/s41598-026-84907-z",
+          "10.1134/s1063780x26601975",
+          "10.1038/s44264-026-00215-z",
+          "10.1103/cptw-2w6y",
+          "10.3847/1538-4357/aec012",
+          "10.29050/harranziraat.1941487",
+          "10.9734/jeai/2026/v48i124710",
+          "10.1364/optica.624355",
+          "10.9734/jsrr/2026/v32i124827",
+          "10.9734/jabb/2026/v29i124828",
+          "10.1080/23311932.2026.2772657",
+          "10.1080/00295639.2026.2776982",
+          "10.1080/10420150.2026.2766487",
+          "10.3847/1538-4357/aeb549",
+          "10.1134/s1063780x26601963",
+          "10.3390/jrfm0004760326",
+          "10.1007/s44279-026-00856-1",
+          "10.31015/jaefs.2026.4.15",
+          "10.3390/particles0004767882",
+          "10.3390/molecules0004760427",
+          "10.3847/psj/aebc7a",
+          "10.1360/sspma-2026-0406",
+          "10.3390/agronomy16242571",
+          "10.3390/hydrogen7040222",
+          "10.18615/anadolu.1926062",
+          "10.1088/1674-1137/aed33c",
+          "10.1103/b7bv-9tmd",
+          "10.3389/fimmu.2026.2001720",
+          "10.1088/1674-4527/aed30a",
+          "10.1103/lqkl-hj4s",
+          "10.1515/dx-2026-0076",
+          "10.1093/ehjci/jeag377",
+          "10.3847/1538-4357/aec943",
+          "10.1103/7tkj-bcjn"
+        ]
+      },
+      {
+        "query": "particle in cell",
+        "url": "https://api.crossref.org/works?query.title=particle+in+cell&filter=from-online-pub-date%3A2026-12-18%2Cuntil-online-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=35&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 1289,
+        "dois": [
+          "10.1134/s1063776126602703",
+          "10.1360/sspma-2026-0467",
+          "10.1007/s44577-026-00002-w",
+          "10.1142/s0217751x26420030",
+          "10.1134/s1063780x26601458",
+          "10.9753/icce.v39.sediment.26",
+          "10.1142/s0218271827420016",
+          "10.29017/scog.v49i4.2189",
+          "10.1063/5.0347685",
+          "10.1103/gsf4-3xs5",
+          "10.1038/s42003-026-11540-x",
+          "10.1021/acs.nanolett.6c05437",
+          "10.1088/1361-6420/aed2d6",
+          "10.1186/s12903-026-10802-8",
+          "10.9753/icce.v39.currents.3",
+          "10.21660/2026.148.5522",
+          "10.1080/00295639.2026.2774578",
+          "10.26599/phys.2022.9320403",
+          "10.1122/8.0001313",
+          "10.5269/bspm.84640",
+          "10.1088/1402-4896/aeb8c6",
+          "10.1093/mnras/stag2330",
+          "10.1557/s43580-026-01869-0",
+          "10.3390/ijms0004770238",
+          "10.1002/advs.79244",
+          "10.31891/2079-1372-2026-122-4-90-99",
+          "10.1002/lno.70590",
+          "10.3847/1538-4357/aeaf55",
+          "10.9753/icce.v39.papers.26",
+          "10.1088/1361-6560/aecc8f",
+          "10.1111/jfpe.70949",
+          "10.25587/2782-6627-2026-4-39-46",
+          "10.1103/m6pd-fjw4",
+          "10.1007/jhep12(2026)243",
+          "10.1186/s12302-026-01611-5"
+        ]
+      },
+      {
+        "query": "strong field QED",
+        "url": "https://api.crossref.org/works?query.title=strong+field+QED&filter=from-online-pub-date%3A2026-12-18%2Cuntil-online-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=35&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 717,
+        "dois": [
+          "10.1103/vbv4-s1p8",
+          "10.1103/qkkx-sczf",
+          "10.1103/y4k6-186b",
+          "10.1103/73tr-tf82",
+          "10.1088/1674-1056/aed333",
+          "10.1103/x65z-ss6x",
+          "10.1093/tse/tdag090",
+          "10.1088/1674-1056/aed338",
+          "10.1103/fjlc-z7cn",
+          "10.1142/s0219887827500708",
+          "10.1103/56qw-4lx3",
+          "10.1103/6vfq-8tgx",
+          "10.1103/7cnx-2krc",
+          "10.1088/1572-9494/aec09b",
+          "10.1088/1612-202x/aecc17",
+          "10.5324/njsts.v14i2.6861",
+          "10.5324/njsts.v14i2.6592",
+          "10.1364/oe.604974",
+          "10.1088/793520261027144059",
+          "10.58649/0fr84317",
+          "10.36828/newvistas.468",
+          "10.1017/mor.2026.10145",
+          "10.1142/s1793557126501664",
+          "10.1038/s41415-026-0487-9",
+          "10.46586/tosc.akmpdk-ib02a",
+          "10.1088/779920261030122607",
+          "10.4153/s0008414x26102892",
+          "10.1142/s0219265926500349",
+          "10.1002/alz71970_005401",
+          "10.47443/cm.2026.087",
+          "10.1002/nap2.70432",
+          "10.1364/oe.590916",
+          "10.1051/0004-6361/202661321",
+          "10.1112/blms.70593",
+          "10.7494/opmath.202612031"
+        ]
+      },
+      {
+        "query": "bremsstrahlung",
+        "url": "https://api.crossref.org/works?query.title=bremsstrahlung&filter=from-online-pub-date%3A2026-12-18%2Cuntil-online-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=35&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 2,
+        "dois": [
+          "10.32370/ia_2026_04_1",
+          "10.3390/electronics0004776162"
+        ]
+      },
+      {
+        "query": "inertial confinement fusion",
+        "url": "https://api.crossref.org/works?query.title=inertial+confinement+fusion&filter=from-online-pub-date%3A2026-12-18%2Cuntil-online-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=35&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 352,
+        "dois": [
+          "10.1002/pen.71095",
+          "10.61359/11.2206-2659",
+          "10.1088/1361-6501/aed244",
+          "10.1093/iti/liag022",
+          "10.3390/cryst16120814",
+          "10.1103/zm6f-ldtl",
+          "10.1088/1367-2630/aec982",
+          "10.1088/1361-648x/aed1c9",
+          "10.1088/1361-6420/aed2d6",
+          "10.1103/zbzf-h93g",
+          "10.1103/dlyc-jxpt",
+          "10.1021/acs.macromol.6c02358",
+          "10.1103/vwwq-l8wp",
+          "10.1021/acs.chemmater.6c02853",
+          "10.1103/h7bf-t3jf",
+          "10.1007/s10611-026-10337-7",
+          "10.1002/aenm.72002",
+          "10.3390/s0004766134",
+          "10.1177/09217134261515605",
+          "10.1093/mnras/stag2330",
+          "10.1055/a-3025-2957",
+          "10.1021/acscatal.6c07364",
+          "10.15222/tkea2026.2.94",
+          "10.1680/jstbu.25.00078",
+          "10.1080/20508840.2026.2781847",
+          "10.3390/s26248052",
+          "10.23952/jano.9.2027.1.08",
+          "10.29207/resti.v10i6.8725",
+          "10.1103/9bhx-r7vc",
+          "10.1103/vvyz-zvy1",
+          "10.1088/1361-6560/aecc8e",
+          "10.1142/s0219477526500690",
+          "10.1002/adma.75979",
+          "10.3390/app0004716544",
+          "10.1088/1361-6382/aecbed"
+        ]
+      },
+      {
+        "query": "laser acceleration",
+        "url": "https://api.crossref.org/works?query.title=laser+acceleration&filter=from-online-pub-date%3A2026-12-18%2Cuntil-online-pub-date%3A2026-12-27%2Ctype%3Ajournal-article&rows=35&sort=relevance",
+        "attempts": [
+          200
+        ],
+        "total_results": 337,
+        "dois": [
+          "10.36253/jpm-3434",
+          "10.1134/s1063776126602703",
+          "10.1080/14626268.2026.2778014",
+          "10.1103/dlyc-jxpt",
+          "10.1029/2026gl126450",
+          "10.1360/sspma-2026-0406",
+          "10.1155/jom/5452649",
+          "10.47134/jobm.v4i2.306",
+          "10.1097/psy.0000000000001560",
+          "10.1029/2026ja036076",
+          "10.1145/3875020",
+          "10.3390/photonics0004710536",
+          "10.1038/s44304-026-00322-4",
+          "10.3989/arbor.2026.816.3163",
+          "10.1021/acsnano.6c18190",
+          "10.1142/s0218539326500634",
+          "10.1063/5.0362294",
+          "10.3724/cjos.2026.068",
+          "10.65739/archipel.v2i4.119",
+          "10.1002/aorn.70211",
+          "10.32782/2786-8141/2026-17-30",
+          "10.3390/drones10120941",
+          "10.1051/0004-6361/202662691",
+          "10.1098/rsos.261665",
+          "10.47852/bonviewjopr620210192",
+          "10.3390/machines0004669750",
+          "10.3390/s26248087",
+          "10.1186/s12963-026-00539-5",
+          "10.1360/csb-2026-1533",
+          "10.1364/ol.618336",
+          "10.29194/njes.29040700",
+          "10.1088/1741-4326/aed0cc",
+          "10.1097/brs.0000000000005915",
+          "10.3847/1538-4357/aec69f",
+          "10.36266/jodhr/214"
+        ]
+      }
+    ]
+  },
+  "works": {
+    "10.21608/dusj.2026.522850.1328": {
+      "title": "Regenerative Cell-Based Approaches for Atrophic Acne Scars: A Randomized Controlled Trial Comparing Stromal Vascular Fraction, Platelet-Rich Plasma, and Control.",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1136/oemed-2026-epicohabstracts.281": {
+      "title": "P29 The effect of blood and plasma donation interventions on epigenetic age among firefighters",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.51298/vmj.v568i2.19459": {
+      "title": "PREDICTIVE VALUE OF PLASMA AND URINARY NGAL  FOR ACUTE KIDNEY INJURY IN PATIENTS WITH SEPSIS",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1210/clinem/dgag520": {
+      "title": "Maternal plasma polyunsaturated fatty acid levels in pregnancy, childhood adiposity and metabolic health: the Generation R Study",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.18231/j.ijce.18194.1795581991": {
+      "title": "Effect of peroxide and non peroxide laser bleaching treatment for children with dental fluorosis",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/jca.70228": {
+      "title": "A Cautionary Tale of Ice‐Pack Use at Phlebotomy Site Hematoma in Therapeutic Plasma Exchange: A Suspected Frostbite With Multiple Blisters",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.51298/vmj.v568i2.19468": {
+      "title": "PLASMA MIF LEVELS IN DIFFERENTIATING BORDERLINE FROM BENIGN OVARIAN TUMORS BEFORE SURGERY  AT HUNG VUONG HOSPITAL",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.18231/j.ijce.19027.1797832211": {
+      "title": "Effect of low-level laser therapy on dentinal tubule occlusion and penetration of two desensitizing varnishes: An in-vitro study",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.18231/j.ijce.17810.1793950103": {
+      "title": "Antifungal efficacy of trans-cinnamaldehyde (TC) incorporated zinc oxide eugenol sealer on Aspergillus niger – A confocal laser microscopy study",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1093/tse/tdag090": {
+      "title": "Flow-field characteristics and an empirical wake model for railway wind barriers under strong-wind conditions",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.34135/actaludologica.2026-9-2.70-84": {
+      "title": "“A Hole at the Centre of Everything”: Looking Beyond Capitalist Realism with Night in the Woods",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.58830/ozgur.pub1796.c7919": {
+      "title": "Abiotic and Biotic Stress in Field Crops",
+      "online": [
+        2026,
+        12,
+        27
+      ]
+    },
+    "10.1002/cssc.71353": {
+      "title": "Promoting Lattice Oxygen Participation in the Oxygen Evolution Reaction by Magnetic Field",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.4240/wjgs.124926": {
+      "title": "Field cancerization and the field dissection concept in gastric cancer: A review article with a novel perspective",
+      "online": [
+        2026,
+        12,
+        27
+      ]
+    },
+    "10.58830/ozgur.pub1796.c7916": {
+      "title": "Rhizobacteria-Supported Approaches Against Drought Stress in Field Crops: Mechanisms of Action, Agricultural Applications, and Future Perspectives",
+      "online": [
+        2026,
+        12,
+        27
+      ]
+    },
+    "10.58830/ozgur.pub1796.c7915": {
+      "title": "Tarla Bitkileri Islahında Genomik Seleksiyon ve Makine Öğrenmesi Yöntemlerinin Kullanımı",
+      "online": [
+        2026,
+        12,
+        27
+      ]
+    },
+    "10.58830/ozgur.pub1796.c7920": {
+      "title": "Tarla Bitkilerinde Mutasyon Islahı: Mutajen Kaynakları ve Geliştirilen Mutant Çeşitlerin Özellikleri",
+      "online": [
+        2026,
+        12,
+        27
+      ]
+    },
+    "10.31635/ccschem.026.202608865": {
+      "title": "Reaction-Programmed Supramolecular Polymerization Through Dynamic β-Ketoenamine Exchange",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1136/oemed-2026-epicohabstracts.175": {
+      "title": "O177 Healthy worker survivor bias by sex in a cohort of radiation workers",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.58830/ozgur.pub1796": {
+      "title": "Tarla Bitkileri Yetiştirme ve Islahında Güncel Araştırmalar",
+      "online": [
+        2026,
+        12,
+        27
+      ]
+    },
+    "10.1136/oemed-2026-epicohabstracts.314": {
+      "title": "P62 Prevalence of sickness presenteeism and its strong association with reduced work ability among teachers in São Paulo: a cross-sectional study",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1136/oemed-2026-epicohabstracts.292": {
+      "title": "P40 Incident Parkinson’s disease in a retrospective cohort of Ontario nuclear power plant workers exposed to ionizing radiation",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.65759/33dsfh73": {
+      "title": "Adverse Drug Reaction Reporting by Hospital Pharmacy Staff: A Systematic Review of Knowledge, Attitudes, Reporting Rates, and Barriers to Reporting Involving Pharmacists and Assistant Pharmacists",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.9767/bcrec.20772": {
+      "title": "Recent Development in the Synthesis of 1,2,3-Triazole Derivatives Using Nanocatalysts",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1093/jb/mvag112": {
+      "title": "Recent Advances in Non-Coding RNA Research in the Cardiovascular Field",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.12688/f1000research.177989.2": {
+      "title": "CHARACTERIZATION OF THE EFFECTS OF OZONATION ON AVOCADO OIL AND HIGH OLEIC ACID PALM OIL, SUBJECTED TO DIFFERENT REACTION TIMES.",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.55088/ijesg.2092627": {
+      "title": "Design and Field Characterization of a Detuned Reactive Power Compensation Retrofit in a Hospital",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.63108/ijlsi.7153": {
+      "title": "Digital Privacy Violations and the Right to Compensation: An Emerging Field of Civil Liability",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.9767/bcrec.20737": {
+      "title": "Membrane-Assisted Cell Retention for Intensified Continuous Bioethanol Production",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1136/oemed-2026-epicohabstracts.93": {
+      "title": "O96 Personal measurements of occupational heat and solar ultraviolet (UV) radiation in Spain and France",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.9767/bcrec.20754": {
+      "title": "Hydrothermal Synthesis of Fe-doped Bi₂O₃ Nanoparticles for Rapid Photocatalytic Degradation of Methylene Blue",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.9767/bcrec.20797": {
+      "title": "Assessing the Potential of Heterogeneous Basic Catalysts for the Production of Biodiesel from Vegetable Oil Extracts",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.52939/ijg.v22i12(a).5344": {
+      "title": "UAV-Based Multispectral Vegetation Indices for Estimating Rice Biomass and Grain Yield under Irrigated Smallholder Field Conditions in Thailand",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.52363/2524-0226-2026-44-19": {
+      "title": "Improving integrated emergency monitoring systems in the field of civil protection",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1136/oemed-2026-epicohabstracts.122": {
+      "title": "O125 Risk of death from brain tumors and external exposure to ionizing radiation in healthcare professionals: dose-risk analyses",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.18196/jai.v28i3.32066": {
+      "title": "COSO-Based internal control in a financial inclusion startup: Fraud risks at the digital–field interface",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1029/2026jd047538": {
+      "title": "Evolution of Thunderstorm Charge Structure Revealed by Particle Composition and Near‐Surface Electric Field",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.58830/ozgur.pub1796.c7921": {
+      "title": "Autophagy, Seed Priming, and Stress Memory Dynamics in Legumes: Implications for Cultivation and Breeding",
+      "online": [
+        2026,
+        12,
+        27
+      ]
+    },
+    "10.9767/bcrec.20781": {
+      "title": "Synthesis and Characterization of Indonesian Natural Zeolite as a Potential Support Material for n-Hexane Isomerization Catalyst",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.58830/ozgur.pub1796.c7918": {
+      "title": "Safflower (Carthamus tinctorius L.): Species in Türkiye, Origin, Oil and Petal Chemistry, and Medicinal Potential",
+      "online": [
+        2026,
+        12,
+        27
+      ]
+    },
+    "10.1021/acsomega.6c10982": {
+      "title": "Insights into the\nProperties of a Sodium Oxychloride\nSolid-State Electrolyte Produced in a Microwave Radiation Environment",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.4103/tdj.tdj_147_26": {
+      "title": "Ductal epithelial dysplasia in oral squamous cell carcinoma: a case report highlighting field cancerization and prognostic significance",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.9767/bcrec.20758": {
+      "title": "Influence of Calcination Temperature on Fe-Biomass Carbon Catalysts for Levofloxacin Fenton Degradation",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.9767/bcrec.20790": {
+      "title": "Photoelectrocatalysis on TiO2 Derived from Titanium Acetylacetonate: Effect of Decomposition Temperature",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.9767/bcrec.20804": {
+      "title": "Microwave-Assisted Synthesis of Bismuth Silicate (Bi2SiO5) from Natural Tunisian Sand for Efficient Solar Photocatalytic Degradation of Rhodamine B",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1029/2026gl124592": {
+      "title": "Estimation of Downwelling Surface Longwave Radiation Under Overlapping Cloud Conditions From Satellite Radiometric Observations",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.58830/ozgur.pub1796.c7917": {
+      "title": "Medicinally and Commercially Important Chamomile Taxa: Taxonomic Diversity, Genetic Resources, Cultivation, Chemical Variation, and Breeding Perspectives",
+      "online": [
+        2026,
+        12,
+        27
+      ]
+    },
+    "10.9767/bcrec.20780": {
+      "title": "Deoxygenation of Palm Oil into Hydrocarbon-Rich Fuels over Date Seeds Supported a Bimetallic Ni-Ru Catalyst",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.9767/bcrec.20778": {
+      "title": "Potential Conversion of Chicken Bone Waste into Fe2O3-Functionalized Hydroxyapatite Photocatalyst",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/adma.75979": {
+      "title": "Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/pc.72028": {
+      "title": "Enhanced Thermal Conductivity of Polyamide 6/High‐Density Polyethylene/Graphene Nanoplatelet Composites at Low Filler Loading via Reactive Blending",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1021/jacs.6c20046": {
+      "title": "Oxygen Stacking-Dependent\nThermal Stability in High-Energy-Density\nLayered Cathodes",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1093/mnras/stag2330": {
+      "title": "Shock trapping and inertial escape: dust-particle clustering in compressible turbulence",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/jsee.70000": {
+      "title": "A Practical Framework for Photovoltaic Tilt Optimization in High‐Altitude Regions Using Corrected Irradiance Data: A Case Study in Arequipa",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/smll.77286": {
+      "title": "A Quinone Redox Mediator Enables Dispersed Li\n                    <sub>2</sub>\n                    CO\n                    <sub>3</sub>\n                    Deposition for High‐Capacity Li‐CO\n                    <sub>2</sub>\n                    Batteries",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.32628/cseit2612677": {
+      "title": "Daily Activity Recognition and Fall Detection from Wearable Inertial Signals Using a Bidirectional LSTM with Multi-Head Temporal Attention",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.51298/vmj.v568i2.19465": {
+      "title": "LONG-TERM OUTCOME OF PRIMARY PLATE FIXATION  IN THE TREATMENT OF HIGH-ENERGY OPEN FRACTURES  OF THE UPPER EXTREMITY:  A RETROSPECTIVE COMPARATIVE STUDY",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.52939/ijg.v22i12(a).5341": {
+      "title": "Population Density and Economic Index Variation in Northern Jordan: Spatial Diagnostics and Geographical Validation with Machine Learning",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.51244/ijrsi.2026.1312000226": {
+      "title": "Bayesian Swing-Period Fusion and Spectral Filtering for Uncertainty-Controlled Offshore Dynamic Gyrocompass Calibration",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/aesr.70316": {
+      "title": "Issue Information",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.51477/mejs.2027825": {
+      "title": "MULTI-CLASS DETECTION OF POWER TRANSMISSION LINE COMPONENTS VIA DATASET FUSION: A YOLOv11-BASED APPROACH",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.32450/aacd.1944133": {
+      "title": "Quo Vadis Green Europe? Renewable Energy Expansion and Energy Poverty in an Asymmetric Union",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1021/acs.jpcc.6c06744": {
+      "title": "Exciton Dynamics\nas a Function of Temperature and\nDefect Density in sp3-Functionalized Single-Walled\nCarbon Nanotubes",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.35630/2026/16/iss.6.4": {
+      "title": "GLP-1 RECEPTOR AGONISTS AND SKELETAL HEALTH: EFFECTS ON BONE MINERAL DENSITY, MUSCLE MASS AND OSTEOPOROSIS RISK – NARRATIVE REVIEW",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.36566/ijhsrd/vol8.iss2/422": {
+      "title": "Spatial Mapping of Aedes aegypti Larval Density as a Vector of Dengue Hemorrhagic Fever in Puuwatu District, Kendari City",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/aesr.70313": {
+      "title": "Battery Model Fidelity in Solar‐Plus‐Storage Dispatch and Lifecycle Valuation",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/est2.70614": {
+      "title": "Experimental and Numerical Investigation of a Phase Change Material‐Based Water Cooling System: Charging–Discharging Cycle Analysis for Enhanced Water Conservation",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/jsee.70009": {
+      "title": "Techno‐Economic Comparison of Bifacial Photovoltaic With Single‐ and Dual‐Axis Tracking Under Temperate Mid‐Latitude Conditions",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/jsee.70006": {
+      "title": "Longitudinal Reliability and Thermo‐Electrical Performance of Multi‐Thermoelectric Generator Hybrid Photovoltaic Systems: The Impact of Interface Degradation",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.65801/pcp.3652": {
+      "title": "Pharmacological Prescribing Patterns at Discharge in a High-Security Forensic Psychiatric Unit: Antipsychotic Polypharmacy, High-Dose Prescribing, and Clinical Correlates",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/pat.70835": {
+      "title": "Charge Density Controls Enoxaparin Release From Cationic Nanocellulose Polyelectrolyte Complexes",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.58496/bjai/2026/026": {
+      "title": "Gaze Timing and Physiology in Set-Wise Product-Choice Decoding: A Participant-Independent Comparison of Fusion Strategies Using Eye Tracking, Galvanic Skin Response and Heart Rate",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1080/23789689.2026.2780980": {
+      "title": "Climate-integrated energy modeling and life cycle assessment of retrofitted U.S. primary schools as energy-resilient community hubs",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/jsee.70001": {
+      "title": "Numerical Thermal Analysis of Volumetric Solar Absorbers With Kelvin Structure",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/1545-5017.70970": {
+      "title": "Keratin‐Positive Giant Cell‐Rich Tumor Harboring an\n                    <i>HMGA2::NCOR2</i>\n                    Fusion in an Infant: Rapid Local Progression Despite Imatinib Therapy",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.47772/ijriss.2026.101200242": {
+      "title": "High Engagement, High Effort: Unpacking the Technology Acceptance and Time-Cost of Padlet in Collaborative Academic Writing",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1177/20503121261502068": {
+      "title": "CardioSync-Reg: A dynamic fusion framework for mitigating spatiotemporal misregistration in cardiac PET/MR imaging",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1080/14786451.2026.2765862": {
+      "title": "Leakage-aware day-ahead global horizontal irradiance forecasting with stacked ensembles: evidence from Pakistani cities",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1093/plphys/kiag953": {
+      "title": "From Bulk to Single-Cell: A Retrospective on the High-Resolution Revolution in Plant Sciences",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.34257/gjsfri159924": {
+      "title": "Energy Transition by Sprinting in a Treadmill?",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1177/15533506261521834": {
+      "title": "Energy Devices in Abdominal Surgery: From Tissue Division to Tissue Remodeling",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1080/15567036.2026.2784266": {
+      "title": "Sealing performance analysis of an adaptive spring-loaded sector plate for rotary air preheaters",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.52650/ee854j84": {
+      "title": "Malaysia’s Sustainability Puzzle: Interlinking Economic, Environmental and Energy Dimensions",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.36948/ijfmr.2026.v08i06.95054": {
+      "title": "Cost Structure, Cost Intensity and Profitability of Listed Indian Textile Companies (with Energy Efficiency Initiatives)",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1080/15567036.2026.2782694": {
+      "title": "Carbon emission monitoring model for ceramic enterprises based on the “Electricity-Production-Carbon” coupling mechanism: A case study in China",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.55088/ijesg.2080879": {
+      "title": "Reliability-Driven Design of a Locally Built 2 kW Solar Generator with IoT Monitoring",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1136/oemed-2026-epicohabstracts.38": {
+      "title": "O39 High level of computer vision syndrome and its associated factors among university supporting staff",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.51967/tanesa.v27i2.3962": {
+      "title": "Association between Nutritional Intake, Serum Vitamin D Levels, and Stunting among High School Students in Denpasar, Indonesia",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1103/m6pd-fjw4": {
+      "title": "Observation of correlations beyond the single-particle picture in fermionic counting statistics",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1103/8zf6-g69q": {
+      "title": "Universal scaling of breakup time of cohesive particle pairs in dense granular flow",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1021/jacs.6c17087": {
+      "title": "Functional Decoupling\nof Kinetic and Selectivity Responses\nin Metal-Free Photocatalytic Nitroarene Reduction",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1136/oemed-2026-epicohabstracts.193": {
+      "title": "O195 Cumulative occupational particle exposure and chronic kidney disease in the UK Biobank",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.54287/gujsa.2019200": {
+      "title": "Spectral Generalization of Multi-Output Regressors for Inverse Particle Characterization from Optical Scattering Descriptors",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/alds.70006": {
+      "title": "A Spatially Resolved Single‐Particle Model for Li Battery Cells at High C‐Rate",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.9767/jcerp.20711": {
+      "title": "Kinetic Modeling and Reactor Optimization of n-Butane Oxidative Dehydrogenation to Butadiene with Temperature-Dependent Kinetics in a Heterogeneous Catalytic System",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.9767/bcrec.20730": {
+      "title": "Synthesis and Characterization of Zeolite–Chitosan Composite from North Toraja Montmorillonite Mineral: Kinetic and Isotherm Study for Cu2+ Metal Ion Adsorption",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.32628/ijsrst2613663": {
+      "title": "Kinetic and Mechanistic Studies of p-Anisyl Alcohol Oxidation by Potassium Permanganate in Acidic Medium",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.53347/rid-252169": {
+      "title": "Sickle cell disease with bilateral humeral head osteonecrosis",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.4252/wjsc.128682": {
+      "title": "Mesenchymal stem cell-derived extracellular vesicles in cancer therapy: Molecular signaling, metabolic reprogramming and cell death mechanisms",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.5731/pdajpst.2026-000043.1": {
+      "title": "Evaluating Particle Loss in Sampling Tubes: Experimental Evidence within EU GMP Annex 1 and ISO/TR 14644-21 Contexts",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1093/plphys/kiag930": {
+      "title": "Current Matters in Guard Cell Membrane Transport and Stomatal Engineering",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1111/cpr.70314": {
+      "title": "<scp>HSPA2</scp>\n                    Ubiquitination by\n                    <scp>IFN</scp>\n                    ‐γ/\n                    <scp>AKT</scp>\n                    /\n                    <scp>mTOR</scp>\n                    Signalling Suppresses Hair Follicle Cell Proliferation in Alopecia Areata",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.32515/2414-3820.2026.57.397-402": {
+      "title": "Обґрунтування довжини струнного решета для орієнтації часток за рахунок різного тертя струн",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1093/ajrcmb/aanag135": {
+      "title": "Targeting TGFβ in pulmonary fibrosis: The Complex Role of LTBP2",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.66960/jof.3093-8899.68": {
+      "title": "Загрязнение нефтепродуктов: источники, баланс, гранулометрический состав частиц и их влияние на надёжность двигателей и гидравлических систем",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/aic.70808": {
+      "title": "Reaction‐controlled kinetic sieving in pore‐wetted membrane contactors: An activation criterion and predictive efficiency phase diagram",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1093/brain/awag461": {
+      "title": "Revisiting IL2 for multiple sclerosis: from peripheral regulatory T cell expansion to CNS-targeted therapy",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.17762/jidmis.v2.7564": {
+      "title": "Transcranial Doppler Screening for Stroke Risk in Children with Sickle Cell Disease",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.58830/ozgur.pub1784.c7863": {
+      "title": "Orman Yangınına Maruz Kalmış Karaçam (Pinus nigra) Kabuğunun Epoksi Kompozitlerde Dolgu Maddesi Olarak Değerlendirilmesi: Yanma ve Partikül Boyutunun Mekanik Özelliklere Etkisi",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.17762/jidmis.v2.7562": {
+      "title": "Nursing Care for Children with Sickle Cell Disease: Pain Assessment, Crisis Management, and Family Education—A Narrative Review",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1093/neuonc/noag307": {
+      "title": "Corrigendum to: Efficacy and safety of aumolertinib/icotinib combination therapy for naive\n                    <i>EGFR</i>\n                    -mutant non–small-cell lung cancer patients with brain metastases: A phase I/II study",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.4252/wjsc.129856": {
+      "title": "Stem cell-derived organoids for precision and regenerative medicine: From predictive models to clinical products",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.4252/wjsc.129974": {
+      "title": "Stem cell-derived islet β-cells: Regulation of identity stability and the road to clinical translation",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/1545-5017.70979": {
+      "title": "Pediatric\n                    <i>LMNA::NTRK1</i>\n                    ‐Rearranged Spindle Cell Neoplasms Mimicking Vascular Anomalies",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/fuce.70196": {
+      "title": "Fuel Cell Degradation‐Aware Co‐Optimization of Sizing and Energy Management in Off‐Grid Battery–Hydrogen Microgrids",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.36566/ijhsrd/vol8.iss2/388": {
+      "title": "Description of Red Cell Distribution Width (RDW) Values in Patients with Anemia Caused by Chronic Tuberculosis Infection at Batang Regional Hospital",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.4252/wjsc.125983": {
+      "title": "Mesenchymal stromal cell and extracellular vesicle products for knee osteoarthritis: Clinical protocols, evidence, and translational standards",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.4252/wjsc.128323": {
+      "title": "Intravenous mesenchymal stromal cell therapy for acute respiratory distress syndrome: A meta-analysis of randomized controlled trials",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.68104/ijasit.v1.i4.78": {
+      "title": "Machine Learning and Deep Learning Approaches for Avian Sex Identification and Sex Reversal Detection to Mitigate Male Chick Culling",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.36948/ijfmr.2026.v08i06.94916": {
+      "title": "AI-Based Wind Power Prediction Using Machine Learning",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.52939/ijg.v22i12(a).5339": {
+      "title": "Comparing Sensor Configuration and Machine Learning Algorithms for Interpretable Sugarcane Mapping in Lower Northern Thailand",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.51477/mejs.2084350": {
+      "title": "HEALTH INDEX PREDICTION FOR UNDERGROUND CABLES FROM INSPECTION RECORDS USING MACHINE LEARNING",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.51967/tanesa.v27i2.3968": {
+      "title": "Hybrid K-means and C4.5 Classification Machine Learning Model for Identifying School Dropout Risk Patterns",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.51967/tanesa.v27i2.3966": {
+      "title": "A Machine Learning Approach to Classifying Government Employee Performance Using K-Means Clustering and the C4.5 Algorithm",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.51967/tanesa.v27i2.3950": {
+      "title": "Identification of Acute Respiratory Tract Infection Diseases Using Machine Learning Based on K-Means and Naive Bayes Methods",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.36948/ijfmr.2026.v08i06.95010": {
+      "title": "Artificial Intelligence Based Battery Management Systems for Electric Vehicles: State Estimation, Machine Learning, Thermal Management and safety",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.51967/tanesa.v27i2.3967": {
+      "title": "Machine Learning-Based Analysis for Daily Product Sales Prediction in a Retail Store Using K-Means and Backpropagation",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.52939/ijg.v22i12(a).5336": {
+      "title": "Spatiotemporal Land Use Land Cover Changes on Ko Sichang Island, Thailand, Using Sentinel-2 Imagery and Machine Learning Classifiers in Google Earth Engine",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.47257/bilgeturk.1896220": {
+      "title": "Load Monitoring, Performance Prediction and Injury Forecasting in Football Players Using Machine Learning Models – Review",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1080/10408347.2026.2780077": {
+      "title": "Application of Vibrational Spectroscopy and Machine Learning in Diagnostics of Rheumatic Disorders",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.66972/iscis31202747": {
+      "title": "A Systematic Literature Review of the Anomaly Detection Techniques based on Machine Learning Algorithms Used in Leafy Vegetables: Techniques, Applications, and Research Gaps",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.59122/eijet1032": {
+      "title": "Comprhensive comparison of Machine &amp; Deep Learning models performance for different rainfall data size prediction:The Case of Upper Wabishebelle River Sub-Basin,Ethiopia.",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.84066/ijarv3i82026360": {
+      "title": "AN ENSEMBLE MACHINE LEARNING APPROACH FOR IMPROVING PREDICTION ACCURACY THROUGH ADVANCED STATISTICAL SAMPLING TECHNIQUES",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.54287/gujsa.2015598": {
+      "title": "Dynamic State-Space Modeling and Interpretable Machine Learning for Symptom Trajectory Reconstruction under Sparse Observations",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1177/00405175261515991": {
+      "title": "Yarn color-difference classification model based on kernel extreme learning machine optimized by improved snow ablation optimizer",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.84066/ijarv3i82026363": {
+      "title": "REMOTE SENSING AND MACHINE LEARNING FOR EARLY DETECTION OF CROP STRESS, PEST OUTBREAKS, AND YIELD LOSSES IN PAKISTAN'S AGRICULTURAL SYSTEMS",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1177/15330338261521147": {
+      "title": "Machine Learning With Radiomics and Dosiomics for Personalized Prediction of Thoracic Radiotherapy Toxicity",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.59122/eijet1193": {
+      "title": "A &lt;b&gt;Deep Learning-Based Machine Translation for Yemsa-Amharic: A New Parallel Corpus and Baseline Models&lt;/b&gt;",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.54287/gujsa.2023130": {
+      "title": "A Real-World Feasibility Study of a Low-Cost IoT Perlite Greenhouse for Ginseng: Limits of Machine-Learning Decision Support",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.4330/wjc.127484": {
+      "title": "Machine learning for angiographically defined coronary stenosis using routine clinical data: A multicenter retrospective diagnostic prediction model study",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/cssc.71329": {
+      "title": "Machine Learning for CO\n                    <sub>2</sub>\n                    Capture in Ionic Liquids: Generalization, Interpretability, and Screening",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/smll.77273": {
+      "title": "Deep Learning‐Enabled Smart Controller Based on Triboelectric Nanogenerators for Portable Human‐Machine Interfaces",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1080/1573062x.2026.2777720": {
+      "title": "Modelling individual residential water uses using machine learning algorithms",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1136/bmjopen-2026-119373": {
+      "title": "Development and validation of a machine learning prediction model for cost-related medication non-adherence in Canada: a cross-sectional analysis of national survey data",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1080/19439962.2026.2777410": {
+      "title": "Scenario heterogeneity and factor interaction effects in rider injury severity at unsignalized intersections: A latent class and explainable machine learning approach",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1177/13505076261505859": {
+      "title": "Managers’ learning later-career: Hanging on, moving on or letting go?",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1111/bdi.70260": {
+      "title": "Predicting Bipolar I Disorder With Machine Learning: Integrating Prefrontal Cortex Haemodynamic Activity, Emotion Elicited Executive Function Performance, and Trait Urgency and Impulsivity in a Neuropsychological Experimental Model",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/viw2.70237": {
+      "title": "Interpretable machine learning‐based identification of prevalent kidney abnormalities in adults with hypertension using routine demographic, metabolic and inflammatory indicators",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.46367/jas.v10i2.3205": {
+      "title": "A  The Use of Interactive Accounting Cycle Learning Media to Improve Student Learning Motivation",
+      "online": [
+        2026,
+        12,
+        27
+      ]
+    },
+    "10.25304/rlt.v34.4068": {
+      "title": "From content generation to classroom conversation: orchestrating ChatGPT and NotebookLM in university teaching",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.52650/jnkaek64": {
+      "title": "From Governance Learning to Boardroom Decisions: Developing Higher-Order Thinking Through Case-Based Learning",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.55681/sentri.v5i12.7601": {
+      "title": "In-App Gamification in Digital Learning",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.66854/aij.2026.e4278": {
+      "title": "สุนทรียศาสตร์: การจัดการเรียนรู้กลุ่มสาระการเรียนรู้ศิลปะเพื่อการพัฒนาศักยภาพด้านสุนทรียภาพของผู้เรียนระดับการศึกษาขั้นพื้นฐาน",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1021/acsanm.6c04471": {
+      "title": "Ultrasmall Fluorescent Core−Shell Silica Nanoparticles for Therapeutic Metal Ion Delivery",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/smll.77464": {
+      "title": "Reconstructing Ion Transport Topology in Thick Graphite Electrodes via Ionic Percolation Bridging",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1145/3875648": {
+      "title": "SpikeFI: A Fault Injection Framework for Spiking Neural Networks",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/cpz1.70540": {
+      "title": "Mineralized Tissue Epoxy Resin Embedding Procedures for Multiscale Electron Microscopy Characterization",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/eqe.70356": {
+      "title": "Seismic Performance of Precast Concrete Beam‐Column Joints Connected With Novel Self‐Centering Rotational Wedge–Shaped Friction Dampers",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.18231/j.ijce.20577.1797826860": {
+      "title": "Cone-beam computed tomography–detected spectrum of dental anomalies in a hospital-based cohort from the purvanchal region of Uttar Pradesh, India: A cross-sectional study",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/eng2.71238": {
+      "title": "A Novel Approach to Energy Management Systems for Electric Vehicles: Integration of Lithium‐Ion Batteries and Supercapacitors",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1111/sapm.70366": {
+      "title": "A Thermodynamically Consistent Phase Field Model for Passive Uphill Ion Transport Across Moving Selective Interfaces",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1145/3875652": {
+      "title": "Hardware-Rooted PUF Fingerprinting for Device-Level  Traceability in Knowledge Distillation",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/cssc.71347": {
+      "title": "A Bipolar Porphyrin Cathode Enabled by Ethynyl and Bithiophene Functionalization for Durable Alkali‐Ion Batteries",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1080/10426507.2026.2776417": {
+      "title": "A phosphotungstic acid ion pair as a sensing material in designing a carbon paste-based potentiometric sensor for rapid determination of noscapine",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1145/3874841": {
+      "title": "PGRL-TDP: Prior-Guided Reinforcement Learning with Adaptive Net Weighting for Timing-Driven Global Placement",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.4103/tdj.tdj_53_25": {
+      "title": "Scanning electron microscopic study of the effect of tea tree oil irrigation on smear layer during root canal therapy of primary teeth using different preparation techniques",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/smll.77277": {
+      "title": "Electron Delocalization at the 2D Limit of Electrides",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/smll.77293": {
+      "title": "Operando Fiber‐Optic Decoding of Multiscale Chemo‐Mechanical Evolution in Layered H\n                    <sub>2</sub>\n                    V\n                    <sub>3</sub>\n                    O\n                    <sub>8</sub>\n                    Cathodes for Aqueous Zinc‐Ion Batteries",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1021/jacs.6c19084": {
+      "title": "Heterocore-Modulated\nPtCo Intermetallics with Enhanced\nInterfacial Electron Transfer for Efficient and Ultrastable Methanol\nElectrooxidation",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1021/jacs.6c23255": {
+      "title": "Near-Unity CO\n                    <b>2</b>\n                    -to-CO\nElectrocatalysis through Enhanced π-Electron Delocalization\nfor Precision Immunomodulation of Inflammation",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.32515/2414-3820.2026.57.403-409": {
+      "title": "Обґрунтування комфорту корів у стійлах за прив’язним способом утримання для промислового виробництва молока",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.54975/isubuzfd.2041432": {
+      "title": "Optimization of Nursery Tree Production in Mastic Tree",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.51967/tanesa.v27i2.4031": {
+      "title": "Production of Aromatherapy Candles Based on Used Cooking Oil through Variations of Stearin and Rosemary Essential Oil",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.53913/aduveterinary.2042954": {
+      "title": "Macroanatomical and morphometric characteristics of the cranium in BALB/c, C57BL/6, and CD-1 laboratory mice",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1080/17450101.2026.2782561": {
+      "title": "Symbolic boundarying: female massage workers’ mobilities and the relational production of erotic space in China’s footbath parlours (zudao dian)",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.37859/jst.v13i2.13277": {
+      "title": "Flexible Production Operator Assignment Using Competency Matrices and Multi-Skilling: An Integrative Literature Review",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.34135/actaludologica.2026-9-2.86-103": {
+      "title": "Working Conditions and Mental Health among Professionals with Disabilities in Brazilian Digital Game Production",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.51967/tanesa.v27i2.4014": {
+      "title": "Dynamics and Projection of the Rice Production–Demand Balance in Bantaeng Regency to 2045: Forecasting, Scenario, and Sensitivity Approaches",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.54287/gujsa.2027749": {
+      "title": "Data-Driven Multi-Objective Robust Optimization for Aerospace Production Scheduling Under Demand Uncertainty",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.9767/jcerp.20707": {
+      "title": "Production and Characterization of Polyurethane-Based Artificial Leather Using Release Paper Technology",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1177/21582440261520448": {
+      "title": "Risk Preference and Green Fertilizer Adoption in Coffee Production in Vietnam",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.37859/jst.v13i2.13003": {
+      "title": "Exergy and Exergoeconomic Analysis of Cooling Tower and Auxiliary Pump Modifications in a Single Flash Geothermal Cycle for Integrated Hydrogen Production System",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.33714/masteb.2021617": {
+      "title": "Seafood exports and industrial production in Türkiye: Evidence from Fourier-based models and asymmetric causality",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.33422/shconf.v3i1.2275": {
+      "title": "Artificial Intelligence and the Reconfiguration of Academic Identity Economies",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.52403/ijrr.20261134": {
+      "title": "Determinants of Regional Economic Growth: The Role of Population Dynamics, Poverty, and Rice Production in Gorontalo, 2018–2025",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1111/ggr.70090": {
+      "title": "Lead Isotope Ratios of\n                    <scp>CCRMP</scp>\n                    Sulfide Reference Materials (\n                    <scp>CPB</scp>\n                    ‐2,\n                    <scp>MP</scp>\n                    ‐1b,\n                    <scp>CCU</scp>\n                    ‐1e,\n                    <scp>CZN</scp>\n                    ‐4) by\n                    <scp>MC</scp>\n                    ‐\n                    <scp>ICP</scp>\n                    ‐\n                    <scp>MS</scp>\n                    and\n                    <scp>ICP</scp>\n                    ‐\n                    <scp>QMS</scp>\n                    : Method Validation and Comparison of Measurement Results with and without Matrix Separation",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.51967/tanesa.v27i2.3899": {
+      "title": "Pond-Level Production and Input-Use Performance of Whiteleg Shrimp (Litopenaeus vannamei) Farming at PT Pulau Mas Khatulistiwa, Paloh Sub-District, Indonesia",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1021/acs.oprd.6c00327": {
+      "title": "Practical One-Pot\nSynthesis in a Single Solvent for\nChloroprocaine Hydrochloride Large-Scale Production",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.56879/ijbm.v5i4.237": {
+      "title": "Industry 4.0, strategic human resource management and production performance: Predictive evidence from primary-survey firm-year data",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.21608/avmj.2026.511305.2219": {
+      "title": "Efficacy of Recombinant Protein Production (H11) In Diagnosis of Sheep Haemonchosis by ELISA And Their Cross Reactivity with Other Helminthes.",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.21608/jpp.2026.559333.1637": {
+      "title": "Effect of soil addition with organic fertilizers and foliar application with anti-stress substances on potato growth, yield and tubers quality",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.32515/2414-3820.2026.57.287-296": {
+      "title": "Simulation and Optimization of Separator Parameters for Difficult-to-Separate Agricultural Materials",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.32515/2414-3820.2026.57.344-350": {
+      "title": "Зниження пульсації подачі гранульованих добрив шнековими дозаторами сівалок локального внесення",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.62268/add.2072383": {
+      "title": "Scientific Production, Online Attention and Public Search Demand in Orthodontics: A Three-Layer Infodemiological Analysis, 2014-2025",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.32515/2414-3820.2026.57.336-343": {
+      "title": "Експериментальні дослідження ефективності електростатичного очищення дизельного палива для сільськогосподарської техніки",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.32515/2414-3820.2026.57.382-396": {
+      "title": "Results of Laboratory Investigations of the Vibratory Feeder of a Seed Mixture Impurity Analyzer",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.32515/2414-3820.2026.57.276-286": {
+      "title": "Сепарація насіння агрокультур у пульсуючому повітряному потоці",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1021/acssynbio.6c00388": {
+      "title": "5′-UTR Spacer Randomization and Translational Coupling Enable Tunable Protein Production in\n                    <i>Cupriavidus necator</i>",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1021/acssynbio.6c00534": {
+      "title": "Evolutionary Construction of a T7 Expression System for Efficient Protein Production in\n                    <i>Vibrio</i>\n                    sp. dhg",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1021/acssynbio.6c00702": {
+      "title": "High-Level Production of Vanillin from Ferulic Acid in\n                    <i>Escherichia coli</i>\n                    via Metabolic Engineering Coupled with In Situ Resin Adsorption",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.9767/jcerp.20705": {
+      "title": "Energy Optimization of Methanol Production using CO₂ from Natural Gas Sweetening via Reactor Heat Recovery, Compressor Integration, and Cooling Water Reuse",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.32515/2414-3820.2026.57.266-275": {
+      "title": "Оцінка впливу матеріалу сопла на знос і якість розпилення води в системах зволоження",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1177/13548565261519031": {
+      "title": "Designing diversity: Creativity, constraints, and gender- and sexually diverse character production in the Québec video game industry",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.9767/bcrec.20764": {
+      "title": "Optimization of Biodiesel Production from Waste Cooking Oil over a Magnetic Fe–Zr Nanocatalyst",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.32515/2414-3820.2026.57.351-357": {
+      "title": "Аналіз скидання насінини із присмоктувального отвору диска пневмомеханічного висівного апарата",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.32515/2414-3820.2026.57.425-436": {
+      "title": "Структура попиту на запасні частини до сільськогосподарської техніки за вузлами та частотою продажів",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.32515/2414-3820.2026.57.437-447": {
+      "title": "Теоретичне обґрунтування можливості застосування 3D-друку для виготовлення пластин ротаційного вакуумного насоса доїльної установки",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.51477/mejs.2071529": {
+      "title": "SEASONAL AND CONDITIONAL COVERAGE OF CONFORMAL PREDICTION INTERVALS FOR GRIDDED DAILY SOLAR IRRADIATION IN FIVE TURKISH CITIES",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.12998/wjcc.127695": {
+      "title": "Hypopharyngeal bony foreign body in a patient with prior re-irradiation for nasopharyngeal carcinoma: A case report",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1136/bmjopen-2026-126068": {
+      "title": "Towards integrated diagnostics for paediatric rare diseases: the Luxembourg Integrated Care Pathway for Rare Diagnostics (L-ICP4Rare-Dx) multi-phase study protocol",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1177/15330338261522266": {
+      "title": "Early PSMA-PET Molecular Response and Oncologic Outcomes in Node-positive Prostate Cancer Treated with Definitive Radiotherapy",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1111/all.70596": {
+      "title": "Molecular Allergy Diagnostics in Clinical Practice: Implementation, Limitations and Opportunities—An\n                    <scp>EAACI</scp>\n                    Task Force Report",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.84066/jsssv4i82026172": {
+      "title": "THE IRAN NUCLEAR DEAL (JCPOA): A COMPARATIVE ANALYSIS OF NEOREALISM AND NEOLIBERAL INSTITUTIONALISM",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1136/oemed-2026-epicohabstracts.118": {
+      "title": "O121 Global projections of thyroid cancer burden associated with residential proximity to nuclear power plants, 2020–2050",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1136/oemed-2026-epicohabstracts.123": {
+      "title": "O126 Comparative study of algorithm-derived cancer incidence in permanent nuclear workers with that of a general population sample",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1136/oemed-2026-epicohabstracts.119": {
+      "title": "O122 Study protocol for a nationwide cohort study of residents living near nuclear facilities in Korea",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1093/mnras/stag2496": {
+      "title": "GATOS: Beyond the S-lines - New JWST H2 O-line Excitation Diagnostics are consistent with X-ray Heating in the Active Galaxy NGC 3227",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1021/acs.jafc.6c09522": {
+      "title": "Stress-Responsive\nm6A Reader BplCPSF30-L\nMediates Nuclear Phase Separation and Is Associated with Hormone Signaling\nin a Woody Perennial",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.17762/jidmis.v2.7577": {
+      "title": "Patient Shielding Compliance in Saudi Radiography: A Systematic Review",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.53898/josse2026657": {
+      "title": "EFBA-MLP for Student-Performance Prediction: A Target-Leakage and Reproducibility Audit&lt;b&gt;&lt;/b&gt;",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1177/08850666261516824": {
+      "title": "Transfusion Thresholds and Target Hemoglobin Levels After Aneurysmal Subarachnoid Hemorrhage: A State-of-the-Art Review Comparing Restrictive and Liberal Strategies",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.21009/ijlecr.v12i2.74074": {
+      "title": "Conceptual Metaphor and Argumentation in Vietnamese Political and Social Commentary: An Exploratory Analysis of Source–Target Mappings and Argumentative Functions",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/mgea.70123": {
+      "title": "Toward Reliable and Interpretable GNNs for Real‐World Materials Problems",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1177/00219983261521270": {
+      "title": "Vacuum-controlled porogen retention during curing of needled fiber-reinforced phenolic aerogel composites: Microstructure and property evolution",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/adma.76255": {
+      "title": "Programming Living Microrobots: Synthetic Gene Circuits and Modular Assembly for Intelligent Biomedical Microsystems",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.61336/cmejgm/2026-12-95": {
+      "title": "Current Trends and Clinical Preferences in the Selection of Dental Impression Materials Among General Dentists and Prosthodontists: A Cross-Sectional Descriptive Study",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1080/07370652.2026.2783509": {
+      "title": "Experimental investigation of the combustion characteristics of strontium–lithium salt violet luminescent agents and molecular dynamics simulations of their mechanical properties and microstructural mechanisms",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1093/tse/tdag052": {
+      "title": "Corrosion behavior of structural materials in ammonia-based marine fuel systems",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.52363/2524-0226-2026-44-17": {
+      "title": "Electrocalorimetric examination of charred materials",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1155/amse/5735710": {
+      "title": "Optical Properties of Ag Nanoparticle Array–Au–SiO\n                    <sub>2</sub>\n                    Structure in Visible Region",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.65074/arsf1a72": {
+      "title": "أدوات ومواد التجميل فى العراق القديم",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.84066/ijarv3i8i2026372": {
+      "title": "ADVANCED MATERIALS AND NANOCOMPOSITES FOR ENERGY STORAGE AND STRUCTURAL APPLICATIONS",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.52363/2524-0226-2026-44-6": {
+      "title": "Modified protective coatings for reducing the thermal signature of textile materials",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1021/acsanm.6c05158": {
+      "title": "Nanostructured Hybrid Materials Made of Redox Molecules and Metal Nanoparticles for Neuromorphic Applications",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.4103/tdj.tdj_12_26": {
+      "title": "Marginal adaptation and push-out bond strength of different root-end filling materials",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.58220/jba.v19i2.161": {
+      "title": "Integrating Anti-Bullying Values into ELT Materials: Promoting Awareness and Positive Attitudes toward Language Proficiency Differences among EFL Learners",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1021/acsaom.6c00683": {
+      "title": "Volatile Organic Compound Detection Using Volume Holographic Gratings in a Photopolymerizable Glass",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.61934/cajm.2026.11.7854": {
+      "title": "EFFECTIVENESS OF PERMANENT MOLAR FISSURE SEALING IN CHILDREN: MATERIALS, INTEGRITY OF SEALANTS, ROLE OF OPTICAL MAGNIFICATION, AND QUALITY ASSESSMENT CRITERIA",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.47390/ydif-y2026v2i24/n03": {
+      "title": "OLIY TA’LIM TIZIMIDA ZAMONAVIY KOMPOZIT MATERIALLARNI O‘QITISHNING SAMARALI METODLARIDAN FOYDALANISH",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.21603/2074-9414-2026-4-2667": {
+      "title": "Plant Metabolites and Secondary Raw Materials for Functional Foods",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.62161/revvisual.v16i1s.9398": {
+      "title": "TOXICOLOGY VERSUS ALLERGY IN DENTAL MATERIALS",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.62710/42246f89": {
+      "title": "THE USE OF ECO-FRIENDLY TEACHING MATERIALS (LOOSE PARTS ) TO ENHANCE THE CREATIVITY OF EARLY CHILDHOOD CHILDREN AT TK TRATE MAS SURATMAJAN VILLAGE MAOSPATI",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.21608/dusj.2026.528888.1335": {
+      "title": "Effect of Gastric Juice on Surface Roughness, Microhardness and Flexural Strength of Provisional Restoration Materials Constructed by Different Techniques (In vitro Study)",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1080/00958972.2026.2782600": {
+      "title": "Alkynyl-functionalized Ni(II) and Zn(II) schiff base complexes as luminescent, nonlinear optical, and nanoparticle precursor materials",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1021/acsapm.6c05392": {
+      "title": "Shear-Stiffening\nand Self-Healing PDBS–PUU\nDual-Network Elastomers with Tunable Viscoelasticity via Dynamic Covalent\nSynergy",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.54117/jafts.v3i2.232": {
+      "title": "Effects of Storage Duration and Packaging Materials on Selected Stability-Related Physical Properties of Freeze-Dried and Spray-Dried Formulated Fruit Powders",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.65794/jamt.8.2.124-129": {
+      "title": "Microwave-assisted choline chloride–formic acid pretreatment of rubber bark: compositional shifts and response-surface evaluation of simultaneous saccharification and fermentation",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1111/eos.70190": {
+      "title": "Choosing the right thread: Suture materials in oral surgery and periodontal surgery ‐ A narrative review, procedure‐specific evidence map and the THREAD decision framework",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/marc.70508": {
+      "title": "Photoinduced Reversible Transitions in Azobenzene Materials: From Molecular Design to Advanced Applications",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1021/acsaom.6c00704": {
+      "title": "14Effect of Filler Content of ZnS:Cu/EP Composite Coating on Its Electroluminescence Properties",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.66960/jof.3093-8899.66": {
+      "title": "O‘zbekistonning mahalliy uzumlaridan olingan vinomateriallarda bijg‘ish jarayonini optimallashtirish",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1021/acsaenm.6c01098": {
+      "title": "From Marine Pollutant to Filtration Material: Upcycling Discarded PA6 Fishing Nets into Microfiltration Membranes for Microplastic Removal",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1136/oemed-2026-epicohabstracts.101": {
+      "title": "O104 Occupational exposure to critical raw materials is associated with altered expression of circulating non-coding RNA in waste recycling workers",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.18231/j.ijce.17619.1797066856": {
+      "title": "Comparative evaluation of fracture resistance of teeth with simulated external cervical resorption restored with different biomimetic materials with and without bioactive glass nanoparticles – An in vitro study",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.30574/wjarr.2026.32.3.3043": {
+      "title": "EFFECT OF STORAGE DURATION AND PACKAGING MATERIALS ON THE PROXIMATE, CAROTENE CONTENT, SENSORY AND MICROBIAL QUALITIES OF FLUIDIZED BED DRIED TOMATO",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1177/03093247261514119": {
+      "title": "Contact ratio and meshing performance analysis of spiral bevel gears considering contact path angle design",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/jomd.70034": {
+      "title": "Deployment‐Space Evaluation and Deployment Demonstration of a Plane‐Symmetric 6R Deployable Polygon Mechanism",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1002/cae.70311": {
+      "title": "Reverse Engineering Design Analysis as a Tool to Teach Advanced Machine Design in the Mechanical Engineering Curriculum",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.18502/ehj.v12i2.23579": {
+      "title": "Inclusive Design and Ergonomics for Healthy Aging: Rethinking Age-Friendly Environments",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.30574/wjarr.2026.32.3.3182": {
+      "title": "MINING THE HISTORICAL RECORD FOR DESIGN-PHASE RISK: A SYSTEMATIC LITERATURE REVIEW OF DATA-DRIVEN, BIG-DATA AND TIME-SERIES EVIDENCE IN PRODUCT DESIGN RISK ASSESSMENT",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.32515/2414-3820.2026.57.410-417": {
+      "title": "Характер розподілу ґрунтових агрегатів за глибиною як чинник проєктування ґрунтообробних машин",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1093/bioinformatics/btag972": {
+      "title": "Relation-Aware Graph–Hypergraph Networks for Antibody Sequence–Structure Co-Design",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1021/acs.langmuir.6c05974": {
+      "title": "Engineering\nExcited-State Proton Transfer through\nRational Molecular Design for Highly Selective Ratiometric Boric Acid\nRecognition",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1080/15397734.2026.2780765": {
+      "title": "A contact mechanics-based method for sealing performance assessment of socket joints in ductile iron pipelines under combined tension and bending",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1177/15245004261520460": {
+      "title": "Human-Centered Design for Upstream Social Marketing in Cross-Sector Collaborations",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.64169/dje.320": {
+      "title": "Separating Task Demand from Support in a Follow-on Python Course: A Conceptual Design for Image Processing Education",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.55681/jige.v7i4.7642": {
+      "title": "Redesain User Interface dan User Experience Website Akademik Menggunakan Pendekatan Design Thinking Berbasis Figma",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.51584/ijrias.2026.11120148": {
+      "title": "A Comprehensive Synthetic Mixed-Pulse Generator Design for Radar Pulse Deinterleaving",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.67541/jdc2614": {
+      "title": "&lt;b&gt;Generative Design of Dynamic Brand Visual Identification System Based on Deep Reinforcement Learning&lt;/b&gt;",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.47772/ijriss.2026.101200632": {
+      "title": "Teaching Emotive Typography in Graphic Design Education: A Conceptual Framework",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1093/jcde/qwag121": {
+      "title": "Effects of passage configuration in test blanket module shield on refilling and draining processes",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.61513/tead.1952415": {
+      "title": "Consumer Trust and Willingness to Pay for Food Safety Certifications: Evidence from a Multi-Certification Design in Aydın, Türkiye",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.61934/cajm.2026.11.7837": {
+      "title": "ABUTMENT DESIGN, IMPLANT-ABUTMENT CONNECTION AND OCCLUSAL LOAD AS DETERMINANTS OF THE CHOICE OF IMPLANT-SUPPORTED FIXED PROSTHESES",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.65322/j.srd.06202026.235": {
+      "title": "Sabzavotchilik seyalkalarining konstruktiv xususiyatlari va ularning tahlili",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.37859/jst.v13i2.13223": {
+      "title": "Design and Simulation of an Arduino-Based System for Detecting Speed Discrepancies between Escalator Handrails and Steps",
+      "online": [
+        2026,
+        12,
+        26
+      ]
+    },
+    "10.1038/s41566-026-02057-0": {
+      "title": "Demonstration of a laser-driven nano-size Gamma Flash",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1103/qtd1-nvhc": {
+      "title": "Gabor plasma lens for enhanced focusing control of laser-driven proton beams",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1088/2631-7990/aed267": {
+      "title": "AI-driven laser functionalization of PEEK implants for wireless and passive biomechanical sensing",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1103/dkkp-rdhv": {
+      "title": "Simultaneous PW-scale laser driven MeV x-ray and neutron beam characterization for dual probing capability",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1134/s1063776126602703": {
+      "title": "A Reduced Two-Dimensional Particle-in-Cell Model for Laser-Driven Electron Acceleration in Underdense Hydrogen Plasma",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1088/1674-1056/aed335": {
+      "title": "Ultra-fast X-ray Dynamics Experimental Station: A Femtosecond-Laser-Driven Multidimensional Diagnosis Platform for Materials Science",
+      "online": [
+        2026,
+        12,
+        25
+      ]
+    },
+    "10.18848/2470-9247/cgp/a171": {
+      "title": "From Story-Driven to Character-Driven",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1142/s0217979227500512": {
+      "title": "From Physics-Informed Machine Learning to Residual Learning: Enhanced Data-Driven Modeling of AlGaN based Deep Ultraviolet Laser Diode",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.3390/coatings16121497": {
+      "title": "Study on Patterned Wettable Surfaces Fabricated by Ultraviolet Laser and Their Performance in Pre-Wetting-Driven Directional Droplet Transport",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.3390/photonics0004710536": {
+      "title": "Flexible Calibration Method of Rotary Laser Scanning Measurement System and Laser Tracker",
+      "online": [
+        2026,
+        12,
+        25
+      ]
+    },
+    "10.36948/ijfmr.2026.v08i06.93056": {
+      "title": "AI-Driven Cloud Cost Optimization",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1002/aorn.70211": {
+      "title": "Guideline First Look: Laser Safety",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1103/9ttv-3nyx": {
+      "title": "Two-body dissociation of doubly and triply ionized\n                    <i>cis</i>\n                    - and\n                    <i>trans</i>\n                    -1,2-dichloroethylene upon C=C bond rupture driven by femtosecond laser pulses",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1103/63nr-kw84": {
+      "title": "Inertia-driven nonlinear spin pumping effect",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1080/00086495.2026.2740899": {
+      "title": "Driven by the Art of Noticing",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1002/alz71971_013179": {
+      "title": "Applied validity and community‐driven measurement",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.3897/biss.10.228350": {
+      "title": "HerbAudit: Validating AI-Driven Herbarium Transcriptions",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1071/wf26190": {
+      "title": "Integrating knowledge-driven and data-driven modelling to understand wildfire susceptibility in complex Himalayan mountain landscapes",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1021/acs.langmuir.6c06074": {
+      "title": "Solute Dispersion\nin Combined Activity-Driven and\nPressure-Driven Flows in a Porous-Walled Capillary Tube",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.47852/bonviewjopr620210192": {
+      "title": "Multiphoton Resonance Scattering of Laser Pulses",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1103/5d5j-r1st": {
+      "title": "Spatiotemporal structures of parametrically driven nonlinear lattices",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1186/s13321-026-01366-4": {
+      "title": "Ontology-driven data integration for flow batteries",
+      "online": [
+        2026,
+        12,
+        19
+      ]
+    },
+    "10.1002/jegt.70129": {
+      "title": "Toroidal Propeller Design via Sensitivity‐Driven Methodology",
+      "online": [
+        2026,
+        12,
+        25
+      ]
+    },
+    "10.1080/19420862.2026.2779556": {
+      "title": "Fc engineering in the era of data-driven analysis: historical pitfalls, current trends and motifs, and computationally driven discovery",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1360/csb-2026-1533": {
+      "title": "Ultrafast laser-induced fabrication of structural colors",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1364/ol.618336": {
+      "title": "Continuously self-sweeping mode-locked fiber laser",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.29194/njes.29040700": {
+      "title": "Laser-Produced Silicon Nanoparticles for Photothermal Modeling",
+      "online": [
+        2026,
+        12,
+        20
+      ]
+    },
+    "10.1038/s41594-026-01952-y": {
+      "title": "Translation-driven temporal control for intertwined protein assembly",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1002/slct.75570": {
+      "title": "Microstructure‐Driven Dye Separation by Hierarchical Hydromagnesite Microspheres",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.36948/ijfmr.2026.v08i06.94862": {
+      "title": "AI-Driven Admission Management and Faculty Tracking System",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1002/lno.70599": {
+      "title": "Storm‐driven disproportionate methane pulses from urban estuaries",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.24846/v35i4y202606": {
+      "title": "L-Moment‑Driven Clustering for Agro-Climatic Regionalization",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1103/24x4-x93g": {
+      "title": "Collective variables for homophily driven network rewiring dynamics",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.47678/cjhe.v56i4.191397": {
+      "title": "A Critical Response to LLM-Driven Thematic Analysis",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.36266/jodhr/214": {
+      "title": "Laser-Assisted Periodontal Therapy: What Are the Benefits?",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1103/mqln-plqv": {
+      "title": "Photoacoustic model for laser-induced desorption of nanoparticles",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1364/ol.619271": {
+      "title": "Nanoscale plasma mapping via laser wave turning measurement",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.3390/photonics13121211": {
+      "title": "Efficiently Focusing a Laser Beam Beyond an Opaque Obstacle",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1088/1361-6439/aec88b": {
+      "title": "Direct laser-written polymer MEMS resonators with integrated transducers",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1002/lpor.72230": {
+      "title": "Issue Information: Laser &amp; Photon. Rev. 20(24)/2026",
+      "online": [
+        2026,
+        12,
+        20
+      ]
+    },
+    "10.1134/s2635167626604134": {
+      "title": "Laser Processing and Nanofabrication in Perovskite Photonics and Optoelectronics",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1364/ol.613266": {
+      "title": "Freezing laser keyhole dynamics through stroboscopic inline coherent imaging",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1177/02670844261517017": {
+      "title": "Pulsed laser-directed energy deposition: Parameter effects and deposition quality in Laser-directed energy deposition of Stellite-6 and Stellite-6/WC-12Co",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.26891/jik.v20i2.2026.229-239": {
+      "title": "Terapi Laser dalam Rejuvenasi Vagina: Tinjauan Mekanisme, Efektivitas, dan Keamanan",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1103/78bn-rj6r": {
+      "title": "Excimer lasers as drivers of many-stage laser-plasma accelerators",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1103/ywc9-t4kk": {
+      "title": "Density effects in precision laser spectroscopy of exotic helium atoms",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1142/s0218625x26501696": {
+      "title": "Laser Surface Modification of Magnesium Alloy for Orthopaedic Bio-Implants",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1103/x67n-t3cy": {
+      "title": "Signatures of ultralight dark matter in space-based laser interferometers",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.3390/app0004735023": {
+      "title": "Evaluation of Stem Localization Performance for Vision-Guided Laser Weeding",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1093/ced/llag513": {
+      "title": "CO2 laser debulking of Dystrophic Calcinosis Cutis in Pseudoxanthoma Elasticum",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1364/josaa.618735": {
+      "title": "Thermal blooming of 2 µm laser beams over kilometer ranges",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1364/ol.624482": {
+      "title": "Quantitative recording of transverse laser cooling with atom lithography gratings",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1002/open.70371": {
+      "title": "Pulsed Laser Deposition of Bandgap‐Tunable CdTe Thin Film Photocatalysts",
+      "online": [
+        2026,
+        12,
+        19
+      ]
+    },
+    "10.1088/1361-6595/aecd20": {
+      "title": "Laser produced plasma in atmospheric helium above a water surface",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.3390/s0004773481": {
+      "title": "Applications of Optical Sensing and Laser Spectroscopy in Gas Detection",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1002/smll.77347": {
+      "title": "Laser‐Enabled Film Deposition and Transfer for Versatile Latent Fingerprint Visualization",
+      "online": [
+        2026,
+        12,
+        19
+      ]
+    },
+    "10.1364/prj.615821": {
+      "title": "30.2  W fiber gas laser beyond 4  \n                    <b>μ</b>\n                    m",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.62225/2583049x.2026.6.6.7384": {
+      "title": "Kinetic Modelling of Laser - Plasma Interaction in Spin-Polarized Quantum Plasmas",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1088/1612-202x/aecf31": {
+      "title": "Ultraviolet-laser-induced release of silicon cuboids from a water interface",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.3390/physics0004647461": {
+      "title": "Bulk Motor Oil Analysis by Double-Pulse Laser-Induced Breakdown Spectroscopy",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1097/mao.0000000000005028": {
+      "title": "Blue Laser Excision of a Middle Ear Adenomatous Neuroendocrine Tumor (MEANT)",
+      "online": [
+        2026,
+        12,
+        25
+      ]
+    },
+    "10.1021/acs.jpcb.6c05790": {
+      "title": "Temperature-Dependent\nLaser Damage Thresholds in O-PTIR\nSpectroscopy of Tristearin",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1134/s106377612660282x": {
+      "title": "Plasma Confinement Dynamics, Energetics, and Thermodynamic Evolution: Spectroscopic Diagnostics of Laser-produced Copper Plasma in an Inert Gas",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1134/s1063780x26602191": {
+      "title": "Laser Resistance of ITER Divertor Thomson Scattering Windows under Continuous Deposition of Plasma Erosion Products",
+      "online": [
+        2026,
+        12,
+        20
+      ]
+    },
+    "10.1088/1361-6501/aecfa4": {
+      "title": "Physics-guided virtual detector for EUV transmission metrology with a compact Xe laser-produced plasma EUV source",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1063/5.0353467": {
+      "title": "High-transformer-ratio plasma-based afterburner for extending X-ray free-electron laser photon energies to ≳50 keV",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.3390/jcs0004756026": {
+      "title": "Fabrication of Boride-Reinforced Ti-13Nb-13Zr Biomedical Metal-Matrix Composites by Spark Plasma Sintering and Selective Laser Melting",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1063/5.0344801": {
+      "title": "An integrated bubble-detector array system with a high-throughput, AI-assisted workflow for neutron diagnostics in laser-plasma experiments",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1063/5.0358305": {
+      "title": "Freestream velocimetry in an inductively coupled plasma (ICP) wind tunnel using femtosecond laser electronic excitation tagging (FLEET) and electrostatic probe",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1088/1361-6595/aec8ab": {
+      "title": "Microsecond-pulsed dual-frequency plasma jet for stable and controllable plasma–surface interactions",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.61359/11.2206-2656": {
+      "title": "Managed Plasma Environment Framework: A Structured and Falsifiable Theoretical Architecture for Understanding Plasma Behaviour in Microgravity",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1186/s12014-026-09668-3": {
+      "title": "Paired plasma and EV-enriched plasma proteomics reveal nonredundant sepsis-associated host-response signatures in critical illness",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.21468/scipostphys.21.6.165": {
+      "title": "Hall viscosity in the quark-gluon plasma",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1364/josab.620345": {
+      "title": "Characterizing longitudinal electric fields in plasma waveguides",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1103/yp1k-gjh9": {
+      "title": "Quasistatic modeling of ultrarelativistic beam-plasma instabilities",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1002/ctpp.70195": {
+      "title": "Issue Information: Contrib. Plasma Phys. 01/2027",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1111/aji.70373": {
+      "title": "Gestational Patterns of the Plasma Inflammatory Proteome",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.15199/48.2026.12.6": {
+      "title": "Effect of heat-pipe discharge electrode immersion length on plasma formation in cathodic regime of plasma-driven solution electrolysis",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1186/s12873-026-01905-0": {
+      "title": "Plasma for fluid resuscitation in major burns: a 5‑year retrospective observational cohort study from a plasma‑first center",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.31281/7yfqz595": {
+      "title": "Review: Avinit Plasma-Assisted Technologies for the Deposition of Multicomponent Functional Hard Coatings and Plasma Modification of Metal Surfaces",
+      "online": [
+        2026,
+        12,
+        19
+      ]
+    },
+    "10.1128/aac.01375-26": {
+      "title": "Aligning whole blood microsampling with plasma cefepime targets",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1134/s2079057026600187": {
+      "title": "Changes of Plasma Biomarkers in the Rat Aging",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1002/alz71970_010157": {
+      "title": "Clinical Utility of Plasma Biomarkers of Alzheimer’s Disease",
+      "online": [
+        2026,
+        12,
+        19
+      ]
+    },
+    "10.9734/jeai/2026/v48i124721": {
+      "title": "Genetic Variability Studies for Yield and Yield Attributes in Sesame",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1038/s41598-026-84907-z": {
+      "title": "Correction: Diversity-enhanced neutron microscopy",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1134/s1063780x26601975": {
+      "title": "Vertical Neutron Camera for Measurement of ITER Neutron Source Profile and Fusion Power Density",
+      "online": [
+        2026,
+        12,
+        20
+      ]
+    },
+    "10.1038/s44264-026-00215-z": {
+      "title": "Maize–soybean yield asymmetry increases with yield level across the US Corn Belt",
+      "online": [
+        2026,
+        12,
+        20
+      ]
+    },
+    "10.1103/cptw-2w6y": {
+      "title": "Surface neutron flow in multinucleon transfer reactions",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.3847/1538-4357/aec012": {
+      "title": "X-Ray Polarization in Magnetized Neutron Stars",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.29050/harranziraat.1941487": {
+      "title": "Effects of different shading conditions on yield and yield components of two pea cultivars",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.9734/jeai/2026/v48i124710": {
+      "title": "Genetic Variability among Selected Early Maturing Quality Protein Maize Hybrids for Yield and Yield Components",
+      "online": [
+        2026,
+        12,
+        19
+      ]
+    },
+    "10.1364/optica.624355": {
+      "title": "Pendellösung length-scale neutron and X-ray interferometry",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.9734/jsrr/2026/v32i124827": {
+      "title": "Correlation and Path Coefficient Analysis for Yield and Yield Contributing Traits in Cucumber (Cucumis sativus L.)",
+      "online": [
+        2026,
+        12,
+        19
+      ]
+    },
+    "10.9734/jabb/2026/v29i124828": {
+      "title": "Yield and Yield-Related Traits in Isabgol (Plantago ovata Forssk.): A Multi-Location Line × Tester Evaluation",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1080/23311932.2026.2772657": {
+      "title": "Role of hydrophilic polymer in enhancing maize yield and yield components under climate variability in Iran",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1080/00295639.2026.2776982": {
+      "title": "Characterization of Thermal Neutron Scattering of Calcium Hydride Considering Its Phase Transformation by Neutron Imaging, and Identification of Required TSL Data",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1080/10420150.2026.2766487": {
+      "title": "Analytic solutions of the 1D, monoenergetic neutron diffusion equation",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.3847/1538-4357/aeb549": {
+      "title": "The Kick Velocities of Neutron Stars in Binary Systems",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1134/s1063780x26601963": {
+      "title": "Divertor Neutron Flux Monitor for ITER Fusion Power Measurement",
+      "online": [
+        2026,
+        12,
+        20
+      ]
+    },
+    "10.3390/jrfm0004760326": {
+      "title": "Croatian Sovereign Yield Convergence Around Euro Adoption",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1007/s44279-026-00856-1": {
+      "title": "Correlation and path coefficient analysis for yield and yield related traits in common bean (Phaseolus vulgaris L.) genotypes",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.31015/jaefs.2026.4.15": {
+      "title": "Inheritance pattern and combining ability of yield and yield components in cotton (Gossypium hirsutum L.) under drought stress conditions",
+      "online": [
+        2026,
+        12,
+        25
+      ]
+    },
+    "10.3390/particles0004767882": {
+      "title": "Simulation and Design of a Long 3He Neutron Detector Array",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.3390/molecules0004760427": {
+      "title": "Perspectives on Neutron Macromolecular Crystallography and Scattering in Structural Biology",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.3847/psj/aebc7a": {
+      "title": "The Neutron Spectrometer System (NSS) on Astrobotic’s Peregrine Mission-1",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1360/sspma-2026-0406": {
+      "title": "Heterogeneous acceleration of MOC neutron transport in arbitrary CSG geometries",
+      "online": [
+        2026,
+        12,
+        25
+      ]
+    },
+    "10.3390/agronomy16242571": {
+      "title": "Yield Potential Versus Yield Stability: Contrasting Responses of a Hybrid and a Local Tomato Genotype to Field Soil Salinity–Sodicity",
+      "online": [
+        2026,
+        12,
+        20
+      ]
+    },
+    "10.3390/hydrogen7040222": {
+      "title": "Hydrogen Yield and CaO Loading in Steam Gasification of Virgin PET Pellets: A Secondary Analysis of the High-Yield Plateau",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.18615/anadolu.1926062": {
+      "title": "Evaluation of Solid and Liquid Vermicompost Applied with Chemical Fertilizer in Wheat Production in Terms of Yield and Yield Components",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1088/1674-1137/aed33c": {
+      "title": "Where can Gauss--Bonnet scalarization begin in neutron and quark stars?",
+      "online": [
+        2026,
+        12,
+        25
+      ]
+    },
+    "10.1103/b7bv-9tmd": {
+      "title": "Symmetry-enforced extinctions in inelastic neutron scattering from molecular spin clusters",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.3389/fimmu.2026.2001720": {
+      "title": "Boron neutron capture therapy as an immune-preserving partner for immunotherapy",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1088/1674-4527/aed30a": {
+      "title": "Numerical Benchmarks for Magnetic Quadrupoles and Crustal Interfaces in Neutron Stars",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1103/lqkl-hj4s": {
+      "title": "Quasiequilibrium sequence analysis for black hole-neutron star gravitational wave events",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1515/dx-2026-0076": {
+      "title": "The diagnostic information gradient: test design and diagnostic yield",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1093/ehjci/jeag377": {
+      "title": "Tricuspid E-Wave Thresholds: Clinical Yield and Reporting Consistency",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.3847/1538-4357/aec943": {
+      "title": "Galactic Outflows Regulate\n                    <i>r</i>\n                    -process Enrichment from Neutron Star Mergers",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1103/7tkj-bcjn": {
+      "title": "Inferring neutron-star properties from postmerger gravitational-wave spectra with neural networks",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1360/sspma-2026-0467": {
+      "title": "Massively Parallel Implementation and Optimization of a Structure-preserving Particle-in-Cell Algorithm on the Deep Computing Unit (DCU)",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1007/s44577-026-00002-w": {
+      "title": "Inaugural editorial forDiscover Particle Physics",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1142/s0217751x26420030": {
+      "title": "Quantum correlations in particle physics",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1134/s1063780x26601458": {
+      "title": "The ITER Neutral Particle Analyzer—a Combined System for Particle Diagnostics of Fusion Plasma",
+      "online": [
+        2026,
+        12,
+        20
+      ]
+    },
+    "10.9753/icce.v39.sediment.26": {
+      "title": "PARTICLE PICKUP IN WAVE-SWASH INTERACTIONS",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1142/s0218271827420016": {
+      "title": "Particle mixings in Gaussian white noise background",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.29017/scog.v49i4.2189": {
+      "title": "Sensitivity Analysis of Particle Size, Particle Concentration, and Fluid Viscosity on The Sand Bedding Phenomenon Using OLGA Simulation",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1063/5.0347685": {
+      "title": "Monte Carlo modeling of the Voyager low energy charged particle (LECP)–low energy magnetospheric particle analyzer (LEMPA) instrument response",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1103/gsf4-3xs5": {
+      "title": "Zero mode decoupling of spatial derivative particle detectors",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1038/s42003-026-11540-x": {
+      "title": "A particle-mediated mechanism for sagittal otolith vateritisation",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1021/acs.nanolett.6c05437": {
+      "title": "Boosting Single-Particle\nThermometry Stability through\nExcitation-Wavelength Optimization",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1088/1361-6420/aed2d6": {
+      "title": "Ensemble Kalman Inversion as an inertial interacting particle system",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1186/s12903-026-10802-8": {
+      "title": "Effect of alumina particle size in airborne-particle abrasion on the dimensional deviation of titanium implant scan bodies: an in vitro study",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.9753/icce.v39.currents.3": {
+      "title": "PARTICLE IMAGE VELOCIMETRY MEASUREMENTS OF WAVE BREAKING IN THE NEARSHORE",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.21660/2026.148.5522": {
+      "title": "INFLUENCE OF PARTICLE FINENESS ON ASTM-BASED POFA REPLACEMENT THRESHOLD",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1080/00295639.2026.2774578": {
+      "title": "Quantifying Effects of TRISO Particle Positioning on Pebble Bed Systems",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.26599/phys.2022.9320403": {
+      "title": "THE HIERARCHY PROBLEM OF THE STANDARD MODEL OF PARTICLE PHYSICS",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1122/8.0001313": {
+      "title": "Recoverable deformation limits particle string formation in large-amplitude oscillatory shear",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.5269/bspm.84640": {
+      "title": "Sustainable Inventory Framework Under Hybrid Carbon Policy Using Particle Swarm Optimization",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1088/1402-4896/aeb8c6": {
+      "title": "Quantum diffusion for a quantum particle with a correlated Gaussian noise",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1557/s43580-026-01869-0": {
+      "title": "Authentication beyond permanence: Particle-based timed physical keys—a snapshot review",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.3390/ijms0004770238": {
+      "title": "Concentration-Regulated Gelatin Microspheres: Particle Formation, Molecular Organization, and Release Behavior",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1002/advs.79244": {
+      "title": "Particle Protein Corona‐Enabled Deep Salivary Proteomics for Nasopharyngeal Carcinoma Diagnosis",
+      "online": [
+        2026,
+        12,
+        20
+      ]
+    },
+    "10.31891/2079-1372-2026-122-4-90-99": {
+      "title": "Particle indentation of Ni-P coatings on aluminium gas meter rotors",
+      "online": [
+        2026,
+        12,
+        20
+      ]
+    },
+    "10.1002/lno.70590": {
+      "title": "Heterotrophic dinoflagellate grazing alters particle concentration and size distribution under fluid shear",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.3847/1538-4357/aeaf55": {
+      "title": "Multiwavelength Polarization Degree Dependence of Mrk 421 for Different Particle Energy Distributions",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.9753/icce.v39.papers.26": {
+      "title": "CFD-DEM MODELING OF PARTICLE DEPOSITION AND CRITICAL VELOCITY IN SLURRY PIPELINES",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1088/1361-6560/aecc8f": {
+      "title": "Classification of magnetic particle imaging scanners: requirements, challenges and strategies towards harmonization",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1111/jfpe.70949": {
+      "title": "Drying of Encapsulated Food Bioactives: Engineering Particle Architecture, Function, and Scale‐Up",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.25587/2782-6627-2026-4-39-46": {
+      "title": "The Tuvan particle eves as a marker of an indirect speech act",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1007/jhep12(2026)243": {
+      "title": "Non-Abelian particle-loop, fracton, and planon condensation in cage-net models",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1186/s12302-026-01611-5": {
+      "title": "Crossing the buoyancy threshold: particle-specific changes in vertical transport during biofouling",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1103/vbv4-s1p8": {
+      "title": "Strong-field photoelectron cutoff law for atom-nanoparticle gap metrology",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1103/qkkx-sczf": {
+      "title": "Spin-flip modification of radiation pressure in relativistic strong-field ionization",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1103/y4k6-186b": {
+      "title": "Semiclassical strong-field Herman-Kluk propagator method for high-harmonic generation",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1103/73tr-tf82": {
+      "title": "Quantum optical impurity models in interacting waveguide QED",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1088/1674-1056/aed333": {
+      "title": "Probing and Manipulating Quantum Materials with Strong-field Terahertz and Mid-infrared Radiation",
+      "online": [
+        2026,
+        12,
+        25
+      ]
+    },
+    "10.1103/x65z-ss6x": {
+      "title": "Probing the strong equivalence principle through the external field effect: How do two masses fall?",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1088/1674-1056/aed338": {
+      "title": "Continuous and Discrete Phase Responses of THz Emission and Rydberg Excitation in Two-Color Strong-Field Ionization",
+      "online": [
+        2026,
+        12,
+        25
+      ]
+    },
+    "10.1103/fjlc-z7cn": {
+      "title": "Strong cosmic censorship for a charged scalar field in magnetically charged Reissner–Nordström–de Sitter black holes",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1142/s0219887827500708": {
+      "title": "Strong-field signatures of torsion–matter coupling: Shadows, radiation and accretion in f(T,𝒯 ) black holes",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1103/56qw-4lx3": {
+      "title": "Semiclassical approximation for strong-field ionization: Quantum orbits for laser and Coulomb fields and sub-barrier motion",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1103/6vfq-8tgx": {
+      "title": "Effective Hamiltonians in cavity and waveguide QED from transition-operator diagrammatic perturbation theory",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1103/7cnx-2krc": {
+      "title": "Scaling law for optimal excitation storage and superradiant release in waveguide QED systems",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1088/1572-9494/aec09b": {
+      "title": "Engineering atomic superradiance scaling in cavity QED system with collective and individual emission channels",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1088/1612-202x/aecc17": {
+      "title": "Fast electrons and high energy photons produced in strong-field ionization of atoms as diagnostics of multi-petawatt laser beams",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.5324/njsts.v14i2.6861": {
+      "title": "Negotiating strong and weak sustainability",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.5324/njsts.v14i2.6592": {
+      "title": "Reimagining academic meetings through strong sustainability",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1364/oe.604974": {
+      "title": "Dissecting the superradiant phase transition in the anisotropic Rabi model: pattern competition and cavity-QED simulation",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1088/793520261027144059": {
+      "title": "Strong lensing tomography: double and pseudo multi-source plane strong gravitational lensing to constrain dark energy",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.58649/0fr84317": {
+      "title": "On Uniform Analogues of Strong τ-paracompactness",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.36828/newvistas.468": {
+      "title": "Interview: Dan Graham talking to Jeremy Strong",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1017/mor.2026.10145": {
+      "title": "Crafting a Strong Introduction: Clarity and Coherence",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1142/s1793557126501664": {
+      "title": "Automorphisms of Strong Semilattices of Left Groups",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1038/s41415-026-0487-9": {
+      "title": "Do dental restorations need to be this strong?",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.46586/tosc.akmpdk-ib02a": {
+      "title": "Cryptanalysis of the Alternating-Moduli (2,3)-Strong PRF",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1088/779920261030122607": {
+      "title": "<tt>SLSim</tt>\n                    : a strong lensing population simulation package",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.4153/s0008414x26102892": {
+      "title": "A Fast, Strong, Topologically Meaningful and Fun Knot Invariant",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1142/s0219265926500349": {
+      "title": "The 3-Restricted Edge-Connectivity of Strong Product Graphs",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1002/alz71970_005401": {
+      "title": "Area‐level Seriocomic Status and Brain Volume: Strong Heart Study",
+      "online": [
+        2026,
+        12,
+        19
+      ]
+    },
+    "10.47443/cm.2026.087": {
+      "title": "Strong Lacunary Convergence of Matrix Sequences: Products and Polynomial Invariants",
+      "online": [
+        2026,
+        12,
+        19
+      ]
+    },
+    "10.1002/nap2.70432": {
+      "title": "Anti‐Bunched Field",
+      "online": [
+        2026,
+        12,
+        25
+      ]
+    },
+    "10.1364/oe.590916": {
+      "title": "Wide field-of-view and large depth-of-field metalenses",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1051/0004-6361/202661321": {
+      "title": "Anisotropy and tracer-profile assumptions in aperture-based strong-lens dynamics",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1112/blms.70593": {
+      "title": "Multiparameter extensions of the Christ–Kiselev maximal theorem: Strong variational bounds",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.7494/opmath.202612031": {
+      "title": "Strong solutions of a class of nonlinear second order evolution equations",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.32370/ia_2026_04_1": {
+      "title": "The Langevin equation with bremsstrahlung",
+      "online": [
+        2026,
+        12,
+        20
+      ]
+    },
+    "10.3390/electronics0004776162": {
+      "title": "Separation of Bulk and Edge Leakage Currents in Guard-Ring-Free Silicon PIN Photodiodes Under 7 MeV Bremsstrahlung X-Ray Irradiation",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1002/pen.71095": {
+      "title": "Improvement of Size Accuracy and Inner‐Surface Quality of Polystyrene Shells for Inertial Confinement Fusion",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.61359/11.2206-2659": {
+      "title": "Curvature-Stabilised Fusion Reactor (CSFR): A Geometry-Based Alternative to Force-Dominated Confinement",
+      "online": [
+        2026,
+        12,
+        19
+      ]
+    },
+    "10.1088/1361-6501/aed244": {
+      "title": "Physics-constrained multirate fusion thermometry for vapor-cell internal-temperature estimation in SERF inertial sensors",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1093/iti/liag022": {
+      "title": "Non-Contact Multi-Parameter Measurement Method for Railway Turnouts Based on Line Structured Light and Inertial Fusion",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.3390/cryst16120814": {
+      "title": "Exponential Inertial Amplification in Cascaded Elastic Metamaterials",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1103/zm6f-ldtl": {
+      "title": "Multiple hysteresis widths in inertial Kuramoto model",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1088/1367-2630/aec982": {
+      "title": "Confinement-induced pumping of chiral active fluids",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1088/1361-648x/aed1c9": {
+      "title": "Thermal rectification due to phonon confinement in nanoparticles",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1103/zbzf-h93g": {
+      "title": "Density-protected states in active matter under virtual confinement",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1103/dlyc-jxpt": {
+      "title": "Circular acceleration in Minkowski spacetime: thermality versus spatial confinement",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1021/acs.macromol.6c02358": {
+      "title": "Ion-State-Dependent Confinement and Transport in Hydrogel Electrolytes",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1103/vwwq-l8wp": {
+      "title": "Role of quantum confinement in semiconductor-superconductor core-shell nanowires",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1021/acs.chemmater.6c02853": {
+      "title": "Multiscale Confinement Enables Low-Temperature Intermetallic Ordering in Mesostructured PtCu",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1103/h7bf-t3jf": {
+      "title": "Quantitative Measurement of Fluid Inertial Effects in Confined Brownian Motion",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1007/s10611-026-10337-7": {
+      "title": "Organi​zed precariousness: how violence structures everyday life in chilean confinement",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1002/aenm.72002": {
+      "title": "Confinement Engineering in Supercapacitors: From Fundamental Mechanisms to Hybrid Ion Capacitors",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.3390/s0004766134": {
+      "title": "Benchmarking Vision- and LiDAR-Based Inertial Odometry for Indoor Aerial Logistics",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1177/09217134261515605": {
+      "title": "Attractors and Inertial Manifolds for Singularly Perturbed Phase-Field Systems Revisited",
+      "online": [
+        2026,
+        12,
+        19
+      ]
+    },
+    "10.1055/a-3025-2957": {
+      "title": "Confinement Catalysis Enables Macroglycosylation at High Concentrations and Selective Dimer Formation",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1021/acscatal.6c07364": {
+      "title": "Unexpected Leveling Effect of Catalyst Dynamics on Cluster Size under Confinement",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.15222/tkea2026.2.94": {
+      "title": "Generalized model of quasi-digital capacitance conversion for inertial measurement units",
+      "online": [
+        2026,
+        12,
+        19
+      ]
+    },
+    "10.1680/jstbu.25.00078": {
+      "title": "Enhancing strength and ductility: a review of modern concrete confinement technologies",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1080/20508840.2026.2781847": {
+      "title": "Inertial statutory drift and judicialisation by default: lessons from Brazil's presidential impeachments",
+      "online": [
+        2026,
+        12,
+        19
+      ]
+    },
+    "10.3390/s26248052": {
+      "title": "Animating Sign Language: Automated Retargeting of Inertial Motion Capture to Virtual Avatars",
+      "online": [
+        2026,
+        12,
+        19
+      ]
+    },
+    "10.23952/jano.9.2027.1.08": {
+      "title": "A self-adaptive inertial algorithm for split equality problems in Hilbert spaces",
+      "online": [
+        2026,
+        12,
+        20
+      ]
+    },
+    "10.29207/resti.v10i6.8725": {
+      "title": "Lightweight Visual-Inertial Navigation and Control Architecture for Compact AUV Attitude Stabilization",
+      "online": [
+        2026,
+        12,
+        19
+      ]
+    },
+    "10.1103/9bhx-r7vc": {
+      "title": "Simplex confinement shapes stochastic relaxation across a diffusion-drift threshold on networks",
+      "online": [
+        2026,
+        12,
+        24
+      ]
+    },
+    "10.1103/vvyz-zvy1": {
+      "title": "Removing the cosmological bound on the axion scale via confinement during inflation",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1088/1361-6560/aecc8e": {
+      "title": "CT-MR deformable registration network based on spatial-frequency feature fusion and group fusion",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1142/s0219477526500690": {
+      "title": "Inertial Memory Effects in Heterogeneous Diffusion: Underdamped Langevin Dynamics with Position-Dependent Friction",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.3390/app0004716544": {
+      "title": "Inertial Sensors-Based Assessment of Human Breathing Pattern: An Updated Systematic Literature Review",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1088/1361-6382/aecbed": {
+      "title": "Measurement and suppression method for electrostatic actuation cross-coupling in space inertial sensors",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.36253/jpm-3434": {
+      "title": "Axiom Acceleration",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1080/14626268.2026.2778014": {
+      "title": "Synthetic fossils: deep time, acceleration, and scarcity",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1029/2026gl126450": {
+      "title": "On the Observability of Afterslip Acceleration Phase Following Large Earthquakes",
+      "online": [
+        2026,
+        12,
+        25
+      ]
+    },
+    "10.1155/jom/5452649": {
+      "title": "Efficient Iteration Algorithms With Acceleration Techniques for the System of GAVEs",
+      "online": [
+        2026,
+        12,
+        20
+      ]
+    },
+    "10.47134/jobm.v4i2.306": {
+      "title": "Operationalizing Public-Community Synergy: A Feasibility Prospectus for Coffee Value Chain Acceleration",
+      "online": [
+        2026,
+        12,
+        19
+      ]
+    },
+    "10.1097/psy.0000000000001560": {
+      "title": "Life-course Socioeconomic Status, Obesity Markers, and Epigenetic Aging Acceleration in Midlife",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1029/2026ja036076": {
+      "title": "A Barrier‐Lake Mechanism for Auroral Electron Acceleration Confirmed by Recent Observations",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1145/3875020": {
+      "title": "Co-Optimizing Logic and Memory Dies for Low-Carbon 3D DNN Acceleration",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1038/s44304-026-00322-4": {
+      "title": "Persistence, transition velocity and acceleration reveal dynamic compound hot-dry hazards across MENA",
+      "online": [
+        2026,
+        12,
+        20
+      ]
+    },
+    "10.3989/arbor.2026.816.3163": {
+      "title": "Temporalidades del Tecnofeudalismo: aceleración, nostalgia y letargo",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1021/acsnano.6c18190": {
+      "title": "From Stage-Wise\nAcceleration to Cross-Stage Integration\nin AI-Driven Materials Discovery",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.1142/s0218539326500634": {
+      "title": "Neural Survival Modeling for Solid-State Lighting Warranty Decisions Under Humidity-Acceleration Uncertainty",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1063/5.0362294": {
+      "title": "Kinetic memory and nonequilibrium reorganization in compressible Rayleigh–Taylor instability under acceleration reversals",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.3724/cjos.2026.068": {
+      "title": "Review on hardware acceleration of intelligent perception algorithms for light detection and ranging",
+      "online": [
+        2026,
+        12,
+        25
+      ]
+    },
+    "10.65739/archipel.v2i4.119": {
+      "title": "Transforming Modern Credit Guarantees: Balancing MSME Digital Acceleration with Claim and Subrogation Risk Mitigation",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.32782/2786-8141/2026-17-30": {
+      "title": "AI-DRIVEN ACCELERATION OF INNOVATIVE BUSINESS PROJECTS: ADAPTIVE MANAGEMENT AMID  TURBULENCE, UNCERTAINTIES AND RISKS",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.3390/drones10120941": {
+      "title": "Channel-Factorized HATRPO for Terminal-Arrival Coordination of UAV Swarms Under Tangential-Acceleration Constraints",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1051/0004-6361/202662691": {
+      "title": "Multi-tracer constraints on quasar outflows. Acceleration from the broad-line region to galactic scales",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.1098/rsos.261665": {
+      "title": "Mechanical signatures in acceleration data may reveal hidden predation effort across land, air and water",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    },
+    "10.3390/machines0004669750": {
+      "title": "Single-FPGA Deterministic Acceleration of the Follower-Side Compliant-Control Chain for Teleoperated 6-DOF Manipulators",
+      "online": [
+        2026,
+        12,
+        22
+      ]
+    },
+    "10.3390/s26248087": {
+      "title": "Sensitivity Optimization of a Mechanical Capacitive Accelerometer for Weak Atmospheric Drag Acceleration Measurements in the Thermosphere",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1186/s12963-026-00539-5": {
+      "title": "Persistent social isolation and all-cause mortality in CHARLS: evaluating follow-up KDM biological age acceleration",
+      "online": [
+        2026,
+        12,
+        21
+      ]
+    },
+    "10.1088/1741-4326/aed0cc": {
+      "title": "Large-angle Coulomb collisions: Modulation of alpha-particle preheating and burn wave acceleration in isochoric fast ignition",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.1097/brs.0000000000005915": {
+      "title": "Preoperative Proximal Adjacent Segment Instability in Lumbar Spondylolisthesis: Prevalence, Associated Factors, and Early Postoperative Acceleration of Segmental Degeneration",
+      "online": [
+        2026,
+        12,
+        18
+      ]
+    },
+    "10.3847/1538-4357/aec69f": {
+      "title": "Impact of the Initial Lorentz Factor on Kinetic Instabilities, Magnetic-field Evolution, and Particle Acceleration in Relativistic Jets",
+      "online": [
+        2026,
+        12,
+        23
+      ]
+    }
+  }
+}

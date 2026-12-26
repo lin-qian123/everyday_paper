@@ -2,11 +2,13 @@
 
 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。
 
-- 当前收录：197 篇
-- 索引更新时间：2026-12-26
+- 当前收录：199 篇
+- 索引更新时间：2026-12-27
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-27 | [Simulation and Design of a Long 3He Neutron Detector Array](../papers/10-3390-particles0004767882/README.md) | Particles 10(1), 2 (2027) | [笔记](../daily/2026-12-27/notes/wang-2026-lhena-neutron-array.md) |
+| 2026-12-27 | [Separation of Bulk and Edge Leakage Currents in Guard-Ring-Free Silicon PIN Photodiodes Under 7 MeV Bremsstrahlung X-Ray Irradiation](../papers/10-3390-electronics0004776162/README.md) | Electronics 16(1), 1 (2027) | [笔记](../daily/2026-12-27/notes/chung-2026-pin-bremsstrahlung-leakage.md) |
 | 2026-12-26 | [Anisotropy effects on neutron emission from thick targets in the 13C(α,n)16O reaction](../papers/10-26583-gns-2026-04-07/README.md) | Global Nuclear Safety / Nuclear Safety 16(4), 71–81 (2026) | [笔记](../daily/2026-12-26/notes/vlaskin-2026-carbon-alpha-neutron-anisotropy.md) |
 | 2026-12-25 | [High-transformer-ratio plasma-based afterburner for extending X-ray free-electron laser photon energies to ≳50 keV](../papers/10-1063-5-0353467/README.md) | Matter and Radiation at Extremes 12 (2027) 017607; Crossref formal record, actual fulltext arXiv v1 | [笔记](../daily/2026-12-25/notes/han-2026-high-tr-plasma-afterburner.md) |
 | 2026-12-25 | [Neutron Fluence-Dependent Photoluminescence Response of Nitrogen-Vacancy Centers in Diamond](../papers/arxiv-2612-39480/README.md) | arXiv:2612.39480v1 [cond-mat.mtrl-sci]; submitted to Materials for Quantum Technology | [笔记](../daily/2026-12-25/notes/shoen-2026-neutron-diamond-nv.md) |

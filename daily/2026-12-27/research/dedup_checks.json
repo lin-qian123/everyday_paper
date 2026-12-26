@@ -1,0 +1,34 @@
+{
+  "baseline": "db84aec9fea13b478439a7fe9591a8ed777e1d12",
+  "completed_before": 662,
+  "retry_before": 107,
+  "checks": [
+    {
+      "doi": "10.3390/particles0004767882",
+      "normalized_title": "simulation and design of a long 3he neutron detector array",
+      "closest_title": "A novel angle-independent neutron detector based on CR-39",
+      "same_identifier_title_or_source": false,
+      "scenario": "BRIF 21-counter moderated He-3 design, different from CR-39 and previously catalogued photoneutron reactions."
+    },
+    {
+      "doi": "10.3390/electronics0004776162",
+      "normalized_title": "separation of bulk and edge leakage currents in guard ring free silicon pin photodiodes under 7 mev bremsstrahlung x ray irradiation",
+      "closest_title": "Proton acceleration from tilted thin-foil targets under ultraintense laser irradiation",
+      "same_identifier_title_or_source": false,
+      "scenario": "KAERI Ta bremsstrahlung irradiation of two sizes of bare PIN diodes, distinct from prior source or material studies."
+    },
+    {
+      "doi": "10.1088/1361-6501/aecfa4",
+      "normalized_title": "physics guided virtual detector for euv transmission metrology with a compact xe laser produced plasma euv source",
+      "closest_title": "Spatially resolved extreme ultraviolet emission and opacity effects in laser-produced zinc plasmas",
+      "same_identifier_title_or_source": false,
+      "scenario": "Xe plasma virtual reference for transmission, distinct from Zn emission/opacity."
+    }
+  ],
+  "method": "Canonical primary and explicit same-work identifiers including arXiv; NFKC casefold and alphanumeric title tokens including aliases. Exclude related_arxiv_ids. Checked source URLs, hashes when available, candidate subjects and authors. No old daily Markdown match to distinctive titles or new primary DOIs. Also counted same-work arXiv identifiers in preprint_identifier, arxiv_url and arXiv source/PDF URLs. None of the three new DOIs occurs in any baseline field.",
+  "completed_identifiers_after": 723,
+  "completed_titles_including_aliases_after": 669,
+  "unchanged_historical_retry_overlap": [
+    "10.1016/j.jcp.2026.114707"
+  ]
+}

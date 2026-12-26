@@ -1,0 +1,74 @@
+{
+  "pin": {
+    "doi": "10.3390/electronics0004776162",
+    "source": {
+      "requested_url": "https://mdpi-res.com/d_attachment/electronics/electronics-16-00001/article_deploy/electronics-16-00001.pdf",
+      "final_url": "https://mdpi-res.com/d_attachment/electronics/electronics-16-00001/article_deploy/electronics-16-00001.pdf",
+      "http": 200,
+      "redirects": [],
+      "at": "2026-12-27T07:09:51.613682+08:00",
+      "mime": "application/pdf",
+      "bytes": 711588,
+      "sha256": "fb5bedbed364387f1a5e013efc7f4924d536d23015f5c753ac865b897374a160",
+      "pdf_signature": true
+    },
+    "pdf_path": "daily/2026-12-27/pdfs/pin.pdf",
+    "file": "PDF document, version 2.0",
+    "metadata_title": "Separation of Bulk and Edge Leakage Currents in Guard-Ring-Free Silicon PIN Photodiodes Under 7 MeV Bremsstrahlung X-Ray Irradiation",
+    "pdfinfo": 12,
+    "pypdf": 12,
+    "pymupdf": 12,
+    "per_page_layout_chars": [
+      4824,
+      5614,
+      4390,
+      3282,
+      5275,
+      3132,
+      3342,
+      4761,
+      3094,
+      6000,
+      4921,
+      3629
+    ],
+    "pdftotext_stderr": "",
+    "sha256": "fb5bedbed364387f1a5e013efc7f4924d536d23015f5c753ac865b897374a160",
+    "txt_sha256": "2f3f7bc64cd4ac485ecd57170adcd43d2a526d13fbf564a76bfd6c6a36b8cdd3",
+    "independent_download_hash_matches": true
+  },
+  "lhena": {
+    "doi": "10.3390/particles0004767882",
+    "source": {
+      "requested_url": "https://mdpi-res.com/d_attachment/particles/particles-10-00002/article_deploy/particles-10-00002.pdf",
+      "final_url": "https://mdpi-res.com/d_attachment/particles/particles-10-00002/article_deploy/particles-10-00002.pdf",
+      "http": 200,
+      "redirects": [],
+      "at": "2026-12-27T07:09:49.012239+08:00",
+      "mime": "application/pdf",
+      "bytes": 1019900,
+      "sha256": "36a8bb40c9d0de412b0c6a7746a66cb05d308b4bfe1ab27ca2461980d8181abb",
+      "pdf_signature": true
+    },
+    "pdf_path": "daily/2026-12-27/pdfs/lhena.pdf",
+    "file": "PDF document, version 2.0",
+    "metadata_title": "Simulation and Design of a Long ³He Neutron Detector Array",
+    "pdfinfo": 8,
+    "pypdf": 8,
+    "pymupdf": 8,
+    "per_page_layout_chars": [
+      5181,
+      5379,
+      5142,
+      3993,
+      6959,
+      5839,
+      5924,
+      3430
+    ],
+    "pdftotext_stderr": "",
+    "sha256": "36a8bb40c9d0de412b0c6a7746a66cb05d308b4bfe1ab27ca2461980d8181abb",
+    "txt_sha256": "bf446862b174a2c78ac7d86a11b6cb77db4aa1fd14ada84571c3825a64d4b3c6",
+    "independent_download_hash_matches": true
+  }
+}

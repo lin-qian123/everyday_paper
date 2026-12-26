@@ -1,0 +1,119 @@
+{
+  "scope": "Recomputed from rounded published values only. No Geant4 transport, fit, raw-sample statistics or experimental replication.",
+  "lhena": {
+    "Q_approx_keV": 765,
+    "proton_triton_approx_keV": [
+      573.75,
+      191.25
+    ],
+    "baseline_efficiency_percent": 25.2,
+    "if_relative_0_4pct_in_percentage_points": 0.1008,
+    "if_0_4_percentage_points_in_relative_percent": 1.5873015873015877,
+    "variation_definition_unresolved": true
+  },
+  "pin": {
+    "order": "D3, D10",
+    "active_area_mm2": [
+      7.95,
+      97.14
+    ],
+    "sidewall_area_mm2": [
+      3.6,
+      12
+    ],
+    "table1": [
+      {
+        "bias_V": -5,
+        "measured_delta_nA": [
+          1.26,
+          14.27
+        ],
+        "delta_per_area_nA_mm2": [
+          0.15849056603773584,
+          0.14690137945233683
+        ],
+        "relative_difference_D3_minus_D10_over_D10_percent": 7.889093096746036,
+        "bulk_edge_inversion_nA_mm2": [
+          0.14255379388448472,
+          0.03519370517176291
+        ],
+        "edge_fraction_of_increase": [
+          0.10055344334789403,
+          0.02959526713813279
+        ]
+      },
+      {
+        "bias_V": -10,
+        "measured_delta_nA": [
+          1.88,
+          21.05
+        ],
+        "delta_per_area_nA_mm2": [
+          0.23647798742138362,
+          0.21669754992793908
+        ],
+        "relative_difference_D3_minus_D10_over_D10_percent": 9.128131582485533,
+        "bulk_edge_inversion_nA_mm2": [
+          0.20927708569271428,
+          0.06006865798414483
+        ],
+        "edge_fraction_of_increase": [
+          0.1150250897568731,
+          0.03424341547789729
+        ]
+      },
+      {
+        "bias_V": -15,
+        "measured_delta_nA": [
+          2.46,
+          28.54
+        ],
+        "delta_per_area_nA_mm2": [
+          0.30943396226415093,
+          0.29380275890467367
+        ],
+        "relative_difference_D3_minus_D10_over_D10_percent": 5.320305165871142,
+        "bulk_edge_inversion_nA_mm2": [
+          0.28793884484711213,
+          0.0474683842959607
+        ],
+        "edge_fraction_of_increase": [
+          0.06946592823799128,
+          0.019958675947846127
+        ]
+      },
+      {
+        "bias_V": -20,
+        "measured_delta_nA": [
+          3.05,
+          37.95
+        ],
+        "delta_per_area_nA_mm2": [
+          0.38364779874213834,
+          0.39067325509573814
+        ],
+        "relative_difference_D3_minus_D10_over_D10_percent": -1.7982946777040487,
+        "bulk_edge_inversion_nA_mm2": [
+          0.39330879577198946,
+          -0.021334701774254606
+        ],
+        "edge_fraction_of_increase": [
+          -0.025181943077808716,
+          -0.006746150758657583
+        ]
+      }
+    ],
+    "table2_minus10V_ratio_post_over_pre_bulk_edge": [
+      6.358974358974359,
+      1.375
+    ],
+    "table2_minus10V_D3_D10_edge_fractions": [
+      0.1148936170212766,
+      0.0342042755344418
+    ],
+    "minus20V_edge_delta_95CI_nA_mm2": [
+      -0.052000000000000005,
+      0.012
+    ]
+  }
+}
