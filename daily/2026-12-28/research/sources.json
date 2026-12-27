@@ -1,0 +1,282 @@
+{
+  "li": {
+    "crossref_url": "https://api.crossref.org/works/10.32523/2616-6836-2026-157-4-147-155",
+    "crossref": {
+      "DOI": "10.32523/2616-6836-2026-157-4-147-155",
+      "title": [
+        "Method for spectroscopic control of a resonance neutron beam  using a 6Li-monitor"
+      ],
+      "container-title": [
+        "BULLETIN OF THE L.N. GUMILYOV EURASIAN NATIONAL UNIVERSITY. PHYSICS. ASTRONOMY SERIES"
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            25
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            27
+          ]
+        ],
+        "date-time": "2026-12-27T14:07:35Z",
+        "timestamp": 1798380455000
+      },
+      "volume": "157",
+      "issue": "4",
+      "page": "147-155",
+      "resource": {
+        "primary": {
+          "URL": "https://bulphysast.enu.kz/index.php/physast/article/view/586"
+        }
+      }
+    },
+    "authors": [
+      "I.A. Chuprakov",
+      "Yu.M. Gledenov",
+      "E. Sansarbayar",
+      "E.S. Korshikov"
+    ],
+    "html_source": "https://bulphysast.enu.kz/index.php/physast/article/view/586",
+    "citation": {
+      "citation_journal_title": "BULLETIN OF THE L.N. GUMILYOV EURASIAN NATIONAL UNIVERSITY. PHYSICS. ASTRONOMY SERIES",
+      "citation_title": "Method for spectroscopic control of a resonance neutron beam  using a 6Li-monitor",
+      "citation_date": "2026/12/25",
+      "citation_doi": "10.32523/2616-6836-2026-157-4-147-155",
+      "citation_pdf_url": "https://bulphysast.enu.kz/index.php/physast/article/download/586/435"
+    }
+  },
+  "fiber": {
+    "crossref_url": "https://api.crossref.org/works/10.1038/s41598-026-84884-3",
+    "crossref": {
+      "DOI": "10.1038/s41598-026-84884-3",
+      "title": [
+        "Fiber-coupled sub-mm3 organic scintillators for fast-neutron measurements in nuclear reactors"
+      ],
+      "container-title": [
+        "Scientific Reports"
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            21
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            21
+          ]
+        ],
+        "date-time": "2026-12-21T18:45:16Z",
+        "timestamp": 1797878716000
+      },
+      "resource": {
+        "primary": {
+          "URL": "https://www.nature.com/articles/s41598-026-84884-3"
+        }
+      }
+    },
+    "authors": [
+      "Alexis Dupont-Bembinoff",
+      "Vincent Lamirand",
+      "Daniel Clément",
+      "Sara Pozzi",
+      "Schuyler Tyler",
+      "David Breitenmoser",
+      "Thomas Ligonnet",
+      "Michel Saliba",
+      "Mathieu Hursin",
+      "Andreas Pautz",
+      "Oskari Pakari"
+    ],
+    "html_source": "https://infoscience.epfl.ch/entities/publication/aeb02cdf-0c6f-4643-ba6d-282fa1bcdc08",
+    "citation": {
+      "citation_title": "Fiber-coupled sub-mm3 organic scintillators for fast-neutron measurements in nuclear reactors",
+      "citation_publication_date": "2026-12-21",
+      "citation_pdf_url": "https://infoscience.epfl.ch/bitstreams/8a4caa4a-c0cf-4f0f-bdfe-3812dc741eb3/download",
+      "citation_journal_title": "Scientific Reports",
+      "citation_doi": "10.1038/s41598-026-84884-3"
+    },
+    "version": "Article in Press, PDF p1. Accepted Dec 16. Online date Dec 21 per EPFL and Crossref. PDF p28 states CC BY-NC-ND 4.0, stricter than Crossref metadata.",
+    "attempts": {
+      "fiburl": {
+        "url": "https://www.nature.com/articles/s41598-026-84884-3",
+        "at": "2026-12-28T07:07:57.011316+08:00",
+        "http": 503,
+        "final_url": "https://www.nature.com/articles/s41598-026-84884-3",
+        "bytes": 8739,
+        "mime": "text/html; charset=utf-8",
+        "signature": false,
+        "sha256": "66e231a319c574b9f094201c56bf6e74f5fafeb46e05b356de214e5802b074b7"
+      },
+      "fiber": {
+        "url": "https://www.nature.com/articles/s41598-026-84884-3.pdf",
+        "at": "2026-12-28T07:07:57.011116+08:00",
+        "http": 503,
+        "final_url": "https://www.nature.com/articles/s41598-026-84884-3.pdf",
+        "bytes": 8739,
+        "mime": "text/html; charset=utf-8",
+        "signature": false,
+        "sha256": "abe22092188d5aeb20d365ccdbb93591dfd7c1a657d23290da85ecb538ddd51a"
+      },
+      "fiberref": {
+        "url": "https://www.nature.com/articles/s41598-026-84884-3_reference.pdf",
+        "at": "2026-12-28T07:07:57.011191+08:00",
+        "http": 503,
+        "final_url": "https://www.nature.com/articles/s41598-026-84884-3_reference.pdf",
+        "bytes": 8739,
+        "mime": "text/html; charset=utf-8",
+        "signature": false,
+        "sha256": "081a1ea67974e3ddc3061f363a5e1c319f549111a528adbbea35c2be3132d360"
+      },
+      "hal": {
+        "source": "https://api.archives-ouvertes.fr/search/",
+        "params": {
+          "q": "title_t:\"Fiber-coupled sub-mm3 organic scintillators for fast-neutron measurements in nuclear reactors\"",
+          "fl": "title_s,doiId_s,uri_s,fileMain_s",
+          "wt": "json"
+        },
+        "http": 200,
+        "bytes": 116,
+        "results": {
+          "numFound": 0,
+          "start": 0,
+          "maxScore": 0.0,
+          "numFoundExact": true,
+          "docs": []
+        }
+      },
+      "epmc": {
+        "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "params": {
+          "query": "DOI:\"10.1038/s41598-026-84884-3\"",
+          "format": "json"
+        },
+        "http": 200,
+        "bytes": 197,
+        "n": 0,
+        "results": []
+      },
+      "oa": {
+        "source": "https://api.openalex.org/works/https://doi.org/10.1038/s41598-026-84884-3",
+        "params": {},
+        "http": 200,
+        "bytes": 33421,
+        "n": 2,
+        "urls": [
+          "https://www.nature.com/articles/s41598-026-84884-3_reference.pdf",
+          "https://infoscience.epfl.ch/bitstreams/8a4caa4a-c0cf-4f0f-bdfe-3812dc741eb3/download"
+        ]
+      },
+      "s2": {
+        "source": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s41598-026-84884-3",
+        "params": {
+          "fields": "openAccessPdf,title"
+        },
+        "http": 200,
+        "bytes": 293,
+        "results": {
+          "url": "https://www.nature.com/articles/s41598-026-84884-3_reference.pdf",
+          "status": "GOLD",
+          "license": "CCBY"
+        }
+      },
+      "epflpdf": {
+        "url": "https://infoscience.epfl.ch/bitstreams/8a4caa4a-c0cf-4f0f-bdfe-3812dc741eb3/download",
+        "at": "2026-12-28T07:08:59.232892+08:00",
+        "http": 405,
+        "final_url": "https://infoscience.epfl.ch/bitstreams/8a4caa4a-c0cf-4f0f-bdfe-3812dc741eb3/download",
+        "bytes": 2107,
+        "mime": "text/html; charset=UTF-8",
+        "signature": false,
+        "sha256": "f09ba8945ff4298e1e508e8b8c876dcb76a0b17b1d8e9c98b847997df37d1a9f"
+      },
+      "epflapi": {
+        "url": "https://infoscience.epfl.ch/server/api/core/bitstreams/8a4caa4a-c0cf-4f0f-bdfe-3812dc741eb3/content",
+        "at": "2026-12-28T07:09:33.089527+08:00",
+        "http": 200,
+        "final_url": "https://cf002.cdn.4science.cloud/4s-assetstore-epfl-prod/10/78/40/107840797364149744197308698767562304789",
+        "bytes": 10448625,
+        "mime": "application/pdf",
+        "signature": true,
+        "sha256": "ab97ea0db9233d74d747309ae158d14d902e4ac9166dbd5daa3b86025206a80e"
+      }
+    },
+    "EPFL_ORIGINAL": {
+      "sizeBytes": 10448625,
+      "MD5": "fc523c9abd93ffc6a0de2ef32f5a75d6"
+    }
+  },
+  "vrpic": {
+    "crossref_url": "https://api.crossref.org/works/10.1016/j.jcp.2026.115637",
+    "crossref": {
+      "DOI": "10.1016/j.jcp.2026.115637",
+      "title": [
+        "VR-PIC: An entropic variance-reduction method for particle-in-cell solutions of the Vlasov–Poisson equation"
+      ],
+      "container-title": [
+        "Journal of Computational Physics"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2027,
+            2
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            27
+          ]
+        ],
+        "date-time": "2026-11-27T16:19:52Z",
+        "timestamp": 1795796392000
+      },
+      "volume": "571",
+      "page": "115637",
+      "article-number": "115637",
+      "resource": {
+        "primary": {
+          "URL": "https://linkinghub.elsevier.com/retrieve/pii/S002199912600985X"
+        }
+      }
+    },
+    "authors": [
+      "Victor Windhab",
+      "Andreas Adelmann",
+      "Mohsen Sadr"
+    ],
+    "html_source": "https://arxiv.org/abs/2602.15041",
+    "citation": {
+      "citation_title": "VR-PIC: An entropic variance-reduction method for particle-in-cell solutions of the Vlasov-Poisson equation",
+      "citation_date": "2026/02/04",
+      "citation_online_date": "2026/12/23",
+      "citation_pdf_url": "https://arxiv.org/pdf/2602.15041"
+    },
+    "arxiv_journal_reference": "Victor Windhab, Andreas Adelmann, Mohsen Sadr, VR-PIC: An entropic variance-reduction method for particle-in-cell solutions of the Vlasov-Poisson equation, Journal of Computational Physics, Volume 571, 2027, 115637",
+    "date_note": "Crossref has a Feb 2027 issue and no online date. 2026-12-23 refers only to arXiv v2. Crossref created date is not publication.",
+    "crossref_attempts": [
+      429,
+      200
+    ],
+    "publisher_landing_http": 403,
+    "read": "author v2"
+  }
+}

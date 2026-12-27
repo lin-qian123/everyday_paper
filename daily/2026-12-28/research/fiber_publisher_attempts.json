@@ -1,0 +1,13 @@
+{
+  "ok": false,
+  "output": "daily/2026-12-28/pdfs/fiber.pdf",
+  "attempts": [
+    "[env-proxy] https://www.nature.com/articles/s41598-026-84884-3.pdf -> HTTP 503",
+    "[direct] https://www.nature.com/articles/s41598-026-84884-3.pdf -> HTTP 503",
+    "[env-proxy] https://link.springer.com/content/pdf/10.1038/s41598-026-84884-3.pdf -> HTTP 503",
+    "[direct] https://link.springer.com/content/pdf/10.1038/s41598-026-84884-3.pdf -> HTTP 503",
+    "[env-proxy] https://doi.org/10.1038/s41598-026-84884-3 -> HTTP 503",
+    "[direct] https://doi.org/10.1038/s41598-026-84884-3 -> HTTP 503"
+  ],
+  "failure_class": "unknown"
+}

@@ -2,11 +2,13 @@
 
 高功率激光平台、靶设计、光学元件、诊断、重复频率、束线与实验工程问题。
 
-- 当前收录：254 篇
-- 索引更新时间：2026-12-27
+- 当前收录：256 篇
+- 索引更新时间：2026-12-28
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-28 | [Method for spectroscopic control of a resonance neutron beam using a 6Li-monitor](../papers/10-32523-2616-6836-2026-157-4-147-155/README.md) | Bulletin of L.N. Gumilyov Eurasian National University. Physics. Astronomy Series 157(4), 147–155 (2026) | [笔记](../daily/2026-12-28/notes/chuprakov-2026-iren-li6-tof.md) |
+| 2026-12-28 | [Fiber-coupled sub-mm3 organic scintillators for fast-neutron measurements in nuclear reactors](../papers/10-1038-s41598-026-84884-3/README.md) | Scientific Reports (Article in Press) | [笔记](../daily/2026-12-28/notes/dupont-bembinoff-2026-moss-fast-neutrons.md) |
 | 2026-12-27 | [Simulation and Design of a Long 3He Neutron Detector Array](../papers/10-3390-particles0004767882/README.md) | Particles 10(1), 2 (2027) | [笔记](../daily/2026-12-27/notes/wang-2026-lhena-neutron-array.md) |
 | 2026-12-27 | [Separation of Bulk and Edge Leakage Currents in Guard-Ring-Free Silicon PIN Photodiodes Under 7 MeV Bremsstrahlung X-Ray Irradiation](../papers/10-3390-electronics0004776162/README.md) | Electronics 16(1), 1 (2027) | [笔记](../daily/2026-12-27/notes/chung-2026-pin-bremsstrahlung-leakage.md) |
 | 2026-12-26 | [Stable generation for over 10²² W/cm² by the J-KAREN-P laser system](../papers/10-35848-1347-4065-aed34a/README.md) | Japanese Journal of Applied Physics (Accepted Manuscript, in press) | [笔记](../daily/2026-12-26/notes/miyasaka-2026-jkaren-image-relay-wavefront.md) |

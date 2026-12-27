@@ -1,0 +1,48 @@
+{
+  "baseline": "9cbababe2eeeb71be7a76bcf344357648fbb7063",
+  "completed_before": 664,
+  "completed_after": 667,
+  "retry_before": 108,
+  "checks": [
+    {
+      "doi": "10.32523/2616-6836-2026-157-4-147-155",
+      "normalized_title": "method for spectroscopic control of a resonance neutron beam using a 6li monitor",
+      "closest_title": "Spatiospectral conditioning of laser-plasma-accelerated electron beams using electromagnetic solenoids",
+      "matches": [],
+      "scenario": "IREN tungsten photonuclear source, Li-6 gridded ion chamber and In, Co, Mn TOF filters. Differs from the BRIF He-3 array and prior source studies."
+    },
+    {
+      "doi": "10.1038/s41598-026-84884-3",
+      "normalized_title": "fiber coupled sub mm3 organic scintillators for fast neutron measurements in nuclear reactors",
+      "closest_title": "Absolute calibration of scintillators for laser-driven ion spectroscopy using in situ CR-39 sampling detectors",
+      "matches": [],
+      "scenario": "CROCUS, sub-mm3 organic EJ-276D, 20 m optical readout, gamma comparison and shutdown. Distinct from prior thermal monitors and bare PIN irradiation."
+    },
+    {
+      "doi": "10.1016/j.jcp.2026.115637",
+      "normalized_title": "vr pic an entropic variance reduction method for particle in cell solutions of the vlasov poisson equation",
+      "closest_title": "High-order exponential solver method for particle-in-cell simulations in cylindrical geometry",
+      "matches": [],
+      "scenario": "Windhab, Adelmann and Sadr, equilibrium control variate and moment correction for electrostatic PIC. Single record for JCP 571 115637 and author version 2602.15041v2."
+    }
+  ],
+  "method": "NFKC alphanumeric casefold on titles and explicit title aliases. Primary and prior DOI, explicit identifier aliases and arXiv equivalents. Related works excluded. Source/PDF URLs and existing hashes checked, old daily index and note search for identifiers and distinctive titles, manual comparison of scope, authors and abstracts.",
+  "excluded": [
+    "Chuprakov and Dupont-Bembinoff do not overlap the 2026-12-27 LHENA and PIN studies.",
+    "Earlier single-laser DLA QED study 2601.15181 already in 2026-04-01 index. Hot electrons under low coherence and hohlraum-preheated foam already indexed as 2607.11045 and 2608.17772. User-aligned optimization, dual probing and Gamma Flash already processed."
+  ],
+  "identifiers": {
+    "distinct": 727,
+    "duplicates": {},
+    "unchanged_retry_overlap": [
+      "10.1016/j.jcp.2026.114707"
+    ]
+  },
+  "titles": {
+    "distinct": 672,
+    "duplicates": {},
+    "unchanged_retry_overlap": [
+      "neural network sampling of bethe heitler process in particle in cell codes"
+    ]
+  }
+}

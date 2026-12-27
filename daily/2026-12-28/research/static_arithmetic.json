@@ -1,0 +1,89 @@
+{
+  "scope": "Arithmetic checks from rounded paper values only. No refits or reruns.",
+  "li": {
+    "reference": "p152 Fig. 8 compared with p149 Fig. 1",
+    "formula": "En_eV = 4.70e6 * (L_m/30)^2 / tof_us^2, t0=0",
+    "energy_ratio_33_to_30": 1.2100000000000002,
+    "dips": [
+      {
+        "filter": "Mn",
+        "reference_eV": 337,
+        "read_us": 120,
+        "energy_30m_eV": 326.3888888888889,
+        "energy_33m_eV": 394.93055555555554,
+        "time_30m_us": 118.09567111919043,
+        "time_33m_us": 129.90523823110948
+      },
+      {
+        "filter": "Co",
+        "reference_eV": 132,
+        "read_us": 190,
+        "energy_30m_eV": 130.1939058171745,
+        "energy_33m_eV": 157.53462603878117,
+        "time_30m_us": 188.6956825315847,
+        "time_33m_us": 207.5652507847432
+      },
+      {
+        "filter": "In",
+        "reference_eV": 1.46,
+        "read_us": 1800,
+        "energy_30m_eV": 1.4506172839506173,
+        "energy_33m_eV": 1.7552469135802469,
+        "time_30m_us": 1794.2068114327792,
+        "time_33m_us": 1973.6274925760572
+      }
+    ],
+    "two_body_approx_MeV": [
+      2.0485714285714285,
+      2.7314285714285718
+    ]
+  },
+  "fiber": {
+    "reference": "pp10,16,21,25–27, Table 4 and Figs. 16,22,30–32",
+    "indium_scaled_flux_cm2_s": 701754385.9649123,
+    "lotus_point_gamma_cm2_s": 25464790.894703254,
+    "lotus_equiv_W": 2.6805043047056056,
+    "direct_to_fiber_dB": 15.228787452803376,
+    "after_acceptance_cone_dB": 6.020599913279624,
+    "from_power_cps": 75.19999999999999,
+    "from_flux_cps": 84.24,
+    "inferred_response_cm2": 1.071225071225071e-07,
+    "comment": "Same calibration chain. Rounded slopes need raw data for reconciliation."
+  },
+  "vrpic": {
+    "reference": "v2 p20 Table 1. Sec 3.1.3 narrative conflicts with table.",
+    "formula": "per run cost times ensemble count",
+    "cases": [
+      {
+        "alpha": 0.01,
+        "pic_ensembles": 3000000,
+        "pic_seconds_per_run": 0.18,
+        "vr_ensembles": 100,
+        "vr_seconds_per_run": 0.53,
+        "pic_min": 9000.0,
+        "vr_min": 0.8833333333333333,
+        "per_run_vr_over_pic": 2.9444444444444446,
+        "total_pic_over_vr": 10188.67924528302
+      },
+      {
+        "alpha": 0.2,
+        "pic_ensembles": 200000,
+        "pic_seconds_per_run": 0.011,
+        "vr_ensembles": 2000,
+        "vr_seconds_per_run": 0.026,
+        "pic_min": 36.666666666666664,
+        "vr_min": 0.8666666666666667,
+        "per_run_vr_over_pic": 2.3636363636363638,
+        "total_pic_over_vr": 42.30769230769231
+      }
+    ],
+    "static_code_check": {
+      "repo": "https://github.com/mohsensadr/VRPIC",
+      "commit": "337ef255df74867561fd8b28e3749653db8d7ef3",
+      "blob": "50789e418fc61a1df45594ad982626ff2c9fd4d1",
+      "path": "src/VRs/MxE.cu",
+      "lines": "123-171 and 244-265",
+      "notes": "This GPU kernel returns for Npc < 50, rescales to prior sum, restores old weights on nonconvergence. v2 Remark 6 gives empirical minimum 20. No build or execution and exact paper version not established."
+    }
+  }
+}

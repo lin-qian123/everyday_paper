@@ -1,0 +1,35 @@
+{
+  "run_date": "2026-12-28",
+  "status": "Three full texts and notes. See research/verification.json for checks and Git history for publication.",
+  "completed_before": 664,
+  "completed_after": 667,
+  "retry_before": 108,
+  "retry_after": 108,
+  "queuewide_retry": false,
+  "new_retries": 0,
+  "by_full_text": {
+    "journal_final": [
+      "li"
+    ],
+    "journal_article_in_press": [
+      "fiber"
+    ],
+    "journal_doi_read_via_arxiv_v2": [
+      "vrpic"
+    ]
+  },
+  "pdf_count": 3,
+  "pdf_pages": 76,
+  "pdf_bytes": 13606671,
+  "figures_read": 51,
+  "tables_read": 5,
+  "algorithms_read": 2,
+  "source_excerpts": 46,
+  "mineru": "Prior 401/A0211 and no available configured CLI/token. No upload. Local layout text and rendered PDF figures.",
+  "scope": "Main texts, main figures/tables and algorithms. References selective. No separate supplementary material, raw event data or simulation runs. VR-PIC one source file checked statically.",
+  "caveats": [
+    "EPFL file utility reports 30 pages. pdfinfo, pypdf, PyMuPDF and rendered terminal page confirm 32, last header/footer only. Repeated symbols in extracted text checked on PDF.",
+    "VR-PIC pdftotext font warning. Checked results against rendered figures and table. Online journal date not verified."
+  ],
+  "validation": "research/verification.json"
+}

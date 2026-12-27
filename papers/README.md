@@ -1,10 +1,13 @@
 # 论文总索引
 
-- 当前入库论文：664 篇
-- 索引更新时间：2026-12-27
+- 当前入库论文：667 篇
+- 索引更新时间：2026-12-28
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-28 | [Method for spectroscopic control of a resonance neutron beam using a 6Li-monitor](./10-32523-2616-6836-2026-157-4-147-155/README.md) | Bulletin of L.N. Gumilyov Eurasian National University. Physics. Astronomy Series 157(4), 147–155 (2026) | [10.32523/2616-6836-2026-157-4-147-155](https://doi.org/10.32523/2616-6836-2026-157-4-147-155) |
+| 2026-12-28 | [VR-PIC: An entropic variance-reduction method for particle-in-cell solutions of the Vlasov–Poisson equation](./10-1016-j-jcp-2026-115637/README.md) | Journal of Computational Physics 571, 115637 (2027) · 所读 arXiv v2 | [10.1016/j.jcp.2026.115637](https://doi.org/10.1016/j.jcp.2026.115637) |
+| 2026-12-28 | [Fiber-coupled sub-mm3 organic scintillators for fast-neutron measurements in nuclear reactors](./10-1038-s41598-026-84884-3/README.md) | Scientific Reports (Article in Press) | [10.1038/s41598-026-84884-3](https://doi.org/10.1038/s41598-026-84884-3) |
 | 2026-12-27 | [Simulation and Design of a Long 3He Neutron Detector Array](./10-3390-particles0004767882/README.md) | Particles 10(1), 2 (2027) | [10.3390/particles0004767882](https://doi.org/10.3390/particles0004767882) |
 | 2026-12-27 | [Separation of Bulk and Edge Leakage Currents in Guard-Ring-Free Silicon PIN Photodiodes Under 7 MeV Bremsstrahlung X-Ray Irradiation](./10-3390-electronics0004776162/README.md) | Electronics 16(1), 1 (2027) | [10.3390/electronics0004776162](https://doi.org/10.3390/electronics0004776162) |
 | 2026-12-26 | [Stable generation for over 10²² W/cm² by the J-KAREN-P laser system](./10-35848-1347-4065-aed34a/README.md) | Japanese Journal of Applied Physics (Accepted Manuscript, in press) | [10.35848/1347-4065/aed34a](https://doi.org/10.35848/1347-4065/aed34a) |

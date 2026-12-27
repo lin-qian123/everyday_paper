@@ -4,6 +4,7 @@
 
 | 日期 | 当日索引 | 运行结果 |
 | --- | --- | --- |
+| 2026-12-28 | [index.md](./2026-12-28/index.md) | [run_results.json](./2026-12-28/run_results.json) |
 | 2026-12-27 | [index.md](./2026-12-27/index.md) | [run_results.json](./2026-12-27/run_results.json) |
 | 2026-12-26 | [index.md](./2026-12-26/index.md) | [run_results.json](./2026-12-26/run_results.json) |
 | 2026-12-25 | [index.md](./2026-12-25/index.md) | [run_results.json](./2026-12-25/run_results.json) |
