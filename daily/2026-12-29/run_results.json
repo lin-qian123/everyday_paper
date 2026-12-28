@@ -1,0 +1,32 @@
+{
+  "run_date": "2026-12-29",
+  "status": "Three new publisher versions of record. One existing preprint metadata refresh and two new retries. See Git history for publication.",
+  "completed_before": 667,
+  "completed_after": 670,
+  "retry_before": 108,
+  "retry_after": 110,
+  "queuewide_retry": false,
+  "new_retries": 2,
+  "by_full_text": {
+    "journal_final": [
+      "focus",
+      "wire",
+      "steel"
+    ]
+  },
+  "metadata_only_existing": [
+    "10.1103/h8zp-n81h"
+  ],
+  "retry_dois": [
+    "10.1063/5.0349847",
+    "10.1016/j.radphyschem.2026.114211"
+  ],
+  "pdf_count": 3,
+  "pdf_pages": 21,
+  "pdf_bytes": 20234496,
+  "figures_read": 13,
+  "tables_read": 6,
+  "source_excerpts": 19,
+  "scope": "Publisher PDFs, main figures, tables, HPL appendices. Local text and render review. No MinerU uploads, raw data or reruns. APS bibliographic metadata only.",
+  "validation": "research/verification.json"
+}

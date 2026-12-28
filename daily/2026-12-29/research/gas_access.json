@@ -1,0 +1,86 @@
+{
+  "doi": "10.1016/j.radphyschem.2026.114211",
+  "title": "Characterization of radiation source and dose from interactions of petawatt laser with near critical density gas",
+  "authors": [
+    "Yining Liu",
+    "Honghu Song",
+    "Yonghong Yan",
+    "Hui Zhang",
+    "Zhen Wu",
+    "Weimin Zhou",
+    "Junli Li",
+    "Rui Qiu"
+  ],
+  "journal": "Radiation Physics and Chemistry",
+  "volume": "249",
+  "issue_date": {
+    "date-parts": [
+      [
+        2026,
+        12
+      ]
+    ]
+  },
+  "crossref_created": "2026-07-11T06:37:52Z",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0969806X26006213",
+  "ssrn": "10.2139/ssrn.5955962",
+  "ssrn_issued": {
+    "date-parts": [
+      [
+        2025
+      ]
+    ]
+  },
+  "openalex": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://doi.org/10.2139/ssrn.5955962",
+    "any_repository_has_fulltext": true
+  },
+  "note": "Title and eight ordered author names match. Issue date only. Created date is not an independently confirmed online publication date.",
+  "checks": [
+    {
+      "check": "ssrn_landing",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5955962",
+      "http_mime": "403 text/html; charset=UTF-8",
+      "bytes": 5133
+    },
+    {
+      "check": "journal_pdf",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0969806X26006213/pdfft?isDTMRedir=true&download=true",
+      "http_mime": "403 text/html; charset=UTF-8",
+      "bytes": 832980,
+      "signature_pdf": false,
+      "error": "",
+      "at": "2026-12-29T07:07:12.003033+08:00"
+    },
+    {
+      "check": "ssrn_pdf",
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5955962",
+      "http_mime": "403 text/html; charset=UTF-8",
+      "bytes": 5138,
+      "signature_pdf": false,
+      "error": "",
+      "at": "2026-12-29T07:07:14.214153+08:00"
+    },
+    {
+      "check": "ssrn_named_file",
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm/9d9ae4b7-540b-4322-9afd-ab6f41a85dfc-MECA.pdf?abstractid=5955962&mirid=1",
+      "http_mime": "403 text/html; charset=UTF-8",
+      "bytes": 5383,
+      "signature_pdf": false,
+      "error": "",
+      "at": "2026-12-29T07:07:32.160843+08:00"
+    },
+    {
+      "check": "hal",
+      "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22Characterization+of+radiation+source+and+dose+from+interactions+of+petawatt+laser+with+near+critical+density+gas%22&wt=json&fl=title_s%2Curi_s%2CfileMain_s",
+      "http_mime": "200 application/json; charset=utf-8",
+      "bytes": 116,
+      "signature_pdf": false,
+      "error": "",
+      "at": "2026-12-29T07:07:33.283430+08:00",
+      "matches": 0
+    }
+  ]
+}

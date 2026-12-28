@@ -1,10 +1,13 @@
 # 论文总索引
 
-- 当前入库论文：667 篇
-- 索引更新时间：2026-12-28
+- 当前入库论文：670 篇
+- 索引更新时间：2026-12-29
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-29 | [Optical field design of flying focus for controllable injection and high-energy electron acceleration](./10-1017-hpl-2026-10216/README.md) | High Power Laser Science and Engineering 14, e130 (2026) | [10.1017/hpl.2026.10216](https://doi.org/10.1017/hpl.2026.10216) |
+| 2026-12-29 | [Optimization of microstructure and mechanical properties of boron‑doped Fe‑base amorphous wire‑reinforced epoxy/B₄C composites for enhanced neutron shielding](./10-24425-amm-2026-7736/README.md) | Archives of Metallurgy and Materials 71(4), 1121–1125 (2026) | [10.24425/amm.2026.7736](https://doi.org/10.24425/amm.2026.7736) |
+| 2026-12-29 | [Microstructure and tensile properties of gadolinium oxide dispersion strengthened (ODS) austenitic steel sheets for neutron absorbing structural components](./10-24425-amm-2026-7707/README.md) | Archives of Metallurgy and Materials 71(4), 1095–1098 (2026) | [10.24425/amm.2026.7707](https://doi.org/10.24425/amm.2026.7707) |
 | 2026-12-28 | [Method for spectroscopic control of a resonance neutron beam using a 6Li-monitor](./10-32523-2616-6836-2026-157-4-147-155/README.md) | Bulletin of L.N. Gumilyov Eurasian National University. Physics. Astronomy Series 157(4), 147–155 (2026) | [10.32523/2616-6836-2026-157-4-147-155](https://doi.org/10.32523/2616-6836-2026-157-4-147-155) |
 | 2026-12-28 | [VR-PIC: An entropic variance-reduction method for particle-in-cell solutions of the Vlasov–Poisson equation](./10-1016-j-jcp-2026-115637/README.md) | Journal of Computational Physics 571, 115637 (2027) · 所读 arXiv v2 | [10.1016/j.jcp.2026.115637](https://doi.org/10.1016/j.jcp.2026.115637) |
 | 2026-12-28 | [Fiber-coupled sub-mm3 organic scintillators for fast-neutron measurements in nuclear reactors](./10-1038-s41598-026-84884-3/README.md) | Scientific Reports (Article in Press) | [10.1038/s41598-026-84884-3](https://doi.org/10.1038/s41598-026-84884-3) |

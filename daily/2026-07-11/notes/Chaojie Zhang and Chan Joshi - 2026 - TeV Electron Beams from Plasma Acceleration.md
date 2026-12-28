@@ -45,3 +45,7 @@
 ## 2026-12-03 身份与版本维护
 
 [APS DOI登记](https://doi.org/10.1103/h8zp-n81h)与本作原题、两位作者完全对应，原位关联，不新增论文。Crossref接收日和online字段均为12月2日，只有am许可、无卷期/文章号；官方页面403、harvest全文404，最终VOR和实际正式发表日尚未核实。以上科学笔记仍依据此前arXiv版本，本轮未重读旧PDF、未复核模拟。见[本轮身份元数据](../../2026-12-03/research/existing_work_metadata.json)。
+
+## 2026-12-29 正式发表信息
+
+[APS 期刊页](https://journals.aps.org/pre/abstract/10.1103/h8zp-n81h)与 [Crossref](https://api.crossref.org/works/10.1103/h8zp-n81h) 均已列出 *Physical Review E* **114**(6), 065208，正式发表于 2026-12-28，接收日为 12-02。题名和两位作者对应本条 arXiv:2607.07979。APS 全文接口返回 401，以上物理讨论仍依据 7 月的 arXiv v1，未复核期刊版图表或重跑模拟。见[版本记录](../../2026-12-29/research/sources.json)。

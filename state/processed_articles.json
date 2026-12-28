@@ -2173,18 +2173,21 @@
       "10.1103/h8zp-n81h"
     ],
     "arxiv_id": "2607.07979",
-    "metadata_updated_date": "2026-12-03",
+    "metadata_updated_date": "2026-12-29",
     "fulltext_version": "previously ingested arXiv v1; existing PDF and scientific note not reread in this run",
     "formal_publication_metadata": {
       "doi": "10.1103/h8zp-n81h",
       "journal": "Physical Review E",
       "acceptance_date": "2026-12-02",
-      "publication_date": null,
-      "crossref_online_date": "2026-12-02",
-      "status": "Crossref accepted and online dates identical; am license and no volume/article number; final VOR publication not verified",
-      "source": "Exact normalized title and both authors match official arXiv metadata and existing work; official APS403, harvest404",
-      "evidence_path": "daily/2026-12-03/research/existing_work_metadata.json",
-      "access_boundary": "No newly acquired or read accepted manuscript/VOR; existing arXiv source and science provenance retained"
+      "publication_date": "2026-12-28",
+      "crossref_online_date": "2026-12-28",
+      "status": "Published, confirmed on the APS journal page and in Crossref",
+      "source": "https://journals.aps.org/pre/abstract/10.1103/h8zp-n81h",
+      "evidence_path": "daily/2026-12-29/research/sources.json",
+      "access_boundary": "Metadata update only. No final PDF read. Original arXiv v1, primary identifier, date and July note retained.",
+      "volume": "114",
+      "issue": "6",
+      "article_number": "065208"
     }
   },
   {
@@ -12575,5 +12578,89 @@
     "pdf_sha256": "ecac19d456bda0fe9b4260e276743029f6140c02f52be0a72a3d773fd10c29fb",
     "processed_date": "2026-12-28",
     "normalized_title": "vr pic an entropic variance reduction method for particle in cell solutions of the vlasov poisson equation"
+  },
+  {
+    "title": "Optical field design of flying focus for controllable injection and high-energy electron acceleration",
+    "doi": "10.1017/hpl.2026.10216",
+    "authors": [
+      "Jiale Zheng",
+      "Kangnan Jiang",
+      "Xintao Yang",
+      "Hongxin Cai",
+      "Zhaoyang Li",
+      "Wentao Wang",
+      "Ruxin Li"
+    ],
+    "journal": "High Power Laser Science and Engineering 14, e130 (2026)",
+    "publication_date": "2026-12-28",
+    "publication_date_type": "Publisher online date and Crossref published-online",
+    "publication_status": "Published journal article",
+    "fulltext_version": "Publisher version of record",
+    "categories": [
+      "laser-plasma-acceleration",
+      "pic-and-plasma-simulation",
+      "experimental-platforms-diagnostics"
+    ],
+    "source_url": "https://www.cambridge.org/core/journals/high-power-laser-science-and-engineering/article/optical-field-design-of-flying-focus-for-controllable-injection-and-highenergy-electron-acceleration/03CDEE6AA14C412FA5BC3C30AA404788",
+    "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/03CDEE6AA14C412FA5BC3C30AA404788/S2095471926102163a.pdf/div-class-title-optical-field-design-of-flying-focus-for-controllable-injection-and-high-energy-electron-acceleration-div.pdf",
+    "pdf_path": "daily/2026-12-29/pdfs/focus.pdf",
+    "note_path": "daily/2026-12-29/notes/zheng-2026-flying-focus-injection.md",
+    "pdf_sha256": "5d063e3e8ee4fde1693aebcc6cdecf3eb1fb2a489fb1533450553b9aa0bb6529",
+    "processed_date": "2026-12-29",
+    "normalized_title": "optical field design of flying focus for controllable injection and high energy electron acceleration",
+    "acceptance_date": "2026-09-30"
+  },
+  {
+    "title": "Optimization of microstructure and mechanical properties of boron‑doped Fe‑base amorphous wire‑reinforced epoxy/B₄C composites for enhanced neutron shielding",
+    "doi": "10.24425/amm.2026.7736",
+    "authors": [
+      "Junghyun Noh",
+      "Seungjae An",
+      "Hoseong Rhee",
+      "Moonsik Song",
+      "Suk-Hoon Kang",
+      "Chang Kyu Rhee"
+    ],
+    "journal": "Archives of Metallurgy and Materials 71(4), 1121–1125 (2026)",
+    "publication_date": "2026-12-28",
+    "publication_date_type": "Publisher online date and Crossref published-online",
+    "publication_status": "Published journal article",
+    "fulltext_version": "Publisher version of record",
+    "categories": [
+      "laser-accelerated-beam-applications",
+      "experimental-platforms-diagnostics"
+    ],
+    "source_url": "https://wydawnictwo.pan.pl/index.php/amm/article/view/7736",
+    "pdf_url": "https://wydawnictwo.pan.pl/index.php/amm/article/download/7736/12383",
+    "pdf_path": "daily/2026-12-29/pdfs/wire.pdf",
+    "note_path": "daily/2026-12-29/notes/noh-2026-wire-thermal-neutrons.md",
+    "pdf_sha256": "01b1c374bd9177d80165904336554c9368f9429d9e292255f5ad6255e185291e",
+    "processed_date": "2026-12-29",
+    "normalized_title": "optimization of microstructure and mechanical properties of boron doped fe base amorphous wire reinforced epoxy b4c composites for enhanced neutron shielding"
+  },
+  {
+    "title": "Microstructure and tensile properties of gadolinium oxide dispersion strengthened (ODS) austenitic steel sheets for neutron absorbing structural components",
+    "doi": "10.24425/amm.2026.7707",
+    "authors": [
+      "Sejin Kim",
+      "Deasik Kim",
+      "Ryuta Kasada",
+      "Sanghoon Noh"
+    ],
+    "journal": "Archives of Metallurgy and Materials 71(4), 1095–1098 (2026)",
+    "publication_date": "2026-12-28",
+    "publication_date_type": "Publisher online date and Crossref published-online",
+    "publication_status": "Published journal article",
+    "fulltext_version": "Publisher version of record",
+    "categories": [
+      "laser-accelerated-beam-applications"
+    ],
+    "source_url": "https://wydawnictwo.pan.pl/index.php/amm/article/view/7707",
+    "pdf_url": "https://wydawnictwo.pan.pl/index.php/amm/article/download/7707/12356",
+    "pdf_path": "daily/2026-12-29/pdfs/steel.pdf",
+    "note_path": "daily/2026-12-29/notes/kim-2026-gadolinia-ods-steel.md",
+    "pdf_sha256": "d3583e63ed9e5803531cae839dac2caa770d4830482c3f9212736dd13d1f2d54",
+    "processed_date": "2026-12-29",
+    "normalized_title": "microstructure and tensile properties of gadolinium oxide dispersion strengthened ods austenitic steel sheets for neutron absorbing structural components"
   }
 ]

@@ -1,0 +1,53 @@
+{
+  "focus": {
+    "nc_cm-3": 1.7419597163199115e+21,
+    "Eq4_vf_over_c_4e18": 1.0011481321762281,
+    "lambda_p_um": 16.6947163680964,
+    "Eq6_d0_mm_15fs": 9.22872979124963,
+    "Eq6_paper_d0_mm": 9.84,
+    "Eq7_slip_um_L_mm_6_9_12": [
+      1.7221982643420952,
+      2.5832973965131427,
+      3.4443965286841904
+    ],
+    "Fig6_min_kinetic_energy_GeV_uz4500_zero_transverse": 2.298984335939858,
+    "Fig6_ratio_final_energy_to_distance_GV_per_m": [
+      78.78787878787878,
+      96.66666666666667
+    ],
+    "Fig6_case2_selected_energy_proxy_J_using_center": 0.033872,
+    "case2_proxy_fraction_of_5J": 0.0067744,
+    "F_bound_for_45mm": 59.292706128157114,
+    "5ctau_um_15fs": 22.48443435
+  },
+  "wire": {
+    "Table4_transmission": [
+      0.11599999999999999,
+      0.11299999999999999,
+      0.09399999999999997
+    ],
+    "Table4_delta_percentage_points_vs_ref": [
+      0.30000000000000027,
+      2.200000000000002
+    ],
+    "transmitted_counts_relative_decrease_1vol": 0.18965517241379326,
+    "u_delta_percentage_points_if_independent": [
+      0.2504575812388198,
+      0.2531633464781188
+    ],
+    "Table1_core_area_fraction_if_concentric_circles": 0.7224999999999999,
+    "tensile_change_fraction_add_wire_only": 0.05588020452885312,
+    "tensile_change_fraction_all_changes": 0.15777940102264432
+  },
+  "steel": {
+    "nominal_strain_rate_per_s_ignoring_machine_compliance": 0.001,
+    "S5T12_to_STS316L_YS_ratio_RT": 1.4790996784565917,
+    "S5T12_to_STS316L_UTS_ratio_RT": 1.113673805601318,
+    "S5T12_to_STS316L_YS_ratio_700C": 2.1007194244604315,
+    "S5T12_and_STS316L_YS_retention_700C": [
+      0.6347826086956522,
+      0.44694533762057875
+    ],
+    "Fig1b_S2_relative_change_in_HV": -0.2420948616600791
+  }
+}

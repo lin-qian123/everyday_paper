@@ -1,0 +1,112 @@
+{
+  "method": "Local pdfinfo, pypdf, PyMuPDF, pdftotext -layout, file, publisher downloads via safe_pdf_download and curl. MinerU CLI and environment token unavailable after historical 401. No upload.",
+  "files": {
+    "focus": {
+      "file": "daily/2026-12-29/pdfs/focus.pdf",
+      "bytes": 4400244,
+      "sha256": "5d063e3e8ee4fde1693aebcc6cdecf3eb1fb2a489fb1533450553b9aa0bb6529",
+      "signature": "%PDF-1.6",
+      "mime": "application/pdf",
+      "pages": 12,
+      "pdfinfo": 12,
+      "pypdf": 12,
+      "layout_text_chars": [
+        6586,
+        8757,
+        6493,
+        5612,
+        5924,
+        8447,
+        4630,
+        6159,
+        3929,
+        5363,
+        10855,
+        5718
+      ],
+      "doi_in_page_1": true,
+      "title_in_page_1": true,
+      "independent_download": "200 application/pdf 4400097",
+      "second_sha256": "f5c47a04d9a196c6bbf81d9d76ec294aa078eb46939bb8aaba859495cc447882",
+      "download_report": "focus.download.json",
+      "comparison": {
+        "changed_lines": [
+          64,
+          129,
+          182,
+          231,
+          288,
+          352,
+          395,
+          448,
+          486,
+          533,
+          609,
+          653
+        ],
+        "only_text_difference_utc_download_time": [
+          "Downloaded from https://www.cambridge.org/core. 28 Dec 2026 at 22:58:22, subject to the Cambridge Core terms of use.",
+          "Downloaded from https://www.cambridge.org/core. 28 Dec 2026 at 22:59:00, subject to the Cambridge Core terms of use."
+        ],
+        "region": "Full width excluding bottom 18 pt, RGB at 144 dpi",
+        "pixel_sha256_both": [
+          "2f7c0d3189ac68a700dc4218e1b5907a6090d701379b6cb5e2711bce8128110c",
+          "546ef6109ff56ee500e6a4511a133eeb1957cf162ae435e50eda6e48f0932d4d",
+          "1fb239554c4b1d9000656b01c28f9817cacdc03fb1645f5a22587c41f45ffe1d",
+          "afcf159bf33822221b37312e50ad12c4d57f10f9a4fed06e7964b3fa62cf81b2",
+          "9aae781d1a72679e70a0f388187f1144f51705bd543cfc508f97ba072c0c6536",
+          "036a694c088a62f1ffd66ccabda308c3a6467df0287c9e7322bcb8b0e25241ae",
+          "bfb04fd537d41a84d421f9e5641637b97e554d05dfaeb151ccf15e3a7443404a",
+          "f49af15921dd1f2e6f4557937a7e100aa01cbfba8904892018f05b8cb87faecb",
+          "73778a45e0876f20e4d131372d70143454605f06a2a5ff374c7825677f115b16",
+          "c83992b220d49f94ef02f1379aabc235f5428b6b1e94d72183287acfd91b60a3",
+          "520c47ba3ef14b46faf835c05bfd56dca65016b1fb8552ecee86aaeeedcc0a7a",
+          "a144338631f0fd3f63cae916b62535b42aec00b1fc940a8af768fd167fa39028"
+        ]
+      }
+    },
+    "wire": {
+      "file": "daily/2026-12-29/pdfs/wire.pdf",
+      "bytes": 7966534,
+      "sha256": "01b1c374bd9177d80165904336554c9368f9429d9e292255f5ad6255e185291e",
+      "signature": "%PDF-1.4",
+      "mime": "application/pdf",
+      "pages": 5,
+      "pdfinfo": 5,
+      "pypdf": 5,
+      "layout_text_chars": [
+        5487,
+        7029,
+        6968,
+        5650,
+        4086
+      ],
+      "doi_in_page_1": true,
+      "title_in_page_1": true,
+      "independent_download": "200 application/pdf 7966534",
+      "second_sha256": "01b1c374bd9177d80165904336554c9368f9429d9e292255f5ad6255e185291e",
+      "download_report": "wire.download.json"
+    },
+    "steel": {
+      "file": "daily/2026-12-29/pdfs/steel.pdf",
+      "bytes": 7867718,
+      "sha256": "d3583e63ed9e5803531cae839dac2caa770d4830482c3f9212736dd13d1f2d54",
+      "signature": "%PDF-1.4",
+      "mime": "application/pdf",
+      "pages": 4,
+      "pdfinfo": 4,
+      "pypdf": 4,
+      "layout_text_chars": [
+        5457,
+        5417,
+        2224,
+        7062
+      ],
+      "doi_in_page_1": true,
+      "title_in_page_1": true,
+      "independent_download": "200 application/pdf 7867718",
+      "second_sha256": "d3583e63ed9e5803531cae839dac2caa770d4830482c3f9212736dd13d1f2d54",
+      "download_report": "steel.download.json"
+    }
+  }
+}

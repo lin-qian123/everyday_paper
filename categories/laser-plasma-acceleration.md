@@ -2,11 +2,12 @@
 
 LWFA、PWFA、wakefield、电子束品质、注入、去相位、波导与高梯度加速。
 
-- 当前收录：215 篇
-- 索引更新时间：2026-12-28
+- 当前收录：216 篇
+- 索引更新时间：2026-12-29
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-29 | [Optical field design of flying focus for controllable injection and high-energy electron acceleration](../papers/10-1017-hpl-2026-10216/README.md) | High Power Laser Science and Engineering 14, e130 (2026) | [笔记](../daily/2026-12-29/notes/zheng-2026-flying-focus-injection.md) |
 | 2026-12-26 | [Stable generation for over 10²² W/cm² by the J-KAREN-P laser system](../papers/10-35848-1347-4065-aed34a/README.md) | Japanese Journal of Applied Physics (Accepted Manuscript, in press) | [笔记](../daily/2026-12-26/notes/miyasaka-2026-jkaren-image-relay-wavefront.md) |
 | 2026-12-25 | [High-transformer-ratio plasma-based afterburner for extending X-ray free-electron laser photon energies to ≳50 keV](../papers/10-1063-5-0353467/README.md) | Matter and Radiation at Extremes 12 (2027) 017607; Crossref formal record, actual fulltext arXiv v1 | [笔记](../daily/2026-12-25/notes/han-2026-high-tr-plasma-afterburner.md) |
 | 2026-12-24 | [Crystal-based light sources driven by LWFA electron beams: the impact of beam energy spread](../papers/arxiv-2612-37129/README.md) | arXiv:2612.37129v1 [physics.acc-ph] | [笔记](../daily/2026-12-24/notes/zymak-2026-crystal-source-energy-spread.md) |

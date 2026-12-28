@@ -1,0 +1,108 @@
+{
+  "baseline": "1b7a512b6eb4f87168e1c17570918427278147d9",
+  "method": "NFKC casefold title plus explicit aliases, primary/prior DOI, same-work arXiv IDs from explicit metadata and URLs, including preprint_identifier and two legacy arXiv labels in journal text, source/PDF URLs and recorded hashes. Exclude related works. Historical daily Markdown checked for DOIs and distinctive phrases. Compared abstracts and physical scenarios for selected papers.",
+  "checks": [
+    {
+      "doi": "10.1017/hpl.2026.10216",
+      "normalized_title": "optical field design of flying focus for controllable injection and high energy electron acceleration",
+      "closest_normalized_titles": [
+        "optimal density profiles for phase locked laser wakefield acceleration",
+        "simulation design for velocity controlled spatio temporal drivers in laser wakefield acceleration"
+      ],
+      "exact_matches": {
+        "identifiers": [],
+        "titles": [],
+        "urls": [],
+        "hashes": []
+      },
+      "decision": "Axiprop and FBPIC, near-axis ray rejection and phase selection via He-Ar ionization and two densities. Different from experimental Thomson scattering, flying-focus THz and pair studies. Also distinct from Badiali et al. 2603.28473 (subluminal OSIRIS, checked old PDF p.1), and McManus et al. 10.1103/qdnr-4g6w in retry."
+    },
+    {
+      "doi": "10.24425/amm.2026.7736",
+      "normalized_title": "optimization of microstructure and mechanical properties of boron doped fe base amorphous wire reinforced epoxy b4c composites for enhanced neutron shielding",
+      "closest_normalized_titles": [
+        "equation of state and transport coefficients of warm dense aluminum from mixed deterministic stochastic density functional theory",
+        "accelerating atomic fine structure determination with graph reinforcement learning"
+      ],
+      "exact_matches": {
+        "identifiers": [],
+        "titles": [],
+        "urls": [],
+        "hashes": []
+      },
+      "decision": "KRISS thermal Cd-difference counts for 5 mm Fe-based wire/epoxy composite. Distinct from D+D lattice simulations and from the Gd-bearing steel mechanical tests."
+    },
+    {
+      "doi": "10.24425/amm.2026.7707",
+      "normalized_title": "microstructure and tensile properties of gadolinium oxide dispersion strengthened ods austenitic steel sheets for neutron absorbing structural components",
+      "closest_normalized_titles": [
+        "optimization of microstructure and mechanical properties of boron doped fe base amorphous wire reinforced epoxy b4c composites for enhanced neutron shielding",
+        "performance and damage mechanisms of dispersion strengthened tungsten under h mode plasma in diii d"
+      ],
+      "exact_matches": {
+        "identifiers": [],
+        "titles": [],
+        "urls": [],
+        "hashes": []
+      },
+      "decision": "Gadolinia-dispersed 316L, Zr vs Hf hot rolling and tensile coupons. No neutron measurements. Distinct from Noh wire and from references on FeCrAl."
+    },
+    {
+      "doi": "10.1063/5.0349847",
+      "normalized_title": "temporal calibration distortion in pulse dilation framing cameras caused by time varying acceleration fields",
+      "closest_normalized_titles": [
+        "preservation of 3he ion polarization after laser driven acceleration in plasma",
+        "material calibration independent neutron scattering corrections for quantitative imaging"
+      ],
+      "exact_matches": {
+        "identifiers": [],
+        "titles": [],
+        "urls": [],
+        "hashes": []
+      },
+      "decision": "New retry only, no PDF or note."
+    },
+    {
+      "doi": "10.1016/j.radphyschem.2026.114211",
+      "normalized_title": "characterization of radiation source and dose from interactions of petawatt laser with near critical density gas",
+      "closest_normalized_titles": [
+        "neutronics characterisation of the radiation environment for the qualification of magnetic sensors on demo",
+        "ultra short pulse laser acceleration of protons to 80 mev from cryogenic hydrogen jets tailored to near critical density"
+      ],
+      "exact_matches": {
+        "identifiers": [],
+        "titles": [],
+        "urls": [],
+        "hashes": []
+      },
+      "decision": "New retry only, no PDF or note."
+    }
+  ],
+  "identifiers": {
+    "distinct": 732,
+    "duplicates": {},
+    "unchanged_retry_overlap": [
+      "10.1016/j.jcp.2026.114707"
+    ]
+  },
+  "titles": {
+    "distinct": 675,
+    "duplicates": {},
+    "unchanged_retry_overlap": [
+      "neural network sampling of bethe heitler process in particle in cell codes"
+    ]
+  },
+  "maintained": "Existing Zhang and Joshi paper. Same title, two authors, PRE DOI alias and regenerative two-stage PWFA. Keep arXiv v1 as source read.",
+  "already_indexed": [
+    "10.1038/s41566-026-02057-0",
+    "10.26583/gns-2026-04-07"
+  ],
+  "already_queued": [
+    "10.1080/10420150.2026.2766484"
+  ],
+  "metadata_only_deferred": [
+    "10.34133/research.1516",
+    "10.1063/5.0355651",
+    "10.1088/1748-0221/21/12/p12030"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "doi": "10.1063/5.0349847",
+  "title": "Temporal calibration distortion in pulse-dilation framing cameras caused by time-varying acceleration fields",
+  "crossref_online": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        28
+      ]
+    ]
+  },
+  "authors": [
+    "Zi-Wei Yang",
+    "Xing Zhang",
+    "Peng-Hui Feng",
+    "Yang Yang",
+    "Bo Wang",
+    "Yong-Sheng Gou"
+  ],
+  "source": "https://pubs.aip.org/rsi/article/97/12/123517/3411178/Temporal-calibration-distortion-in-pulse-dilation",
+  "checks": [
+    {
+      "check": "publisher",
+      "url": "https://pubs.aip.org/aip/rsi/article-pdf/doi/10.1063/5.0349847/21237613/123517_1_5.0349847.pdf",
+      "attempted_at": "2026-12-29T06:59:43.881452+08:00",
+      "http_mime": "403 text/html; charset=UTF-8",
+      "error": "",
+      "bytes": 5229,
+      "signature_pdf": false
+    },
+    {
+      "check": "hal",
+      "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%22Temporal+calibration+distortion+in+pulse-dilation+framing+cameras+caused+by+time-varying+acceleration+fields%22&wt=json&fl=title_s%2Curi_s%2CfileMain_s",
+      "attempted_at": "2026-12-29T06:59:44.994038+08:00",
+      "http_mime": "200 application/json; charset=utf-8",
+      "error": "",
+      "bytes": 116,
+      "count": 0
+    },
+    {
+      "check": "openalex",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1063/5.0349847",
+      "attempted_at": "2026-12-29T06:59:46.507148+08:00",
+      "http_mime": "404 application/json",
+      "error": "",
+      "bytes": 85,
+      "oa": null,
+      "pdfs": []
+    }
+  ],
+  "unpaywall_helper_urls": []
+}

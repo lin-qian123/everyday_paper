@@ -2,11 +2,13 @@
 
 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。
 
-- 当前收录：201 篇
-- 索引更新时间：2026-12-28
+- 当前收录：203 篇
+- 索引更新时间：2026-12-29
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-29 | [Optimization of microstructure and mechanical properties of boron‑doped Fe‑base amorphous wire‑reinforced epoxy/B₄C composites for enhanced neutron shielding](../papers/10-24425-amm-2026-7736/README.md) | Archives of Metallurgy and Materials 71(4), 1121–1125 (2026) | [笔记](../daily/2026-12-29/notes/noh-2026-wire-thermal-neutrons.md) |
+| 2026-12-29 | [Microstructure and tensile properties of gadolinium oxide dispersion strengthened (ODS) austenitic steel sheets for neutron absorbing structural components](../papers/10-24425-amm-2026-7707/README.md) | Archives of Metallurgy and Materials 71(4), 1095–1098 (2026) | [笔记](../daily/2026-12-29/notes/kim-2026-gadolinia-ods-steel.md) |
 | 2026-12-28 | [Method for spectroscopic control of a resonance neutron beam using a 6Li-monitor](../papers/10-32523-2616-6836-2026-157-4-147-155/README.md) | Bulletin of L.N. Gumilyov Eurasian National University. Physics. Astronomy Series 157(4), 147–155 (2026) | [笔记](../daily/2026-12-28/notes/chuprakov-2026-iren-li6-tof.md) |
 | 2026-12-28 | [Fiber-coupled sub-mm3 organic scintillators for fast-neutron measurements in nuclear reactors](../papers/10-1038-s41598-026-84884-3/README.md) | Scientific Reports (Article in Press) | [笔记](../daily/2026-12-28/notes/dupont-bembinoff-2026-moss-fast-neutrons.md) |
 | 2026-12-27 | [Simulation and Design of a Long 3He Neutron Detector Array](../papers/10-3390-particles0004767882/README.md) | Particles 10(1), 2 (2027) | [笔记](../daily/2026-12-27/notes/wang-2026-lhena-neutron-array.md) |

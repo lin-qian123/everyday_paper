@@ -2646,5 +2646,65 @@
     "failure_count": 1,
     "attempted_at": "2026-12-27T07:09:20.854550+08:00",
     "evidence_path": "daily/2026-12-27/research/access.json"
+  },
+  {
+    "doi": "10.1063/5.0349847",
+    "title": "Temporal calibration distortion in pulse-dilation framing cameras caused by time-varying acceleration fields",
+    "authors": [
+      "Zi-Wei Yang",
+      "Xing Zhang",
+      "Peng-Hui Feng",
+      "Yang Yang",
+      "Bo Wang",
+      "Yong-Sheng Gou"
+    ],
+    "journal": "Review of Scientific Instruments 97(12), 123517 (2026)",
+    "publication_date": "2026-12-28",
+    "publication_date_type": "Crossref published-online, AIP issue listing",
+    "publication_status": "Journal article, full text not retrieved",
+    "source_url": "https://pubs.aip.org/rsi/article/97/12/123517/3411178/Temporal-calibration-distortion-in-pulse-dilation",
+    "pdf_hint_url": "https://pubs.aip.org/aip/rsi/article-pdf/doi/10.1063/5.0349847/21237613/123517_1_5.0349847.pdf",
+    "output_pdf": "daily/2026-12-29/pdfs/camera-pending.pdf",
+    "source_family": "aip",
+    "status": "download_failed",
+    "last_failure_class": "http_403",
+    "stderr": "AIP PDF HTTP 403 text/html 5229 bytes. HAL exact title zero, OpenAlex DOI HTTP 404, Unpaywall helper returned no URL. No verified open copy located.",
+    "run_date": "2026-12-29",
+    "failure_count": 1,
+    "attempted_at": "2026-12-29T06:59:43.881452+08:00",
+    "evidence_path": "daily/2026-12-29/research/camera_access.json"
+  },
+  {
+    "doi": "10.1016/j.radphyschem.2026.114211",
+    "title": "Characterization of radiation source and dose from interactions of petawatt laser with near critical density gas",
+    "authors": [
+      "Yining Liu",
+      "Honghu Song",
+      "Yonghong Yan",
+      "Hui Zhang",
+      "Zhen Wu",
+      "Weimin Zhou",
+      "Junli Li",
+      "Rui Qiu"
+    ],
+    "journal": "Radiation Physics and Chemistry 249, 114211 (2026)",
+    "publication_date": "2026-12",
+    "publication_date_type": "Crossref issue month only, online day unverified",
+    "publication_status": "Journal article, full text not retrieved",
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S0969806X26006213",
+    "pdf_hint_url": "https://www.sciencedirect.com/science/article/pii/S0969806X26006213/pdfft?isDTMRedir=true&download=true",
+    "output_pdf": "daily/2026-12-29/pdfs/gas-pending.pdf",
+    "source_family": "elsevier",
+    "status": "download_failed",
+    "last_failure_class": "http_403",
+    "stderr": "Journal PDF HTTP 403 HTML 832980 bytes. Matched SSRN 5955962 by title and all eight authors. SSRN landing, Delivery and named MECA PDF returned HTTP 403 HTML 5133, 5138 and 5383 bytes. HAL exact title zero. No validated full text.",
+    "run_date": "2026-12-29",
+    "failure_count": 1,
+    "attempted_at": "2026-12-29T07:07:12.003033+08:00",
+    "evidence_path": "daily/2026-12-29/research/gas_access.json",
+    "doi_aliases": [
+      "10.2139/ssrn.5955962"
+    ],
+    "preprint_url": "https://doi.org/10.2139/ssrn.5955962"
   }
 ]

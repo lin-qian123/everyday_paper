@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "at": "2026-12-29T07:12:57.099822+08:00",
+  "ledger": {
+    "completed": 670,
+    "prior_unchanged": 666,
+    "prior_metadata_refresh": 1,
+    "added": 3,
+    "retry_unchanged": 108,
+    "retry_added": 2,
+    "retry_total": 110,
+    "no_new_overlap": true
+  },
+  "pdfs": 3,
+  "pages": 21,
+  "pixel_and_hash_verified_excerpts": 19,
+  "xelatex_display_equations": 7,
+  "arithmetic_reproduced": true,
+  "links": {
+    "scope": "Pandoc GFM and local destinations including raw paths in generated indexes. New and updated pages, added lines of README, TODO and prior note. This report path checked on disk after writing.",
+    "unique_targets": 1766,
+    "missing": []
+  },
+  "index": {
+    "command": "python scripts/build_indexes.py",
+    "papers": 670,
+    "categories": 9,
+    "prior_rows_preserved": 1545,
+    "new_rows": 6,
+    "unrelated_pages_restored": 16,
+    "tests": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q tests/test_build_indexes.py, 2 passed"
+  },
+  "files": {
+    ".md": 24,
+    ".json": 17,
+    ".png": 19,
+    ".py": 1
+  },
+  "existing_agents_change_preserved": true
+}
