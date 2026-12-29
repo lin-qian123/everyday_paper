@@ -1,10 +1,14 @@
 # 论文总索引
 
-- 当前入库论文：670 篇
-- 索引更新时间：2026-12-29
+- 当前入库论文：674 篇
+- 索引更新时间：2026-12-30
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-30 | [Particle-in-cell simulations of the interaction of femtosecond laser pulses with a xenon aerosol target](./10-1088-1361-6587-aed042/README.md) | Plasma Physics and Controlled Fusion 68, 125025 (2026) | [10.1088/1361-6587/aed042](https://doi.org/10.1088/1361-6587/aed042) |
+| 2026-12-30 | [Plasma-enabled magnet-free light-shining-through-a-wall search for eV-scale axions with laser-stimulated regeneration](./10-1103-xscl-p49p/README.md) | Physical Review D 114, 115040 (2026) | [10.1103/xscl-p49p](https://doi.org/10.1103/xscl-p49p) |
+| 2026-12-30 | [Intense nanosecond laser-driven fast dynamics of a dual-structured graphite plasma](./10-1088-1402-4896-aed05a/README.md) | Physica Scripta 102, 015602 (2027) | [10.1088/1402-4896/aed05a](https://doi.org/10.1088/1402-4896/aed05a) |
+| 2026-12-30 | [Efficient Generation of Neutrons Based on Ultrashort Laser-driven Direct Acceleration in Microwire-Array Targets](./arxiv-2604-23913/README.md) | arXiv:2604.23913v3 [physics.plasm-ph] | [10.48550/arXiv.2604.23913](https://doi.org/10.48550/arXiv.2604.23913) |
 | 2026-12-29 | [Optical field design of flying focus for controllable injection and high-energy electron acceleration](./10-1017-hpl-2026-10216/README.md) | High Power Laser Science and Engineering 14, e130 (2026) | [10.1017/hpl.2026.10216](https://doi.org/10.1017/hpl.2026.10216) |
 | 2026-12-29 | [Optimization of microstructure and mechanical properties of boron‑doped Fe‑base amorphous wire‑reinforced epoxy/B₄C composites for enhanced neutron shielding](./10-24425-amm-2026-7736/README.md) | Archives of Metallurgy and Materials 71(4), 1121–1125 (2026) | [10.24425/amm.2026.7736](https://doi.org/10.24425/amm.2026.7736) |
 | 2026-12-29 | [Microstructure and tensile properties of gadolinium oxide dispersion strengthened (ODS) austenitic steel sheets for neutron absorbing structural components](./10-24425-amm-2026-7707/README.md) | Archives of Metallurgy and Materials 71(4), 1095–1098 (2026) | [10.24425/amm.2026.7707](https://doi.org/10.24425/amm.2026.7707) |
@@ -92,7 +96,7 @@
 | 2026-11-20 | [High-fidelity spectral shaping via hardware-compensated waveform optimization for stimulated Brillouin scattering suppression in high-power fiber lasers](./10-1017-hpl-2026-10195/README.md) | High Power Laser Science and Engineering | [10.1017/hpl.2026.10195](https://doi.org/10.1017/hpl.2026.10195) |
 | 2026-11-20 | [The role of externally-driven density fluctuations in the enhancement of beam spray](./arxiv-2611-24914/README.md) | arXiv preprint; submitted to PRL, acceptance/publication unverified | [10.48550/arXiv.2611.24914](https://doi.org/10.48550/arXiv.2611.24914) |
 | 2026-11-20 | [Polarized positron generation via laser-engineered quasistatic magnetic fields in a spatially extended herringbone target](./arxiv-2611-24069/README.md) | arXiv preprint | [10.48550/arXiv.2611.24069](https://doi.org/10.48550/arXiv.2611.24069) |
-| 2026-11-20 | [Characterization of the fast neutron response of liquid scintillator detectors at NFS](./arxiv-2611-24118/README.md) | arXiv preprint; submitted to NIM A, acceptance/publication unverified | [10.48550/arXiv.2611.24118](https://doi.org/10.48550/arXiv.2611.24118) |
+| 2026-11-20 | [Characterization of the fast neutron response of liquid scintillator detectors at NFS](./arxiv-2611-24118/README.md) | arXiv:2611.24118v2 [physics.ins-det] | [10.48550/arXiv.2611.24118](https://doi.org/10.48550/arXiv.2611.24118) |
 | 2026-11-19 | [Monte Carlo assessment of a D–T neutron generator-based beam shaping assembly for BNCT: moderator effects on neutron spectrum and dose](./10-1038-s41598-026-80838-x/README.md) | Scientific Reports | [10.1038/s41598-026-80838-x](https://doi.org/10.1038/s41598-026-80838-x) |
 | 2026-11-19 | [Multivariate scaling of proton and ion energies, divergence, and charge states in laser-driven Target Normal Sheath Acceleration](./10-1140-epjp-s13360-026-08572-x/README.md) | The European Physical Journal Plus | [10.1140/epjp/s13360-026-08572-x](https://doi.org/10.1140/epjp/s13360-026-08572-x) |
 | 2026-11-19 | [Learning Similarity-Reduced Ion Kinetics across Scales and Regimes in Capacitively Coupled Plasmas](./arxiv-2611-22165/README.md) | arXiv preprint; submitted to Applied Physics Letters, not verified accepted | [10.48550/arXiv.2611.22165](https://doi.org/10.48550/arXiv.2611.22165) |

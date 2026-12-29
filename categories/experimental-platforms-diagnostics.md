@@ -2,11 +2,15 @@
 
 高功率激光平台、靶设计、光学元件、诊断、重复频率、束线与实验工程问题。
 
-- 当前收录：258 篇
-- 索引更新时间：2026-12-29
+- 当前收录：262 篇
+- 索引更新时间：2026-12-30
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-30 | [Particle-in-cell simulations of the interaction of femtosecond laser pulses with a xenon aerosol target](../papers/10-1088-1361-6587-aed042/README.md) | Plasma Physics and Controlled Fusion 68, 125025 (2026) | [笔记](../daily/2026-12-30/notes/psikal-2026-xenon-aerosol.md) |
+| 2026-12-30 | [Plasma-enabled magnet-free light-shining-through-a-wall search for eV-scale axions with laser-stimulated regeneration](../papers/10-1103-xscl-p49p/README.md) | Physical Review D 114, 115040 (2026) | [笔记](../daily/2026-12-30/notes/an-2026-plasma-axions.md) |
+| 2026-12-30 | [Intense nanosecond laser-driven fast dynamics of a dual-structured graphite plasma](../papers/10-1088-1402-4896-aed05a/README.md) | Physica Scripta 102, 015602 (2027) | [笔记](../daily/2026-12-30/notes/nanda-2026-graphite-transmission.md) |
+| 2026-12-30 | [Efficient Generation of Neutrons Based on Ultrashort Laser-driven Direct Acceleration in Microwire-Array Targets](../papers/arxiv-2604-23913/README.md) | arXiv:2604.23913v3 [physics.plasm-ph] | [笔记](../daily/2026-12-30/notes/feng-2026-microwire-neutrons.md) |
 | 2026-12-29 | [Optical field design of flying focus for controllable injection and high-energy electron acceleration](../papers/10-1017-hpl-2026-10216/README.md) | High Power Laser Science and Engineering 14, e130 (2026) | [笔记](../daily/2026-12-29/notes/zheng-2026-flying-focus-injection.md) |
 | 2026-12-29 | [Optimization of microstructure and mechanical properties of boron‑doped Fe‑base amorphous wire‑reinforced epoxy/B₄C composites for enhanced neutron shielding](../papers/10-24425-amm-2026-7736/README.md) | Archives of Metallurgy and Materials 71(4), 1121–1125 (2026) | [笔记](../daily/2026-12-29/notes/noh-2026-wire-thermal-neutrons.md) |
 | 2026-12-28 | [Method for spectroscopic control of a resonance neutron beam using a 6Li-monitor](../papers/10-32523-2616-6836-2026-157-4-147-155/README.md) | Bulletin of L.N. Gumilyov Eurasian National University. Physics. Astronomy Series 157(4), 147–155 (2026) | [笔记](../daily/2026-12-28/notes/chuprakov-2026-iren-li6-tof.md) |
@@ -58,7 +62,7 @@
 | 2026-11-20 | [High-fidelity spectral shaping via hardware-compensated waveform optimization for stimulated Brillouin scattering suppression in high-power fiber lasers](../papers/10-1017-hpl-2026-10195/README.md) | High Power Laser Science and Engineering | [笔记](../daily/2026-11-20/notes/xin-2026-sbs.md) |
 | 2026-11-20 | [The role of externally-driven density fluctuations in the enhancement of beam spray](../papers/arxiv-2611-24914/README.md) | arXiv preprint; submitted to PRL, acceptance/publication unverified | [笔记](../daily/2026-11-20/notes/mcmillen-2026-beam-spray.md) |
 | 2026-11-20 | [Polarized positron generation via laser-engineered quasistatic magnetic fields in a spatially extended herringbone target](../papers/arxiv-2611-24069/README.md) | arXiv preprint | [笔记](../daily/2026-11-20/notes/wu-2026-herringbone.md) |
-| 2026-11-20 | [Characterization of the fast neutron response of liquid scintillator detectors at NFS](../papers/arxiv-2611-24118/README.md) | arXiv preprint; submitted to NIM A, acceptance/publication unverified | [笔记](../daily/2026-11-20/notes/perez-2026-neutron-response.md) |
+| 2026-11-20 | [Characterization of the fast neutron response of liquid scintillator detectors at NFS](../papers/arxiv-2611-24118/README.md) | arXiv:2611.24118v2 [physics.ins-det] | [笔记](../daily/2026-11-20/notes/perez-2026-neutron-response.md) |
 | 2026-11-19 | [Monte Carlo assessment of a D–T neutron generator-based beam shaping assembly for BNCT: moderator effects on neutron spectrum and dose](../papers/10-1038-s41598-026-80838-x/README.md) | Scientific Reports | [笔记](../daily/2026-11-19/notes/asghari-2026-bnct.md) |
 | 2026-11-18 | [Physics-guided deep learning for high resolution X-ray free-electron laser imaging](../papers/10-1038-s41598-026-80553-7/README.md) | Scientific Reports (Article in Press; final VOR not acquired) | [笔记](../daily/2026-11-18/notes/lee-2026-xfel.md) |
 | 2026-11-18 | [A spherical body in plasma simulated with adaptive mesh and algorithm refinement](../papers/arxiv-2611-21466/README.md) | arXiv preprint | [笔记](../daily/2026-11-18/notes/kolobov-2026-sphere.md) |

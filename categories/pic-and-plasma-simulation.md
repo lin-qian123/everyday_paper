@@ -2,11 +2,14 @@
 
 PIC 算法、动理学求解、能量守恒格式、谱方法、数值稳定性与多物理耦合。
 
-- 当前收录：307 篇
-- 索引更新时间：2026-12-29
+- 当前收录：310 篇
+- 索引更新时间：2026-12-30
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-30 | [Particle-in-cell simulations of the interaction of femtosecond laser pulses with a xenon aerosol target](../papers/10-1088-1361-6587-aed042/README.md) | Plasma Physics and Controlled Fusion 68, 125025 (2026) | [笔记](../daily/2026-12-30/notes/psikal-2026-xenon-aerosol.md) |
+| 2026-12-30 | [Plasma-enabled magnet-free light-shining-through-a-wall search for eV-scale axions with laser-stimulated regeneration](../papers/10-1103-xscl-p49p/README.md) | Physical Review D 114, 115040 (2026) | [笔记](../daily/2026-12-30/notes/an-2026-plasma-axions.md) |
+| 2026-12-30 | [Efficient Generation of Neutrons Based on Ultrashort Laser-driven Direct Acceleration in Microwire-Array Targets](../papers/arxiv-2604-23913/README.md) | arXiv:2604.23913v3 [physics.plasm-ph] | [笔记](../daily/2026-12-30/notes/feng-2026-microwire-neutrons.md) |
 | 2026-12-29 | [Optical field design of flying focus for controllable injection and high-energy electron acceleration](../papers/10-1017-hpl-2026-10216/README.md) | High Power Laser Science and Engineering 14, e130 (2026) | [笔记](../daily/2026-12-29/notes/zheng-2026-flying-focus-injection.md) |
 | 2026-12-28 | [VR-PIC: An entropic variance-reduction method for particle-in-cell solutions of the Vlasov–Poisson equation](../papers/10-1016-j-jcp-2026-115637/README.md) | Journal of Computational Physics 571, 115637 (2027) · 所读 arXiv v2 | [笔记](../daily/2026-12-28/notes/windhab-2026-vr-pic.md) |
 | 2026-12-27 | [Simulation and Design of a Long 3He Neutron Detector Array](../papers/10-3390-particles0004767882/README.md) | Particles 10(1), 2 (2027) | [笔记](../daily/2026-12-27/notes/wang-2026-lhena-neutron-array.md) |
@@ -53,7 +56,7 @@ PIC 算法、动理学求解、能量守恒格式、谱方法、数值稳定性�
 | 2026-11-21 | [Dephasing-free plasma acceleration with millijoule picosecond lasers](../papers/arxiv-2611-26032/README.md) | arXiv preprint | [笔记](../daily/2026-11-21/notes/pukhov-2026-comb.md) |
 | 2026-11-20 | [The role of externally-driven density fluctuations in the enhancement of beam spray](../papers/arxiv-2611-24914/README.md) | arXiv preprint; submitted to PRL, acceptance/publication unverified | [笔记](../daily/2026-11-20/notes/mcmillen-2026-beam-spray.md) |
 | 2026-11-20 | [Polarized positron generation via laser-engineered quasistatic magnetic fields in a spatially extended herringbone target](../papers/arxiv-2611-24069/README.md) | arXiv preprint | [笔记](../daily/2026-11-20/notes/wu-2026-herringbone.md) |
-| 2026-11-20 | [Characterization of the fast neutron response of liquid scintillator detectors at NFS](../papers/arxiv-2611-24118/README.md) | arXiv preprint; submitted to NIM A, acceptance/publication unverified | [笔记](../daily/2026-11-20/notes/perez-2026-neutron-response.md) |
+| 2026-11-20 | [Characterization of the fast neutron response of liquid scintillator detectors at NFS](../papers/arxiv-2611-24118/README.md) | arXiv:2611.24118v2 [physics.ins-det] | [笔记](../daily/2026-11-20/notes/perez-2026-neutron-response.md) |
 | 2026-11-19 | [Learning Similarity-Reduced Ion Kinetics across Scales and Regimes in Capacitively Coupled Plasmas](../papers/arxiv-2611-22165/README.md) | arXiv preprint; submitted to Applied Physics Letters, not verified accepted | [笔记](../daily/2026-11-19/notes/zhang-2026-ion-kinetics.md) |
 | 2026-11-18 | [Linear Electrostatic Instabilities Driven by Relativistic Non-Maxwellian Pair Beams](../papers/10-3390-plasma9040049/README.md) | Plasma 9(4), 49 (publisher VOR) | [笔记](../daily/2026-11-18/notes/dey-2026-pair-beams.md) |
 | 2026-11-18 | [A spherical body in plasma simulated with adaptive mesh and algorithm refinement](../papers/arxiv-2611-21466/README.md) | arXiv preprint | [笔记](../daily/2026-11-18/notes/kolobov-2026-sphere.md) |

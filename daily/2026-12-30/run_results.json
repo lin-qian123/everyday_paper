@@ -1,0 +1,30 @@
+{
+  "run_date": "2026-12-30",
+  "status": "4 new full texts, 1 preprint revision in place, 1 linked supplement. See Git history for publication.",
+  "completed_before": 670,
+  "completed_after": 674,
+  "retry_before": 110,
+  "retry_after": 110,
+  "queuewide_retry": false,
+  "new_retries": 0,
+  "by_full_text": {
+    "journal_final": [
+      "xe",
+      "axion",
+      "graphite"
+    ],
+    "preprint": [
+      "neut"
+    ]
+  },
+  "existing_revision": "2611.24118v2",
+  "supplement": "10.1088/1402-4896/aed05a/data1",
+  "new_main_pages": 51,
+  "pdf_count": 6,
+  "pdf_pages": 67,
+  "pdf_bytes": 32988291,
+  "source_excerpts": 18,
+  "zenodo_inputs_checked": 8,
+  "scope": "Text and figure review, explicit arXiv version checks, static namelist inspection and arithmetic. No execution of downloaded code or experimental/simulation reproduction.",
+  "validation": "research/verification.json"
+}

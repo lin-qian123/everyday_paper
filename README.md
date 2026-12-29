@@ -10,7 +10,7 @@
 - [仓库结构](#仓库结构)
 - [分类索引](#分类索引)
 - [专题综述](#专题综述)
-- [当前状态](#当前状态2026-12-29)
+- [当前状态](#当前状态2026-12-30)
 - [去重规则](#去重规则)
 - [PDF 下载稳健性](#pdf-下载稳健性)
 - [维护约定](#维护约定)
@@ -85,6 +85,12 @@
 - `INDEX.md`: 总索引
 - `state/processed_articles.json`: 已处理论文去重台账
 - `templates/daily-index-template.md`: 每日索引模板
+
+## 当前状态（2026-12-30）
+
+- [12 月 30 日索引](./daily/2026-12-30/index.md)新增 3 篇正式版和 1 篇预印本，台账 **670 → 674**，待取全文维持 **110** 条。另核对 1 份补充材料和 1 篇既有论文修订稿。
+- [微丝阵列中子源 v3](./daily/2026-12-30/notes/feng-2026-microwire-neutrons.md)区分 LiD 两个实测方位和 Be 模拟锥平均。[NFS 液闪 v2](./daily/2026-11-20/notes/perez-2026-neutron-response.md)补明 MONSTER 在 5 MeV 对齐模拟的归一化条件。
+- [氙液滴 PIC](./daily/2026-12-30/notes/psikal-2026-xenon-aerosol.md)核对 8 份输入并记录粒径差异。[轴子再生方案](./daily/2026-12-30/notes/an-2026-plasma-axions.md)分开毫米模拟与米级外推。[石墨羽流诊断](./daily/2026-12-30/notes/nanda-2026-graphite-transmission.md)核对原文与补图的透射谷时间。
 
 ## 当前状态（2026-12-29）
 

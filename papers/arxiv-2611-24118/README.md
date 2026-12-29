@@ -3,13 +3,13 @@
 ## 基本信息
 
 - 分类：[激光加速电子/离子束应用](../../categories/laser-accelerated-beam-applications.md), [PIC、动理学与数值模拟](../../categories/pic-and-plasma-simulation.md), [实验平台、靶设计与诊断](../../categories/experimental-platforms-diagnostics.md)
-- 期刊/平台：arXiv preprint; submitted to NIM A, acceptance/publication unverified
+- 期刊/平台：arXiv:2611.24118v2 [physics.ins-det]
 - 发表日期：2026-11-18
 - 入库日期：2026-11-20
 - DOI：[10.48550/arXiv.2611.24118](https://doi.org/10.48550/arXiv.2611.24118)
-- 来源：[https://arxiv.org/abs/2611.24118v1](https://arxiv.org/abs/2611.24118v1)
+- 来源：[https://arxiv.org/abs/2611.24118v2](https://arxiv.org/abs/2611.24118v2)
 - 中文笔记：[打开笔记](../../daily/2026-11-20/notes/perez-2026-neutron-response.md)
-- 本地 PDF：[本地路径](../../daily/2026-11-20/pdfs/perez-2026-neutron-response.pdf)
+- 本地 PDF：[本地路径](../../daily/2026-12-30/pdfs/nfs.pdf)
 
 ## 索引说明
 

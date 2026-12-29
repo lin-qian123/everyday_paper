@@ -2,11 +2,12 @@
 
 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。
 
-- 当前收录：203 篇
-- 索引更新时间：2026-12-29
+- 当前收录：204 篇
+- 索引更新时间：2026-12-30
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-30 | [Efficient Generation of Neutrons Based on Ultrashort Laser-driven Direct Acceleration in Microwire-Array Targets](../papers/arxiv-2604-23913/README.md) | arXiv:2604.23913v3 [physics.plasm-ph] | [笔记](../daily/2026-12-30/notes/feng-2026-microwire-neutrons.md) |
 | 2026-12-29 | [Optimization of microstructure and mechanical properties of boron‑doped Fe‑base amorphous wire‑reinforced epoxy/B₄C composites for enhanced neutron shielding](../papers/10-24425-amm-2026-7736/README.md) | Archives of Metallurgy and Materials 71(4), 1121–1125 (2026) | [笔记](../daily/2026-12-29/notes/noh-2026-wire-thermal-neutrons.md) |
 | 2026-12-29 | [Microstructure and tensile properties of gadolinium oxide dispersion strengthened (ODS) austenitic steel sheets for neutron absorbing structural components](../papers/10-24425-amm-2026-7707/README.md) | Archives of Metallurgy and Materials 71(4), 1095–1098 (2026) | [笔记](../daily/2026-12-29/notes/kim-2026-gadolinia-ods-steel.md) |
 | 2026-12-28 | [Method for spectroscopic control of a resonance neutron beam using a 6Li-monitor](../papers/10-32523-2616-6836-2026-157-4-147-155/README.md) | Bulletin of L.N. Gumilyov Eurasian National University. Physics. Astronomy Series 157(4), 147–155 (2026) | [笔记](../daily/2026-12-28/notes/chuprakov-2026-iren-li6-tof.md) |
@@ -54,7 +55,7 @@
 | 2026-11-26 | [Extremely High-Energy Bremsstrahlung in Matter](../papers/10-1103-rk4d-45t9/README.md) | Physical Review Letters | [笔记](../daily/2026-11-26/notes/arnold-2026-bremsstrahlung.md) |
 | 2026-11-24 | [Antimuon acceleration via electron driven coherent transition radiation](../papers/10-1038-s41598-026-81462-5/README.md) | Scientific Reports | [笔记](../daily/2026-11-24/notes/xu-2026-antimuon.md) |
 | 2026-11-24 | [Single-Pulse Dosimetry for Ultra-High-Dose-Rate X-Ray Pulses Based on Radiation-Induced Acoustic Signals](../papers/arxiv-2611-27772/README.md) | arXiv preprint | [笔记](../daily/2026-11-24/notes/han-2026-acoustic.md) |
-| 2026-11-20 | [Characterization of the fast neutron response of liquid scintillator detectors at NFS](../papers/arxiv-2611-24118/README.md) | arXiv preprint; submitted to NIM A, acceptance/publication unverified | [笔记](../daily/2026-11-20/notes/perez-2026-neutron-response.md) |
+| 2026-11-20 | [Characterization of the fast neutron response of liquid scintillator detectors at NFS](../papers/arxiv-2611-24118/README.md) | arXiv:2611.24118v2 [physics.ins-det] | [笔记](../daily/2026-11-20/notes/perez-2026-neutron-response.md) |
 | 2026-11-19 | [Monte Carlo assessment of a D–T neutron generator-based beam shaping assembly for BNCT: moderator effects on neutron spectrum and dose](../papers/10-1038-s41598-026-80838-x/README.md) | Scientific Reports | [笔记](../daily/2026-11-19/notes/asghari-2026-bnct.md) |
 | 2026-11-19 | [Multivariate scaling of proton and ion energies, divergence, and charge states in laser-driven Target Normal Sheath Acceleration](../papers/10-1140-epjp-s13360-026-08572-x/README.md) | The European Physical Journal Plus | [笔记](../daily/2026-11-19/notes/alexopoulou-2026-tnsa.md) |
 | 2026-11-17 | [Radiation in relativistic plasmas via particle simulations](../papers/arxiv-2611-18332/README.md) | arXiv preprint | [笔记](../daily/2026-11-17/notes/kritikos-2026-relativistic-radiation-md.md) |

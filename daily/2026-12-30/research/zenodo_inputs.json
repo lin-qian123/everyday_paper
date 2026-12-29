@@ -1,0 +1,397 @@
+{
+  "doi": "10.5281/zenodo.22877499",
+  "method": "Static AST checks only. 800 nm per wavelength. No run provenance or diagnostics in deposit.",
+  "files": [
+    {
+      "file": "droplet025x86i7.py",
+      "url": "https://zenodo.org/api/records/22877499/files/droplet025x86i7.py/content",
+      "bytes": 10076,
+      "md5_verified": "md5:1a70f76e62a7ccb0f69f6552168aebcc",
+      "sha256": "c81eba6c62b75a169c104c44e5ab121ffe544c33891fca84588f8dd21043b84e",
+      "geometry": "2Dcartesian",
+      "charge": 7,
+      "ionizing_collisions": true,
+      "field_model": "'tunnel'",
+      "a0": "2.16",
+      "scalars": {
+        "ne": "53.85",
+        "resx": "80.0",
+        "resy": "80.0",
+        "nppc": "700.0",
+        "Lsimx": "32.0 * l0",
+        "Lsimy": "32.0 * l0",
+        "FWHMinI": "7.75 * l0",
+        "FWHMtinI": "16.85 * t0"
+      },
+      "radius_tests_function_line_lambda": [
+        [
+          "ndens",
+          57,
+          0.3125
+        ],
+        [
+          "ndens",
+          60,
+          0.3125
+        ],
+        [
+          "ndensXe",
+          66,
+          0.3125
+        ],
+        [
+          "ndensXe",
+          69,
+          0.3125
+        ],
+        [
+          "ppc",
+          75,
+          0.3125
+        ],
+        [
+          "ppc",
+          78,
+          0.3125
+        ],
+        [
+          "ppcXe",
+          84,
+          0.3125
+        ],
+        [
+          "ppcXe",
+          87,
+          0.3125
+        ]
+      ],
+      "diameter_nm": 500.0
+    },
+    {
+      "file": "droplet025x86i7I100.py",
+      "url": "https://zenodo.org/api/records/22877499/files/droplet025x86i7I100.py/content",
+      "bytes": 10088,
+      "md5_verified": "md5:5a084b42a670285b0772e4836c020ea6",
+      "sha256": "de9cc6349ba8eee9449b919eb1541753410ea15b316109cd4b1a1b296f1fd5c0",
+      "geometry": "2Dcartesian",
+      "charge": 7,
+      "ionizing_collisions": true,
+      "field_model": "'tunnel'",
+      "a0": "21.61",
+      "scalars": {
+        "ne": "53.85",
+        "resx": "80.0",
+        "resy": "80.0",
+        "nppc": "700.0",
+        "Lsimx": "32.0 * l0",
+        "Lsimy": "32.0 * l0",
+        "FWHMinI": "7.75 * l0",
+        "FWHMtinI": "16.85 * t0"
+      },
+      "radius_tests_function_line_lambda": [
+        [
+          "ndens",
+          57,
+          0.3125
+        ],
+        [
+          "ndens",
+          60,
+          0.3125
+        ],
+        [
+          "ndensXe",
+          66,
+          0.3125
+        ],
+        [
+          "ndensXe",
+          69,
+          0.3125
+        ],
+        [
+          "ppc",
+          75,
+          0.3125
+        ],
+        [
+          "ppc",
+          78,
+          0.3125
+        ],
+        [
+          "ppcXe",
+          84,
+          0.3125
+        ],
+        [
+          "ppcXe",
+          87,
+          0.3125
+        ]
+      ],
+      "diameter_nm": 500.0
+    },
+    {
+      "file": "droplet1x22i7.py",
+      "url": "https://zenodo.org/api/records/22877499/files/droplet1x22i7.py/content",
+      "bytes": 10006,
+      "md5_verified": "md5:27156ccfcc86ee649b1dd1e5764aa8db",
+      "sha256": "eb9c043291c2612f5b9ee24c635e95b33692226ab30607cdf61fc73927098595",
+      "geometry": "2Dcartesian",
+      "charge": 7,
+      "ionizing_collisions": true,
+      "field_model": "'tunnel'",
+      "a0": "2.16",
+      "scalars": {
+        "ne": "53.85",
+        "resx": "80.0",
+        "resy": "80.0",
+        "nppc": "700.0",
+        "Lsimx": "83.2 * l0",
+        "Lsimy": "32.0 * l0",
+        "FWHMinI": "7.75 * l0",
+        "FWHMtinI": "16.85 * t0"
+      },
+      "radius_tests_function_line_lambda": [
+        [
+          "ndens",
+          56,
+          0.625
+        ],
+        [
+          "ndens",
+          59,
+          0.625
+        ],
+        [
+          "ndensXe",
+          65,
+          0.625
+        ],
+        [
+          "ndensXe",
+          68,
+          0.625
+        ],
+        [
+          "ppc",
+          74,
+          0.625
+        ],
+        [
+          "ppc",
+          77,
+          0.625
+        ],
+        [
+          "ppcXe",
+          83,
+          0.625
+        ],
+        [
+          "ppcXe",
+          86,
+          0.625
+        ]
+      ],
+      "diameter_nm": 1000.0
+    },
+    {
+      "file": "droplet1x22i7I10.py",
+      "url": "https://zenodo.org/api/records/22877499/files/droplet1x22i7I10.py/content",
+      "bytes": 10002,
+      "md5_verified": "md5:1b00d12dab7372620ecf03b339b6ca86",
+      "sha256": "a7ef39a6386a3e0407dd756d1f574974d39118d18e8519028186d2b71d045ebf",
+      "geometry": "2Dcartesian",
+      "charge": 7,
+      "ionizing_collisions": true,
+      "field_model": "'tunnel'",
+      "a0": "6.83",
+      "scalars": {
+        "ne": "53.85",
+        "resx": "80.0",
+        "resy": "80.0",
+        "nppc": "700.0",
+        "Lsimx": "83.2 * l0",
+        "Lsimy": "32.0 * l0",
+        "FWHMinI": "7.75 * l0",
+        "FWHMtinI": "16.85 * t0"
+      },
+      "radius_tests_function_line_lambda": [
+        [
+          "ndens",
+          56,
+          0.625
+        ],
+        [
+          "ndens",
+          59,
+          0.625
+        ],
+        [
+          "ndensXe",
+          65,
+          0.625
+        ],
+        [
+          "ndensXe",
+          68,
+          0.625
+        ],
+        [
+          "ppc",
+          74,
+          0.625
+        ],
+        [
+          "ppc",
+          77,
+          0.625
+        ],
+        [
+          "ppcXe",
+          83,
+          0.625
+        ],
+        [
+          "ppcXe",
+          86,
+          0.625
+        ]
+      ],
+      "diameter_nm": 1000.0
+    },
+    {
+      "file": "droplet1x22i7I100.py",
+      "url": "https://zenodo.org/api/records/22877499/files/droplet1x22i7I100.py/content",
+      "bytes": 10008,
+      "md5_verified": "md5:7f160ab6b1b68817cb6597d5fbf869d3",
+      "sha256": "7ec8239c250d46c53fce4c9a1be484a54675d523e7042a446e3b0f51ccd81c12",
+      "geometry": "2Dcartesian",
+      "charge": 7,
+      "ionizing_collisions": true,
+      "field_model": "'tunnel'",
+      "a0": "21.61",
+      "scalars": {
+        "ne": "53.85",
+        "resx": "80.0",
+        "resy": "80.0",
+        "nppc": "700.0",
+        "Lsimx": "83.2 * l0",
+        "Lsimy": "32.0 * l0",
+        "FWHMinI": "7.75 * l0",
+        "FWHMtinI": "16.85 * t0"
+      },
+      "radius_tests_function_line_lambda": [
+        [
+          "ndens",
+          56,
+          0.625
+        ],
+        [
+          "ndens",
+          59,
+          0.625
+        ],
+        [
+          "ndensXe",
+          65,
+          0.625
+        ],
+        [
+          "ndensXe",
+          68,
+          0.625
+        ],
+        [
+          "ppc",
+          74,
+          0.625
+        ],
+        [
+          "ppc",
+          77,
+          0.625
+        ],
+        [
+          "ppcXe",
+          83,
+          0.625
+        ],
+        [
+          "ppcXe",
+          86,
+          0.625
+        ]
+      ],
+      "diameter_nm": 1000.0
+    },
+    {
+      "file": "gasi7.py",
+      "url": "https://zenodo.org/api/records/22877499/files/gasi7.py/content",
+      "bytes": 11166,
+      "md5_verified": "md5:066e20fae3d2b21773b1c175e978bfb3",
+      "sha256": "2ff63771bbf965412267719d53e8024000153671950cec370093402749fde2f6",
+      "geometry": "2Dcartesian",
+      "charge": 7,
+      "ionizing_collisions": true,
+      "field_model": "'tunnel'",
+      "a0": "2.16",
+      "scalars": {
+        "ne": "0.1077",
+        "resx": "50.0",
+        "resy": "50.0",
+        "nppc": "14.0",
+        "Lsimx": "122.88 * l0",
+        "Lsimy": "40.96 * l0",
+        "FWHMinI": "7.75 * l0",
+        "FWHMtinI": "16.85 * t0"
+      }
+    },
+    {
+      "file": "gasi7I10.py",
+      "url": "https://zenodo.org/api/records/22877499/files/gasi7I10.py/content",
+      "bytes": 11164,
+      "md5_verified": "md5:604182253212f2efaeed0b47f4062b59",
+      "sha256": "d836052f5958f220b35e376986966716c2c2420748ffc245fb75880aa89259a1",
+      "geometry": "2Dcartesian",
+      "charge": 7,
+      "ionizing_collisions": true,
+      "field_model": "'tunnel'",
+      "a0": "6.83",
+      "scalars": {
+        "ne": "0.1077",
+        "resx": "50.0",
+        "resy": "50.0",
+        "nppc": "14.0",
+        "Lsimx": "122.88 * l0",
+        "Lsimy": "40.96 * l0",
+        "FWHMinI": "7.75 * l0",
+        "FWHMtinI": "16.85 * t0"
+      }
+    },
+    {
+      "file": "gasi7I100.py",
+      "url": "https://zenodo.org/api/records/22877499/files/gasi7I100.py/content",
+      "bytes": 11165,
+      "md5_verified": "md5:208d9d69fa684f6fa469d872769767d2",
+      "sha256": "7af7f16d1beec060cc08a05f30cf6f1b2faf39c0d60c7a96bb521e4efe3ae4b4",
+      "geometry": "2Dcartesian",
+      "charge": 7,
+      "ionizing_collisions": true,
+      "field_model": "'tunnel'",
+      "a0": "21.61",
+      "scalars": {
+        "ne": "0.1077",
+        "resx": "50.0",
+        "resy": "50.0",
+        "nppc": "14.0",
+        "Lsimx": "122.88 * l0",
+        "Lsimy": "40.96 * l0",
+        "FWHMinI": "7.75 * l0",
+        "FWHMtinI": "16.85 * t0"
+      }
+    }
+  ]
+}

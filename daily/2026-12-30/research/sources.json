@@ -1,0 +1,163 @@
+{
+  "xe": {
+    "landing": "https://iopscience.iop.org/article/10.1088/1361-6587/aed042",
+    "sha256_html": "1247cf37f0e047a71db7349dcbc1420afea451cbb1e1dbcb0b5f9c2b7b76837d",
+    "version": "Publisher version of record",
+    "title": "Particle-in-cell simulations of the interaction of femtosecond laser pulses with a xenon aerosol target",
+    "citation_authors": [
+      "J Psikal",
+      "H Fiedorowicz"
+    ],
+    "journal": "Plasma Physics and Controlled Fusion 68, 125025 (2026)",
+    "pdf_url": "https://iopscience.iop.org/article/10.1088/1361-6587/aed042/pdf",
+    "date": "2026-12-29"
+  },
+  "axion": {
+    "landing": "https://journals.aps.org/prd/abstract/10.1103/xscl-p49p",
+    "sha256_html": "834671457b3865ea4b5bb3a0ea80ef1548f4cf795dd857177f90811c7254775f",
+    "version": "Publisher version of record",
+    "title": "Plasma-enabled magnet-free light-shining-through-a-wall search for eV-scale axions with laser-stimulated regeneration",
+    "citation_authors": [
+      "Xiangyan An",
+      "Min Chen",
+      "Yipeng Wu",
+      "Boyuan Li",
+      "Wenchao Yan",
+      "Peng Yuan",
+      "Binbin Yan",
+      "Feng Liu",
+      "Zhengming Sheng",
+      "Jie Zhang"
+    ],
+    "journal": "Physical Review D 114, 115040 (2026)",
+    "pdf_url": "https://harvest.aps.org/v2/journals/articles/10.1103/xscl-p49p/fulltext",
+    "date": "2026-12-29"
+  },
+  "graphite": {
+    "landing": "https://iopscience.iop.org/article/10.1088/1402-4896/aed05a",
+    "sha256_html": "c24576ac110d525bd4ae84f23c34fa695e0328440f7d3da7e5b4cac97b061c08",
+    "version": "Publisher version of record",
+    "title": "Intense nanosecond laser-driven fast dynamics of a dual-structured graphite plasma",
+    "citation_authors": [
+      "Subhankar Nanda",
+      "Poulami Das",
+      "Satyaranjan Satyajit",
+      "Amitava Adak"
+    ],
+    "journal": "Physica Scripta 102, 015602 (2027)",
+    "pdf_url": "https://iopscience.iop.org/article/10.1088/1402-4896/aed05a/pdf",
+    "date": "2026-12-29"
+  },
+  "neut": {
+    "landing": "https://arxiv.org/abs/2604.23913v3",
+    "sha256_html": "d00f4364de2b2abb46f599d9b56cbdb1ac1145c1298d08016f044ae08c5f28b9",
+    "version": "arXiv v3 dated 28 Dec 2026",
+    "title": "Efficient Generation of Neutrons Based on Ultrashort Laser-driven Direct Acceleration in Microwire-Array Targets",
+    "citation_authors": [
+      "Kaiyuan Feng",
+      "Debin Zou",
+      "Bo Cui",
+      "Shukai He",
+      "Yingzi Dai",
+      "Wei Qi",
+      "Jinlong Luo",
+      "Jie Feng",
+      "Xinyan Li",
+      "Zehao Chen",
+      "Lixiang Hu",
+      "Chengyu Qin",
+      "Guobo Zhang",
+      "Hui Zhang",
+      "Zhigang Deng",
+      "Xiaohu Yang",
+      "Fuqiu Shao",
+      "Liangliang Ji",
+      "Weiming Zhou",
+      "Tongpu Yu"
+    ],
+    "journal": "arXiv:2604.23913v3 [physics.plasm-ph]",
+    "pdf_url": "https://arxiv.org/pdf/2604.23913v3",
+    "date": "2026-04-26"
+  },
+  "lsw_alias": {
+    "url": "https://arxiv.org/abs/2611.30098",
+    "title": "Plasma-enabled magnet-free LSW search for eV-scale axions with laser-stimulated regeneration",
+    "authors_match": true,
+    "scenario": "Same two-colour and circular single-pulse plasma source plus stimulated regeneration and one photon projection. Unread lead in 2026-11-25, now counted once as PRD."
+  },
+  "neut_alias_search": {
+    "url": "https://api.crossref.org/works?query.title=Microwire-Array+Targets+Generation+of+Neutrons&query.author=Kaiyuan+Feng&rows=10&select=DOI,title",
+    "attempts": [
+      429,
+      200
+    ],
+    "results": [
+      {
+        "DOI": "10.1088/1361-6587/ae9805",
+        "title": [
+          "High energy x-ray generation via nanosecond laser irradiation of metal wire-array targets"
+        ]
+      },
+      {
+        "DOI": "10.1115/1.4029735",
+        "title": [
+          "Energy Harvesting Using an Array of Granules"
+        ]
+      },
+      {
+        "DOI": "10.1007/978-981-96-4298-4_19",
+        "title": [
+          "Reliable Typical Case Diagnosis via Optimized Retrieval-Augmented Generation Techniques"
+        ]
+      },
+      {
+        "DOI": "10.18653/2026.findings-emnlp.754",
+        "title": [
+          "TSA-RAG: Structure-Preserving Retrieval-Augmented Generation via Tiered Document Graph"
+        ]
+      },
+      {
+        "DOI": "10.1109/isaes66870.2025.11274380",
+        "title": [
+          "Key Technologies of Distributed Array Antennas for Receiving Signals from High-Dynamic Targets"
+        ]
+      },
+      {
+        "DOI": "10.1088/0256-307x/32/5/058102",
+        "title": [
+          "Factors Affecting the Top Stripping of GaAs Microwire Array Fabricated by Inductively Coupled Plasma Etching"
+        ]
+      },
+      {
+        "DOI": "10.1109/lwc.2025.3626695",
+        "title": [
+          "Joint Beamforming of RIS-Aided Array Radar in the Presence of Multiple Targets"
+        ]
+      },
+      {
+        "DOI": "10.1364/cleo_si.2023.sf3l.5",
+        "title": [
+          "Two-Dimensional Reconfigurable Imaginary Gauged Laser Array"
+        ]
+      },
+      {
+        "DOI": "10.1121/10.0034626",
+        "title": [
+          "Sparse loudspeaker array design for wideband frequency-invariant beamforming with multiple targets"
+        ]
+      },
+      {
+        "DOI": "10.1002/adom.202200701",
+        "title": [
+          "Strong In‐Plane Anisotropy and Giant Second Harmonic Generation Response of Organic Single‐Crystalline Microwire Arrays"
+        ]
+      }
+    ],
+    "decision": "No same-work journal match in this top 10. arXiv v3 has no journal reference. Original longer search had no usable response."
+  },
+  "nfs": {
+    "url": "https://arxiv.org/abs/2611.24118v2",
+    "revision": "2026-12-28",
+    "title": "Characterization of the fast neutron response of liquid scintillator detectors at NFS"
+  }
+}

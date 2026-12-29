@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "output": "daily/2026-12-30/pdfs/graphite.pdf",
+  "source_url": "https://iopscience.iop.org/article/10.1088/1402-4896/aed05a/pdf",
+  "mode": "direct",
+  "attempts": [
+    "[env-proxy] https://iopscience.iop.org/article/10.1088/1402-4896/aed05a/pdf -> not pdf (content-type=text/html;charset=UTF-8)"
+  ]
+}

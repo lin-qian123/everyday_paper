@@ -1,0 +1,140 @@
+{
+  "baseline": "e0a3de85d498e89392c79078e7af57d3d7b68f3a",
+  "method": "670 prior papers + 110 retry candidates + earlier new rows. DOI, same-work arXiv IDs, NFKC casefolded title and aliases, URLs, available hashes, related scenarios. Historical daily indices and notes searched for exact IDs and phrases.",
+  "checks": [
+    {
+      "doi": "10.1088/1361-6587/aed042",
+      "keys": {
+        "identifiers": [
+          "10.1088/1361-6587/aed042"
+        ],
+        "titles": [
+          "particle in cell simulations of the interaction of femtosecond laser pulses with a xenon aerosol target"
+        ],
+        "urls": [
+          "https://doi.org/10.5281/zenodo.22877499",
+          "https://iopscience.iop.org/article/10.1088/1361-6587/aed042",
+          "https://iopscience.iop.org/article/10.1088/1361-6587/aed042/pdf"
+        ],
+        "hashes": [
+          "d1e6a3ee83ceb9a21e5dd50f7e840ed8b39e01059ad4ea53101e37ea2e2b61c6"
+        ]
+      },
+      "matches": {
+        "identifiers": [],
+        "titles": [],
+        "urls": [],
+        "hashes": []
+      },
+      "nearest_titles": [
+        "enhanced fast electron generation by optimizing the crossing point of two picosecond laser pulses with large angles",
+        "accelerating particle in cell simulations in tokamak scrape off layer using segmented surrogate models",
+        "bright compton source based on the interaction of an ultraintense laser pulse with a relativistically transparent foil and a plasma mirror"
+      ],
+      "decision": "Gas vs multi-droplet xenon, ionization in 2D Smilei. Distinct from the experimental SXR study cited by the paper and the EUV retry."
+    },
+    {
+      "doi": "10.1103/xscl-p49p",
+      "keys": {
+        "identifiers": [
+          "10.1103/xscl-p49p",
+          "10.48550/arxiv.2611.30098",
+          "arxiv:2611.30098"
+        ],
+        "titles": [
+          "plasma enabled magnet free light shining through a wall search for ev scale axions with laser stimulated regeneration",
+          "plasma enabled magnet free lsw search for ev scale axions with laser stimulated regeneration"
+        ],
+        "urls": [
+          "https://arxiv.org/abs/2611.30098",
+          "https://harvest.aps.org/v2/journals/articles/10.1103/xscl-p49p/fulltext",
+          "https://journals.aps.org/prd/abstract/10.1103/xscl-p49p"
+        ],
+        "hashes": [
+          "6a5a4e5c3f9355ecd93e665f8beb44d6f1ea5a616b1d92553e3a5502454c0edf"
+        ]
+      },
+      "matches": {
+        "identifiers": [],
+        "titles": [],
+        "urls": [],
+        "hashes": []
+      },
+      "nearest_titles": [
+        "production of carrier free 185ta using photonuclear reactions coupled with rapid chemical separations",
+        "plasma dynamics near the magnetic x point of the two wire model theory and simulation",
+        "a convergent electron beam approach for small field irradiation with reduced bremsstrahlung"
+      ],
+      "decision": "2611.30098 was an unread lead only on 11-25. Same author order and LSW proposal as PRD. Distinct from solver 2609.03550 and OSIRIS instability 2610.32091."
+    },
+    {
+      "doi": "10.1088/1402-4896/aed05a",
+      "keys": {
+        "identifiers": [
+          "10.1088/1402-4896/aed05a"
+        ],
+        "titles": [
+          "intense nanosecond laser driven fast dynamics of a dual structured graphite plasma"
+        ],
+        "urls": [
+          "https://iopscience.iop.org/article/10.1088/1402-4896/aed05a",
+          "https://iopscience.iop.org/article/10.1088/1402-4896/aed05a/pdf"
+        ],
+        "hashes": [
+          "7cf3a172005377cc6c796c86342843dd07e215bdfba3fddc311749708d0b34af"
+        ]
+      },
+      "matches": {
+        "identifiers": [],
+        "titles": [],
+        "urls": [],
+        "hashes": []
+      },
+      "nearest_titles": [
+        "femtosecond laser driven ultrafast x ray dynamics experimental station",
+        "first observation of fishbone driven zonal flows with fine reversed structure in tokamak plasmas",
+        "electron rephasing in a truncated tunable plasma channel"
+      ],
+      "decision": "Atmospheric graphite 405 nm transverse transmission at several distances after 1064 nm ns pumping. Supplement belongs to this article."
+    },
+    {
+      "doi": "10.48550/arXiv.2604.23913",
+      "keys": {
+        "identifiers": [
+          "10.48550/arxiv.2604.23913",
+          "arxiv:2604.23913"
+        ],
+        "titles": [
+          "efficient generation of neutrons based on ultrashort laser driven direct acceleration in microwire array targets"
+        ],
+        "urls": [
+          "https://arxiv.org/abs/2604.23913v3",
+          "https://arxiv.org/pdf/2604.23913v3"
+        ],
+        "hashes": [
+          "c4cf59a00d66f41d13f5ffcdf51ce0fd7ced6a4d57d21614460e55985cd77c05"
+        ]
+      },
+      "matches": {
+        "identifiers": [],
+        "titles": [],
+        "urls": [],
+        "hashes": []
+      },
+      "nearest_titles": [
+        "preservation of 3he ion polarization after laser driven acceleration in plasma",
+        "efficient generation of a 100 nc electron beam via self mode transition from lwfa to pwfa",
+        "experimental investigation of laser driven proton bunching with plastic foil targets"
+      ],
+      "decision": "First ingestion at v3. SILEX-II microwire / proton / LiF and LiD experiment. Separate from the near-critical gas radiation paper in retry and LWFA photoneutron or DD simulations."
+    }
+  ],
+  "version_update": "2611.24118v2 matches prior v1 ID and title, now 14 authors. Retain original processed date, PDF, note and figure provenance.",
+  "deferred": [
+    "2612.42111 proton-driven wakefield",
+    "2612.43972 QED proposal",
+    "2612.45324 radiation reaction",
+    "10.31257/2018/jkp/2026/v18.i02.24411 magnetized self-focusing model"
+  ],
+  "retry": "No queue-wide retry. Existing bubble array 10.1063/5.0344801 and X-ray station 10.1088/1674-1056/aed335 remain pending. No new selected paper lacks a verified PDF."
+}

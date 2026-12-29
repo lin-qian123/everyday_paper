@@ -1,5 +1,13 @@
 # NFS快中子液闪响应：MONSTER与氘代sTED的实验—MC边界笔记
 
+## 2026-12-30 补记｜v2 明确了 MONSTER 的归一化
+
+[2026-12-28 修订稿](https://arxiv.org/abs/2611.24118v2) 为 11 页，署名增加 J. Llanes Gamonoso，共 14 人，作者注明修订稿已投 NIM A。本次对照 [v2 全文](../../2026-12-30/pdfs/nfs.pdf)、表 1 和图 5–8。下方原笔记及原有图片对应 v1，涉及效率归一和谱形的结论优先按这里的修订说明使用。[本次文件校验](../../2026-12-30/pdf_validation.json)
+
+- **MONSTER 约束的是相对能量依赖。** v2 第 7 页说明高瞬时计数率下 PPAC 绝对归一不可靠，作者将式（1）得到的效率统一除以 1.29，以对齐 5 MeV 的 Geant4 值。这一点不能充当独立的实验验证。5% 参考效率误差在各能点完全相关。文中另列高能区 PPAC 系统项，结论给出 30 MeV 及以下相对不确定度约 5%–6%，更高能量约 12%–13%。
+- [图 8，第 9 页](../../2026-12-30/pdfs/nfs.pdf#page=9) 横轴入射中子能量（MeV），纵轴效率（%），阈值 180 keVee。阴影是相对模拟值 ±5% 的视觉参照。在 10 和 15 MeV 两个计算均低估，10–20 MeV 范围内 Geant4、PHITS 的最大相对偏差分别约为 10%、15%。35 和 40 MeV 时，Geant4 分别高估约 29% 和 21%，PHITS 约 15% 和 6%。**不能继续用“20 MeV 以下约 5% 吻合”概括全部点。**
+- [图 5、6，第 6 页](../../2026-12-30/pdfs/nfs.pdf#page=6) 与[图 7，第 8 页](../../2026-12-30/pdfs/nfs.pdf#page=8) 区分谱形和效率。图 5 和图 7 逐条归一到单位面积，横轴 MeVee、纵轴 MeVee⁻¹。sTED 图 6 则在 80 keVee 阈值下按积分电荷和立体角作绝对归一，正文报告相对偏差小于 9%，多数点小于 5%。表 1 的氘核与 α 淬灭参数数值和 v1 一致。应用到脉冲中子场还需本地几何、死时间和阈值校准。
+
 ## 0. 论文与实际阅读版本
 
 - A. Pérez de Rada Fiol、G. del Río、T. Martínez、X. Ledoux、V. Alcayne、C. Ballesteros、D. Cano-Ott、I. Matea、P. Miriot-Jaubert、J. Plaza、A. Sánchez-Caballero、M. Vandebrouck、D. Villamarín，**Characterization of the fast neutron response of liquid scintillator detectors at NFS**。

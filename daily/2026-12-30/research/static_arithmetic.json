@@ -1,0 +1,46 @@
+{
+  "neut": {
+    "inferred_laser_J_if_same_shot": 41.41656662665066,
+    "relative_peak_error": 0.11044417767106843,
+    "LiF_array_to_planar_on_axis": 2.207865168539326,
+    "LiD_to_LiF_on_axis": 1.8142493638676844,
+    "LiD_peak_to_on_axis": 1.1683029453015428,
+    "solid_angle_sr": 0.37892243899248773,
+    "effective_width_um": 7.853981633974483,
+    "theta_deg": 24.22774531795417,
+    "mean_10um": 71066666.66666667,
+    "sigma_10um": 1602775.3706895078,
+    "CV_percent_from_rounded_values": 2.255312435304185
+  },
+  "xe": {
+    "gas_ne_over_nc": 0.1076,
+    "liquid_ne_over_nc": 54.0,
+    "hot_ponderomotive_MeV": 0.42187945030427165,
+    "diameter_nm_from_input": [
+      1000.0,
+      500.0
+    ],
+    "small_area_ratio_input_vs_text": 4.0,
+    "small_to_large_total_area_inputs": 0.9772727272727273,
+    "small_to_large_total_area_paper": 0.24431818181818182
+  },
+  "axion": {
+    "two_colour_mass_eV": 0.3288046532517446,
+    "matched_eV": 0.8188200066805698,
+    "signal_eV": 1.4330337750943396,
+    "beta": 0.8490035782978416,
+    "zR_um": 303.4897054033913,
+    "interaction_um": 606.9794108067827,
+    "pulse_ps": 4.409420204589153,
+    "shots": 2592000,
+    "extrapolation": 384.6153846153846,
+    "sensitivity_penalty_without_extrapolation": 4.428500142691473,
+    "illustrative_short_limit_GeV_inverse": 6.377040205475721e-07
+  },
+  "graphite": {
+    "example_separation_ns": 120,
+    "example_ratio": 1.5000000000000002,
+    "front_at_0p3_mm_ns": 6.679593541705848,
+    "relative_A_error_percent": 5.208333333333333
+  }
+}
