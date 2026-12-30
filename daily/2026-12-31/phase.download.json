@@ -1,0 +1,22 @@
+{
+  "url": "https://www.nature.com/articles/s42005-026-02913-z.pdf",
+  "retrieved_at": "2026-12-31T07:07:45.347952+08:00",
+  "attempts": [
+    {
+      "status_mime": "200 application/pdf",
+      "exit_code": 0,
+      "bytes": 1914578,
+      "pdf": true,
+      "sha256": "1a8717770c5cc39ea9a0e9bfd9bfe6d946462ba3bb6f18d8c9323f9add2a6eb6",
+      "error": ""
+    },
+    {
+      "status_mime": "200 application/pdf",
+      "exit_code": 0,
+      "bytes": 1914578,
+      "pdf": true,
+      "sha256": "1a8717770c5cc39ea9a0e9bfd9bfe6d946462ba3bb6f18d8c9323f9add2a6eb6",
+      "error": ""
+    }
+  ]
+}

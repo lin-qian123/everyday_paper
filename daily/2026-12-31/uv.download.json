@@ -1,0 +1,22 @@
+{
+  "url": "https://harvest.aps.org/v2/journals/articles/10.1103/78bn-rj6r/fulltext",
+  "retrieved_at": "2026-12-31T07:07:27.579721+08:00",
+  "attempts": [
+    {
+      "status_mime": "200 application/pdf",
+      "exit_code": 0,
+      "bytes": 1908953,
+      "pdf": true,
+      "sha256": "b8b38a43ecdac29247fa67e9bf85e8a0285c86226bff6dafefd0a6fec94163b9",
+      "error": ""
+    },
+    {
+      "status_mime": "200 application/pdf",
+      "exit_code": 0,
+      "bytes": 1908953,
+      "pdf": true,
+      "sha256": "b8b38a43ecdac29247fa67e9bf85e8a0285c86226bff6dafefd0a6fec94163b9",
+      "error": ""
+    }
+  ]
+}

@@ -10,7 +10,7 @@
 - [仓库结构](#仓库结构)
 - [分类索引](#分类索引)
 - [专题综述](#专题综述)
-- [当前状态](#当前状态2026-12-30)
+- [当前状态](#当前状态2026-12-31)
 - [去重规则](#去重规则)
 - [PDF 下载稳健性](#pdf-下载稳健性)
 - [维护约定](#维护约定)
@@ -85,6 +85,12 @@
 - `INDEX.md`: 总索引
 - `state/processed_articles.json`: 已处理论文去重台账
 - `templates/daily-index-template.md`: 每日索引模板
+
+## 当前状态（2026-12-31）
+
+- [12 月 31 日索引](./daily/2026-12-31/index.md)新增 7 篇，含 4 篇期刊正式版、1 篇期刊在刊稿和 2 篇预印本，台账 **674 → 681**。三篇旧候选已取得全文，待取全文 **110 → 107**。低相干激光热电子旧稿补录期刊 DOI。
+- [钼靶光核实验](./daily/2026-12-31/notes/timchenko-2026-mo-nb98m.md)附 [29 个端点的 37 条通量平均截面数据](./daily/2026-12-31/research/nb-table-ii.csv)。[激光质子制备 ¹⁸F](./daily/2026-12-31/notes/salvadori-2026-fluorine18.md)区分 5.0 ± 0.6 Bq 实测与 100 Hz 外推，记录两处衰减换算差异。
+- [中子束反演](./daily/2026-12-31/notes/wang-2026-bnct-unfolding.md)和[俘获截面](./daily/2026-12-31/notes/canbula-2026-capture.md)比较总量与逐能群误差。另收录[微波时间折射](./daily/2026-12-31/notes/wei-2026-time-refraction.md)、[深紫外单级加速](./daily/2026-12-31/notes/gordon-2026-arf-staging.md)和[恒磁场 QED 顶角](./daily/2026-12-31/notes/ayala-2026-qed-vertex.md)。
 
 ## 当前状态（2026-12-30）
 

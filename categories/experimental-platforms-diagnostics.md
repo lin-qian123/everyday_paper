@@ -2,11 +2,15 @@
 
 高功率激光平台、靶设计、光学元件、诊断、重复频率、束线与实验工程问题。
 
-- 当前收录：262 篇
-- 索引更新时间：2026-12-30
+- 当前收录：266 篇
+- 索引更新时间：2026-12-31
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-31 | [Photoproduction of the 98mNb nucleus on 100Mo at bremsstrahlung endpoint energies up to 94 MeV](../papers/10-1103-l8lx-jr9h/README.md) | Physical Review C 114, 064621 (2026) | [笔记](../daily/2026-12-31/notes/timchenko-2026-mo-nb98m.md) |
+| 2026-12-31 | [Towards dose on demand production of 18F radiopharmaceuticals via high-rep rate laser-driven accelerators and microfluidic systems](../papers/arxiv-2612-46931/README.md) | arXiv:2612.46931v1 [physics.med-ph] | [笔记](../daily/2026-12-31/notes/salvadori-2026-fluorine18.md) |
+| 2026-12-31 | [Energy-spatial encoding and reconstruction of BNCT neutron beams using moderated neutrons in borated polyethylene](../papers/arxiv-2612-46214/README.md) | arXiv:2612.46214v1 [physics.ins-det] | [笔记](../daily/2026-12-31/notes/wang-2026-bnct-unfolding.md) |
+| 2026-12-31 | [Modulating time refraction via collisional plasma-formed photonic time interfaces](../papers/10-1038-s42005-026-02913-z/README.md) | Communications Physics (Article in Press) | [笔记](../daily/2026-12-31/notes/wei-2026-time-refraction.md) |
 | 2026-12-30 | [Particle-in-cell simulations of the interaction of femtosecond laser pulses with a xenon aerosol target](../papers/10-1088-1361-6587-aed042/README.md) | Plasma Physics and Controlled Fusion 68, 125025 (2026) | [笔记](../daily/2026-12-30/notes/psikal-2026-xenon-aerosol.md) |
 | 2026-12-30 | [Plasma-enabled magnet-free light-shining-through-a-wall search for eV-scale axions with laser-stimulated regeneration](../papers/10-1103-xscl-p49p/README.md) | Physical Review D 114, 115040 (2026) | [笔记](../daily/2026-12-30/notes/an-2026-plasma-axions.md) |
 | 2026-12-30 | [Intense nanosecond laser-driven fast dynamics of a dual-structured graphite plasma](../papers/10-1088-1402-4896-aed05a/README.md) | Physica Scripta 102, 015602 (2027) | [笔记](../daily/2026-12-30/notes/nanda-2026-graphite-transmission.md) |

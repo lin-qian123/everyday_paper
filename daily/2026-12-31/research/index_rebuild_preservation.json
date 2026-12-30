@@ -1,0 +1,73 @@
+{
+  "base": "7861a1708f88b1cf4452d37404a6a6d2a617d2e0",
+  "command": "python scripts/build_indexes.py",
+  "papers": 681,
+  "categories": 9,
+  "legacy_restored": [
+    "papers/10-1016-j-jcp-2026-115637/README.md",
+    "papers/10-1038-s41598-026-84884-3/README.md",
+    "papers/10-1063-5-0353467/README.md",
+    "papers/10-1063-5-0357156/README.md",
+    "papers/10-1088-1741-4326-aebda4/README.md",
+    "papers/10-1088-1741-4326-aec577/README.md",
+    "papers/10-1088-2058-6272-aec41f/README.md",
+    "papers/10-1103-33h4-lf1m/README.md",
+    "papers/10-1103-bvnj-1wmg/README.md",
+    "papers/10-1103-gg1s-rxrg/README.md",
+    "papers/10-1103-p838-2l32/README.md",
+    "papers/10-1103-wb14-xvj2/README.md",
+    "papers/10-1103-yp1k-gjh9/README.md",
+    "papers/10-1140-epjp-s13360-026-08498-4/README.md",
+    "papers/10-3390-plasma9040059/README.md",
+    "papers/arxiv-2607-07979/README.md",
+    "papers/arxiv-2612-39480/README.md"
+  ],
+  "categories_rows": {
+    "ai-ml-plasma-physics": {
+      "retained": 116,
+      "reinstated": 0,
+      "added": 0
+    },
+    "experimental-platforms-diagnostics": {
+      "retained": 262,
+      "reinstated": 0,
+      "added": 4
+    },
+    "general-plasma-and-methods": {
+      "retained": 126,
+      "reinstated": 0,
+      "added": 0
+    },
+    "hedp-icf-laboratory-astrophysics": {
+      "retained": 162,
+      "reinstated": 0,
+      "added": 0
+    },
+    "laser-accelerated-beam-applications": {
+      "retained": 204,
+      "reinstated": 0,
+      "added": 4
+    },
+    "laser-plasma-acceleration": {
+      "retained": 217,
+      "reinstated": 0,
+      "added": 2
+    },
+    "magnetic-fusion-and-alpha-particles": {
+      "retained": 76,
+      "reinstated": 0,
+      "added": 0
+    },
+    "pic-and-plasma-simulation": {
+      "retained": 310,
+      "reinstated": 1,
+      "added": 2
+    },
+    "strong-field-qed-radiation": {
+      "retained": 88,
+      "reinstated": 0,
+      "added": 1
+    }
+  },
+  "metadata_only_page": "papers/arxiv-2607-11045/README.md"
+}

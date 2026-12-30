@@ -1,0 +1,22 @@
+{
+  "url": "https://arxiv.org/pdf/2612.46931v1",
+  "retrieved_at": "2026-12-31T07:07:27.584179+08:00",
+  "attempts": [
+    {
+      "status_mime": "200 application/pdf",
+      "exit_code": 0,
+      "bytes": 2168661,
+      "pdf": true,
+      "sha256": "3643a43a85aa978ca9cfd67cbac43f7bccacf534e28258decaceb828c74cd145",
+      "error": ""
+    },
+    {
+      "status_mime": "200 application/pdf",
+      "exit_code": 0,
+      "bytes": 2168661,
+      "pdf": true,
+      "sha256": "3643a43a85aa978ca9cfd67cbac43f7bccacf534e28258decaceb828c74cd145",
+      "error": ""
+    }
+  ]
+}

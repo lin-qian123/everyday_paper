@@ -1,0 +1,22 @@
+{
+  "url": "https://harvest.aps.org/v2/journals/articles/10.1103/l8lx-jr9h/fulltext",
+  "retrieved_at": "2026-12-31T07:07:27.579420+08:00",
+  "attempts": [
+    {
+      "status_mime": "200 application/pdf",
+      "exit_code": 0,
+      "bytes": 1691517,
+      "pdf": true,
+      "sha256": "0e3bf6413c8a1d5307bc5b2949fc77d4daeabcde91ecef94d16651c0b9c3de95",
+      "error": ""
+    },
+    {
+      "status_mime": "200 application/pdf",
+      "exit_code": 0,
+      "bytes": 1691517,
+      "pdf": true,
+      "sha256": "0e3bf6413c8a1d5307bc5b2949fc77d4daeabcde91ecef94d16651c0b9c3de95",
+      "error": ""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "url": "https://harvest.aps.org/v2/journals/articles/10.1103/6snk-tn54/fulltext",
+  "retrieved_at": "2026-12-31T07:07:33.810366+08:00",
+  "attempts": [
+    {
+      "status_mime": "200 application/pdf",
+      "exit_code": 0,
+      "bytes": 647131,
+      "pdf": true,
+      "sha256": "a912681fdb594be9965225956f178e163e0aec2308bd9ae9868f1219a3803f1c",
+      "error": ""
+    },
+    {
+      "status_mime": "200 application/pdf",
+      "exit_code": 0,
+      "bytes": 647131,
+      "pdf": true,
+      "sha256": "a912681fdb594be9965225956f178e163e0aec2308bd9ae9868f1219a3803f1c",
+      "error": ""
+    }
+  ]
+}

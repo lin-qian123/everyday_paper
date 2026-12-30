@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-31",
+  "ledger": "674 to 681. Seven new PDFs with distinct works. One existing bibliographic annotation, all old fields preserved.",
+  "retry": "110 to 107. Three resolved, every remaining object unchanged.",
+  "unique": "All non-empty primary DOI and normalized English titles unique. New identifiers and hashes absent in prior entries and remaining retries.",
+  "articles": 7,
+  "pdfs": 8,
+  "pages": 115,
+  "figures_pixel_checked": 11,
+  "equations_display": 5,
+  "table_ii_rows": 37,
+  "arithmetic": "check_numbers.py regenerated both files byte-for-byte. Table II cross-checked against the rendered page.",
+  "indexes": "681 papers across 9 categories. New memberships, counts, retained rows and daily links checked.",
+  "tests": "python -m unittest discover -s tests -p test_build_indexes.py (2 passed)",
+  "local_links_scope": "Generated aggregate indexes, new/annotated paper pages, new notes, daily index and changed README/TODO lines. Local targets checked, URL fragments excluded.",
+  "local_links": 4317,
+  "distinct_targets": 1787,
+  "limitations": [
+    "No simulation or experimental reruns.",
+    "MinerU HTTP 401. Local fallback and warnings in pdf_validation.json.",
+    "Link checks do not certify public access to local PDF paths or availability of all external links."
+  ]
+}

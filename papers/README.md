@@ -1,10 +1,17 @@
 # 论文总索引
 
-- 当前入库论文：674 篇
-- 索引更新时间：2026-12-30
+- 当前入库论文：681 篇
+- 索引更新时间：2026-12-31
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2026-12-31 | [Photoproduction of the 98mNb nucleus on 100Mo at bremsstrahlung endpoint energies up to 94 MeV](./10-1103-l8lx-jr9h/README.md) | Physical Review C 114, 064621 (2026) | [10.1103/l8lx-jr9h](https://doi.org/10.1103/l8lx-jr9h) |
+| 2026-12-31 | [QED vertex and anomalous magnetic moment in the presence of a magnetic field](./10-1103-6snk-tn54/README.md) | Physical Review D 114, 116055 (2026) | [10.1103/6snk-tn54](https://doi.org/10.1103/6snk-tn54) |
+| 2026-12-31 | [Influence of collective nuclear effects on neutron capture reaction mechanisms and cross sections](./10-29132-ijpas-1883590/README.md) | International Journal of Pure and Applied Sciences 12(2), 436–446 (2026) | [10.29132/ijpas.1883590](https://doi.org/10.29132/ijpas.1883590) |
+| 2026-12-31 | [Towards dose on demand production of 18F radiopharmaceuticals via high-rep rate laser-driven accelerators and microfluidic systems](./arxiv-2612-46931/README.md) | arXiv:2612.46931v1 [physics.med-ph] | [10.48550/arXiv.2612.46931](https://doi.org/10.48550/arXiv.2612.46931) |
+| 2026-12-31 | [Energy-spatial encoding and reconstruction of BNCT neutron beams using moderated neutrons in borated polyethylene](./arxiv-2612-46214/README.md) | arXiv:2612.46214v1 [physics.ins-det] | [10.48550/arXiv.2612.46214](https://doi.org/10.48550/arXiv.2612.46214) |
+| 2026-12-31 | [Excimer lasers as drivers of many-stage laser-plasma accelerators](./10-1103-78bn-rj6r/README.md) | Physical Review Research 8, 043288 (2026) | [10.1103/78bn-rj6r](https://doi.org/10.1103/78bn-rj6r) |
+| 2026-12-31 | [Modulating time refraction via collisional plasma-formed photonic time interfaces](./10-1038-s42005-026-02913-z/README.md) | Communications Physics (Article in Press) | [10.1038/s42005-026-02913-z](https://doi.org/10.1038/s42005-026-02913-z) |
 | 2026-12-30 | [Particle-in-cell simulations of the interaction of femtosecond laser pulses with a xenon aerosol target](./10-1088-1361-6587-aed042/README.md) | Plasma Physics and Controlled Fusion 68, 125025 (2026) | [10.1088/1361-6587/aed042](https://doi.org/10.1088/1361-6587/aed042) |
 | 2026-12-30 | [Plasma-enabled magnet-free light-shining-through-a-wall search for eV-scale axions with laser-stimulated regeneration](./10-1103-xscl-p49p/README.md) | Physical Review D 114, 115040 (2026) | [10.1103/xscl-p49p](https://doi.org/10.1103/xscl-p49p) |
 | 2026-12-30 | [Intense nanosecond laser-driven fast dynamics of a dual-structured graphite plasma](./10-1088-1402-4896-aed05a/README.md) | Physica Scripta 102, 015602 (2027) | [10.1088/1402-4896/aed05a](https://doi.org/10.1088/1402-4896/aed05a) |

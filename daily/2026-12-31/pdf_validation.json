@@ -1,0 +1,500 @@
+{
+  "mineru": "First official APS Harvest URL (nb) via pipeline, HTTP 401 A0211 user token expired. Stopped. Local Poppler layout and PyMuPDF used throughout.",
+  "checks": "Two separate HTTPS transfers per file, identical bytes by SHA-256. pdfinfo, file, pdftotext -layout, PyMuPDF page count, per-page text & nonblank 90 dpi grayscale rendering. Selected figures and tables inspected separately.",
+  "files": {
+    "nb": {
+      "url": "https://harvest.aps.org/v2/journals/articles/10.1103/l8lx-jr9h/fulltext",
+      "retrieved_at": "2026-12-31T07:07:27.579420+08:00",
+      "attempts": [
+        {
+          "status_mime": "200 application/pdf",
+          "exit_code": 0,
+          "bytes": 1691517,
+          "pdf": true,
+          "sha256": "0e3bf6413c8a1d5307bc5b2949fc77d4daeabcde91ecef94d16651c0b9c3de95",
+          "error": ""
+        },
+        {
+          "status_mime": "200 application/pdf",
+          "exit_code": 0,
+          "bytes": 1691517,
+          "pdf": true,
+          "sha256": "0e3bf6413c8a1d5307bc5b2949fc77d4daeabcde91ecef94d16651c0b9c3de95",
+          "error": ""
+        }
+      ],
+      "sha256": "0e3bf6413c8a1d5307bc5b2949fc77d4daeabcde91ecef94d16651c0b9c3de95",
+      "format": "PDF document, version 1.3",
+      "pdfinfo_pages": 12,
+      "pymupdf_pages": 12,
+      "page_chars": [
+        8145,
+        5607,
+        7764,
+        3048,
+        8526,
+        1210,
+        751,
+        8066,
+        4398,
+        7775,
+        8492,
+        5519
+      ],
+      "poppler_warnings": "",
+      "text_sha256": "a9d9397f8e7972a7798845b916d927758d25f80e003352a0f71f05cc0414c28e",
+      "pymupdf_chars": [
+        5298,
+        5055,
+        5084,
+        2165,
+        4525,
+        920,
+        608,
+        4477,
+        2415,
+        4294,
+        6613,
+        4478
+      ],
+      "rendered_nonblank_pages": 12
+    },
+    "uv": {
+      "url": "https://harvest.aps.org/v2/journals/articles/10.1103/78bn-rj6r/fulltext",
+      "retrieved_at": "2026-12-31T07:07:27.579721+08:00",
+      "attempts": [
+        {
+          "status_mime": "200 application/pdf",
+          "exit_code": 0,
+          "bytes": 1908953,
+          "pdf": true,
+          "sha256": "b8b38a43ecdac29247fa67e9bf85e8a0285c86226bff6dafefd0a6fec94163b9",
+          "error": ""
+        },
+        {
+          "status_mime": "200 application/pdf",
+          "exit_code": 0,
+          "bytes": 1908953,
+          "pdf": true,
+          "sha256": "b8b38a43ecdac29247fa67e9bf85e8a0285c86226bff6dafefd0a6fec94163b9",
+          "error": ""
+        }
+      ],
+      "sha256": "b8b38a43ecdac29247fa67e9bf85e8a0285c86226bff6dafefd0a6fec94163b9",
+      "format": "PDF document, version 1.3",
+      "pdfinfo_pages": 10,
+      "pymupdf_pages": 10,
+      "page_chars": [
+        6700,
+        6219,
+        5158,
+        7973,
+        8245,
+        7735,
+        6139,
+        7297,
+        8009,
+        7942
+      ],
+      "poppler_warnings": "",
+      "text_sha256": "16b0183c4038702f9d25daf53b5239e67325ad086d5f265f68ec49d74b06eec4",
+      "pymupdf_chars": [
+        5169,
+        3823,
+        3798,
+        5786,
+        4964,
+        5662,
+        4304,
+        5852,
+        6513,
+        6301
+      ],
+      "rendered_nonblank_pages": 10
+    },
+    "phase": {
+      "url": "https://www.nature.com/articles/s42005-026-02913-z.pdf",
+      "retrieved_at": "2026-12-31T07:07:45.347952+08:00",
+      "attempts": [
+        {
+          "status_mime": "200 application/pdf",
+          "exit_code": 0,
+          "bytes": 1914578,
+          "pdf": true,
+          "sha256": "1a8717770c5cc39ea9a0e9bfd9bfe6d946462ba3bb6f18d8c9323f9add2a6eb6",
+          "error": ""
+        },
+        {
+          "status_mime": "200 application/pdf",
+          "exit_code": 0,
+          "bytes": 1914578,
+          "pdf": true,
+          "sha256": "1a8717770c5cc39ea9a0e9bfd9bfe6d946462ba3bb6f18d8c9323f9add2a6eb6",
+          "error": ""
+        }
+      ],
+      "sha256": "1a8717770c5cc39ea9a0e9bfd9bfe6d946462ba3bb6f18d8c9323f9add2a6eb6",
+      "format": "PDF document, version 1.4, 1 pages",
+      "pdfinfo_pages": 9,
+      "pymupdf_pages": 9,
+      "page_chars": [
+        7814,
+        10714,
+        7347,
+        5829,
+        10316,
+        6522,
+        4508,
+        9254,
+        6198
+      ],
+      "poppler_warnings": "",
+      "text_sha256": "246f25048fb1a968892dfea1da56dadaa4c2e18bf78da3879818b80285350f4a",
+      "pymupdf_chars": [
+        5353,
+        8167,
+        4931,
+        5021,
+        9114,
+        5537,
+        3696,
+        7205,
+        4828
+      ],
+      "rendered_nonblank_pages": 9
+    },
+    "phase-s2": {
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42005-026-02913-z/MediaObjects/42005_2026_2913_MOESM2_ESM.pdf",
+      "retrieved_at": "2026-12-31T07:08:12.356598+08:00",
+      "attempts": [
+        {
+          "status_mime": "200 application/pdf",
+          "exit_code": 0,
+          "bytes": 1774523,
+          "pdf": true,
+          "sha256": "cd923f3cc31f6b29da1ba45a19ee87271518b8d490f4ff49e585d5a3d634a200",
+          "error": ""
+        },
+        {
+          "status_mime": "200 application/pdf",
+          "exit_code": 0,
+          "bytes": 1774523,
+          "pdf": true,
+          "sha256": "cd923f3cc31f6b29da1ba45a19ee87271518b8d490f4ff49e585d5a3d634a200",
+          "error": ""
+        }
+      ],
+      "sha256": "cd923f3cc31f6b29da1ba45a19ee87271518b8d490f4ff49e585d5a3d634a200",
+      "format": "PDF document, version 1.7",
+      "pdfinfo_pages": 17,
+      "pymupdf_pages": 17,
+      "page_chars": [
+        2996,
+        3891,
+        2670,
+        3292,
+        1727,
+        2711,
+        2256,
+        2557,
+        2174,
+        4005,
+        2319,
+        2498,
+        1571,
+        2495,
+        3956,
+        1741,
+        1243
+      ],
+      "poppler_warnings": "",
+      "text_sha256": "c9e89478354856ac6df95b802c1da32c2d4f3cd74610e735d8685e77e1bb7b39",
+      "pymupdf_chars": [
+        1955,
+        2251,
+        2109,
+        2193,
+        1681,
+        2696,
+        1538,
+        1974,
+        1537,
+        3777,
+        2310,
+        2489,
+        1559,
+        2497,
+        3967,
+        1702,
+        1063
+      ],
+      "rendered_nonblank_pages": 17
+    },
+    "qed": {
+      "url": "https://harvest.aps.org/v2/journals/articles/10.1103/6snk-tn54/fulltext",
+      "retrieved_at": "2026-12-31T07:07:33.810366+08:00",
+      "attempts": [
+        {
+          "status_mime": "200 application/pdf",
+          "exit_code": 0,
+          "bytes": 647131,
+          "pdf": true,
+          "sha256": "a912681fdb594be9965225956f178e163e0aec2308bd9ae9868f1219a3803f1c",
+          "error": ""
+        },
+        {
+          "status_mime": "200 application/pdf",
+          "exit_code": 0,
+          "bytes": 647131,
+          "pdf": true,
+          "sha256": "a912681fdb594be9965225956f178e163e0aec2308bd9ae9868f1219a3803f1c",
+          "error": ""
+        }
+      ],
+      "sha256": "a912681fdb594be9965225956f178e163e0aec2308bd9ae9868f1219a3803f1c",
+      "format": "PDF document, version 1.4, 1 pages",
+      "pdfinfo_pages": 30,
+      "pymupdf_pages": 30,
+      "page_chars": [
+        6101,
+        7027,
+        7556,
+        8709,
+        6342,
+        8541,
+        4800,
+        8641,
+        7299,
+        7005,
+        8675,
+        5031,
+        5909,
+        5103,
+        6620,
+        5613,
+        9919,
+        6182,
+        6597,
+        8416,
+        6732,
+        6829,
+        4826,
+        5733,
+        4137,
+        4244,
+        7165,
+        7950,
+        5319,
+        4611
+      ],
+      "poppler_warnings": "",
+      "text_sha256": "a92d83bf098c40307ad962c5617daa6189ef3135fc86ddd8c90dee62511f0d09",
+      "pymupdf_chars": [
+        4508,
+        6280,
+        4372,
+        5093,
+        4034,
+        2543,
+        2207,
+        2590,
+        3300,
+        3269,
+        3418,
+        2982,
+        4924,
+        2010,
+        1854,
+        1718,
+        1921,
+        1840,
+        1841,
+        2283,
+        1665,
+        2332,
+        2282,
+        1834,
+        1443,
+        1626,
+        2343,
+        2293,
+        2886,
+        3401
+      ],
+      "rendered_nonblank_pages": 30
+    },
+    "cap": {
+      "url": "https://dergipark.org.tr/en/download/article-file/5692881",
+      "retrieved_at": "2026-12-31T07:07:34.698443+08:00",
+      "attempts": [
+        {
+          "status_mime": "200 application/pdf",
+          "exit_code": 0,
+          "bytes": 905815,
+          "pdf": true,
+          "sha256": "d9001a6d228bc8f9357f60c0569423e2272e6ed550456cf6ac2b678fb06cea2b",
+          "error": ""
+        },
+        {
+          "status_mime": "200 application/pdf",
+          "exit_code": 0,
+          "bytes": 905815,
+          "pdf": true,
+          "sha256": "d9001a6d228bc8f9357f60c0569423e2272e6ed550456cf6ac2b678fb06cea2b",
+          "error": ""
+        }
+      ],
+      "sha256": "d9001a6d228bc8f9357f60c0569423e2272e6ed550456cf6ac2b678fb06cea2b",
+      "format": "PDF document, version 1.7, 11 pages",
+      "pdfinfo_pages": 11,
+      "pymupdf_pages": 11,
+      "page_chars": [
+        4049,
+        4157,
+        4345,
+        3994,
+        1254,
+        1276,
+        2301,
+        2418,
+        3136,
+        3274,
+        2618
+      ],
+      "poppler_warnings": "",
+      "text_sha256": "45cd786ee6a3caaacc344adf6c7fceafd0d9ea559a869e20a6d2a486ba695526",
+      "pymupdf_chars": [
+        3722,
+        3047,
+        3690,
+        3242,
+        1159,
+        1189,
+        2212,
+        2321,
+        2987,
+        3022,
+        2355
+      ],
+      "rendered_nonblank_pages": 11
+    },
+    "f18": {
+      "url": "https://arxiv.org/pdf/2612.46931v1",
+      "retrieved_at": "2026-12-31T07:07:27.584179+08:00",
+      "attempts": [
+        {
+          "status_mime": "200 application/pdf",
+          "exit_code": 0,
+          "bytes": 2168661,
+          "pdf": true,
+          "sha256": "3643a43a85aa978ca9cfd67cbac43f7bccacf534e28258decaceb828c74cd145",
+          "error": ""
+        },
+        {
+          "status_mime": "200 application/pdf",
+          "exit_code": 0,
+          "bytes": 2168661,
+          "pdf": true,
+          "sha256": "3643a43a85aa978ca9cfd67cbac43f7bccacf534e28258decaceb828c74cd145",
+          "error": ""
+        }
+      ],
+      "sha256": "3643a43a85aa978ca9cfd67cbac43f7bccacf534e28258decaceb828c74cd145",
+      "format": "PDF document, version 1.7",
+      "pdfinfo_pages": 13,
+      "pymupdf_pages": 13,
+      "page_chars": [
+        5255,
+        6817,
+        6330,
+        3412,
+        5532,
+        2403,
+        2834,
+        3214,
+        5666,
+        4925,
+        4963,
+        4914,
+        511
+      ],
+      "poppler_warnings": "Syntax Warning: Mismatch between font type and embedded font file",
+      "text_sha256": "ca17e81aef6677107371e163d71b2a2c406d5bbc4d502838d6a443ae2dd67442",
+      "pymupdf_chars": [
+        3318,
+        6632,
+        6140,
+        3264,
+        4881,
+        2255,
+        2673,
+        3067,
+        5495,
+        4679,
+        4731,
+        4678,
+        391
+      ],
+      "rendered_nonblank_pages": 13
+    },
+    "bnct": {
+      "url": "https://arxiv.org/pdf/2612.46214v1",
+      "retrieved_at": "2026-12-31T07:07:34.405668+08:00",
+      "attempts": [
+        {
+          "status_mime": "200 application/pdf",
+          "exit_code": 0,
+          "bytes": 1539618,
+          "pdf": true,
+          "sha256": "3743a2e7c8128b147e5a2db9b42477485b705ecf3dba3ff375ff62697281b569",
+          "error": ""
+        },
+        {
+          "status_mime": "200 application/pdf",
+          "exit_code": 0,
+          "bytes": 1539618,
+          "pdf": true,
+          "sha256": "3743a2e7c8128b147e5a2db9b42477485b705ecf3dba3ff375ff62697281b569",
+          "error": ""
+        }
+      ],
+      "sha256": "3743a2e7c8128b147e5a2db9b42477485b705ecf3dba3ff375ff62697281b569",
+      "format": "PDF document, version 1.7, 13 pages",
+      "pdfinfo_pages": 13,
+      "pymupdf_pages": 13,
+      "page_chars": [
+        7119,
+        6198,
+        4854,
+        4375,
+        4589,
+        6810,
+        1991,
+        1813,
+        7487,
+        3874,
+        7804,
+        6263,
+        4144
+      ],
+      "poppler_warnings": "",
+      "text_sha256": "ffb8c3bd1c79b1ded2f4a28702d04ae4c45d54aef43ffdfbdc84740137ff6f5e",
+      "pymupdf_chars": [
+        5114,
+        5569,
+        3390,
+        3362,
+        4009,
+        4825,
+        1396,
+        1626,
+        5378,
+        3178,
+        4822,
+        4973,
+        3447
+      ],
+      "rendered_nonblank_pages": 13
+    }
+  }
+}

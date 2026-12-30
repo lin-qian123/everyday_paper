@@ -1,0 +1,160 @@
+{
+  "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "change": "Cropped at 180 dpi from the cited publisher PDFs, no rescaling of data. Keys refer to pdf_validation.json and sources.json.",
+  "figures": [
+    {
+      "source": "nb",
+      "figure": 3,
+      "page": 4,
+      "clip_pt": [
+        37,
+        57,
+        555,
+        456
+      ],
+      "dpi": 180,
+      "path": "daily/2026-12-31/figures/nb-f3.png",
+      "sha256": "dae04c46a26552af515cda1012e37edf810f50d15c1cd6bfb1181fa8c8846def"
+    },
+    {
+      "source": "nb",
+      "figure": 8,
+      "page": 9,
+      "clip_pt": [
+        36,
+        435,
+        555,
+        705
+      ],
+      "dpi": 180,
+      "path": "daily/2026-12-31/figures/nb-f8.png",
+      "sha256": "6bfd11f2335047496f018eac1b0f3e94cae652ec55019163584f9533992b7828"
+    },
+    {
+      "source": "phase",
+      "figure": 2,
+      "page": 4,
+      "clip_pt": [
+        36,
+        42,
+        564,
+        376
+      ],
+      "dpi": 180,
+      "path": "daily/2026-12-31/figures/phase-f2.png",
+      "sha256": "4d3b8e7e9b42399ff2ecc4c5f7b9e1a68787e39b81e14e8949bb6c6da7b96dbc"
+    },
+    {
+      "source": "phase",
+      "figure": 3,
+      "page": 6,
+      "clip_pt": [
+        36,
+        44,
+        564,
+        337
+      ],
+      "dpi": 180,
+      "path": "daily/2026-12-31/figures/phase-f3.png",
+      "sha256": "ce597d5f9ec37a96189d2efac716a8070580a2278a002ffef9cdd5d4e9cabad1"
+    },
+    {
+      "source": "phase",
+      "figure": 4,
+      "page": 7,
+      "clip_pt": [
+        36,
+        45,
+        564,
+        399
+      ],
+      "dpi": 180,
+      "path": "daily/2026-12-31/figures/phase-f4.png",
+      "sha256": "c2efc7e3dbb94025646421345631ab992ca5a28af6c82ea8de8b3699c2c0420c"
+    },
+    {
+      "source": "uv",
+      "figure": 3,
+      "page": 3,
+      "clip_pt": [
+        307,
+        57,
+        565,
+        463
+      ],
+      "dpi": 180,
+      "path": "daily/2026-12-31/figures/uv-f3.png",
+      "sha256": "38f451ebf61d3a8b28ac48b3ee89dc0b4439ef9a0297a9502e772923d42c4730"
+    },
+    {
+      "source": "uv",
+      "figure": 4,
+      "page": 4,
+      "clip_pt": [
+        45,
+        58,
+        301,
+        250
+      ],
+      "dpi": 180,
+      "path": "daily/2026-12-31/figures/uv-f4.png",
+      "sha256": "744334d30df7e969d6e9f9df216312635bcfcb04503c53dcfa0aed9e43360b1e"
+    },
+    {
+      "source": "uv",
+      "figure": 5,
+      "page": 5,
+      "clip_pt": [
+        45,
+        525,
+        301,
+        710
+      ],
+      "dpi": 180,
+      "path": "daily/2026-12-31/figures/uv-f5.png",
+      "sha256": "ec1117709fec6cbf75b67f10228c7620dbb93bfa00103af7827c7f413eaafe0b"
+    },
+    {
+      "source": "uv",
+      "figure": 6,
+      "page": 7,
+      "clip_pt": [
+        307,
+        57,
+        565,
+        434
+      ],
+      "dpi": 180,
+      "path": "daily/2026-12-31/figures/uv-f6.png",
+      "sha256": "288e77c807c7ad7213658befabaaee6fa1bdbca691a2c0deecb32d7a9b805ce1"
+    },
+    {
+      "source": "qed",
+      "figure": 4,
+      "page": 12,
+      "clip_pt": [
+        310,
+        39,
+        565,
+        213
+      ],
+      "dpi": 180,
+      "path": "daily/2026-12-31/figures/qed-f4.png",
+      "sha256": "6bf755e604bffcb6e20abc81c96d1ee3baa7aa9c9858f7a639c963a1863b8795"
+    },
+    {
+      "source": "qed",
+      "figure": 5,
+      "page": 12,
+      "clip_pt": [
+        310,
+        279,
+        565,
+        452
+      ],
+      "dpi": 180,
+      "path": "daily/2026-12-31/figures/qed-f5.png",
+      "sha256": "50dec8a796ce2bfbc1b6b60d506bdd411028b3b3c60dd2c5a15d134c3e69da74"
+    }
+  ]
+}

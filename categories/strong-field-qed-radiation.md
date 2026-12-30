@@ -2,11 +2,12 @@
 
 强场量子效应、辐射反作用、非线性 Compton、pair production 与极端场实验。
 
-- 当前收录：88 篇
-- 索引更新时间：2026-12-30
+- 当前收录：89 篇
+- 索引更新时间：2026-12-31
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-31 | [QED vertex and anomalous magnetic moment in the presence of a magnetic field](../papers/10-1103-6snk-tn54/README.md) | Physical Review D 114, 116055 (2026) | [笔记](../daily/2026-12-31/notes/ayala-2026-qed-vertex.md) |
 | 2026-12-23 | [Deterministic model of radiation reaction with photon statistics](../papers/arxiv-2612-32554/README.md) | arXiv:2612.32554v1 [physics.plasm-ph] | [笔记](../daily/2026-12-23/notes/kostyukov-2026-radiation-reaction-photon-statistics.md) |
 | 2026-12-22 | [Demonstration of a laser-driven nano-size Gamma Flash](../papers/10-1038-s41566-026-02057-0/README.md) | Nature Photonics | [笔记](../daily/2026-12-22/notes/pirozhkov-2026-nano-gamma-flash.md) |
 | 2026-12-20 | [Generation and transport of electron-positron beams using flying-focus pulses with orbital angular momentum](../papers/arxiv-2612-27863/README.md) | arXiv:2612.27863v1 [hep-ph] | [笔记](../daily/2026-12-20/notes/rahman-2026-flying-focus-pair-transport.md) |

@@ -1,0 +1,59 @@
+{
+  "nb": {
+    "rows": 37,
+    "endpoints": 29,
+    "fraction_after_30_min": 0.665686977659531
+  },
+  "f18": {
+    "half_life_min": 109.77,
+    "measurement_Bq": [
+      5.0,
+      0.6
+    ],
+    "EOB_Bq": 5.9,
+    "reported_after_60_min_Bq": 5.1,
+    "computed_after_60_min_Bq": 4.039334225474812,
+    "minutes_to_5_1_Bq": 23.07559774023826,
+    "projected_at_one_half_life_MBq": 8.1,
+    "reported_after_12_h_MBq": 53,
+    "fixed_yield_after_12_h_MBq": 16.028205859422762,
+    "fixed_yield_saturation_MBq": 16.2,
+    "experiment_Hz": 0.03222222222222222,
+    "cylinder_uL": 15.707963267948967,
+    "area_ratio_only": 0.4133674544197096
+  },
+  "uv": {
+    "bunch_J_12pC_at_30GeV": 0.36000000000000004,
+    "fraction_from_figure_4": 0.008888888888888889,
+    "ideal_30_stages_GeV": 900
+  },
+  "phase": {
+    "fraction_experimental_to_simulated": [
+      0.5,
+      0.25
+    ],
+    "six_periods_ns": 2.1052631578947367,
+    "sampling_intervals": 42.10526315789473,
+    "plasma_width_mm": 10.0
+  },
+  "bnct": {
+    "n_unknowns": 360,
+    "edges_cm": [
+      0.0,
+      1.25,
+      1.9842513149602494,
+      2.60010477881488,
+      3.149802624737183,
+      3.6550221727660825,
+      4.127409061118284,
+      4.574132137528714,
+      5.0
+    ],
+    "outer_width_cm": 0.4258678624712857
+  },
+  "cap": {
+    "all_points": 2451,
+    "continuum_points": 1832,
+    "gold_share_in_continuum": 0.7903930131004366
+  }
+}

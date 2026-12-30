@@ -2,11 +2,15 @@
 
 转换靶韧致辐射、伽马源、光核反应、中子/同位素产生、辐照、诊疗、材料与核诊断应用。
 
-- 当前收录：204 篇
-- 索引更新时间：2026-12-30
+- 当前收录：208 篇
+- 索引更新时间：2026-12-31
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-31 | [Photoproduction of the 98mNb nucleus on 100Mo at bremsstrahlung endpoint energies up to 94 MeV](../papers/10-1103-l8lx-jr9h/README.md) | Physical Review C 114, 064621 (2026) | [笔记](../daily/2026-12-31/notes/timchenko-2026-mo-nb98m.md) |
+| 2026-12-31 | [Influence of collective nuclear effects on neutron capture reaction mechanisms and cross sections](../papers/10-29132-ijpas-1883590/README.md) | International Journal of Pure and Applied Sciences 12(2), 436–446 (2026) | [笔记](../daily/2026-12-31/notes/canbula-2026-capture.md) |
+| 2026-12-31 | [Towards dose on demand production of 18F radiopharmaceuticals via high-rep rate laser-driven accelerators and microfluidic systems](../papers/arxiv-2612-46931/README.md) | arXiv:2612.46931v1 [physics.med-ph] | [笔记](../daily/2026-12-31/notes/salvadori-2026-fluorine18.md) |
+| 2026-12-31 | [Energy-spatial encoding and reconstruction of BNCT neutron beams using moderated neutrons in borated polyethylene](../papers/arxiv-2612-46214/README.md) | arXiv:2612.46214v1 [physics.ins-det] | [笔记](../daily/2026-12-31/notes/wang-2026-bnct-unfolding.md) |
 | 2026-12-30 | [Efficient Generation of Neutrons Based on Ultrashort Laser-driven Direct Acceleration in Microwire-Array Targets](../papers/arxiv-2604-23913/README.md) | arXiv:2604.23913v3 [physics.plasm-ph] | [笔记](../daily/2026-12-30/notes/feng-2026-microwire-neutrons.md) |
 | 2026-12-29 | [Optimization of microstructure and mechanical properties of boron‑doped Fe‑base amorphous wire‑reinforced epoxy/B₄C composites for enhanced neutron shielding](../papers/10-24425-amm-2026-7736/README.md) | Archives of Metallurgy and Materials 71(4), 1121–1125 (2026) | [笔记](../daily/2026-12-29/notes/noh-2026-wire-thermal-neutrons.md) |
 | 2026-12-29 | [Microstructure and tensile properties of gadolinium oxide dispersion strengthened (ODS) austenitic steel sheets for neutron absorbing structural components](../papers/10-24425-amm-2026-7707/README.md) | Archives of Metallurgy and Materials 71(4), 1095–1098 (2026) | [笔记](../daily/2026-12-29/notes/kim-2026-gadolinia-ods-steel.md) |

@@ -2,11 +2,13 @@
 
 PIC 算法、动理学求解、能量守恒格式、谱方法、数值稳定性与多物理耦合。
 
-- 当前收录：310 篇
-- 索引更新时间：2026-12-30
+- 当前收录：312 篇
+- 索引更新时间：2026-12-31
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-31 | [Excimer lasers as drivers of many-stage laser-plasma accelerators](../papers/10-1103-78bn-rj6r/README.md) | Physical Review Research 8, 043288 (2026) | [笔记](../daily/2026-12-31/notes/gordon-2026-arf-staging.md) |
+| 2026-12-31 | [Modulating time refraction via collisional plasma-formed photonic time interfaces](../papers/10-1038-s42005-026-02913-z/README.md) | Communications Physics (Article in Press) | [笔记](../daily/2026-12-31/notes/wei-2026-time-refraction.md) |
 | 2026-12-30 | [Particle-in-cell simulations of the interaction of femtosecond laser pulses with a xenon aerosol target](../papers/10-1088-1361-6587-aed042/README.md) | Plasma Physics and Controlled Fusion 68, 125025 (2026) | [笔记](../daily/2026-12-30/notes/psikal-2026-xenon-aerosol.md) |
 | 2026-12-30 | [Plasma-enabled magnet-free light-shining-through-a-wall search for eV-scale axions with laser-stimulated regeneration](../papers/10-1103-xscl-p49p/README.md) | Physical Review D 114, 115040 (2026) | [笔记](../daily/2026-12-30/notes/an-2026-plasma-axions.md) |
 | 2026-12-30 | [Efficient Generation of Neutrons Based on Ultrashort Laser-driven Direct Acceleration in Microwire-Array Targets](../papers/arxiv-2604-23913/README.md) | arXiv:2604.23913v3 [physics.plasm-ph] | [笔记](../daily/2026-12-30/notes/feng-2026-microwire-neutrons.md) |

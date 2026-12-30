@@ -2,11 +2,13 @@
 
 LWFA、PWFA、wakefield、电子束品质、注入、去相位、波导与高梯度加速。
 
-- 当前收录：217 篇
-- 索引更新时间：2026-12-30
+- 当前收录：219 篇
+- 索引更新时间：2026-12-31
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2026-12-31 | [Towards dose on demand production of 18F radiopharmaceuticals via high-rep rate laser-driven accelerators and microfluidic systems](../papers/arxiv-2612-46931/README.md) | arXiv:2612.46931v1 [physics.med-ph] | [笔记](../daily/2026-12-31/notes/salvadori-2026-fluorine18.md) |
+| 2026-12-31 | [Excimer lasers as drivers of many-stage laser-plasma accelerators](../papers/10-1103-78bn-rj6r/README.md) | Physical Review Research 8, 043288 (2026) | [笔记](../daily/2026-12-31/notes/gordon-2026-arf-staging.md) |
 | 2026-12-30 | [Efficient Generation of Neutrons Based on Ultrashort Laser-driven Direct Acceleration in Microwire-Array Targets](../papers/arxiv-2604-23913/README.md) | arXiv:2604.23913v3 [physics.plasm-ph] | [笔记](../daily/2026-12-30/notes/feng-2026-microwire-neutrons.md) |
 | 2026-12-29 | [Optical field design of flying focus for controllable injection and high-energy electron acceleration](../papers/10-1017-hpl-2026-10216/README.md) | High Power Laser Science and Engineering 14, e130 (2026) | [笔记](../daily/2026-12-29/notes/zheng-2026-flying-focus-injection.md) |
 | 2026-12-26 | [Stable generation for over 10²² W/cm² by the J-KAREN-P laser system](../papers/10-35848-1347-4065-aed34a/README.md) | Japanese Journal of Applied Physics (Accepted Manuscript, in press) | [笔记](../daily/2026-12-26/notes/miyasaka-2026-jkaren-image-relay-wavefront.md) |

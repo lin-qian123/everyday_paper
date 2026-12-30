@@ -1,0 +1,38 @@
+{
+  "run_date": "2026-12-31",
+  "status": "ingested",
+  "completed_before": 674,
+  "completed_after": 681,
+  "retry_before": 110,
+  "retry_after": 107,
+  "queuewide_retry": false,
+  "new_retries": [],
+  "resolved_retries": [
+    "10.1038/s42005-026-02913-z",
+    "10.1103/78bn-rj6r",
+    "10.1103/l8lx-jr9h"
+  ],
+  "added": [
+    "10.1103/l8lx-jr9h",
+    "10.1038/s42005-026-02913-z",
+    "10.1103/78bn-rj6r",
+    "10.1103/6snk-tn54",
+    "10.29132/ijpas.1883590",
+    "10.48550/arXiv.2612.46931",
+    "10.48550/arXiv.2612.46214"
+  ],
+  "by_full_text": {
+    "publisher_final": 4,
+    "publisher_article_in_press": 1,
+    "arxiv_v1": 2
+  },
+  "metadata_only": "10.48550/arXiv.2607.11045",
+  "new_main_pages": 98,
+  "pdf_count": 8,
+  "pdf_pages": 115,
+  "pdf_bytes": 12550796,
+  "source_excerpts": 11,
+  "scope": "Bounded Crossref online topics and title searches, arXiv lists and version checks. No simulations rerun.",
+  "validation": "pdf_validation.json",
+  "checks": "research/verification.json"
+}

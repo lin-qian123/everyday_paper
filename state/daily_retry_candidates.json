@@ -625,26 +625,6 @@
     "failure_count": 1
   },
   {
-    "doi": "10.1038/s42005-026-02913-z",
-    "title": "Modulating time refraction via collisional plasma-formed photonic time interfaces",
-    "source_url": "https://doi.org/10.1038/s42005-026-02913-z",
-    "publication_date": "2026-10-13",
-    "journal": "Communications Physics（正式 CC BY 论文；文章 PDF cookie wall）",
-    "topic": "碰撞等离子体光子时间界面 + FDTD/PIC-MCC + 双向频移 + 微波实验",
-    "run_date": "2026-10-14",
-    "status": "download_failed",
-    "attempt_cmd": "python scripts/safe_pdf_download.py --url https://www.nature.com/articles/s42005-026-02913-z.pdf --doi 10.1038/s42005-026-02913-z --output daily/2026-10-14/pdfs/blocked-s42005-026-02913-z.pdf --report-json daily/2026-10-14/pdfs/download-reports/10.1038-s42005-026-02913-z.json",
-    "stderr": "Nature article PDF routes returned HTML/cookie pages. The landing page exposed a peer-review-history PDF, which was downloaded once but rejected after title/content inspection because it is not the article VOR; no alternate lawful article PDF was found.",
-    "stdout": "",
-    "output_pdf": "daily/2026-10-14/pdfs/blocked-s42005-026-02913-z.pdf",
-    "attempted_at": "2026-10-14T07:15:00+08:00",
-    "last_retry_at": null,
-    "retry_count": 0,
-    "last_failure_class": "publisher_cookie_wall",
-    "source_family": "nature",
-    "failure_count": 1
-  },
-  {
     "doi": "10.1364/oe.612925",
     "title": "Attosecond coherent Cherenkov radiation from a flying-focus-driven superluminal wakefield",
     "source_url": "https://doi.org/10.1364/oe.612925",
@@ -1522,32 +1502,6 @@
     "evidence_path": "daily/2026-11-14/download_report.json"
   },
   {
-    "doi": "10.1103/78bn-rj6r",
-    "title": "Excimer lasers as drivers of many stage laser plasma accelerators",
-    "authors": [
-      "D. F. Gordon",
-      "B. Hafizi",
-      "M. Wolford",
-      "Tz. Petrova",
-      "D. Younis",
-      "J. Bowen"
-    ],
-    "journal": "Physical Review Research",
-    "publication_date": null,
-    "publication_date_type": "APS acceptance only, not VOR publication",
-    "acceptance_date": "2026-11-13",
-    "source_url": "https://journals.aps.org/prresearch/accepted/10.1103/78bn-rj6r",
-    "run_date": "2026-11-15",
-    "status": "retry_fulltext_required_no_abstract_only_note",
-    "recorded_at": "2026-11-15T07:11:39.707515+08:00",
-    "retry_count": 0,
-    "failure_count": 1,
-    "source_family": "aps",
-    "last_failure_class": "publisher_pdf_403_harvest_404",
-    "stderr": "Official journal PDF HTTP403 text/html5556bytes; official harvest HTTP404 JSON52bytes. APS marks accepted13Nov, not VOR. Bounded exact-title web search did not verify alternate fulltext; official HAL exact title top5 HTTP200 numFound0. No abstract-only note.",
-    "evidence_path": "daily/2026-11-15/download_report.json"
-  },
-  {
     "doi": "10.1103/qzlv-8y21",
     "title": "Polarized lepton source via target-normal sheath fields",
     "authors": [
@@ -1633,25 +1587,6 @@
     "attempted_at": "2026-11-18T23:08:43.081328+00:00",
     "stderr": "Official APS PDF HTTP403 text/html 5514 bytes; official harvest HTTP404 application/json 52 bytes; neither PDF. HAL exact-title top5 HTTP200 numFound0; bounded exact-title web search did not verify a legal same-work author fulltext. No abstract-only note.",
     "evidence_path": "daily/2026-11-19/research/aps_harvest_checks.json"
-  },
-  {
-    "doi": "10.1103/l8lx-jr9h",
-    "title": "Photoproduction of the 98mNb nucleus on 100Mo at bremsstrahlung endpoint energies up to 94 MeV",
-    "journal": "Physical Review C",
-    "publication_date": null,
-    "acceptance_date": "2026-11-20",
-    "publication_date_type": "Crossref accepted 2026-11-20 and published-online same day; publication not independently verified",
-    "source_url": "https://journals.aps.org/prc/accepted/10.1103/l8lx-jr9h",
-    "pdf_url": "https://journals.aps.org/prc/pdf/10.1103/l8lx-jr9h",
-    "topic": "bremsstrahlung photonuclear activation and isotope-production cross sections",
-    "source_family": "aps",
-    "stderr": "APS article HTTP403 HTML5550B; PDF403 HTML5514B; official harvest404 JSON52B. arXiv broad title/author search200 returned no parsed results; HAL title Photoproduction AND author Timchenko top5 HTTP200 numFound0. Bounded web search found older 95Nb papers and a 2026 conference contribution, not a verified same-work fulltext. Accepted status only; no abstract-only note.",
-    "run_date": "2026-11-21",
-    "status": "download_failed",
-    "last_failure_class": "publisher_http_403_html",
-    "failure_count": 1,
-    "attempted_at": "2026-11-20T23:15:25.191370+00:00",
-    "evidence_path": "daily/2026-11-21/research/source_access_checks.json"
   },
   {
     "doi": "10.1093/jrr/rrag102",
