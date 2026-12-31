@@ -2,11 +2,15 @@
 
 PIC 算法、动理学求解、能量守恒格式、谱方法、数值稳定性与多物理耦合。
 
-- 当前收录：312 篇
-- 索引更新时间：2026-12-31
+- 当前收录：316 篇
+- 索引更新时间：2027-01-01
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2027-01-01 | [Compact Self-Collimated Proton Sources from Double-Layer Plasma Driven by Multi-Petawatt Laser](../papers/arxiv-2612-47927/README.md) | arXiv:2612.47927v1 [physics.plasm-ph] | [笔记](../daily/2027-01-01/notes/qin-2026-sulf-protons.md) |
+| 2027-01-01 | [G4PLASMA: A Modular Extension of Geant4 for Charged-Particle Transport in Plasmas](../papers/arxiv-2612-47534/README.md) | arXiv:2612.47534v1 [physics.plasm-ph] | [笔记](../daily/2027-01-01/notes/cirrone-2026-g4plasma.md) |
+| 2027-01-01 | [All-optical control of betatron radiation and electron dynamics with a weak Laguerre-Gaussian pulse in laser wakefield acceleration](../papers/arxiv-2612-48241/README.md) | arXiv:2612.48241v1 [physics.acc-ph] | [笔记](../daily/2027-01-01/notes/chen-2026-betatron.md) |
+| 2027-01-01 | [Optical Vortex Control of Spin Polarization in Laser Wakefield Acceleration](../papers/arxiv-2612-48346/README.md) | arXiv:2612.48346v1 [physics.plasm-ph] | [笔记](../daily/2027-01-01/notes/wang-2026-spin.md) |
 | 2026-12-31 | [Excimer lasers as drivers of many-stage laser-plasma accelerators](../papers/10-1103-78bn-rj6r/README.md) | Physical Review Research 8, 043288 (2026) | [笔记](../daily/2026-12-31/notes/gordon-2026-arf-staging.md) |
 | 2026-12-31 | [Modulating time refraction via collisional plasma-formed photonic time interfaces](../papers/10-1038-s42005-026-02913-z/README.md) | Communications Physics (Article in Press) | [笔记](../daily/2026-12-31/notes/wei-2026-time-refraction.md) |
 | 2026-12-30 | [Particle-in-cell simulations of the interaction of femtosecond laser pulses with a xenon aerosol target](../papers/10-1088-1361-6587-aed042/README.md) | Plasma Physics and Controlled Fusion 68, 125025 (2026) | [笔记](../daily/2026-12-30/notes/psikal-2026-xenon-aerosol.md) |

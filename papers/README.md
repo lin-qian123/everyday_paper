@@ -1,10 +1,16 @@
 # 论文总索引
 
-- 当前入库论文：681 篇
-- 索引更新时间：2026-12-31
+- 当前入库论文：687 篇
+- 索引更新时间：2027-01-01
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2027-01-01 | [Removal of bremsstrahlung background in SAXS data using equivariant neural networks](./10-1107-s1600577526011112/README.md) | Journal of Synchrotron Radiation 34(1) (2027) | [10.1107/s1600577526011112](https://doi.org/10.1107/s1600577526011112) |
+| 2027-01-01 | [New photoneutron reaction cross sections for 182,184,186W](./10-1088-1674-1137-aed3ff/README.md) | Chinese Physics C (accepted manuscript) | [10.1088/1674-1137/aed3ff](https://doi.org/10.1088/1674-1137/aed3ff) |
+| 2027-01-01 | [Compact Self-Collimated Proton Sources from Double-Layer Plasma Driven by Multi-Petawatt Laser](./arxiv-2612-47927/README.md) | arXiv:2612.47927v1 [physics.plasm-ph] | [10.48550/arXiv.2612.47927](https://doi.org/10.48550/arXiv.2612.47927) |
+| 2027-01-01 | [G4PLASMA: A Modular Extension of Geant4 for Charged-Particle Transport in Plasmas](./arxiv-2612-47534/README.md) | arXiv:2612.47534v1 [physics.plasm-ph] | [10.48550/arXiv.2612.47534](https://doi.org/10.48550/arXiv.2612.47534) |
+| 2027-01-01 | [All-optical control of betatron radiation and electron dynamics with a weak Laguerre-Gaussian pulse in laser wakefield acceleration](./arxiv-2612-48241/README.md) | arXiv:2612.48241v1 [physics.acc-ph] | [10.48550/arXiv.2612.48241](https://doi.org/10.48550/arXiv.2612.48241) |
+| 2027-01-01 | [Optical Vortex Control of Spin Polarization in Laser Wakefield Acceleration](./arxiv-2612-48346/README.md) | arXiv:2612.48346v1 [physics.plasm-ph] | [10.48550/arXiv.2612.48346](https://doi.org/10.48550/arXiv.2612.48346) |
 | 2026-12-31 | [Photoproduction of the 98mNb nucleus on 100Mo at bremsstrahlung endpoint energies up to 94 MeV](./10-1103-l8lx-jr9h/README.md) | Physical Review C 114, 064621 (2026) | [10.1103/l8lx-jr9h](https://doi.org/10.1103/l8lx-jr9h) |
 | 2026-12-31 | [QED vertex and anomalous magnetic moment in the presence of a magnetic field](./10-1103-6snk-tn54/README.md) | Physical Review D 114, 116055 (2026) | [10.1103/6snk-tn54](https://doi.org/10.1103/6snk-tn54) |
 | 2026-12-31 | [Influence of collective nuclear effects on neutron capture reaction mechanisms and cross sections](./10-29132-ijpas-1883590/README.md) | International Journal of Pure and Applied Sciences 12(2), 436–446 (2026) | [10.29132/ijpas.1883590](https://doi.org/10.29132/ijpas.1883590) |

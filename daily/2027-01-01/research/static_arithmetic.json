@@ -1,0 +1,60 @@
+{
+  "182W": {
+    "D1_percent_eq12": 37.42824339839264,
+    "D2_percent_eq13": 19.554413024850046,
+    "change_1n_eval_minus_old_MeV_mb": -228.2,
+    "change_2n_eval_minus_old_MeV_mb": 114.1,
+    "both_multiplicity_weighted_integrals_MeV_mb": 2004.9,
+    "total_events_change_percent_relative_to_old": -8.027297031096092
+  },
+  "184W": {
+    "D1_percent_eq12": 22.80088094312735,
+    "D2_percent_eq13": 9.704455227172476,
+    "change_1n_eval_minus_old_MeV_mb": -176.0,
+    "change_2n_eval_minus_old_MeV_mb": 88.0,
+    "both_multiplicity_weighted_integrals_MeV_mb": 2761.5,
+    "total_events_change_percent_relative_to_old": -4.744702647328413
+  },
+  "186W": {
+    "D1_percent_eq12": 16.017120973192164,
+    "D2_percent_eq13": 6.625663964215836,
+    "change_1n_eval_minus_old_MeV_mb": -142.2,
+    "change_2n_eval_minus_old_MeV_mb": 71.1,
+    "both_multiplicity_weighted_integrals_MeV_mb": 3176.2,
+    "total_events_change_percent_relative_to_old": -3.380723693595167
+  },
+  "protons": {
+    "beta_at_32_5_MeV": 0.2565856646098578,
+    "diameter_mm_62mm_free_drift": 1.8397119985865795,
+    "beta_r_theta_mm_mrad": 0.007613049923461849,
+    "integrated_protons_15_9_to_37_MeV": 13731319963.813677,
+    "uncertainty_from_charge_only": 2496603629.784305
+  },
+  "SAXS": {
+    "pixel_threshold_ratio": 75.0,
+    "tiles_per_512_by_1024_image": 95,
+    "length_nm_at_q_0_45_inverse_nm": 13.962634015954636
+  },
+  "G4PLASMA": {
+    "point_count": 14000,
+    "table2_max_fraction": 0.000237653,
+    "minimum_steps_1mm_full_traversal": 4000.0,
+    "plotted_incident_energies_per_density": 91
+  },
+  "betatron": {
+    "count_ratio": 1.5135135135135136,
+    "energy_median_ratio": 1.92,
+    "mean_photon_energy_ratio_assuming_same_windows": 1.810357142857143,
+    "axis_offset_degrees": [
+      1,
+      -10,
+      -3,
+      11
+    ]
+  },
+  "spin": {
+    "reference_electron_abs_Ez_ratio": 2.781609195402299,
+    "reference_electron_gamma_ratio": 1.7486187845303867,
+    "reference_electron_sz_increment_ratio": 0.18556701030927836
+  }
+}

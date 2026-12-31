@@ -1,0 +1,126 @@
+{
+  "saxs": {
+    "identifiers": [
+      "10.1107/s1600577526011112",
+      "22d09e8b3a5da2650b7e999dc9273d0394e704137a994ac9cf44074a9f787380",
+      "https://journals.iucr.org/s/issues/2027/01/00/ret5007/",
+      "https://xfel.tind.io/record/5018/files/ret5007.pdf"
+    ],
+    "normalized_title": "removal of bremsstrahlung background in saxs data using equivariant neural networks",
+    "processed_hits": [],
+    "retry_hits": [],
+    "prior_daily_index_or_run_id_title_hits": 0,
+    "abstract_sha256": "2af86bde322813fcbf0202456e5d260a045bdf8fce71540b44568227dbae1aca",
+    "abstract_source": "Crossref abstract, stripped strings",
+    "closest_titles_by_word_jaccard": [
+      "Non-linear control variate in δf particle-in-cell methods using symplectic neural networks",
+      "Identification of Magnetic Reconnection in Plasma Turbulence Using a Dual-branch Lightweight Hybrid Convolutional Neural Network",
+      "Physics-Informed Neural Networks to Infer the Perpendicular Energy Conductivity in the Scrape-Off Layer of Stellarator Devices"
+    ],
+    "scenario_check": "European XFEL #3129, experimental tiles and recombined validation data. The existing Ota beamstop-free work uses SACLA and attenuators."
+  },
+  "w": {
+    "identifiers": [
+      "10.1088/1674-1137/aed3ff",
+      "25a5fafdd4df748f63f271f41a7abea934b669322be2f9e4a88045f0dd0dd789",
+      "https://iopscience.iop.org/article/10.1088/1674-1137/aed3ff",
+      "https://iopscience.iop.org/article/10.1088/1674-1137/aed3ff/pdf"
+    ],
+    "normalized_title": "new photoneutron reaction cross sections for 182 184 186w",
+    "processed_hits": [],
+    "retry_hits": [],
+    "prior_daily_index_or_run_id_title_hits": 0,
+    "abstract_sha256": "6a46d1ae38ca561ceb6724f02843bed84c5254b36e8999e75c8668d9ccd5efde",
+    "abstract_source": "Crossref abstract, stripped strings",
+    "closest_titles_by_word_jaccard": [
+      "Influence of collective nuclear effects on neutron capture reaction mechanisms and cross sections",
+      "Measurements of Bremsstrahlung-Averaged Cross Sections for Reactions on Natural Nickel Targets at Eendpoint = 40MeV",
+      "Reexamination of collisional ionization cross sections including double photoionization processes"
+    ],
+    "scenario_check": "Re-evaluation of tungsten multiplicities with CPNRM, not the 98mNb measurement on natural Mo or the 181Ta experiment."
+  },
+  "p": {
+    "identifiers": [
+      "10.48550/arxiv.2612.47927",
+      "2612.47927",
+      "8006a445875ce132821c0cd5ad931d0dc96cdc87e823683cd344f8c143e755bc",
+      "https://arxiv.org/abs/2612.47927v1",
+      "https://arxiv.org/pdf/2612.47927v1"
+    ],
+    "normalized_title": "compact self collimated proton sources from double layer plasma driven by multi petawatt laser",
+    "processed_hits": [],
+    "retry_hits": [],
+    "prior_daily_index_or_run_id_title_hits": 0,
+    "abstract_sha256": "d0075e474e99ce1128262940ffcc1e9b2f4d15f13c3e2e1d04597155359fff94",
+    "abstract_source": "arXiv announcement, stripped strings",
+    "closest_titles_by_word_jaccard": [
+      "Recent advances in Betatron radiation sources driven by laser–plasma interactions",
+      "Multi-PW laser-driven proton acceleration using a plasma-lens target",
+      "Multi-kilohertz laser plasma acceleration driven by an industrial-grade Yb:YAG laser"
+    ],
+    "scenario_check": "SULF carbon nanotube foam / silicon nitride, two RCF orientations, EPOCH and field separation."
+  },
+  "g4": {
+    "identifiers": [
+      "10.48550/arxiv.2612.47534",
+      "2612.47534",
+      "c4d281dcda6bd03449a3a56f10d3f59a67c37f390528fe59c4306424346d22e9",
+      "https://arxiv.org/abs/2612.47534v1",
+      "https://arxiv.org/pdf/2612.47534v1"
+    ],
+    "normalized_title": "g4plasma a modular extension of geant4 for charged particle transport in plasmas",
+    "processed_hits": [],
+    "retry_hits": [],
+    "prior_daily_index_or_run_id_title_hits": 0,
+    "abstract_sha256": "37185652a3905177a46d7ac7dd252931ae63f4344b36a61ac33227888656470f",
+    "abstract_source": "arXiv announcement, stripped strings",
+    "closest_titles_by_word_jaccard": [
+      "A θ-implicit hybrid particle-in-cell algorithm for kinetic simulations of magnetized plasmas",
+      "A modern particle-in-cell code for beam-beam simulations of future colliders",
+      "A Reduced-Order Particle-in-Cell Method with Azimuthal Fourier-Decomposed Fields for Nominally Axisymmetric Plasmas"
+    ],
+    "scenario_check": "Geant4 MLP kernel and MATLAB comparison, not an RPA stopping-power model or a p-B yield scan."
+  },
+  "x": {
+    "identifiers": [
+      "10.48550/arxiv.2612.48241",
+      "2612.48241",
+      "34c7bcc99e01990742cfb0f39444edbc43a27479def9e2e36428b0e648cded02",
+      "https://arxiv.org/abs/2612.48241v1",
+      "https://arxiv.org/pdf/2612.48241v1"
+    ],
+    "normalized_title": "all optical control of betatron radiation and electron dynamics with a weak laguerre gaussian pulse in laser wakefield acceleration",
+    "processed_hits": [],
+    "retry_hits": [],
+    "prior_daily_index_or_run_id_title_hits": 0,
+    "abstract_sha256": "8e0b90000fa9ede7d28f09608f23be3895534060118b9bbd68bb52ed704ee90c",
+    "abstract_source": "arXiv announcement, stripped strings",
+    "closest_titles_by_word_jaccard": [
+      "Improved electron beam stability in laser wakefield acceleration through control of laser angular chirp and wavefront stability",
+      "Laser-Polarization Dependence of Betatron X-Ray Production and Angular Collection in Laser-Wakefield Acceleration",
+      "Tailoring electron bunch quality in laser-plasma acceleration: a comparative study of Bessel-Gaussian and Gaussian laser profiles under variable plasma density geometries"
+    ],
+    "scenario_check": "FBPIC radiation, circular LG and Gaussian, 6e18 cm^-3, spectrally and angularly integrated X-rays."
+  },
+  "spin": {
+    "identifiers": [
+      "10.48550/arxiv.2612.48346",
+      "168f8a6f182bebd947ab646f4754007a6da40976bbbfeef8c9a67f17c88e51af",
+      "2612.48346",
+      "https://arxiv.org/abs/2612.48346v1",
+      "https://arxiv.org/pdf/2612.48346v1"
+    ],
+    "normalized_title": "optical vortex control of spin polarization in laser wakefield acceleration",
+    "processed_hits": [],
+    "retry_hits": [],
+    "prior_daily_index_or_run_id_title_hits": 0,
+    "abstract_sha256": "71864a4480f9e9ae5a8bc150ff03e55f66492b82f5766f2495f3b736f36ddbe2",
+    "abstract_source": "arXiv announcement, stripped strings",
+    "closest_titles_by_word_jaccard": [
+      "Laser-Polarization Dependence of Betatron X-Ray Production and Angular Collection in Laser-Wakefield Acceleration",
+      "Improved electron beam stability in laser wakefield acceleration through control of laser angular chirp and wavefront stability",
+      "Preservation of 3He ion polarization after laser-driven acceleration in plasma"
+    ],
+    "scenario_check": "Initially spin-polarized plasma at 2e18 cm^-3, parallel linear polarizations. T-BMT spin and electron OAM, distinct from the Chen radiation study despite author overlap."
+  }
+}

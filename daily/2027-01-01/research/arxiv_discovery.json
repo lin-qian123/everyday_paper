@@ -1,0 +1,3740 @@
+{
+  "coverage": {
+    "groups": 35,
+    "rows": 672,
+    "unique_ids": 606
+  },
+  "item_fields": [
+    "arXiv ID",
+    "title",
+    "abstract SHA256 (stripped_strings joined by spaces)"
+  ],
+  "lists": [
+    {
+      "class": "physics.plasm-ph",
+      "url": "https://arxiv.org/list/physics.plasm-ph/new?show=2000",
+      "attempts": [
+        "200"
+      ],
+      "announcement": "Showing new listings for Thursday, 31 December 2026",
+      "groups": [
+        {
+          "label": "New submissions (showing 9 of 9 entries)",
+          "dt": 9,
+          "dd": 9,
+          "verified": true
+        },
+        {
+          "label": "Cross submissions (showing 1 of 1 entries)",
+          "dt": 1,
+          "dd": 1,
+          "verified": true
+        },
+        {
+          "label": "Replacement submissions (showing 2 of 2 entries)",
+          "dt": 2,
+          "dd": 2,
+          "verified": true
+        }
+      ],
+      "items": [
+        [
+          "2612.47534",
+          "G4PLASMA: A Modular Extension of Geant4 for Charged-Particle Transport in Plasmas",
+          "37185652a3905177a46d7ac7dd252931ae63f4344b36a61ac33227888656470f"
+        ],
+        [
+          "2612.47827",
+          "Joint WBA-LD-LCS Diagnostics of Toroidally Nonuniform Magnetic Topology and Three-Dimensional LCS Reconstruction in RFP Simulations",
+          "34b6bbaa5db929e63633707961ab74c3058e2170f7ce22ba83d30067e774d904"
+        ],
+        [
+          "2612.47927",
+          "Compact Self-Collimated Proton Sources from Double-Layer Plasma Driven by Multi-Petawatt Laser",
+          "d0075e474e99ce1128262940ffcc1e9b2f4d15f13c3e2e1d04597155359fff94"
+        ],
+        [
+          "2612.47936",
+          "A model for turbulent magnetic reconnection",
+          "5eec74802682fdf334f3ce3e123f11a7ca4bd678292aa507a7fdf599e1fc44c2"
+        ],
+        [
+          "2612.47958",
+          "A Linear Eigenmode Framework for Parallel and Perpendicular Wave Dispersion in Multispecies Plasmas with Subtracted-Kappa and Subtracted-Maxwellian Distributions",
+          "c05accd2c08c029610bb4f974b6ff88718d1d5446c37c9cab9bbcc335918a033"
+        ],
+        [
+          "2612.48090",
+          "MIST: a unified 3D variational formulation for ideal and tearing modes with perfectly conducting and resistive walls",
+          "ff063b76180ee002d552ca0c516539c3e6ac161d6d830f658b4d890bc12229b0"
+        ],
+        [
+          "2612.48299",
+          "PICSP3D: a parallel three-dimensional electrostatic particle-in-cell code for plasma-object interaction",
+          "213a063c6fc108beff51b51d7dfac862401d1ef12a0c36db53395cc61a60bdb3"
+        ],
+        [
+          "2612.48346",
+          "Optical Vortex Control of Spin Polarization in Laser Wakefield Acceleration",
+          "71864a4480f9e9ae5a8bc150ff03e55f66492b82f5766f2495f3b736f36ddbe2"
+        ],
+        [
+          "2612.49069",
+          "Disruption-induced sideways forces in tokamaks with multiple resistive walls",
+          "4aaef05366d457860f74134b8484ef3389b8689410adcfb0b4dbc8da4cec1af7"
+        ],
+        [
+          "2612.48241",
+          "All-optical control of betatron radiation and electron dynamics with a weak Laguerre-Gaussian pulse in laser wakefield acceleration",
+          "8e0b90000fa9ede7d28f09608f23be3895534060118b9bbd68bb52ed704ee90c"
+        ],
+        [
+          "2612.06817",
+          "Temperature relaxation between two ion species of comparable mass: molecular dynamics from weak to strong coupling",
+          "65ed507e1dae49f310d4124ce72556afc463d4ff6bcb42f9918ff749f498e2b6"
+        ],
+        [
+          "2612.21236",
+          "Striking similarity of the helical transition layer of interplanetary quasi-parallel shocks",
+          "3ddfe739a79e436d82f7186fb9cbe5759539128d80cc1435c17150d4a58b7ff1"
+        ]
+      ]
+    },
+    {
+      "class": "physics.acc-ph",
+      "url": "https://arxiv.org/list/physics.acc-ph/new?show=2000",
+      "attempts": [
+        "200"
+      ],
+      "announcement": "Showing new listings for Thursday, 31 December 2026",
+      "groups": [
+        {
+          "label": "New submissions (showing 1 of 1 entries)",
+          "dt": 1,
+          "dd": 1,
+          "verified": true
+        },
+        {
+          "label": "Cross submissions (showing 1 of 1 entries)",
+          "dt": 1,
+          "dd": 1,
+          "verified": true
+        }
+      ],
+      "items": [
+        [
+          "2612.48241",
+          "All-optical control of betatron radiation and electron dynamics with a weak Laguerre-Gaussian pulse in laser wakefield acceleration",
+          "8e0b90000fa9ede7d28f09608f23be3895534060118b9bbd68bb52ed704ee90c"
+        ],
+        [
+          "2612.48346",
+          "Optical Vortex Control of Spin Polarization in Laser Wakefield Acceleration",
+          "71864a4480f9e9ae5a8bc150ff03e55f66492b82f5766f2495f3b736f36ddbe2"
+        ]
+      ]
+    },
+    {
+      "class": "physics.app-ph",
+      "url": "https://arxiv.org/list/physics.app-ph/new?show=2000",
+      "attempts": [
+        "200"
+      ],
+      "announcement": "Showing new listings for Thursday, 31 December 2026",
+      "groups": [
+        {
+          "label": "New submissions (showing 4 of 4 entries)",
+          "dt": 4,
+          "dd": 4,
+          "verified": true
+        },
+        {
+          "label": "Cross submissions (showing 15 of 15 entries)",
+          "dt": 15,
+          "dd": 15,
+          "verified": true
+        },
+        {
+          "label": "Replacement submissions (showing 3 of 3 entries)",
+          "dt": 3,
+          "dd": 3,
+          "verified": true
+        }
+      ],
+      "items": [
+        [
+          "2612.47821",
+          "Synthesis of Nonlocal Metasurfaces Using Cascaded Local Metasurfaces",
+          "16332799984fc618f8b0570d7a795261c69a29e967852d95e43f3150eda12fd6"
+        ],
+        [
+          "2612.47950",
+          "Data Centers in Space: A Thermal and Energy Assessment of Orbital Computing",
+          "c4dc264dc57e1d8656a094206b8e96828d1b3484b3a18bf53d845bdbf5634fa4"
+        ],
+        [
+          "2612.48119",
+          "Microscopic Modeling of High-Field Electron Transport in Cryogenic FDSOI MOSFETs",
+          "d50f52d05e1477132a639384e27069f4049d46960ceecabacf7145144aa6f88e"
+        ],
+        [
+          "2612.48578",
+          "The oscillator hydra: collective frequency memory near the Hopf threshold",
+          "5d0b15a309ef6b5fe4e1a538b20e889a3f48e008d49c15ba1d821d2dda2e5f8c"
+        ],
+        [
+          "2403.04168",
+          "Impact of the Antenna on the Sub-Terahertz Indoor Channel Characteristics: An Experimental Approach",
+          "d4b744bd6162fc9ccf07b598ea4e9f76c0b76adde8919a3301f004dcd94ac24f"
+        ],
+        [
+          "2612.47201",
+          "Full Boltzmann-equation model of electron transport in direct-gap Ge$_{1-x}$Sn$_x$ alloys: acoustic bottleneck of energy relaxation in the $Γ$ valley and its removal by electron-electron scattering",
+          "27f39767df6c56f4efca5586375290da352fa0ab2b4b0ebc58a873cd234ecbec"
+        ],
+        [
+          "2612.47413",
+          "Heteroepitaxial integration of erbium-doped calcium tungstate thin films on (001)-oriented silicon",
+          "5a65a630b907b720e7046b20dc5ea576b0113c727ecf1eb5690a7404ce5ba0c5"
+        ],
+        [
+          "2612.47521",
+          "Nanoscale gradient imaging of a magnetic tip with a single spin in diamond",
+          "7fbdcacb2ccb81a081044ee985e295a13affbd329abb0401f761be4140565cd1"
+        ],
+        [
+          "2612.47528",
+          "Electrified Flow on an Externally Wetted Needle in Miniature Liquid Metal Ion Sources",
+          "9120815202be8343b071df45f270044feb67e69a4ec978c74ab8addd192c475b"
+        ],
+        [
+          "2612.47534",
+          "G4PLASMA: A Modular Extension of Geant4 for Charged-Particle Transport in Plasmas",
+          "37185652a3905177a46d7ac7dd252931ae63f4344b36a61ac33227888656470f"
+        ],
+        [
+          "2612.47600",
+          "Temperature-Dependent Conductivity and Activation Energies of Charged Domain Walls in Lithium Niobate Thin Films",
+          "f0588902224eb710e5cf94b08c972641190c0391d2afbe66f6b70a1381fc9085"
+        ],
+        [
+          "2612.47969",
+          "Ultrafast Anisotropic Optical Nonlinearity Enabled by a Strongly Coupled Dielectric Metasurface",
+          "dd82a7788716c2f6e69407118ba2ca909c5500a7466d9d2f8fe5b03b58114650"
+        ],
+        [
+          "2612.48185",
+          "Spatial frequency multiplexing for wavefront retrieval",
+          "7421f78ec7a8113b02458228df8fd2e6600bf26da4a10e0c6132ed808b91b1f5"
+        ],
+        [
+          "2612.48199",
+          "Controlling disorder in monolayers of self-assembled block copolymer micelles",
+          "9d471270e2794168416cb7a74bc9b53dc47b06e32ddffa680074fc9758d8f6ce"
+        ],
+        [
+          "2612.48487",
+          "Skyward-routing radiative cooler for urban heat mitigation",
+          "166f026b73f1a237172a4c3e553db2bcf028f6bcb373025ef91f3e35269cf350"
+        ],
+        [
+          "2612.48488",
+          "Radiative urban canyon cooling",
+          "48a540685431bed3e203ce515d07f9e9046a839e5bc0f0ab7ac8e04c87f18bb7"
+        ],
+        [
+          "2612.48607",
+          "Parallel, information-efficient characterization of qubit coherence, frequency offset and gate error with calibrated uncertainties and drift detection",
+          "55e22acbc32a05b0af59247cd2b0e596962f9532494612b021c931b811b384e7"
+        ],
+        [
+          "2612.48780",
+          "QWSim: An Open-Source Framework for Quantum Transport and Operating-Domain Inverse Design of Quantum Cascade Lasers",
+          "72527af8c6eba24b0327208267447bee01741151cbc9a94d8d8c40f1996887bb"
+        ],
+        [
+          "2612.48872",
+          "Nanostructured multi-mode optical fiber SERS probes using self-assembly of gold nanoparticles from atmospheric plasma synthesis",
+          "147382a1c08a68f00efc3d6a5fe2d2f77e299a0cee836f316be94cd7af78c675"
+        ],
+        [
+          "2606.10236",
+          "Limits of Trap-assisted Photomultiplication Gain",
+          "c40ae3fcdfbfecb0f7585f17178e082e44cf6bff898e6536b9f98a798066f8f2"
+        ],
+        [
+          "2609.09706",
+          "Design of a Ventricle-inspired Soft Robotic Pump Driven by Contractile Actuators",
+          "db140c3e66b5e2fee933619fd358bda777c9cd26f45e045884017ac3bfa55858"
+        ],
+        [
+          "2612.43656",
+          "Multiple-channel AlScN/GaN field-effect transistors",
+          "0739c3bf44284a636f5ea0329d95a3edb220fd6c3c4b3729e3f5dd3130d33744"
+        ]
+      ]
+    },
+    {
+      "class": "physics.ins-det",
+      "url": "https://arxiv.org/list/physics.ins-det/new?show=2000",
+      "attempts": [
+        "200"
+      ],
+      "announcement": "Showing new listings for Thursday, 31 December 2026",
+      "groups": [
+        {
+          "label": "New submissions (showing 2 of 2 entries)",
+          "dt": 2,
+          "dd": 2,
+          "verified": true
+        },
+        {
+          "label": "Cross submissions (showing 4 of 4 entries)",
+          "dt": 4,
+          "dd": 4,
+          "verified": true
+        },
+        {
+          "label": "Replacement submissions (showing 2 of 2 entries)",
+          "dt": 2,
+          "dd": 2,
+          "verified": true
+        }
+      ],
+      "items": [
+        [
+          "2612.47465",
+          "Light production by charged particles in YS-2 WLS fibers",
+          "246cfeff6bda75fe9a32b6e368ed0156941694b5713b98cd38b59a439435d374"
+        ],
+        [
+          "2612.48020",
+          "Performance of an Injection-Molded Light Concentrator for the Jinping Neutrino Experiment",
+          "3193451f820ee1da8ddb23816cf8e7653d45d695d30dff74d22f5447ae20400b"
+        ],
+        [
+          "2612.47573",
+          "Graph-Based Pair Selection for SBAS InSAR Time Series",
+          "f386c8201fc47eb6baa75ab7ac9e4fae43f0bd74932d222637b769359c28c958"
+        ],
+        [
+          "2612.47915",
+          "Phase-Coherent Multitone Microwave Generation for Quantum Control",
+          "a56d2da2e0d4c19ba3ebea19ff76faf19ad3bea338732ca5079a939304b2afb2"
+        ],
+        [
+          "2612.47957",
+          "Multi-Threshold Sampling: Distribution of the Recorded Crossing Measure and Precision Bounds for Parameter Estimation",
+          "1c1a826dde559c3893e773eaf8db0398a618ca36516f77e5f9f660f0028a52bc"
+        ],
+        [
+          "2612.48576",
+          "Atmospheric neutrino constraints on scalar nonstandard interactions from eight years of IceCube DeepCore data",
+          "fd60b3ab96aeecef5dfd74841a33cd18f81a8cb64b08a46fec49ead1438ca7a0"
+        ],
+        [
+          "2608.03359",
+          "Organic liquid scintillator neutrino detector experiment, theoretical modeling, and computational simulation",
+          "2ee7eb82be869fb64fe4927c5fc745ec2a9ebda784d930eeab1e13d1ed591e83"
+        ],
+        [
+          "2508.04103",
+          "Compact and robust optical frequency reference module based on reproducible and redistributable optical design",
+          "0f6bda90fef8a73281e9665d2b297ff28144f1acf7b1436e297c63a89ca18ad1"
+        ]
+      ]
+    },
+    {
+      "class": "physics.med-ph",
+      "url": "https://arxiv.org/list/physics.med-ph/new?show=2000",
+      "attempts": [
+        "200"
+      ],
+      "announcement": "Showing new listings for Thursday, 31 December 2026",
+      "groups": [
+        {
+          "label": "Replacement submissions (showing 1 of 1 entries)",
+          "dt": 1,
+          "dd": 1,
+          "verified": true
+        }
+      ],
+      "items": [
+        [
+          "2607.15492",
+          "Differentiable Cardiac Electrophysiology Simulations for Digital Twinning of Action Potential Wave Dynamics from Spatio-Temporal Measurements",
+          "5ab251ffedb28c6dead2502981e711b09dea9300c114b14a4d925cf529d8e899"
+        ]
+      ]
+    },
+    {
+      "class": "physics.comp-ph",
+      "url": "https://arxiv.org/list/physics.comp-ph/new?show=2000",
+      "attempts": [
+        "200"
+      ],
+      "announcement": "Showing new listings for Thursday, 31 December 2026",
+      "groups": [
+        {
+          "label": "New submissions (showing 3 of 3 entries)",
+          "dt": 3,
+          "dd": 3,
+          "verified": true
+        },
+        {
+          "label": "Cross submissions (showing 14 of 14 entries)",
+          "dt": 14,
+          "dd": 14,
+          "verified": true
+        },
+        {
+          "label": "Replacement submissions (showing 10 of 10 entries)",
+          "dt": 10,
+          "dd": 10,
+          "verified": true
+        }
+      ],
+      "items": [
+        [
+          "2612.47562",
+          "Geometric weighting of variational reconstruction for wall shear on stretched quadrilateral meshes",
+          "48639669facfd7d1e5fc6c12b6fb988cce93a192652c1d9df6e232a1612708b6"
+        ],
+        [
+          "2612.47930",
+          "Flow Distorted Plane Waves",
+          "1ec6dce1ed4945fdac4576b5b6aebabcd3861c0676d45e2cc00ea8d08efc38e5"
+        ],
+        [
+          "2612.48614",
+          "How to cut a dendrogram: a GNN-based receipt",
+          "45b1b301566cc9eb70190a5dbd2c224f469be6ecc0ce6ec88e5a02378c3d6bea"
+        ],
+        [
+          "2612.47270",
+          "Physics-informed learning of molecular mechanics force fields from first principles",
+          "18ecc394d53827584a879ecd2d60ef0ca7964314e3c515a5ab9255947c0dc511"
+        ],
+        [
+          "2612.47405",
+          "Electron hydrodynamics in materials from first principles",
+          "e9ef2b48579134c17d251b9b01a49debe3afa4ba27f3ecef77b794ed27cf519a"
+        ],
+        [
+          "2612.47489",
+          "Transformer Accelerated Smoothed Particle Hydrodynamics for Friction Extrusion",
+          "d15b4b6d203776a7a6c867e6db728005a31183438235f476e5ea4222176bb906"
+        ],
+        [
+          "2612.47534",
+          "G4PLASMA: A Modular Extension of Geant4 for Charged-Particle Transport in Plasmas",
+          "37185652a3905177a46d7ac7dd252931ae63f4344b36a61ac33227888656470f"
+        ],
+        [
+          "2612.47563",
+          "Idempotent Lattice-Gas Factorization of the Ising Partition Function: Rigorous Two-Sided Bounds, Contour Top-$K$ Transfer, and Cluster Renormalization in External Fields",
+          "e519aa648856c1e76988454483abe87c9e6e87b006e0aae669df44647e036465"
+        ],
+        [
+          "2612.47744",
+          "Kepler-assisted inverse trajectory enumeration: An exact-Jacobian boundary-value solver for semiclassical strong-field ionization",
+          "ac2ad992a224d4107184c01ac07e4b57e7637ba3a82cbba535d88f7396c4b062"
+        ],
+        [
+          "2612.47821",
+          "Synthesis of Nonlocal Metasurfaces Using Cascaded Local Metasurfaces",
+          "16332799984fc618f8b0570d7a795261c69a29e967852d95e43f3150eda12fd6"
+        ],
+        [
+          "2612.47824",
+          "Quantifying numerical uncertainty in lattice thermal conductivity predictions",
+          "5e84b54b81ae0459a8af3ed49beac1edb24e130a05b9d04494f9e6fee7385aa2"
+        ],
+        [
+          "2612.48299",
+          "PICSP3D: a parallel three-dimensional electrostatic particle-in-cell code for plasma-object interaction",
+          "213a063c6fc108beff51b51d7dfac862401d1ef12a0c36db53395cc61a60bdb3"
+        ],
+        [
+          "2612.48420",
+          "Dissipativity Criterion for Moment Closure Systems of Kinetic Equations",
+          "3cf370bf4bde3906eceafc35db72d2fd4a0576b047f058c8cf7813c97be81948"
+        ],
+        [
+          "2612.48450",
+          "Quantum virial coefficients of atoms and molecules from a diagrammatic expansion",
+          "fc90af0794eb7ae0201a8814435ecd7dcc5ff95f0a81a3cb4efa1ef1a0bde017"
+        ],
+        [
+          "2612.48780",
+          "QWSim: An Open-Source Framework for Quantum Transport and Operating-Domain Inverse Design of Quantum Cascade Lasers",
+          "72527af8c6eba24b0327208267447bee01741151cbc9a94d8d8c40f1996887bb"
+        ],
+        [
+          "2612.48781",
+          "What machine learning learns about topological phases: gauge structure and principles of explainability",
+          "57418e143a549db4ab8cee4ca205522aaef305593155a043fc67793248736634"
+        ],
+        [
+          "2612.48838",
+          "ICTC-VoltH: a unified Hamiltonian network for constant-potential molecular dynamics and electronic structure",
+          "041b2a6ba330e2c32811ac8b2ac18710409c3b4c5e6cdea7160f1ef8f6e5707c"
+        ],
+        [
+          "2607.18019",
+          "Modeling rare-earth and energy materials supply chains under theoretical China-outer-Mongolia political reunification scenarios",
+          "b47e1cf86fa68ff1a589b7e5d3e0cc12e4d9a5c5bb14f707399c358f8d2dd757"
+        ],
+        [
+          "2609.26221",
+          "Electromagnetic analysis of low dropout regulator circuit small-signal stability characterization for inductive LC filters and transformers",
+          "ed3a68d9b90f419138da1a930ccd561d8e33c7ba9d2e15a4c2ca6fb570985e90"
+        ],
+        [
+          "2612.20234",
+          "Equivalent Low-order Nonlinear Elimination Newton-Krylov Method for Solving Multi-physics Multi-scale Coupling Problem in HTGR",
+          "af2b38cf262ab6e56d2cf2a6c593112930d2c88244ebfaa6c548c0f01230400f"
+        ],
+        [
+          "2612.41562",
+          "High-order HDG--NEFEM for Helmholtz scattering",
+          "9eda33b50eef854ccff3dc6cd6c65641f4586a1edd13d04f323c526b9f61f628"
+        ],
+        [
+          "2512.13550",
+          "DoNOF 2.0: A modern Open-Source Electronic Structure Program for Natural Orbital Functionals",
+          "0c495dcedc83e04fb4cd5bfe9708028ee629b5f8ba9f11845f42ae987ab2b8b1"
+        ],
+        [
+          "2602.07817",
+          "Field conserving intergrid transfer for continuous Galerkin discretizations on massively parallel adaptive octree meshes",
+          "474b167ae4fee2677f7bedc4d594c5b38bd7ba0a4082b036e2296da9b548aab4"
+        ],
+        [
+          "2606.18397",
+          "A matrix free action of the Ashtekar-Lewandowski volume operator of loop quantum gravity",
+          "dae03c68664c3a8e55dd005c46dcb8b826ca23124f25359bfb28b077bbb52db7"
+        ],
+        [
+          "2610.37505",
+          "New Developments in Diagrammatic Monte Carlo for Interacting Lattice Fermions: Efficient Algorithms and Applications",
+          "f2c66917f9a74d87b7f90059c6a87c8937dc871c4f3c38428a55f7bdccb6586c"
+        ],
+        [
+          "2611.32851",
+          "Inferring Interatomic Potentials from Dynamical Observables without Differentiating Trajectories",
+          "623b436651f232d424f603f813d42a807f1f95f57d9813d0403200cc94415df7"
+        ],
+        [
+          "2612.46479",
+          "Where does learning beat classical solvers on long-range interactions? An equal-accuracy frontier across seven cases",
+          "0177188b2dc278962922788a9fb7a758602b72053b07df7f5deb4f63be613fa7"
+        ]
+      ]
+    },
+    {
+      "class": "physics.optics",
+      "url": "https://arxiv.org/list/physics.optics/new?show=2000",
+      "attempts": [
+        "200"
+      ],
+      "announcement": "Showing new listings for Thursday, 31 December 2026",
+      "groups": [
+        {
+          "label": "New submissions (showing 18 of 18 entries)",
+          "dt": 18,
+          "dd": 18,
+          "verified": true
+        },
+        {
+          "label": "Cross submissions (showing 7 of 7 entries)",
+          "dt": 7,
+          "dd": 7,
+          "verified": true
+        },
+        {
+          "label": "Replacement submissions (showing 7 of 7 entries)",
+          "dt": 7,
+          "dd": 7,
+          "verified": true
+        }
+      ],
+      "items": [
+        [
+          "2612.47480",
+          "Open-quantum-system theory of superradiant crossovers in solid-state emitter arrays",
+          "80ee2cab6280a8c9e39e761dd50804927ba0dbfd0b915f6a361a77054d77a9f7"
+        ],
+        [
+          "2612.47937",
+          "Ultrathin Broadband PTD Symmetric Surfaces",
+          "09302bbf3ed4d373c61a01c3f328776934e1f185f668f8366c55e02e83a05ca6"
+        ],
+        [
+          "2612.47969",
+          "Ultrafast Anisotropic Optical Nonlinearity Enabled by a Strongly Coupled Dielectric Metasurface",
+          "dd82a7788716c2f6e69407118ba2ca909c5500a7466d9d2f8fe5b03b58114650"
+        ],
+        [
+          "2612.47993",
+          "Spatiotemporal free-electron vortices",
+          "f7917e301cac590e95d495717f0d0b1af34af10af055ebb2dd478c525d1d7e5d"
+        ],
+        [
+          "2612.48120",
+          "Interferometric Metrology of Spatiotemporal Free-Electron Vortices",
+          "d26bc3e4053d69673899a1a1fc25463bd7991f762b32a29e0985aa13f66eae46"
+        ],
+        [
+          "2612.48157",
+          "Photoluminescence of zero-dimensional emitters in anisotropic two-dimensional heterostructures",
+          "dc6e8f90e780beb3a2f679b1a4a8e139b1fbd03e93aa0025dd63ebe10154712f"
+        ],
+        [
+          "2612.48176",
+          "Observation of a periodic momentum space vortex-antivortex lattice from a triad polariton condensate",
+          "f989cff51b001c52bfc3704939224127e0429bfebf4648420ef04f6a400c18fd"
+        ],
+        [
+          "2612.48185",
+          "Spatial frequency multiplexing for wavefront retrieval",
+          "7421f78ec7a8113b02458228df8fd2e6600bf26da4a10e0c6132ed808b91b1f5"
+        ],
+        [
+          "2612.48190",
+          "Numerical evidence of the fat tails of the probability density function of the intensity of the light propagating in a turbulent atmosphere",
+          "541738d89d4b08fcc125893b3a87d0a77b6f8e11d938d519ec2aa8cc35295edd"
+        ],
+        [
+          "2612.48227",
+          "Sparse photonic glasses rival the colour saturation of opals without iridescence",
+          "aa71dbd03c4b5b82bb3fd40dfffa525dd8046790da3adfca66793987219db7ea"
+        ],
+        [
+          "2612.48253",
+          "Longitudinal Plasmon Echoes Link Slow Light and Attenuation in Chiral Edge States",
+          "d5cfebaf59c2a84ec08a9f049c1ef43551c71e2aaf62dbcaa0b98bf69f2a3352"
+        ],
+        [
+          "2612.48400",
+          "Ultrafast all-optical chiral control of an atomically thin lens",
+          "8148a99eb4b8a6d914a2991456fbdc1b328687a07004ac4a40a0530d8a44b59f"
+        ],
+        [
+          "2612.48487",
+          "Skyward-routing radiative cooler for urban heat mitigation",
+          "166f026b73f1a237172a4c3e553db2bcf028f6bcb373025ef91f3e35269cf350"
+        ],
+        [
+          "2612.48488",
+          "Radiative urban canyon cooling",
+          "48a540685431bed3e203ce515d07f9e9046a839e5bc0f0ab7ac8e04c87f18bb7"
+        ],
+        [
+          "2612.48741",
+          "Can a Sensorgram Remember More than a Refractive Index? Nonequilibrium Dynamics in Plasmonic Biosensing",
+          "bf40148d1f9cece4595ea37a058be070076905f8508ed539bf5f6976d93c9d80"
+        ],
+        [
+          "2612.48797",
+          "Self-evolving AI agents acquire and transfer experimental know-how",
+          "517024af18fae5ab7c995a8b48e35f66d49530c4629dfdc139ceac1cd0abce36"
+        ],
+        [
+          "2612.48835",
+          "Radial and rotational shear in spatial phase-shifting shearography for the inspection of bonded joints and cylindrical surfaces",
+          "4e7b2d9327f30aff3098ee74811a7d2225a89ac35dfe67544dfa32e7cc45f712"
+        ],
+        [
+          "2612.48872",
+          "Nanostructured multi-mode optical fiber SERS probes using self-assembly of gold nanoparticles from atmospheric plasma synthesis",
+          "147382a1c08a68f00efc3d6a5fe2d2f77e299a0cee836f316be94cd7af78c675"
+        ],
+        [
+          "2612.47829",
+          "Spatial modes and the effect of angular filtering on noise in nondegenerate parametric down-conversion",
+          "d55cd4b0458411fd278f3ee6c6330674f4c4e002a1d16cdda5be9f5b17d2f745"
+        ],
+        [
+          "2612.48780",
+          "QWSim: An Open-Source Framework for Quantum Transport and Operating-Domain Inverse Design of Quantum Cascade Lasers",
+          "72527af8c6eba24b0327208267447bee01741151cbc9a94d8d8c40f1996887bb"
+        ],
+        [
+          "2612.48875",
+          "Entropy-Optimal Diamond Profiles",
+          "759dbb6674dc029145c635e64407bf0e10f443d34b9c26191064b2cfd01f2f66"
+        ],
+        [
+          "2612.48929",
+          "Jump-induced quantum exceptional points in the dissipative Jaynes-Cummings model",
+          "530b050572083baa98d665071a85a9f557073bd48a2c6175e64bf1a3deb8c55b"
+        ],
+        [
+          "2612.48947",
+          "Black-Hole and Expanding-Universe Regimes of Light in a Space-Time-Periodic Medium",
+          "29e07a7a42e6a61314d590af274a43aebac86e7eb4c822adafc3a0088c0be6b7"
+        ],
+        [
+          "2612.49033",
+          "Classical field dynamics of polariton condensation: the role of dissipation",
+          "42dd83a90da36bf38660a030c6f1dbbc5bcaae4d2ef79078da0a57d713c7e903"
+        ],
+        [
+          "2612.49158",
+          "Azimuthal Hanbury Brown--Twiss effect",
+          "010cc048285195b1ac678c5bbed0a31dd18ad7368dc7e4c7ecc4a29ac313280f"
+        ],
+        [
+          "2104.13783",
+          "Perturbation theory of nearly spherical dielectric optical resonators",
+          "f34d494f92286e39e0c1f8f092564a377bf81e6b9b2062f76c9cfb3107b8f465"
+        ],
+        [
+          "2606.11610",
+          "From Rings to Top-Hat beams",
+          "00707dde429f69fedfa406d7f7c8c3f988359e2fa56f5d2b86123aa04f94000a"
+        ],
+        [
+          "2608.04328",
+          "Quantum optoelectronics in semiconductor solar cell materials and devices",
+          "1e9512d96f60dda748e32f0970cfbb37eb088e43dc1beaf53c4353ff0240d1e7"
+        ],
+        [
+          "2609.28934",
+          "Dynamics and Criticality of Bound States in the Continuum in Momentum Space",
+          "c26b52416878a01cf7455c4964cf71de1e78ae21857ea8970062d5cf9cf18c1d"
+        ],
+        [
+          "2612.41370",
+          "Complete photonic band gap in silica glass",
+          "ca47a9aa84a6c39fe9757ca5ad2a656711c385b7fff885bc1bbf4acc3fccd67b"
+        ],
+        [
+          "2508.04103",
+          "Compact and robust optical frequency reference module based on reproducible and redistributable optical design",
+          "0f6bda90fef8a73281e9665d2b297ff28144f1acf7b1436e297c63a89ca18ad1"
+        ],
+        [
+          "2611.17988",
+          "A Concise Introduction to Quantum Electromagnetics",
+          "0c9f38ec28f2ff8540967bc40e8dc5729edd14f7d854b439fa2ed823222bd0ec"
+        ]
+      ]
+    },
+    {
+      "class": "nucl-ex",
+      "url": "https://arxiv.org/list/nucl-ex/new?show=2000",
+      "attempts": [
+        "200"
+      ],
+      "announcement": "Showing new listings for Thursday, 31 December 2026",
+      "groups": [
+        {
+          "label": "New submissions (showing 4 of 4 entries)",
+          "dt": 4,
+          "dd": 4,
+          "verified": true
+        },
+        {
+          "label": "Cross submissions (showing 6 of 6 entries)",
+          "dt": 6,
+          "dd": 6,
+          "verified": true
+        },
+        {
+          "label": "Replacement submissions (showing 4 of 4 entries)",
+          "dt": 4,
+          "dd": 4,
+          "verified": true
+        }
+      ],
+      "items": [
+        [
+          "2612.47215",
+          "Phonon structure of low-lying $1^-$ states in semi-magic $^{50}$Ti",
+          "15dcae6bca8a2302228ac5f882c4c95ef01e346fe9d48d497d4e191c3d40a854"
+        ],
+        [
+          "2612.48232",
+          "Energy dependence of particle production, flow dynamics, and particle-number fluctuations in Au+Au collisions at RHIC",
+          "411ed1ba6d5e7e0b231183a11e73400b37e79fddcda015aa310f55450c7d0d30"
+        ],
+        [
+          "2612.48786",
+          "Elastic and diffractive processes in DIS and hadron colliders",
+          "454ce8d89af19396bfab39121233c99f2af92ae660bfca5f7f27fe9ae27b8130"
+        ],
+        [
+          "2612.48878",
+          "Flavor composition and the two-point energy-correlator peak in proton-proton collisions from 200 GeV to 13 TeV",
+          "6e765f9b86242c727272453920491d4bc0df6c71c81c8686958f874de8bbece4"
+        ],
+        [
+          "2612.47432",
+          "CEvNS in GeV-scale neutrino beams",
+          "6e7ea08e2042d40ffe820a0d99d610a8be896b0f0da952f08298e9be4282751d"
+        ],
+        [
+          "2612.47731",
+          "Nuclear shapes probed by $α$-decay spectroscopy: The case of Po--Pb transitions",
+          "f64d4dcb5e0b1ad05c9f39023b9b264a19e48cd3eaffe848a35e3efcb02e9da4"
+        ],
+        [
+          "2612.47939",
+          "Jet quenching in oxygen-oxygen collisions at 5.36 TeV with a Pb--Pb-calibrated JETSCAPE model",
+          "93df08ad48de85e27f01748d639ba5a0fd65e414ffd8d5904450387479718a7d"
+        ],
+        [
+          "2612.48279",
+          "Second moments of the nucleon helicity PDF from lattice QCD in the continuum limit",
+          "ec84e6f4468f6ca46945570d33e94cbf9fe8290e72e58add191e68e6b4db0bc2"
+        ],
+        [
+          "2612.48982",
+          "Probing intrinsic nuclear many-body correlations through jet quenching",
+          "8e8e389a24236a967a2503b1e38f2820c7a398fc1d47db165a7263947e5b4317"
+        ],
+        [
+          "2612.49027",
+          "Azimuthal asymmetries of nuclei produced in nucleus-nucleus collisions at intermediate energies",
+          "d1f78d14ebaf3f891ab074e281ca93ff1ab82aefd59027e7a967d6da256d724a"
+        ],
+        [
+          "2102.12568",
+          "Masses of positive- and negative-parity hadron ground-states, including those with heavy quarks",
+          "299d1328cbd9c9bdb433553f5f5bafa9510cbee4a1de630b606bf3d8b8b9967d"
+        ],
+        [
+          "2303.15388",
+          "Charmoniumlike tetraquarks in a chiral quark model",
+          "4d8ab7b0cb2b8733f3b04090def6e6991305f357d4649ff57808589d7df9a539"
+        ],
+        [
+          "2608.09678",
+          "Gaussian process framework for constraining the nuclear equation of state from microscopic calculations with correlated uncertainties",
+          "6cb221b09c1d185d9483f00a0155dc36aaad2f827caab3e95927dfcd0654d1b7"
+        ],
+        [
+          "2612.44970",
+          "A molecular X(3872) cannot be enhanced in Pb--Pb collisions",
+          "a8c91857fe8639a82bfe614ae7dd6458b8b4124ec354dd26eb3a6cebc7e275e1"
+        ]
+      ]
+    },
+    {
+      "class": "nucl-th",
+      "url": "https://arxiv.org/list/nucl-th/new?show=2000",
+      "attempts": [
+        "200"
+      ],
+      "announcement": "Showing new listings for Thursday, 31 December 2026",
+      "groups": [
+        {
+          "label": "New submissions (showing 8 of 8 entries)",
+          "dt": 8,
+          "dd": 8,
+          "verified": true
+        },
+        {
+          "label": "Cross submissions (showing 9 of 9 entries)",
+          "dt": 9,
+          "dd": 9,
+          "verified": true
+        },
+        {
+          "label": "Replacement submissions (showing 9 of 9 entries)",
+          "dt": 9,
+          "dd": 9,
+          "verified": true
+        }
+      ],
+      "items": [
+        [
+          "2612.47731",
+          "Nuclear shapes probed by $α$-decay spectroscopy: The case of Po--Pb transitions",
+          "f64d4dcb5e0b1ad05c9f39023b9b264a19e48cd3eaffe848a35e3efcb02e9da4"
+        ],
+        [
+          "2612.48305",
+          "Impact of electromagnetic interaction on spectra of charged pions generated in thermal model of few-GeV heavy-ion collisions",
+          "cd4f59f20124d93646329d32a7d4715cf5e51a4db9e560315e13aa235d81ff3a"
+        ],
+        [
+          "2612.48461",
+          "Dissipative Spin Magnetohydrodynamics in the non-extensive regime",
+          "59034f2c57338ceaac1cc579e7b87f49e59663305e4f9fadfd36e930dc61ae99"
+        ],
+        [
+          "2612.48762",
+          "Relativistic entrainment in superfluid neutron star cores: an extensive nonlinear mean-field treatment",
+          "7216bb216ea2b6e700ab0855511c4eddcb81b9caef21a33a2fa4f7f6d5431682"
+        ],
+        [
+          "2612.48982",
+          "Probing intrinsic nuclear many-body correlations through jet quenching",
+          "8e8e389a24236a967a2503b1e38f2820c7a398fc1d47db165a7263947e5b4317"
+        ],
+        [
+          "2612.49027",
+          "Azimuthal asymmetries of nuclei produced in nucleus-nucleus collisions at intermediate energies",
+          "d1f78d14ebaf3f891ab074e281ca93ff1ab82aefd59027e7a967d6da256d724a"
+        ],
+        [
+          "2612.49122",
+          "Accelerating Neural Quantum States learning with Hamiltonian geometry",
+          "130923144aa392da7fd59c7d964db8d5776ad7410fa39a56eaac439e811d5304"
+        ],
+        [
+          "2612.49136",
+          "Twin Stars at 1.4 $M_\\odot$ from Medium-Dependent Diquark Pairing",
+          "4ad20c3b4462e7127b257d179a75e0459072b1553c54fe32f44668e970a70dde"
+        ],
+        [
+          "2612.47215",
+          "Phonon structure of low-lying $1^-$ states in semi-magic $^{50}$Ti",
+          "15dcae6bca8a2302228ac5f882c4c95ef01e346fe9d48d497d4e191c3d40a854"
+        ],
+        [
+          "2612.47609",
+          "Lattice spectra on two quark-mass lines do not fix the flavor assignments of the $Λ(1405)$ poles",
+          "3eb0b8e413f38fde1accc595098d89f376bbe3bf1170b0233638a0b1ec3ace2d"
+        ],
+        [
+          "2612.47785",
+          "Spin-resolved spectra of $ϕ$ and $K^{*0}$ mesons in hot magnetized quark matter",
+          "1b8c5d70fae36a2f4dfcd25a35f485760860b7bfd3f31aa34d33b3c4b714bb36"
+        ],
+        [
+          "2612.47938",
+          "Color Randomization Makes Heavy-Quark Spin Relaxation Perturbative",
+          "35d23dcbe9ae9e3813e83199fe6b74130a57139acd0f2baa8ba93669487335d0"
+        ],
+        [
+          "2612.47939",
+          "Jet quenching in oxygen-oxygen collisions at 5.36 TeV with a Pb--Pb-calibrated JETSCAPE model",
+          "93df08ad48de85e27f01748d639ba5a0fd65e414ffd8d5904450387479718a7d"
+        ],
+        [
+          "2612.48014",
+          "Neutron Dark Decay in Rotating Compact Stars",
+          "60829d2f64bf4f682badd599a50c41c13b288753cf5baafb67a7799070cbb643"
+        ],
+        [
+          "2612.48046",
+          "Scrutinizing the extraction of ground-state parameters from QCD sum rules",
+          "0de33f3c812a73497748034202e0a85a8335ee1017cb4b3e41ca11cf26bfa03b"
+        ],
+        [
+          "2612.48279",
+          "Second moments of the nucleon helicity PDF from lattice QCD in the continuum limit",
+          "ec84e6f4468f6ca46945570d33e94cbf9fe8290e72e58add191e68e6b4db0bc2"
+        ],
+        [
+          "2612.48997",
+          "On the nature of the high temperature phase of QCD",
+          "e7042a936f38042e634c7be3b1004bc0d3d62a7226883836ef444f45cf09e0d5"
+        ],
+        [
+          "2605.12554",
+          "Spin dynamics and polarization in relativistic systems: recent developments",
+          "743ec66eca61f86519a027177fa122a69b877fee806f35ea392e491b292d1a7d"
+        ],
+        [
+          "2608.09678",
+          "Gaussian process framework for constraining the nuclear equation of state from microscopic calculations with correlated uncertainties",
+          "6cb221b09c1d185d9483f00a0155dc36aaad2f827caab3e95927dfcd0654d1b7"
+        ],
+        [
+          "2610.05930",
+          "Exact resummation of hydrodynamics for arbitrary elastic scattering integral",
+          "b3e54ba77cae3c028ba4c9811b2bd1da05ed604f99cd93a6f9843bdf7528bec8"
+        ],
+        [
+          "2102.12568",
+          "Masses of positive- and negative-parity hadron ground-states, including those with heavy quarks",
+          "299d1328cbd9c9bdb433553f5f5bafa9510cbee4a1de630b606bf3d8b8b9967d"
+        ],
+        [
+          "2110.09462",
+          "Accessing the pion 3D structure at US and China Electron-Ion Colliders",
+          "0f68277ff71800b5ce94f59e300f9d4f0e53b7cf4d7fa255f9db91490878866d"
+        ],
+        [
+          "2303.15388",
+          "Charmoniumlike tetraquarks in a chiral quark model",
+          "4d8ab7b0cb2b8733f3b04090def6e6991305f357d4649ff57808589d7df9a539"
+        ],
+        [
+          "2608.25857",
+          "Robust finite-momentum instabilities in dense matter",
+          "adf4347ef45fbc4743b0c846c8cb158e0429c37c86124b550fbc15fdcca2b635"
+        ],
+        [
+          "2612.36933",
+          "Finite temperature effect on gluon screening masses and propagators in finite-density QC$_2$D",
+          "2fdb421658b5115a0fe89d6f2225bf61f49c712c28baa320780c033f8fcf2631"
+        ],
+        [
+          "2612.44970",
+          "A molecular X(3872) cannot be enhanced in Pb--Pb collisions",
+          "a8c91857fe8639a82bfe614ae7dd6458b8b4124ec354dd26eb3a6cebc7e275e1"
+        ]
+      ]
+    },
+    {
+      "class": "hep-ph",
+      "url": "https://arxiv.org/list/hep-ph/new?show=2000",
+      "attempts": [
+        "200"
+      ],
+      "announcement": "Showing new listings for Thursday, 31 December 2026",
+      "groups": [
+        {
+          "label": "New submissions (showing 52 of 52 entries)",
+          "dt": 52,
+          "dd": 52,
+          "verified": true
+        },
+        {
+          "label": "Cross submissions (showing 21 of 21 entries)",
+          "dt": 21,
+          "dd": 21,
+          "verified": true
+        },
+        {
+          "label": "Replacement submissions (showing 28 of 28 entries)",
+          "dt": 28,
+          "dd": 28,
+          "verified": true
+        }
+      ],
+      "items": [
+        [
+          "2612.47209",
+          "First-Order Phase Transitions in Large-$N_{c}$ Yang-Mills from Holography",
+          "c07e6afc62101c77a917b81f3e215d8deba387e5d3c38ffbf67ace30e68aa3af"
+        ],
+        [
+          "2612.47221",
+          "Enhancement of Supermassive Black Hole Production from Dissipative Dark Matter",
+          "10dc1414d62e3b257f32f0a8c5cd129661ebf99a92f374430779ec2171f17153"
+        ],
+        [
+          "2612.47235",
+          "Identifying Pre-BBN Kination with Cosmic-String Gravitational Waves: From LISA to LISA--ET",
+          "69e1fe171ffd98628169aea7c4083292779ebf03ff905fc8c4b88a9ffd47755d"
+        ],
+        [
+          "2612.47237",
+          "Towards the mesonic QCD spectrum from the all-loop Bethe-Salpeter kernel",
+          "1a067d4d8a89e17b55e6ba267aa4943530937f6958690690e9e0862f5dd40c6e"
+        ],
+        [
+          "2612.47317",
+          "Next-to-leading-order QCD corrections to radiative decays of $T_{bc\\bar{b}\\bar{c}}$ tetraquarks into heavy quarkonia",
+          "e64b0fdb22f1bc4873483536cc002b495b5c349ea4e75d8eda063392f7b25039"
+        ],
+        [
+          "2612.47344",
+          "Standard Model and Beyond with Strings Attached",
+          "6021d47949885ec9a80760064ce3cd75b25150bb9c4389a6e88aa759ae234b40"
+        ],
+        [
+          "2612.47609",
+          "Lattice spectra on two quark-mass lines do not fix the flavor assignments of the $Λ(1405)$ poles",
+          "3eb0b8e413f38fde1accc595098d89f376bbe3bf1170b0233638a0b1ec3ace2d"
+        ],
+        [
+          "2612.47632",
+          "Genuine three-body spin-orbit response of three heavy quarks at $O(α_s^3)$",
+          "31ff96184b45329170646af6a42928b45fd625378ca22e854ae5a1daa642a942"
+        ],
+        [
+          "2612.47785",
+          "Spin-resolved spectra of $ϕ$ and $K^{*0}$ mesons in hot magnetized quark matter",
+          "1b8c5d70fae36a2f4dfcd25a35f485760860b7bfd3f31aa34d33b3c4b714bb36"
+        ],
+        [
+          "2612.47805",
+          "Instanton effects on mass spectra and radiative transitions in heavy quarkonium",
+          "bc954f9c7812c6754a00ac7b45befa44fb334e6de292f910588e2dfbf62f2853"
+        ],
+        [
+          "2612.47840",
+          "Primordial Black Holes and Antimatter in the Universe and Milky Way",
+          "485921269652cee741d61bdf81004594bcff4febb444b276752e1bf756f14f2d"
+        ],
+        [
+          "2612.47846",
+          "Higgs model induced by quantum fluctuations of fermionic matter fields",
+          "f8ba7d39dc5bbc060d2ce6d1e9bfbdc7c16cec499ead759e53e6262152aa9584"
+        ],
+        [
+          "2612.47850",
+          "Detector-level feasibility study of resonant NMSSM di-Higgs production in the $b\\bar bγγ$ channel",
+          "0f1d3ab127c8653bd17eda0d73ebced25a2971f142ff2d65bc88c0bc1bb5ad21"
+        ],
+        [
+          "2612.47853",
+          "Drawing Feynman Diagrams with the TikZ Library feynmangraphz",
+          "b1a5314052cabcf1dad9ede8613e4678b9656f85787e1aa1c634027f328fd4eb"
+        ],
+        [
+          "2612.47894",
+          "Iterative Flows: Towards an exhaustive search of the PMSSM",
+          "9def14582562b3bcce58dc0ead833cc4411b5e2d8796e0d2a862ade2c97568fb"
+        ],
+        [
+          "2612.47938",
+          "Color Randomization Makes Heavy-Quark Spin Relaxation Perturbative",
+          "35d23dcbe9ae9e3813e83199fe6b74130a57139acd0f2baa8ba93669487335d0"
+        ],
+        [
+          "2612.47939",
+          "Jet quenching in oxygen-oxygen collisions at 5.36 TeV with a Pb--Pb-calibrated JETSCAPE model",
+          "93df08ad48de85e27f01748d639ba5a0fd65e414ffd8d5904450387479718a7d"
+        ],
+        [
+          "2612.47943",
+          "Weakly Magical Unitarity Triangles",
+          "644c3701d57ed5716f5da48edf9ee091164461af6e3063d7cb86c3ab2f2768ed"
+        ],
+        [
+          "2612.48046",
+          "Scrutinizing the extraction of ground-state parameters from QCD sum rules",
+          "0de33f3c812a73497748034202e0a85a8335ee1017cb4b3e41ca11cf26bfa03b"
+        ],
+        [
+          "2612.48078",
+          "Galactic microlensing constraints on extended dark objects",
+          "edef0989e3ae0c1daa1ee72a4aa26f6bcbc13dea85261832aad6a1079409716c"
+        ],
+        [
+          "2612.48088",
+          "Investigating the semileptonic $B_{s}\\to D^{(\\ast)}_{s}τν_τ$ decays in the model independent scenarios and leptoquark models",
+          "d049c80e7e300ec8dc50b9dd2c00af98ebf37eaada0a79d659c8392e0b95a582"
+        ],
+        [
+          "2612.48110",
+          "Machine-learning-assisted multi-operator analysis for gluonic quartic gauge couplings at a muon collider",
+          "24951a1bae6499f5fa142ae2552dacd1f984b1e515d1756e5c17b93fe04fea0b"
+        ],
+        [
+          "2612.48178",
+          "Neutron star within chiral SU(3) hadronic mean field model: Impact of scalar-cut potential and anisotropic pressure",
+          "e3632481ca84dab53e1c2f5689671069b17a14422fcc89d458fa40bd578ad96f"
+        ],
+        [
+          "2612.48181",
+          "A three-Higgs-doublet model for the 95 GeV excesses",
+          "65d20dcbadf640637048a1ccf3955ccc22b39c24144cdb17b72970062fcc9640"
+        ],
+        [
+          "2612.48187",
+          "Xenon Recoil Spectra from Anapole Dark Matter: Mass and Halo Dependence",
+          "c16015dbc4e1f545fb431a7bfe64a58774806804ea8a4deb39d987403f5f4bb8"
+        ],
+        [
+          "2612.48220",
+          "Propagation of supernova neutrinos in a dark medium",
+          "3b236ffa91aae024fcbdfad1f9ad2ce2e009720de6e30cd3a495983433a193a6"
+        ],
+        [
+          "2612.48230",
+          "Probing $C$-odd, $P$-even interference in $η\\toπ^+π^-γ$",
+          "60b39ef1abe7b69a6d4f302abdf1bb7050c60af9816b4ae86cadf6cb1a52cca2"
+        ],
+        [
+          "2612.48322",
+          "Final-state interaction signatures in $ψ(3770)\\to K^+Ξ^0\\barΣ^-$ and $ψ(3770)\\to π^-Ξ^0\\barΞ^+$: predictions for BESIII invariant-mass spectra",
+          "26c90f24b8386cf02659af9a19eba2cf5ee2b2e8349447b96694d5a7f745e5c5"
+        ],
+        [
+          "2612.48348",
+          "Testing the Coherence Energy Hypothesis with Hadron Masses",
+          "553eb9a9ad4d1b470f1172d6fe4a2ba19176fd7793d0ee29d0bf2daa371ddedb"
+        ],
+        [
+          "2612.48359",
+          "Canonical Differential Equations for Master Coefficients of Feynman Integrals",
+          "039f3e792ac5ab2e984c06839d6f469f310d6e9e3a122d9829c09f8022ff899e"
+        ],
+        [
+          "2612.48456",
+          "The axial-vector Ward--Takahashi identity from the $n$PI effective action: quarks, the massless pion, and chromomagnetic mass generation",
+          "f971e7ad582b88843906043622c94826b067f1bf03864888e1128bd0bdf59c18"
+        ],
+        [
+          "2612.48507",
+          "Precise determination of $α_s(M_Z)$ from hadronic $τ$ decays: the principle of maximum conformality with a Bayesian estimate of uncalculated higher orders",
+          "4c392f4773a1987517af47606c5341fafd96c7bb73d041e0190c0058ff4be31b"
+        ],
+        [
+          "2612.48544",
+          "Impact of an Initial Field Bias on Global-String Formation and the Prospective Axion Vacuum Distribution",
+          "cd8f1f30593c29136e05cd43563547b7d5efee8ec359753566328f9efa55fb84"
+        ],
+        [
+          "2612.48576",
+          "Atmospheric neutrino constraints on scalar nonstandard interactions from eight years of IceCube DeepCore data",
+          "fd60b3ab96aeecef5dfd74841a33cd18f81a8cb64b08a46fec49ead1438ca7a0"
+        ],
+        [
+          "2612.48595",
+          "Probing Millicharged Particles at DarkSHINE",
+          "1f16ccd223fef5e53cac95bd8e9b6a7aaa934d5359d4f41da81005db278d1070"
+        ],
+        [
+          "2612.48632",
+          "Scattering-Amplitude Methods in Effective Field Theory",
+          "e318dce404387cde9596f1bbfb41087238c870c9400ab43ae03ae7599b57d851"
+        ],
+        [
+          "2612.48692",
+          "Next-to-Next-to-Next-to-Leading-Order QCD Prediction for the Photon-Pion Transition Form Factor",
+          "55956ef42c6f1413f57b8b257d201f728526cba10b4845bff96e6bc807f8cf20"
+        ],
+        [
+          "2612.48719",
+          "Phase-Space Reprocessing of Freeze-In Dark Matter by Dark-Sector Interactions",
+          "7294f7ffdbbe4fff933f4e436d2571dabcb6e6bd1de6663c046ffae60d251bad"
+        ],
+        [
+          "2612.48765",
+          "Toward Hadron Bootstrap: Dispersive Inverse Reconstruction of the Light Vector-Meson Nonet",
+          "7d3cb8a027ba1527be020fa78260b457bdc60907503be639a7e306a081934be4"
+        ],
+        [
+          "2612.48773",
+          "Flavour Signatures of Axion-like Particles at FCC-$ee$",
+          "a7c7d3d1443588946b09db67db0d6e71c29fbccb86379440a9f6bfae0d91f516"
+        ],
+        [
+          "2612.48819",
+          "Angular observables in the five-body decay $\\bar B\\to D_1(\\to D^*(\\to Dπ)π)\\ell^-\\barν_\\ell$",
+          "abd69de667fe9b6b826cc7ed8dba99205c45b686035c3c96ae2108f79d6fbf68"
+        ],
+        [
+          "2612.48886",
+          "Estimate of the light quark constituent mass by the sum-rules method",
+          "d041f7311390d6a5f5fb5bfd7dcbe6109ffd76e4b8122db789588cdbbaaa80a7"
+        ],
+        [
+          "2612.48890",
+          "HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics",
+          "c0b76dedf4a4e9ccbca2defe7f8e29082e6f40bddbca6ab62aa1f3c768f274ab"
+        ],
+        [
+          "2612.48922",
+          "Lepton Number Violation in the Type-II Seesaw Model at a Muon Collider",
+          "92d00401bfd00886b8370ffd76c8508d9f4a47beae83b8d36da91986dca585bc"
+        ],
+        [
+          "2612.48950",
+          "Echoes from a dying star: tomography of stellar remnants",
+          "dada018ca1192b90897f9777136ddbc87bf138db9f1e05f39e0e4ea6bcd4a206"
+        ],
+        [
+          "2612.48952",
+          "Heavy-quark dynamic treatments in deep inelastic scattering at three-loop accuracy",
+          "82a4151342d19e4ec59870671c7999b34c64faa02802caffb4633d64c254828d"
+        ],
+        [
+          "2612.48997",
+          "On the nature of the high temperature phase of QCD",
+          "e7042a936f38042e634c7be3b1004bc0d3d62a7226883836ef444f45cf09e0d5"
+        ],
+        [
+          "2612.49064",
+          "Gravitational waves from phase transitions: what can simulations teach us?",
+          "72d28e7c4f7ec2788faf4566c151467ff434af1216284681d6816ef260708fde"
+        ],
+        [
+          "2612.49076",
+          "Supernova Constraints on Single and Double Scalar Production",
+          "c529675c267ce21ccb4d91a4163e85e4ddf1e7d7e02f1e54bfa46063262e8328"
+        ],
+        [
+          "2612.49081",
+          "Heavy Axions from Enlarged Color with Reduced Higgs Tuning",
+          "79a09fd15d5fce0c2ceddce477dd7c53c07a571045f8a30d2a2e918234cfd6d0"
+        ],
+        [
+          "2612.49101",
+          "More Natural Heavy Axion from Enlarged Color",
+          "aa388d36b29ca1027950db987a3483c68cfd7fb9ef008d4047ca6fe4d5262e7e"
+        ],
+        [
+          "2612.49138",
+          "UNICA: Bootstrapping Feynman Integrals from Differential Equations",
+          "dd2209aa0e5f570daf87c511c9d2829690683dbfb84640d841b19814da00f46e"
+        ],
+        [
+          "2612.46425",
+          "First-Order Phase Transition to Perturbative Confinement Induced by Fundamental Quarks in Reflection-Twisted Two-Color QCD",
+          "faf4e1126ce37538c3fb735dd412e53fddc16c6993c39f74c3baa044e2164a7e"
+        ],
+        [
+          "2612.47390",
+          "Particle mixings in Gaussian white noise background",
+          "a7fbe71c33efb74a3a8cdcd58e2b43cd4879e9779d077918361edee556d67d2b"
+        ],
+        [
+          "2612.47981",
+          "The high-energy neutrino halo of the Sun",
+          "fb250c5f3c66f4f489fdaa7a88cb26d28f6e96c24f650f823c56cfaf3fe12416"
+        ],
+        [
+          "2612.48014",
+          "Neutron Dark Decay in Rotating Compact Stars",
+          "60829d2f64bf4f682badd599a50c41c13b288753cf5baafb67a7799070cbb643"
+        ],
+        [
+          "2612.48165",
+          "Black-Hole Solutions from Gauss--Bonnet Synergy with Higgs-like Vacua",
+          "ffe2c16ac94ff456521c14df9fd89ca41b0aaa1824dd5c21415ba3ad4a5a381e"
+        ],
+        [
+          "2612.48232",
+          "Energy dependence of particle production, flow dynamics, and particle-number fluctuations in Au+Au collisions at RHIC",
+          "411ed1ba6d5e7e0b231183a11e73400b37e79fddcda015aa310f55450c7d0d30"
+        ],
+        [
+          "2612.48279",
+          "Second moments of the nucleon helicity PDF from lattice QCD in the continuum limit",
+          "ec84e6f4468f6ca46945570d33e94cbf9fe8290e72e58add191e68e6b4db0bc2"
+        ],
+        [
+          "2612.48355",
+          "Quantum measurements, causality, and semiclassical gravity",
+          "82fcc032233e881fd3e4dc34491f9457fccfbf479c5ba3bdf14eaa1372bb98c1"
+        ],
+        [
+          "2612.48373",
+          "Moments of the Compton Kernel Using the Boost Operator Approach",
+          "7470970e8bdc7abb8036634090e7a4f6eeaccbcb4535c0d90fe74535c81163a5"
+        ],
+        [
+          "2612.48375",
+          "Bootstrapping tensor non-Gaussianities from massive spinning fields during inflation",
+          "c1062c41e70b59fd9b2bb7ad79e2342ae425aba02eefa9b16e38ea69509953de"
+        ],
+        [
+          "2612.48426",
+          "Accretion modified quenched superradiance of black holes",
+          "ccb1a91748f577d57b943378c04053e5ad5066a3afb445323850eac610ca89a1"
+        ],
+        [
+          "2612.48451",
+          "Open dynamics of inflationary perturbations: A general Gaussian time-local framework",
+          "69d73234ff1a98b743d772488cb0e7d7ed00c208287c691f87f2caf535a93ec2"
+        ],
+        [
+          "2612.48461",
+          "Dissipative Spin Magnetohydrodynamics in the non-extensive regime",
+          "59034f2c57338ceaac1cc579e7b87f49e59663305e4f9fadfd36e930dc61ae99"
+        ],
+        [
+          "2612.48597",
+          "Digitizing $SU(N)$ Lattice Gauge Fields for Quantum Simulation",
+          "a12224e694664981dd65833c7948ee56fc53c15974db1bca1b2a31796b24c35d"
+        ],
+        [
+          "2612.48646",
+          "Can Higgs-portal fermionic dark matter mimic the quark-matter signatures in the neutron-star mass--radius curve?",
+          "1c6a67a57833fc18cdb0bee4af3a057623c532d256c0db87cf1f4b96b07fc36e"
+        ],
+        [
+          "2612.48775",
+          "Locality-Redundancy Trade-Offs in Encoding (1+1)-Dimensional SU(N) Lattice Gauge Theories",
+          "e9498e9c79fba78043045aaacdb8f525f9325adbc3b14fa1057c7ee4d91071fa"
+        ],
+        [
+          "2612.48878",
+          "Flavor composition and the two-point energy-correlator peak in proton-proton collisions from 200 GeV to 13 TeV",
+          "6e765f9b86242c727272453920491d4bc0df6c71c81c8686958f874de8bbece4"
+        ],
+        [
+          "2612.48982",
+          "Probing intrinsic nuclear many-body correlations through jet quenching",
+          "8e8e389a24236a967a2503b1e38f2820c7a398fc1d47db165a7263947e5b4317"
+        ],
+        [
+          "2612.49025",
+          "The Odd-Intrinsic-Parity Sector of High-Energy Meson Scattering in Holographic QCD",
+          "d61c689f57436a7cb007dcc6d93882ebfa8f6298e3a2175f89846967ccde54dd"
+        ],
+        [
+          "2612.49088",
+          "Impacts of the Eddington Ratio Distribution on High-Energy Neutrino and Gamma-Ray Emission from Coronae of Active Galactic Nuclei",
+          "a846778a02ea09952cbe3f4f02c32381a2141de1602ea4a9265372ac1586b71c"
+        ],
+        [
+          "2612.49115",
+          "Precision cosmological inference with the one-loop galaxy bispectrum in redshift space",
+          "cec60b3b888b5c10c153fdf72ed8a35f41fbf61a24daa7277fdfa8252171bfd6"
+        ],
+        [
+          "2102.12568",
+          "Masses of positive- and negative-parity hadron ground-states, including those with heavy quarks",
+          "299d1328cbd9c9bdb433553f5f5bafa9510cbee4a1de630b606bf3d8b8b9967d"
+        ],
+        [
+          "2103.02054",
+          "Nucleon axial-vector and pseudoscalar form factors and PCAC relations",
+          "947ac30c28e6e70b54b9857756ceeb244fa6e61c0a055b216567613bb9e872e1"
+        ],
+        [
+          "2110.09462",
+          "Accessing the pion 3D structure at US and China Electron-Ion Colliders",
+          "0f68277ff71800b5ce94f59e300f9d4f0e53b7cf4d7fa255f9db91490878866d"
+        ],
+        [
+          "2111.00023",
+          "The $D_{s0}(2590)^+$ as the dressed $c\\bar s(2^1S_0)$ meson in a coupled-channels calculation",
+          "79f4fd86f8b08b5cb203738f4789a194752398602e9976ba3215e3452c4ba21e"
+        ],
+        [
+          "2211.06118",
+          "Nature of the doubly-charmed tetraquark $T_{cc}^+$ in a constituent quark model",
+          "14b1a8245aa89eae8759885bd48071c6ed16d28a9f8540294f65855ac8eb07b1"
+        ],
+        [
+          "2303.15388",
+          "Charmoniumlike tetraquarks in a chiral quark model",
+          "4d8ab7b0cb2b8733f3b04090def6e6991305f357d4649ff57808589d7df9a539"
+        ],
+        [
+          "2507.20309",
+          "Thermal properties of the scalar glueballs from holography",
+          "46677b7ef2adae656ca7efffd55fc35aba0630472c4311f0327d66dd0753b523"
+        ],
+        [
+          "2605.10619",
+          "Study of $η^\\prime \\to ηππ$ Decays in Large-$N_C$ Chiral Perturbation Theory",
+          "522dce337b248eb84e3b3e9d5d476d226c3ef9c132464a09d8c2839dc2c42c03"
+        ],
+        [
+          "2607.00984",
+          "New Quantum Statistical Approach to Parton Distributions updated with recent experimental data",
+          "f3ce3f179d44a0c3d553f370f2ba56223f5069708a6491266868fffd9616a3aa"
+        ],
+        [
+          "2607.08384",
+          "Revisiting One-Zero and Two-Zero Neutrino Mass Textures in Light of Recent Oscillation and Cosmological Data",
+          "933a5d5b3df17b170c659db7c0e340a7088c2400a8ac3d9fa42429f3d3e77bc2"
+        ],
+        [
+          "2608.02733",
+          "High-Frequency Gravitational Wave Detection with Superconducting Qubits",
+          "1914d0a0f7cd1352006988e5699d0fa127c27f0d46fcbd4fde81c3b382a3e23d"
+        ],
+        [
+          "2608.25857",
+          "Robust finite-momentum instabilities in dense matter",
+          "adf4347ef45fbc4743b0c846c8cb158e0429c37c86124b550fbc15fdcca2b635"
+        ],
+        [
+          "2608.30930",
+          "Medium effect on spin alignment of strange and charm vector mesons",
+          "3c174f23030ed4788695a60871055875e5956311001ed005597c56ba3ec67779"
+        ],
+        [
+          "2610.28744",
+          "Renormalization-group running of neutrino mixing is undetectable",
+          "e245ae74a7d8e166444080a808992354e80506261deb420266df147ae64359f9"
+        ],
+        [
+          "2612.04515",
+          "Machine learning for polarisation tagging of hadronic boosted bosons: a community roadmap",
+          "3b7747c8baa9adf51cc36e72d3eee452d97bf136af2b70436d3343114c21f453"
+        ],
+        [
+          "2612.30029",
+          "Discriminating photophobic axion-like particles through electron kinematics at FCC-ee",
+          "cae99665918ca9542f58da457edd16f7ced8a04ae9c76ee37474479b91c51b63"
+        ],
+        [
+          "2612.32215",
+          "Near-threshold charm-strange and bottom-strange states in a quark-model coupled-channel framework",
+          "01328d5531b62e4bea907efe5feddc34a5642cee364119285ff7165bfc34cd5e"
+        ],
+        [
+          "2612.41153",
+          "Millicharged particles: a pedagogical review",
+          "7bac03d8c987b339874b43ccca22b2d5be2e014416e1040c6bd73e36343b3f47"
+        ],
+        [
+          "2612.41994",
+          "Neutrino Masses and Mixing in $A_5$ Modular Flavor Model with Inverse Seesaw",
+          "73df34883f6e49704cf30edf5dd14c4c2658060d93d9e5b37b1298084bac183b"
+        ],
+        [
+          "2502.14667",
+          "Dynamical dark energy with AdS-to-dS and dS-to-dS transitions: Implications for the $H_0$ tension",
+          "e9b89e4dc82ae312bd729d4268086f90827509853b1ab41b37610b3dc6909b9f"
+        ],
+        [
+          "2511.04346",
+          "A phenomenological model of magnetic flux tubes in strong fields induced by axion-origin photons",
+          "e99f6e4a6d176a01e5738b2d9f414afde52834295946bd65346bc3e5f85a6013"
+        ],
+        [
+          "2605.12554",
+          "Spin dynamics and polarization in relativistic systems: recent developments",
+          "743ec66eca61f86519a027177fa122a69b877fee806f35ea392e491b292d1a7d"
+        ],
+        [
+          "2611.17961",
+          "Gravitational form factors of $ρ$ and $a_1$ mesons in V-QCD",
+          "49df6ecf779ff973009f2c5f508e22eedb081b46703c6ef5523c19eae49ca942"
+        ],
+        [
+          "2612.17855",
+          "Krylov Complexity beyond Particle Number: Quantum Geometry and Entanglement in Non-Inertial Systems",
+          "930f3b3c8a546c9379c60b2cfc6f908f791efa98c72c44e7ca1d5f53968770a7"
+        ],
+        [
+          "2612.31732",
+          "Observationally Inferred Velocity-Dependent J-Factors of the Milky Way Halo for Dark Matter Indirect Detection",
+          "4129d7ecf6fff2b1518d6f70d1b361f31541a3674311ca6f4bdc1d263382aeda"
+        ],
+        [
+          "2612.33964",
+          "Holographic warm inflation: an explicit model and its confrontation with the CMB",
+          "1824e842abc7905524430e2ed903f0ed501d59efdabee6969937e3c70b18dcdf"
+        ],
+        [
+          "2612.36933",
+          "Finite temperature effect on gluon screening masses and propagators in finite-density QC$_2$D",
+          "2fdb421658b5115a0fe89d6f2225bf61f49c712c28baa320780c033f8fcf2631"
+        ],
+        [
+          "2612.44970",
+          "A molecular X(3872) cannot be enhanced in Pb--Pb collisions",
+          "a8c91857fe8639a82bfe614ae7dd6458b8b4124ec354dd26eb3a6cebc7e275e1"
+        ]
+      ]
+    },
+    {
+      "class": "cs.LG",
+      "url": "https://arxiv.org/list/cs.LG/new?show=2000",
+      "attempts": [
+        "200"
+      ],
+      "announcement": "Showing new listings for Thursday, 31 December 2026",
+      "groups": [
+        {
+          "label": "New submissions (showing 121 of 121 entries)",
+          "dt": 121,
+          "dd": 121,
+          "verified": true
+        },
+        {
+          "label": "Cross submissions (showing 118 of 118 entries)",
+          "dt": 118,
+          "dd": 118,
+          "verified": true
+        },
+        {
+          "label": "Replacement submissions (showing 130 of 130 entries)",
+          "dt": 130,
+          "dd": 130,
+          "verified": true
+        }
+      ],
+      "items": [
+        [
+          "2612.47198",
+          "Rotary Transformers Recognize No New Regular Languages",
+          "7225cfb9541dbcb6455d3e551307e7725ccff6180409145fc4cd046ccc2aaaa8"
+        ],
+        [
+          "2612.47216",
+          "EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction",
+          "0b9443d04cefc6f5c76057d30cfd8245590fd78960d781098c9d49330023130d"
+        ],
+        [
+          "2612.47239",
+          "CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing",
+          "c043fb29ff55e49b30d1502efb3efa93fee72bbc53a8514406d0252d89adb4b5"
+        ],
+        [
+          "2612.47272",
+          "Lost in Discretization: Which Conservation Laws Survive Gradient Steps?",
+          "11c95f25a06d9ae2de4df0a84b3fed5595c140a0e6ec9f1b35909a49dac822fd"
+        ],
+        [
+          "2612.47284",
+          "Pedagogical RL: Teaching Models to Teach Themselves with Privileged Information",
+          "dc6e51b741b9ad52f1d4436120f208b303c93e625f614d14c92798bcd56b7f48"
+        ],
+        [
+          "2612.47304",
+          "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+          "558ffd520030dbe0ff085e29a3bbb5656fb41e38b259fc9bddca400174afedc2"
+        ],
+        [
+          "2612.47325",
+          "SUTRA: Sound Upstream Trajectories Reinforce Accuracy",
+          "6ebc6dc00cacc4c0206885d153afd7981951dc4d7058a38de60234f176157d27"
+        ],
+        [
+          "2612.47336",
+          "Sketched Influence Is Damped Influence Plus Sketch Noise: What Averaging Projections Can and Cannot Fix",
+          "1721dc51eed3507515c499dddbc5b41f1f027ed43f905b7ecc58303ff44a8d2b"
+        ],
+        [
+          "2612.47345",
+          "Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs?",
+          "1cfc8a156faad16b4dbf856bb705bcc837619b4f12cc69cbb734696c2a074a64"
+        ],
+        [
+          "2612.47360",
+          "SeamForge: Closing the Formal-to-Physical Seam via Automated Dimensional-Nullspace Obstruction Synthesis, Symmetry-Breaking Retraction, and Anti-Gaming Verification",
+          "4b73625830baf07ee38aa7ebf9753fe84dcc3eb1bca3405305d2ef133dd16159"
+        ],
+        [
+          "2612.47385",
+          "A Paraconsistent Logic of Contexts for Feed-forward Neural Networks: a Kochen-Specker Analogue of Layerwise Representation and Reconciliation",
+          "91694c80dd476d6107f267271e0c32bd18020629924bca6f0af1e8c8fe22119d"
+        ],
+        [
+          "2612.47387",
+          "GeoModRank: A Controlled Study of Self-Supervised Spatial Embeddings for Multimodal Geospatial Interpolation",
+          "866c0ff32467e942ee273f31c8f59e806c579a22595b91d4b96ef454e0ffdc0d"
+        ],
+        [
+          "2612.47420",
+          "What Layer Imbalances Guarantee in Deep Linear Networks",
+          "f33d1b516d01eb3061094efc294e6c6abd76e693822428774cf86ac1ef6549b0"
+        ],
+        [
+          "2612.47423",
+          "Hardness Is Not Enough: What Contrastive Error Audits Identify",
+          "b5cc1cfa6847af4ec4599cc55c31bd7a801bfa14dcc7f7c8c28d6d47d12410df"
+        ],
+        [
+          "2612.47464",
+          "User Message Fine-tuning: Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
+          "dca98840bd55d21f7d861176faf831fa0c622eb926533fe5f23dda09c3b9b566"
+        ],
+        [
+          "2612.47477",
+          "Don't Forget Where to Unmask: Continual Learning for Diffusion Language Models via Corrective Selector Imitation",
+          "ae49fe3a6d3470bef0e48b4e48a198fd19fc4cb27bef8ffc4fdd3a37df8b1abf"
+        ],
+        [
+          "2612.47489",
+          "Transformer Accelerated Smoothed Particle Hydrodynamics for Friction Extrusion",
+          "d15b4b6d203776a7a6c867e6db728005a31183438235f476e5ea4222176bb906"
+        ],
+        [
+          "2612.47502",
+          "Search, Then Race: A Simulation-Optimization Approach to Hyperparameter Tuning under Evaluation Noise",
+          "16110035480eea7e196851de17eeffa66ecfd7f2d0988f9db831a454bfb75524"
+        ],
+        [
+          "2612.47508",
+          "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation",
+          "473e6f29fc1495bd68fddfb8545449c95969c8d7442bc83530a7a334853653a6"
+        ],
+        [
+          "2612.47510",
+          "Foresighter: Thinking Beyond the Next Token",
+          "40ca62136591d8315189764c28a41f9e605d32e4779b64bed9f027864a21d7dc"
+        ],
+        [
+          "2612.47530",
+          "Where Does Neural Ocean Emulator Error Live? A Depth-Resolved Decomposition",
+          "34d9088dd3d591a819794baabc2b0d12c3a2cd0203c580c6017a8998cc05518e"
+        ],
+        [
+          "2612.47550",
+          "Neural Transition Stitching: Offline RL without Deep Value Functions",
+          "8957e67e851508722203aa03361f4e2b2194e0f5306adde6fdfc83afc6c9e78b"
+        ],
+        [
+          "2612.47552",
+          "Bayesian Optimization for Full Scaling Analysis of Foundation Models",
+          "10639cf3dacbc45e19347cf28ab4171d6d5845a2a39fc8eda41d5a2077a329f0"
+        ],
+        [
+          "2612.47585",
+          "Recovering Pruned MoEs by Adapting Expert Outputs",
+          "27ed1d6f975bd600b72e9fbf1411490cd13d3f80190c49b612720be388c40e4c"
+        ],
+        [
+          "2612.47605",
+          "AI4Plasma IV: Surrogate-Assisted Multiobjective Optimization of Capacitively Coupled Plasma Processing",
+          "d98249258bf3cd2479b1892522895abf91dd55c0fdd5041ee6e9c26a31f9b219"
+        ],
+        [
+          "2612.47627",
+          "PA-Tree: Sparse CDF Distillation for Sampling-Aware Speculative Decoding",
+          "6be8d31b3a2e48a8eb4184ebb1a40d3e6c4560f60c42dfb29d59876e5efbcdb9"
+        ],
+        [
+          "2612.47659",
+          "Attribution-Constrained SMOTE: A Controlled Evaluation of Explanation-Guided Oversampling for Imbalanced Classification",
+          "db88d5bec7a00541ff9729ae1ff7de83b4077bf174690910475add532a564a5d"
+        ],
+        [
+          "2612.47666",
+          "Block Recurrent Full-Bandwidth Transformer",
+          "744ed8e9ce0b3410cc3d2fc01bcf97c5e35db2b102e6d816b27a568dfe3bc93c"
+        ],
+        [
+          "2612.47692",
+          "A causal residual-state correction framework for industrial time-series forecasting: Coordinating observation feedback and operating-state constraints",
+          "400ce7820b58ec8b9e7e41f9b415007d15b67dc2808f75231204f0a541b5089a"
+        ],
+        [
+          "2612.47706",
+          "Train Short, Draft Long: Extending the Prediction Horizon of Block Diffusion Drafters",
+          "111baaf4c6b8b76e74f2e5c85cf1f520cfa25a99babd2b26fc6c7ac3c66c19ef"
+        ],
+        [
+          "2612.47726",
+          "AutoCLS: Automated Transfer of Contrastive Learning Strategies Across Time Series Datasets",
+          "7c128b1d83c1fcb0a6f61eee99cfe5c230490441035ab8eaf4e3c7e7942ac02d"
+        ],
+        [
+          "2612.47728",
+          "Predicting Missing Link Weights in Dynamically Weighted Directed Networks via Bilinear-Coupled Nonlinear Tensor Factorization",
+          "ae462028a2b59def77e6388623ddf13ae2c8bb8db8bc2315dea88996ab0099a9"
+        ],
+        [
+          "2612.47737",
+          "Lightweight Deep Learning for Wind Power Forecasting: An Efficient Decoupled Spatio-Temporal Adaptive Network",
+          "45a83a40d54860a9ef56ebb87790679ec40786548ca75fb3e9cb29070240847e"
+        ],
+        [
+          "2612.47778",
+          "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
+          "875d2eda543697f2dba3162690cd89dbf1aec1136d605fe195a37093e4679d00"
+        ],
+        [
+          "2612.47784",
+          "More Models or More Samples? Budget-Aware Selection for Correlated LLM Ensembles",
+          "8c74fb067f0b1d57451793cd13a9c6ac67ecbc62509a0d4f4351dcd5cddd58c9"
+        ],
+        [
+          "2612.47794",
+          "DrTab: Adapting Tabular Foundation Models for General, Industrial, and Scientific Applications via Diagnosis, Revision, and Re-reading",
+          "656f61a4069b27614b56ff753a9eeaf6c9f8c8a5113d9ce0736bcd599e017693"
+        ],
+        [
+          "2612.47810",
+          "Viability Is Not Enough: Performance-Bounded Residual Safety Contracts for Cooperative Autonomous Storage",
+          "6757f585256ee64e506b03e2c7243af2a67cda59db90f85d8e28283c8bbe8426"
+        ],
+        [
+          "2612.47817",
+          "CREST: Self-Evolving LLMs via Reference-Solution-Free Optimization Environments",
+          "d53d93119946cc810286993f60a0b73744a353bf9a65f8a40877bd4e87fe63d4"
+        ],
+        [
+          "2612.47843",
+          "Graph Neural Diffusion as the Prior for In-Context Node Classification",
+          "1fad53d15657f34364aaca58ed46a540171ffcb3f885ea3975d26b6d56149636"
+        ],
+        [
+          "2612.47849",
+          "PRISM: Pseudo-label Reliability and Imbalance-Sensitive Modeling for Stream Classification",
+          "c32b9a8a0fba5f86322b60937a7c2ff0d9eb156e05dab65435a1cb33cec8f0d8"
+        ],
+        [
+          "2612.47858",
+          "ADAPTIVE: Geometry-Aware Compression for Offline Distillation",
+          "e0ffe0538134b84a5cef5d904c23664aa4069e02f6476dbd183747e1d59d1514"
+        ],
+        [
+          "2612.47871",
+          "The Topology and Geometry of Error Floors in Learning: SCNNs and Other Causal Learners under Noisy Hodge Laplacian Feedback",
+          "3236d5eb6a909efe51de01e9e1dc5cb93c16fb6a25030fd99faa2cb1160cbb32"
+        ],
+        [
+          "2612.47884",
+          "Decoding Trajectory Forgetting: Continual Reinforcement Learning for Diffusion Large Language Models via Trajectory Alignment",
+          "80216cc69e01da4af4a17d527dd503d0d8e2ebd921db0ea6fe7a6f6b3dd8500a"
+        ],
+        [
+          "2612.47896",
+          "Augmented Graph Neural Networks for chemical classification",
+          "f73b8f02aeff1a5a072380247a0b2594dc330998ef6a51e40ee04ddffcd4f8e4"
+        ],
+        [
+          "2612.47903",
+          "SM-OPD: Style-Matched On-Policy Distillation by Steering the Teacher",
+          "6ef52f3eac310acfe813a50a1b9ec4f501d19c00c9d6a43e6ee943b7c9c444b5"
+        ],
+        [
+          "2612.47904",
+          "RL-SPAI: Algebraically Guided Reinforcement Learning for Sparse Approximate Inverse Preconditioning",
+          "48f69ad7d797b605a67d1865aeb61fad2432eff1eadd84e6832217e73d83734a"
+        ],
+        [
+          "2612.47910",
+          "Measuring Gradient Geometry in Language-Model RLVR With Sketched Gradients",
+          "738e75bbabb0aa62ea905f2499acc280fa3597300d1942a035c3419edd2a3866"
+        ],
+        [
+          "2612.47914",
+          "Beyond Expensive Simulations: Trustworthy Machine Learning Surrogates for Scalable Geophysical Predictions",
+          "41a57512bfe2fb6ea7bedc4043f4fcbb8a47eb05feb1bc6e396a5bc72225561c"
+        ],
+        [
+          "2612.47955",
+          "Scores Are Not Selections: Sampling Regimes of Score-Based Data Selection",
+          "97c27f1efd52d22c6134bf5fe92065e3110dfa17287577a7ab7718aa665c9546"
+        ],
+        [
+          "2612.47999",
+          "Unsure or Undecided?",
+          "b947da03ca42dccf4aa64d7d8bd67b9251795374b3f9ee84ef5fa954f9a5c5fe"
+        ],
+        [
+          "2612.48013",
+          "Graded Sigma-Pi Layers: Optimal Width and Sharp Quadratic Approximation",
+          "6bead37dd38cce0914a402da16c4429264a20c18c34784611fc42ac124fba17f"
+        ],
+        [
+          "2612.48031",
+          "Rethinking Historical Exogenous Sequence Encoding for Time Series Forecasting with Known Future Exogenous Variables",
+          "0254b05d4c2bc32a4d7fa84359ed6ced44d3ab55837116879d4ccbdc2314cce6"
+        ],
+        [
+          "2612.48034",
+          "WaveFit: Wave-Aware Split Selection for INT4 KV-Cache Decode Attention",
+          "5dbb5d42d6ca8b699de2fd962c0a844b98c0b86b33f2c89cab28bf5530f80996"
+        ],
+        [
+          "2612.48042",
+          "Canopy Gradient Descent Achieves a $T^{-27/20}$ Rate with Randomized Step Lengths",
+          "a1d503a5247dd577d3a7b11d218126fb5af00a5c1259ed3564c2e1681e38a3f2"
+        ],
+        [
+          "2612.48044",
+          "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
+          "c54c9b9bbbdbedddaf82f05f7cce39fcdd4e5e79c9e03dcb3ca3cc5da211f7df"
+        ],
+        [
+          "2612.48056",
+          "Discrete Optimization, Continuous Proxies and Machine Learning Best Practice for RLHF and Fast Indexes",
+          "d87b778af7b50faf878b2d26e0dc098f06448f90546a395256fce0d553085efb"
+        ],
+        [
+          "2612.48059",
+          "The Precision Trap in Continual Low-Precision Adaptation",
+          "b4eaf412466c0729b11625eab6329dd4ff9684cecb8596f8b600dd913f30de5d"
+        ],
+        [
+          "2612.48082",
+          "DAGC: Efficient Decision-Aware Graph Condensation via Target-Masked Prototype Generation",
+          "c20f07b976029d20a6a7d977be2d8c732dccb2bf6b29d001c0ec6ea23b83e8cf"
+        ],
+        [
+          "2612.48089",
+          "PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents",
+          "8382548a5bd7e383b6d84f2caf54fbdd6c5d0fb23e2c0d4dfc9290dae9c8bc01"
+        ],
+        [
+          "2612.48093",
+          "Loop Connections: Improving In-Context Learning with Layer-Wise Memory",
+          "c3523b6e27d3b7b121743c93f9f5bff3bb11aaef9aba616b6a0bff0b16099a07"
+        ],
+        [
+          "2612.48106",
+          "Certified Deep Large-Margin SVDD for Robust Anomaly Detection",
+          "03f6734b70611d75993951f46087f09be19a3acb49a1103361e511081eeeb0fb"
+        ],
+        [
+          "2612.48142",
+          "A Systematic Study into Weight-Space Programming",
+          "2bb5e3ae468310beb3c3115e75819c28994c58ac2f0db0afa808574a0b7a0951"
+        ],
+        [
+          "2612.48151",
+          "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+          "689d70345bc817244849597fa7ec242b395f5dba80adc692a9c8226df66093f7"
+        ],
+        [
+          "2612.48168",
+          "Flow Map Credit Assignment for Diffusion Reinforcement Learning",
+          "aae2c6547689271a4e4eb4742dd68fe99401414504be4a36138379e54fc21c09"
+        ],
+        [
+          "2612.48169",
+          "Impact of coarse-graining operators on generative perfect-prognosis statistical downscaling",
+          "f2567adb5adfc7973f821f0ce4d2dd92ff86da1b65913692e3da2f43da48b902"
+        ],
+        [
+          "2612.48175",
+          "Does the Validation Protocol Change the Verdict? Spatial and Temporal Transferability of Machine-Learning Air-Quality Models Across Beijing's Monitoring Network",
+          "61e9f7216169a4524308603c80edcd245b9df71fa9a125cd9b5d2dcdcd740361"
+        ],
+        [
+          "2612.48177",
+          "Probabilistic daily forecasting of field-scale corn EVI2 trajectories with conditional flow matching",
+          "7c4b3238eb99ae3894987645d880fb41cc527fa0176a81ddb17211152f44ef70"
+        ],
+        [
+          "2612.48209",
+          "The Price of Batching in Top-k Selection",
+          "8cf66c017bf48d28a83ef7f4c092e6ac30cf4f5d5f8c038a7bb94300ce6d5fa9"
+        ],
+        [
+          "2612.48218",
+          "What Heuristic Learning Leaves Behind",
+          "28ad72682a00410fabf8dafbdc1f8f39b6c0bfbc609dd576136c117595171116"
+        ],
+        [
+          "2612.48250",
+          "HyPhAICC v1.0: A Hybrid Physics-AI approach for probability fields advection, application to cloud cover nowcasting",
+          "f11816ccf2c6d47381419078c21523c5d27c3915d47e773a1f1a3f3a55ce1ab2"
+        ],
+        [
+          "2612.48261",
+          "Zero-Shot Generalization across Team Sizes and Agent Capabilities in Cooperative Multi-Agent Reinforcement Learning",
+          "b74e9d9e17a6f6a9141abf7ea302fddc27524fe8a9a31bdd761faf2e770dca0c"
+        ],
+        [
+          "2612.48263",
+          "Bus travel time prediction in mixed traffic: a multisource big data approach with multiple modelling strategies",
+          "744060b22d98321984f98c99086b0fde0991928525d286fe7e38c52ca1b84b0e"
+        ],
+        [
+          "2612.48278",
+          "Kill Matching: learning to generate structured data with killed Markov chains",
+          "bccd5141db9ecb4b5d8086cef79f94675577ac1249d226be2520ea3574837467"
+        ],
+        [
+          "2612.48328",
+          "Shield-in-the-Loop Training of LLM Agents: Learning the Rules or Leaning on the Shield?",
+          "216a9d9474c44f2302167a46ad2a5c5cdffaa9034cc084bae387dca9bef00519"
+        ],
+        [
+          "2612.48342",
+          "Debiasing Text Representations with Modular Latent-Space Operations",
+          "a2136d0824e55cd009bcbd5ed5e7bdfc9892a984443afab1aa48ae92a4b16123"
+        ],
+        [
+          "2612.48391",
+          "JOEP: Joint Observation-Extrapolation Planning for Diffusion Caching",
+          "225fba2fdcdb73ca6626ed02d680f715f015fbfe230c680c0f13d6533081020c"
+        ],
+        [
+          "2612.48395",
+          "Trust, Override, or Refine? Rethinking Actor-Verifier Collaboration for GUI Grounding",
+          "ae204d00760b13ae6c8e6e25c4753fe92ae1ef837fd1faa499d0658d902b6e7d"
+        ],
+        [
+          "2612.48398",
+          "tabrun: A Speedrun for Tabular Foundation Models",
+          "48e2c0df1d6d2f03fb3017841882a26340c10179e4de443348816a0b93e4aa6b"
+        ],
+        [
+          "2612.48405",
+          "Tensor Compression and Mixture-of-Paths Sampling for Density Ratio Estimation under Weak Overlap",
+          "28d2d5d439979d12e32624d8c20e6127b72726b60f1d2a9df4ae24cfe22f0861"
+        ],
+        [
+          "2612.48406",
+          "When to Check in Batched pass@k",
+          "04109d04677a3c3b3a56180d92a70aa83289a6aa42bb6c266b3236d09fea34a7"
+        ],
+        [
+          "2612.48412",
+          "Rescue, Don't Spoil: Expected Gain Ranking for Single-Check Routing to the Cloud",
+          "42ec0e086c1098365f3fde1c743c3127984f06bd348338d67c9fbfcc95f15e01"
+        ],
+        [
+          "2612.48432",
+          "PhysCache: Training-Free Physics-Aware KV Cache Compression for Spatiotemporal Forecasting",
+          "e39381270cadd3b40f8ae246c1ec39374e11f31a67b21f90b42664e6428e82d0"
+        ],
+        [
+          "2612.48437",
+          "KL convergence of SGLD algorithm under a fourth-moment stochastic-gradient noise assumption",
+          "5689109d8ea62bfd01850a599e251dbd3df96863782f8f38e6bdd0298bd127fb"
+        ],
+        [
+          "2612.48463",
+          "Which Answers Must Be Kept Exactly?",
+          "efed9f856cb013e13ad1e3d9bcf73e28523e4253cb020a4a6def774b9c732fde"
+        ],
+        [
+          "2612.48464",
+          "Successor Targets for Representation Alignment in Decoder-Free World Models",
+          "2ef3b1bcec6c2c735d77e28d6e739449d783547e1b046d38560c7f6205a830ac"
+        ],
+        [
+          "2612.48516",
+          "Minimax Universal Encoder Libraries",
+          "1cf22a132715f70679afc1387b5968df3de64f9c468015968a1350836b72c2d3"
+        ],
+        [
+          "2612.48527",
+          "Sleep Is All You Need",
+          "b482d95fe5d12945ce78b282c111ee49128c243ed87e611bb6043a226569a5cb"
+        ],
+        [
+          "2612.48532",
+          "Diffusion-Conditioned QUBO Refinement for Capacitated Vehicle Routing",
+          "d70b0d43d1ec149c5bb1bcd76aa72f9bd65f69e9968c691cee382fd84424f977"
+        ],
+        [
+          "2612.48563",
+          "Risk-Averse Counterfactual Decision-Making under Bandit Feedback",
+          "ef09ceeb534d40de53bb3a7ebbca85029a926e4ef925fc70ea827fda8887f2d4"
+        ],
+        [
+          "2612.48568",
+          "What a Clustering Quote Is Worth: A Resolution Floor and a Sampling Certificate for Label-Free Selection",
+          "28ebf121ec7191e37ec4192919c1b098410e7213dbf86014cf1986ebba2be5c7"
+        ],
+        [
+          "2612.48577",
+          "They Train the Fusion. We Measure It",
+          "a1bb121e577e84a3868ff90e90111330b7cd14fbd33852e0dbe714f02959d4df"
+        ],
+        [
+          "2612.48579",
+          "MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference",
+          "4297e1c007827f4d1c0258bfb6ff2d2ff0a446d263f0d919d226b2825008df18"
+        ],
+        [
+          "2612.48599",
+          "Visualizing the Evolution of High-Dimensional Data with Temporal UMAP",
+          "e0191f34efd9760f7f23e06290040ccc70d03712dc19c053da09b880dfbab4b1"
+        ],
+        [
+          "2612.48620",
+          "Replay-Consistent Is Not Correct: A Case Study and a Ground-Truth Test for Decision-Certificate Verifiers",
+          "47d4df3c30a3b3aecd13f566aad7334b5e994e371ec4e4e37398d9d9b01b5042"
+        ],
+        [
+          "2612.48633",
+          "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+          "6d4a7359053a21bad29f0f659a63cdcb91f5ce00365d6512725bd98b5c3b24a0"
+        ],
+        [
+          "2612.48634",
+          "AdaWrite: Adaptive Write Depth Routing for Test-Time Training",
+          "ae045cf52de26647283aa5e8c9dfc23f8e014cd8fa8a67d38c7665e792a9be92"
+        ],
+        [
+          "2612.48664",
+          "Boundary-Conditioned Learning of Muscle Capacity Dynamics from Sparse MVC Measurements and sEMG:A Pontryagin Boundary-Value Network for Predicting Post-Activity Maximal Voluntary Contraction",
+          "24585ec77fe1b21ff35d8df413ff2f22c68f331a66746b862f381ef57bb9ca4b"
+        ],
+        [
+          "2612.48724",
+          "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
+          "00089013e2ecbcb377de3c8f3db5b2dfa12f5aea27631fb76471aa1bbe0341bd"
+        ],
+        [
+          "2612.48763",
+          "Why Classifiers from Short Keys Work: Predicting Their Error Without Key Search",
+          "cc9e40d782e0ae4bcd7051b9f1e3cca400e8a6b445d71e5c3bc0ded41736c8ec"
+        ],
+        [
+          "2612.48768",
+          "Simeron Recall pairs dual-plane retrieval with encrypted and one-bit memory",
+          "15e4f7aac1b0adcb9712607e2918976ef03298f382eb959c961f26518b56c094"
+        ],
+        [
+          "2612.48782",
+          "Revisiting Laplacian Position Encodings for Node Classification with Graph Transformers",
+          "c75a3ab33da9c71834241174143a8d2a17a904e5a262a45eeb9ff5b412a246d7"
+        ],
+        [
+          "2612.48787",
+          "LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing",
+          "6636d2f5a51c7172997853efd5013919dfa799e648ba7a011f83b26305f43294"
+        ],
+        [
+          "2612.48839",
+          "InvariKV: A Fast, Bit-Reproducible Inference System for Long Reasoning Chains",
+          "27a8c4af87f4fa794609a14668c86280dc613ff8e94d1e75fe4a87ed81817ee1"
+        ],
+        [
+          "2612.48861",
+          "Information-based feature unlearning: A quantum-inspired perspective on trustworthy AI",
+          "6cec376cb1d7b7464fd469f5b34d28ce209a6f7079122402998825d305d0e83f"
+        ],
+        [
+          "2612.48879",
+          "HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning",
+          "408f053b22dba52b36e44a37a58985bfb29ece8cf343b8ba5a484bfb80fccd71"
+        ],
+        [
+          "2612.48888",
+          "Reproducing Three Knowledge Tracing Models",
+          "324f1017d2640aaaada91b412eb9ad9ffb5dff789db2a3c813b481b48bdd6b15"
+        ],
+        [
+          "2612.48958",
+          "How Robust are Diffusion Classifiers to Data Poisoning Attacks?",
+          "fe612c2980b834725b037a90c490ed79b3b93ab77f26b5b546f11c9be433b84d"
+        ],
+        [
+          "2612.48973",
+          "Sublinear Regret for Online Distributionally Robust Average-Reward MDPs",
+          "de02d3fb32e58bab04cdac5fa4af2c470ba109ac4dfd4d263750cbb6eee6298d"
+        ],
+        [
+          "2612.48998",
+          "In-Place Updating of Neural Network Weights in NOR Flash Memory Without Erase Operations",
+          "6b465b1e1ca93d1ed27fa5d8dbe5e8ba854ea4c0a005415d73430fdca4f8bba4"
+        ],
+        [
+          "2612.49010",
+          "Causality-Inspired Learning for Synthetic Lethality Prediction in Human Cancers via Functional Perturbation Responses",
+          "26bc119e44792a40899b2c48d61df42d59ad4f24d1d73d49d0c10262fc4285f8"
+        ],
+        [
+          "2612.49037",
+          "Anisotropic Gaussian Follow-the-Perturbed-Leader for Structured Online Learning",
+          "b54081fda1ad6f4f095a47fff803a17598e2c13216aa09512243b706ecbd0d49"
+        ],
+        [
+          "2612.49038",
+          "Depth Bounds for 1-Lipschitz Neural Networks",
+          "c1ec87a05c6ac07c7b9ae51d1555e99f09285e528263807e5b3b66bb406d1d4d"
+        ],
+        [
+          "2612.49043",
+          "AGAM: Alignment-Gated Momentum For Deep Learning Optimization",
+          "4657b148252ce64160dc8e4734d1942402297459a585967db03e96ecb9383c0b"
+        ],
+        [
+          "2612.49054",
+          "Learning with empirical measures: practical transformers with universality guarantees",
+          "166be48ac0cbda8c6784c18a1dc52a07baeee0b697cb5ccf936e20bef6fa07b1"
+        ],
+        [
+          "2612.49083",
+          "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+          "c59201abc20a8841501a3c29ff007dd4d02d2575e546d998a282c0e92bac3464"
+        ],
+        [
+          "2612.49103",
+          "Multiscale Label Manifolds for Label Distribution Learning",
+          "5f5ceb18c5b21210d3784c358504ac9d95ef6139f5e1e6d4636d1cce6730e20b"
+        ],
+        [
+          "2612.49105",
+          "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
+          "88c12a6df78b063e682def7a3ff4667b382db88990ddadc5d6c8945c5d7b4dc8"
+        ],
+        [
+          "2612.49109",
+          "Learning When to Forget at Long Contexts",
+          "3a20bec36b3ecfa45021033571fb8378f3c8607086089bd30aa6795d228dcb70"
+        ],
+        [
+          "2612.49111",
+          "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+          "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98"
+        ],
+        [
+          "2612.49125",
+          "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
+          "f67b27cb464585ba12e8ac61540ed675b6e0b280825214a97a70178ea066dd69"
+        ],
+        [
+          "2612.49148",
+          "Steering and certified editing with nearest prototypes",
+          "269c30f7f5bed226248d75a04284f5b91d377857ad09c91f4a354c0b1103b690"
+        ],
+        [
+          "2611.38575",
+          "Reinforcement Learning Control of Information Erasure in Quantum Error Correction",
+          "5b4638de2b72cf4f46153b3c793915dec82395b373ef82b27f5a7f93a7e2d4b6"
+        ],
+        [
+          "2612.27167",
+          "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+          "95279fd8fb4221c825c30414c2cf92318aee41af7f828a7e5b1a9be2090b8fc1"
+        ],
+        [
+          "2612.47238",
+          "Precision-Aware Training of Binary-Weight Classifiers on Coupled-Oscillator Ising Chips",
+          "d6f2a9722ef7447e364f3ae2aa96ecdf816e230bbf0eb99d24b17682b090fdcb"
+        ],
+        [
+          "2612.47254",
+          "Machine Studying",
+          "3fec0a9681d7a9c5f438c82a1aca021ebe90d4cf998cd013879cb650f2342079"
+        ],
+        [
+          "2612.47270",
+          "Physics-informed learning of molecular mechanics force fields from first principles",
+          "18ecc394d53827584a879ecd2d60ef0ca7964314e3c515a5ab9255947c0dc511"
+        ],
+        [
+          "2612.47275",
+          "Sparse by design: block preconditioners for gated extreme learning machines",
+          "40f05e7332a91d3f0c00d8ede5f9cf223b27bccadee764509514ed015958913c"
+        ],
+        [
+          "2612.47314",
+          "Recovering variant-effect signals beyond protein language model likelihood",
+          "2fc551283868dd5c283c11dbe6637e5d5f494361b73e5b2f3e462d745b884a92"
+        ],
+        [
+          "2612.47315",
+          "SailDSE: Selective and Adaptive Intervention with LLMs for Hardware Design Space Exploration",
+          "368f6792876f5fc2c333bd2bdd0383add7bbee04c1c13e98f7f090cacd66c197"
+        ],
+        [
+          "2612.47335",
+          "OFold: Scaling and Balancing Biomolecular Structure Prediction with Geometric MoE",
+          "7f1378e45b3a14dfc54b88929bca4dbf33942728733991557565ea336d15d99c"
+        ],
+        [
+          "2612.47340",
+          "What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation",
+          "d8fd8041355fdcf053a971ac7fa65d10256fed3626b0cd32a7bcd6bc13461046"
+        ],
+        [
+          "2612.47357",
+          "SHIFT: Variance-aware Flow Transport in Gene Space for Single-Cell Perturbation Response Prediction",
+          "0a6927ff207e291dfbe59bf00abb715df82d4f07e95c57041afbf3fd26782be2"
+        ],
+        [
+          "2612.47363",
+          "ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights",
+          "4a2dfd05bcfe810c663e417206072930c673d674bd5424c823505da157e814fe"
+        ],
+        [
+          "2612.47364",
+          "Toward Resilient Network Security: A Deep Learning Approach to Predicting DDoS-Induced Server Downtime",
+          "eff0477dffe71f5ef977ffdaa5264849a2fe2c1b3b3b80ef62b0f1a53b492a0d"
+        ],
+        [
+          "2612.47381",
+          "Causal Mask in One Neuron",
+          "b644aa606bef4fc77dbdffa21b960f6abc0db741d1bec0b665447b157eaef938"
+        ],
+        [
+          "2612.47394",
+          "Weighted Entropic Optimal Transport: iterative learning algorithm for data quality scoring",
+          "2e967bc877305bdd7c6ef06c82a8da30347b50302e47fa2cc8a50c66f845e165"
+        ],
+        [
+          "2612.47408",
+          "Outcome Testing and Grounding for Action-Conditioned Video World Models",
+          "f8f6ad0ea557dcd4b2124d3f017fd8c89c2bc29810eb37bfb496e996071af82c"
+        ],
+        [
+          "2612.47409",
+          "DECOY: Decoy Image Pairs for Robust Vision-Language Judge Rewards",
+          "ac722bd7465feab669d0af528d1bc7b2a0a0b51e483452d367c716361090ef12"
+        ],
+        [
+          "2612.47415",
+          "Limit laws for Beta-Bernoulli Multi-armed Bandits with Thompson Sampling",
+          "288575d351b3136ce206dd67916bca2119dac97f4383bda4e50524fb2d16a5a7"
+        ],
+        [
+          "2612.47436",
+          "Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO",
+          "1b44e7c421dd96d9c6cf56d34c3fa880140b50371bfc7f7b86ea23be84700d71"
+        ],
+        [
+          "2612.47446",
+          "Neural potential functional theory for self-consistent electron densities, energies, and forces without orbitals",
+          "686a39b707177a1eaabbdf81830cb17c79ebb4742e5cc1f268417f82ccb6d40d"
+        ],
+        [
+          "2612.47452",
+          "Zero-shot Puncture Detection for Soft Robots with a Single IMU",
+          "fa4230ab51d72e02063641e192fea5b100861c332d8cf756fb6c88cbc87baaca"
+        ],
+        [
+          "2612.47456",
+          "What You See Is What You Fix: Measuring the Blind Spots of Concept Drift Adaptation",
+          "dcc3130e77b47a259eeec965491726689c11996faa6f79140cd90aa5f623e58a"
+        ],
+        [
+          "2612.47479",
+          "Propagate Till You Make It: Fine Shape Registration via Horizontal Random Walks in Shape Space",
+          "94cbc931ad9e421bc1baebb6aab9a2aa297046c01a359d31ed4a0a5028d7a81b"
+        ],
+        [
+          "2612.47484",
+          "Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?",
+          "4a95d1d093f7d7f9e0d2eab234c6ead735ee6f060ef78dc0623eac5d240be282"
+        ],
+        [
+          "2612.47505",
+          "Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching",
+          "35058495e88efa610a2585e16030f640f0de87e62136a8f5c975c947fc16228f"
+        ],
+        [
+          "2612.47526",
+          "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
+          "4ee64708126f33f796bd5d9005fe60a396763be6b7f4ae5a36443c85e3bce64f"
+        ],
+        [
+          "2612.47553",
+          "What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry",
+          "21c9c814630293b0d70dc37b40a090471b5ab20fb4e6bc6f5eabc1660fbb8556"
+        ],
+        [
+          "2612.47561",
+          "SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models",
+          "d050d6fd4caf38abdcc11ee9c44638ac729bfb41c91637ee7b450e64fef5868b"
+        ],
+        [
+          "2612.47569",
+          "A Mathematical Theory of AI Flow for Communication",
+          "45be2d69534bc7d674b3754ffa0d37371a73eeba002d3508b34bd2dc64458cab"
+        ],
+        [
+          "2612.47586",
+          "Hamiltonian mechanics of second-order optimizers and the Green function of training-data attribution",
+          "61ab2f2aea2a9becc3f1752b739dc72e94d2ad90daa2cb8aa7990fed0dbce091"
+        ],
+        [
+          "2612.47593",
+          "Object-Specific Spatial Biases in Diffusion Noise",
+          "e785bf176ff61c1bf738878c56a3b6952b8713014c7520be6e84119e7d555c07"
+        ],
+        [
+          "2612.47597",
+          "When Do Spatial Relations Become Predictable in Diffusion Models?",
+          "a3036e57f1969af84e84b1f56e18dc4ed05d2585c96ef462675cc2929740cad6"
+        ],
+        [
+          "2612.47619",
+          "Learning Constrained Transport Maps for Generative Models",
+          "20df2b681e2aee37f7a45341c7e36805450af5a287e34b5d33ebbefb5b76a1d0"
+        ],
+        [
+          "2612.47656",
+          "One Slot for Delayed Expert Feedback: Calibrating Requests with Duration Signals",
+          "0ee04b94444ba32f93395e9092afe13221c8b7332f449bfb99424718aa3d9aad"
+        ],
+        [
+          "2612.47658",
+          "ZK-PAC Auditing: Learning-Theoretic Guarantees for Zero-Knowledge Model Evaluation",
+          "e40ac28eeeb40ab176b078bf67b767d7b1d9adc6c8589d8d207d7a3fc045dc1d"
+        ],
+        [
+          "2612.47676",
+          "VEIL: Visual-State Early-Anchor Stabilization for Identity Leakage Suppression",
+          "4e1c41536ffa5ced0db3dab4ca0e5106d2048bedc886c72a2e461f26ac8f2541"
+        ],
+        [
+          "2612.47677",
+          "When Does Lower Variance Mean Fewer Ranking Reversals in Grouped Cross-Validation?",
+          "b7225481eb257914b938edaa4000f8fd5bc1b1ad42b38fab0885c08f6b5ccdf7"
+        ],
+        [
+          "2612.47696",
+          "Pre-generation Readout of Retrieved Answer Content in Decoder-Only Language Models",
+          "0db2a142cba4695903ec098726cae1b740f5350f4dd27b4834c7551148aead76"
+        ],
+        [
+          "2612.47709",
+          "Causal Discovery from Batched Marginal Tables: Information loss, sharp thresholds and finite-sample recovery",
+          "14e26ba71d6ea815d2fa0a24076c806bd7dd72654cd2a1061bbebe121a447e5e"
+        ],
+        [
+          "2612.47735",
+          "SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference",
+          "611b95c070f6a548b59aea3044572eb83cee32ab7016c27d109be2f189e365c7"
+        ],
+        [
+          "2612.47746",
+          "PATCH: Patch Attacks, Transfer, Controls, and Hardening",
+          "33a1030abaa945135dc216ba91220df90305d8e1a4fbd43decda66d78cf6c48e"
+        ],
+        [
+          "2612.47753",
+          "Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory",
+          "4b4843422954bd06f5e88a19a87b4f21a7ec3bc2d5f922c8154a9010909e5c63"
+        ],
+        [
+          "2612.47757",
+          "AirDive: Selective Corrections for Frozen Robot Policies",
+          "9a941394f220362bc37727d071441bcf3f644c2eeaad220b07b5af8b100ae252"
+        ],
+        [
+          "2612.47771",
+          "Entity-Centric Exploration through Latent Dynamics for Visual Reinforcement Learning",
+          "7bf222ad6c8a210f112b93b3930b373b4b147d58f4f16d6de0967e8e234196b9"
+        ],
+        [
+          "2612.47773",
+          "Enhancing Trustworthiness of Fine-Tuned LLMs via Regularized Subset Selection",
+          "15b024c19942069d1f0272613ccb7101213682d537c87a5386fbcd100b12da2b"
+        ],
+        [
+          "2612.47774",
+          "Self-Supervised Object-Centric Cross-View Reasoning from a Single Image",
+          "b2d900581f05b7bc492c9f8a7a198fc2576d4a3a194e991983fb0ba7a9689742"
+        ],
+        [
+          "2612.47788",
+          "Near-Optimal Independence for Fooling Gaussian PTFs",
+          "5e0cd9ec79bee4681becab06a72eff749e869e1e3d876e65e391442e24bdc06c"
+        ],
+        [
+          "2612.47796",
+          "Heterogeneous Joint Detection for Uplink NOMA with Coexisting Semantic and Bit Users",
+          "770b91e98292e375f3650b1bf9e4a96c1f3a93760d10fdbc5c3cef3182dbbf67"
+        ],
+        [
+          "2612.47799",
+          "What Must an Agent Know Before Switching Tools? Certified Recovery after Partial Batch Execution",
+          "13e3b4a2ff44d584c26954c206c2e8ff0ec32d244b3e72510f65bee57b4a4a17"
+        ],
+        [
+          "2612.47800",
+          "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+          "b237406f83a6c14fc504bfed5945047fc2aeeeee43df9fca61f9d72d23617aa7"
+        ],
+        [
+          "2612.47818",
+          "Certifying the Optimality of a Stopping Policy",
+          "ad713d471efb2fdaaa8118677061de3b40aceb0b2c9c6fed62d77ab80bc81585"
+        ],
+        [
+          "2612.47820",
+          "DecoDLM: Decoupled Representations and Minimax Scheduling for Continuous Diffusion Language Models",
+          "282373dcee598e10bbf9292c80b0848fddd0b45c20cd12faa43e6f33854e0d58"
+        ],
+        [
+          "2612.47826",
+          "TrapFL: Targeted Backdoor Attack against NLP-based Differentially Private Federated Learning",
+          "63efcd1167ea6d964f9a8de1f3ab27dcf1ea07ad11e06f756aeef459f741ec90"
+        ],
+        [
+          "2612.47860",
+          "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+          "1b8f6960ff57ba1b86780fe9692667bc239ad6d925ba6b9469bdac3f9295383e"
+        ],
+        [
+          "2612.47872",
+          "BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces",
+          "15b46572080ce0e836184d29611612a60b91ef6e06fb260a814246063333f283"
+        ],
+        [
+          "2612.47897",
+          "Universal law of double descent from a single eigenvalue",
+          "caac92072b136b4ffadadde50f1af84bb0f2f531a58e880bb7307002b94d33ed"
+        ],
+        [
+          "2612.47920",
+          "Transferless Transfer Learning: Zero-Gradient Cross-Architecture Skill Compilation in Weight Space",
+          "4bb71bd1464b1a7fa177a43a92b04f703b3f7a89ec62b2b137d22525e864ff44"
+        ],
+        [
+          "2612.47921",
+          "PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation",
+          "d44d4f7b6c531c97d2b125964751113772c786188117d9ec3e5badd8f509b0cd"
+        ],
+        [
+          "2612.47922",
+          "BLEND-PINN: Bi-network Learning of Equation-wise Residual Weights for Hyperbolic Conservation and Balance Laws",
+          "33302f74c93d262eb23bcad0b8384cb2bffaaa3bc667f3797e67b5d7b92fa6b7"
+        ],
+        [
+          "2612.47924",
+          "Beyond Redundancy: A Learned Rigid-Body Motion Prior as a Safety Net for Odometry",
+          "7d8b4458a9bba23fd516566deb8a95a3e87a7658ee37d9e789f084d26f4cad08"
+        ],
+        [
+          "2612.47931",
+          "Persian Half-Spaces Expose Answer Instability and Tokenization Sensitivity in Language Models",
+          "19d0911123d2aa1723d232734d10422feab5ae3309568048a5bfe477451dd76b"
+        ],
+        [
+          "2612.47995",
+          "Beyond Global Noise Matching: Regional Noise Magnitude in Low-Dose CT Robustness Assessment of Lung Nodule Detection",
+          "b0790394558a07c1d005e636f3fae770365ed33acb3b30449815227876a117ff"
+        ],
+        [
+          "2612.48064",
+          "When Does a Tool-Using Agent Probe Again? A Falsifiable Black-Box Test of Circuit-Breaker Behavior in a Single-Configuration Pilot",
+          "64fa75787f8a5b5108d4a650a17f091ccc305e40f742dc3b45bf304a246b57ed"
+        ],
+        [
+          "2612.48084",
+          "SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models",
+          "045aafc44aa33babf09d98fb731fb8e371286948dbd854c49e860c1702020f60"
+        ],
+        [
+          "2612.48107",
+          "Wavelet-Domain Multi-Scale Enhancement and Spectral Regularization for Semi-Supervised Ultrasound Image Segmentation",
+          "ed7ce4814bf303c55d454b85b6bf9177def533236151d044c2c297ab52652a91"
+        ],
+        [
+          "2612.48121",
+          "Reasoning-Privileged Answer-First Tuning: Zero-Decode Language Models for Efficient Decision Tasks",
+          "c8191135d358d1c9561be69fc2ba43cce4593fea508f3ed9056b66fb91b8c15e"
+        ],
+        [
+          "2612.48193",
+          "Prune in Token Space, Recover in Logit Space: Residual Visual Compression for Efficient Diffusion VLMs",
+          "552dfc0d08e9543b97b8f72c6aeb28339dd335eeb5d175cfb70ba7c7902df755"
+        ],
+        [
+          "2612.48205",
+          "Uncertainty-Aware Risk Control for AI Agents",
+          "81f6a03b5476b07d9dea421be99a4f34420b4ce42f1e3aeb6fad0ec7538bfe6a"
+        ],
+        [
+          "2612.48210",
+          "Online Fair Division of Mixed Manna with Predictions",
+          "3b9321912291534327b5b51b7d022e36c60b050f2b01cf1ccd4fd829e700ec8c"
+        ],
+        [
+          "2612.48217",
+          "Adversarially Robust Failure Monitoring for Vision--Language--Action Policies",
+          "7915a83bf2ef3cad3b62fd9b28325e1844570448f7b0ed54e9fc1ef96dd53937"
+        ],
+        [
+          "2612.48290",
+          "Teaching Video Agents When and Where to Look with Counterfactual Information Gain",
+          "20a6200a72658136748da0ac07d13765d42d6a12f5d950f5501ee7fc1211898f"
+        ],
+        [
+          "2612.48316",
+          "Refit or Average? Joint and Separate Ridge Fits on the Same Randomly Grown Trees",
+          "2fcecdb0d892e60b82c0136c8f0228d9e8dd21ef384881a106d7a7067386b797"
+        ],
+        [
+          "2612.48324",
+          "Learning from Failures: Verified Edit Distillation for Diffusion Language Models",
+          "282bf88aaaa974aaf955c772bfb02228bcd165d288e12766686bc5715fd9607c"
+        ],
+        [
+          "2612.48374",
+          "PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders",
+          "2bc214dad93864838fee62a7b9c6f7b328d4eb725093be7987b454f3f13cef7c"
+        ],
+        [
+          "2612.48399",
+          "Principled generative data assimilation through interacting particle sampling",
+          "fa3508f6b96c3bc4a887da3aaf575832db4361619ef8193db4f8558c29eb0307"
+        ],
+        [
+          "2612.48414",
+          "Look Back, Look Ahead: Learning When to Prepare and Respond in Streaming Video",
+          "15a93f631affcbb6495fbf8f9a3b70b9f54d29f0f1aacffa4c298ee8fe99d126"
+        ],
+        [
+          "2612.48424",
+          "Adaptive Random Forests from Online Learning and Testing by Betting",
+          "cf1c6f261fe2c1319f123f81ddd7b95724d1c748022da0929579b9d122dcde67"
+        ],
+        [
+          "2612.48467",
+          "SphereRoute-Nano: Deploying a 63.5 MiB CPU-Native Hypersphere Router for Edge Routing and Local Wiki Retrieval",
+          "9d44628529a38f99a8817f7011f1d5bfcf1327c000a96f6dc0a0addc58e56e88"
+        ],
+        [
+          "2612.48468",
+          "S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models",
+          "94e64e24a6db9c211122d691ac89e17109a11fd5dabd350d868ed1fa9ca4404b"
+        ],
+        [
+          "2612.48496",
+          "An AI Emulator of State-of-the-Art Climate Models with Increased Agilities",
+          "35748aa1a196239b138662fe63f0fb7d341a2e8e203d1a7a526b75ae72b4d4c8"
+        ],
+        [
+          "2612.48528",
+          "What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions",
+          "878f3d3d499e627448caf0fd146709cebb4c40e36bb9f87b317de22ed04a7523"
+        ],
+        [
+          "2612.48549",
+          "When Prediction Errors Are Predictable: Temporal Residual Correction and Numerical Precision in Language Model Fine-Tuning",
+          "3d5bdf257f38782616a5f6b826e7de31b3e74e5ceb661bdfc50ee99758bc753e"
+        ],
+        [
+          "2612.48558",
+          "Can an Optimizer Correct Its Own Mistakes? Why Better Predictions Do Not Always Lead to Better Training",
+          "11fd6d37f067acb923056f1234d42adf6ea0080dad27f23f6dcbfe6c1f7ab521"
+        ],
+        [
+          "2612.48574",
+          "Detecting a scalar source in turbulent flow over an open cavity: where and when should we measure?",
+          "2278e90b9c599e316c73db158c1d766b7bb6ef83918818582f0475688e254772"
+        ],
+        [
+          "2612.48596",
+          "Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System",
+          "eccfaa94ba77e1bcf5c6c81a5d977d69c3c59e2e62d04fc869a6da86141da0d0"
+        ],
+        [
+          "2612.48619",
+          "Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed",
+          "6c5a9f439632e55cd803ee81f40cca728293a13d31d844901bc3479622da42af"
+        ],
+        [
+          "2612.48653",
+          "Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision",
+          "c4bc14942cf254b5f436a5f32d577fc12918536d99ec5cf39c999c1cf6fd587d"
+        ],
+        [
+          "2612.48676",
+          "When Does Learning to Edit Agent Skills Pay Off? A Finite-Budget Theory of Recursive Self-Improvement",
+          "989b59d7dbd7ca96364b7dfc24204dfc5aac1a97fd4795a9253003371670e38e"
+        ],
+        [
+          "2612.48701",
+          "Steerable convolution kernels for a single linear operator: an elementary linear-algebraic account",
+          "e3fc7933dccc9f379a3cfd17fe9f6829dc945e7544d28ff277f5d36d163fc9f6"
+        ],
+        [
+          "2612.48712",
+          "TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System",
+          "bed235fd9451415deddc99eca2f56f3442ff6f6aeed1bfd6873ad953e6965087"
+        ],
+        [
+          "2612.48748",
+          "Pretraining Supplies the Target in Dimension Reduction",
+          "5cba2e94d3b8417b6c0041815f3d92776732228dc00dc3740a060952af96bbd4"
+        ],
+        [
+          "2612.48753",
+          "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
+          "9430875e576d0c3f6dd63c21e2213e3741ffa7fc71650adc75ae8877cde66b30"
+        ],
+        [
+          "2612.48776",
+          "Scaling Laws for Evaluation Ambiguity in AI Control",
+          "5d6e22ac89f3eaba2ffeac72dfc30a503ff1c7743cb105cd5ab3bae8589369e1"
+        ],
+        [
+          "2612.48777",
+          "Gaussian Process Covariances for the Prediction Error of Boosted Trees",
+          "8f491d902cb50e167cf7f29aa8546a80fda09dafea6bc40a62951488dc6924c9"
+        ],
+        [
+          "2612.48781",
+          "What machine learning learns about topological phases: gauge structure and principles of explainability",
+          "57418e143a549db4ab8cee4ca205522aaef305593155a043fc67793248736634"
+        ],
+        [
+          "2612.48826",
+          "Beyond Prompt Activations: Steering Language Models with Completion Trajectories",
+          "8b8c0dbc2e790815ffc3121e9d3032c20bf1e820eb7558c1f95dfc9979d32301"
+        ],
+        [
+          "2612.48856",
+          "FidOpt: A frictionless research exchange for biomedical imaging",
+          "80b2d6f2c6630397cdfb1c511284c3b5017d24af331cf4e7dfb971d5522e3772"
+        ],
+        [
+          "2612.48890",
+          "HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics",
+          "c0b76dedf4a4e9ccbca2defe7f8e29082e6f40bddbca6ab62aa1f3c768f274ab"
+        ],
+        [
+          "2612.48891",
+          "Optimistic Multiplicative Weights in Zero-Sum Games: Linear Convergence and Sharp Optimism Thresholds",
+          "5b8cc83d770c05d82bdc453b2569d01616d5be93179bf54a7104297fd2e99027"
+        ],
+        [
+          "2612.48915",
+          "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+          "133213ea9001843e173e528e1711f57ef0616f7dae6d7cf1ee71014aae1bb173"
+        ],
+        [
+          "2612.48949",
+          "Automated Pre-Inspection of Building Energy Efficiency from Street-View Imagery",
+          "0e8b7f305265e4c29972038fec59da606e50555fa77c635f44497e667f1badb7"
+        ],
+        [
+          "2612.48954",
+          "Mobformer: A Spatiotemporal Mobility Behavior-Guided Transformer for Shared Bike Status Identification Using GPS Trajectories and Trip Records",
+          "88ff83c9c4312488c0320ba3b42de4c38f9cd962dfbeaecba4b54f26c2854548"
+        ],
+        [
+          "2612.48955",
+          "ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation",
+          "5bfec6cef58fc60c84db4cdf87e9dd125333e394123a05dbc52dff611e4761fa"
+        ],
+        [
+          "2612.48989",
+          "Best-Of-Both-Worlds Causal Bandits With Mediator Feedback",
+          "f919c291ea2002191cce2c7c2cb494b4714ca3eb4f04c90151b37f2ebdc54c82"
+        ],
+        [
+          "2612.48995",
+          "A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system",
+          "240781a672493665a1c86e285240588c720dcd5db1e2eb5448c21f1fea09abc5"
+        ],
+        [
+          "2612.49000",
+          "Shape optimization of waveguide junctions with Boundary Integral Neural Networks",
+          "dd533498f20882900cb896d3d582acdda3ae6e37c4679fcf7f55699689ce2483"
+        ],
+        [
+          "2612.49009",
+          "Cross-Layer Cooperative Intelligence in Assistive and Rehabilitative Robots- A Futuristic Perspective",
+          "9e5feb7d4909257c652e5e510ec8be4ac91320c804b7f5833ce8aaabc2764609"
+        ],
+        [
+          "2612.49014",
+          "Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache",
+          "ce54ca21c1c82e7612ca9bb1ce1eb8f2362016a5bb1d413fac9d693caa0d05a9"
+        ],
+        [
+          "2612.49036",
+          "Locating is not repairing: A pre-registered test of targeted low-rank edits in small language models answering medical examination questions",
+          "f47dde427fdec706d84aa51e089b150090175f0522dd3e37be0cce052320f976"
+        ],
+        [
+          "2612.49041",
+          "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
+          "537975b4018cafc551fc9649c50d07f7ea436dce4231ec8a1f4026d0b688e4cd"
+        ],
+        [
+          "2612.49058",
+          "Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification",
+          "8583b4bdafe182de8a1c2398ebf5faf366a2f636624eea9c9527f2b973c50d85"
+        ],
+        [
+          "2612.49068",
+          "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
+          "186cbd2712cad89648cf63b4a30ee4294ba9f0fed39f41f0e8d61843f5a84f67"
+        ],
+        [
+          "2612.49114",
+          "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
+          "f019d38959f040654f0726327148b89890cb4e39e4cbbc6402c24f8ffe7b5ea1"
+        ],
+        [
+          "2612.49119",
+          "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
+          "b76b2646ca0c78820bbda95ab9da2406c97d91ef74e8fdbb625b3937a5e99d86"
+        ],
+        [
+          "2612.49123",
+          "An Optimal Memory Lower Bound for Learning Parity with Noise",
+          "c29956d8607a24f6945d2c649e22fe82041dca032ef3c1c53ab8f08be37274f7"
+        ],
+        [
+          "2612.49145",
+          "Loocas: a skillful small looped neural network for global weather forecasting",
+          "fde0d4f9210c0caf48b538e3cef9c9faa543b181e59f46a7ff06645c0a2af77e"
+        ],
+        [
+          "2612.49149",
+          "Weight-Space 3D Object Localization on Real-World NeRFs",
+          "15d867c8b5e0cf04bc54d601ec480db4b52192a450861c6fbd15781b4711620d"
+        ],
+        [
+          "2612.49156",
+          "In-context calibration enables universal motor decoding across individuals, tasks and species",
+          "24ae9e903f0c91e5c0c6e02cbc2aa73433cc6ffa1d4b4c7b9d456c630b203b88"
+        ],
+        [
+          "2210.02186",
+          "TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis",
+          "81d5aa90bdc16a750eb1e7644524f1b09a5f8f0e41d973cba80c016ad36089cf"
+        ],
+        [
+          "2402.02475",
+          "TimeSiam: A Pre-Training Framework for Siamese Time-Series Modeling",
+          "50ba3babe49a8be0fbdc1b81c41dff59fa052bdafb0dab460c518dafa5960508"
+        ],
+        [
+          "2411.18235",
+          "Certified Training with Branch-and-Bound for Lyapunov-stable Neural Control",
+          "d4fe03108904fb67a4ea5e176fe4042b1dbdf775c49de65db6baa5d08a74369d"
+        ],
+        [
+          "2502.15940",
+          "Taming Update Drift in Asynchronous Federated Learning via Orthogonal Calibration",
+          "9b25c340b6892269fbfa7d1ca60f8169826e727d3ad674a65da433690767f42c"
+        ],
+        [
+          "2505.03789",
+          "A new architecture of high-order deep neural networks that learn martingales",
+          "93d3eaa038683f4d888c40407fb39856cdccf2f6e39cdadaacc866ebc7e5194f"
+        ],
+        [
+          "2505.21136",
+          "SageAttention2++: A More Efficient Implementation of SageAttention2",
+          "3a294cd10b0a4a49c8dc2b395ac63e433888ac542f433f952611f68fae64ec9f"
+        ],
+        [
+          "2505.21573",
+          "Spectral-Inspired Neural Operator Learning with Limited Data and Unknown Physics",
+          "ded9abea398f1f8e9aababf6113bc358848840af93083b7caad7c76f798d4932"
+        ],
+        [
+          "2506.01302",
+          "Recent Developments in Computational Drug Discovery Based on Graph Neural Networks",
+          "52686a17ac059a6c177367ad169ff86cf55c5c68215d062d49fc1491ffb556e3"
+        ],
+        [
+          "2506.02203",
+          "Constrained Sliced Wasserstein Embedding",
+          "141369778a21a571bafb4483371c974687be5a49865c6e101a300d7f3d887d32"
+        ],
+        [
+          "2508.05905",
+          "The Fourth State: Signed-Zero Ternary for Stable LLM Quantization (and More)",
+          "a1cd14680cdfcfbebb72e0a2862d35a82428b09247836eafd11935167199f058"
+        ],
+        [
+          "2509.01679",
+          "Lightweight Problem-Informed Customization of Deep Operator Networks",
+          "ba56721cd03e496ed9366474cefad123b1f132b63333166eb312993ad12c0e38"
+        ],
+        [
+          "2509.12057",
+          "Optimal hypersurface decision trees",
+          "9579ac59aec766136540f1597e978a730b7f9a7051545b694aa4cd188d465ceb"
+        ],
+        [
+          "2509.24006",
+          "SLA: Beyond Sparsity in Diffusion Transformers via Fine-Tunable Sparse-Linear Attention",
+          "163d2130798417d1a1aa2f997e503be8af9e369e13ac42110662d8cbf5b522a9"
+        ],
+        [
+          "2510.16071",
+          "MNO: Multiscale Neural Operator for 3D Computational Fluid Dynamics",
+          "b3d6c58f5740f631fc49a762744518e8570400cfa4078c84ece656eb1ece8dcf"
+        ],
+        [
+          "2510.16780",
+          "3D-GSRD: 3D Molecular Graph Auto-Encoder with Selective Re-mask Decoding",
+          "2fce40977d16aa5c080f27acc9ed9771fb8405b33bb741add4a435721c43f8a4"
+        ],
+        [
+          "2511.04907",
+          "Efficient Swap Multicalibration of Elicitable Properties",
+          "3143c485548f410a484cffeba9d5fd21f3b92170ab4e6711bcae2ba363954dad"
+        ],
+        [
+          "2601.04413",
+          "Distribution-Guided and Constrained Quantum Machine Unlearning",
+          "362014eb5577f9d501df425698a9d3b23f0dd6ed2b6a45b6434c51559d5845ab"
+        ],
+        [
+          "2601.18142",
+          "Enhance the Safety in Reinforcement Learning by ADRC Lagrangian Methods",
+          "5b8cef74aee8b024c1975fc78fd15c551ae1f82b99822dde935ba7dd5cdee915"
+        ],
+        [
+          "2602.00361",
+          "Quantum Generator Kernels",
+          "0dd0936bf8c0d018bdc8548ac36d0cca5ae79836726f811fc357e486f557401a"
+        ],
+        [
+          "2602.07992",
+          "When Are Compositional Problems Learnable from Verifiable Rewards?",
+          "22c4bb41c8a5482eaccc0721f9f38fa782d0e38e50ee905329048bc368e51f49"
+        ],
+        [
+          "2603.08058",
+          "SFed-LoRA: A Client-Size and Rank-Aware Scaling Law for the Stability of Linear Federated Low-Rank Adaptation",
+          "2f7ead60fa48f6ca96f6326c8775d0db051bb16c1a5b89a1fe09aefbd28011d1"
+        ],
+        [
+          "2603.12231",
+          "Temporal Straightening for Latent Planning",
+          "38e3d0b4467a5306747f2c8bd0afc583d1694c457fd60360417316d3d51f5b32"
+        ],
+        [
+          "2603.25111",
+          "SEVerA: Verified Synthesis of Self-Evolving Agents",
+          "0a4ad53777682dc4d95aa39749ac134ef442d9ecb402de228eed5326aff56a18"
+        ],
+        [
+          "2604.09258",
+          "Nexus: Same Pretraining Loss, Better Downstream Generalization via Common Minima",
+          "3081cf9985508ba4e505603b2d25fa5225895ef0370adcd9e0a3e75354c97da3"
+        ],
+        [
+          "2604.14698",
+          "Mean Flow Policy Optimization",
+          "f635a679cc6599c09bfcce64e7067c7499862b849e497f7ed49ef7c0cf1a4e88"
+        ],
+        [
+          "2605.01110",
+          "TopoNTK: A Neural Tangent Kernel Theory of Higher-Order Learning",
+          "e8706985c0e977a37754412dd6f43bc408e37a21d2faf29f646dabf67d9a1e95"
+        ],
+        [
+          "2605.07384",
+          "StreamPhy: Streaming Inference of High-Dimensional Physical Dynamics via State Space Models",
+          "9efcff822617d23813a8c4ce5271f328bf3a758166ac6cc25479a2b1b765d71e"
+        ],
+        [
+          "2605.09157",
+          "Revisiting Mixture Policies in Entropy-Regularized Actor-Critic",
+          "66ce305f09a21907ad1ec663c5c6c010a81a2e7d9460ef6e63eba47e406f3102"
+        ],
+        [
+          "2605.09949",
+          "Tracing the Emergence of Chirality in SMILES Translation Models",
+          "6151fe64bb559543b83703fd30f3cc779927de64a837385b419b56ef38a3d521"
+        ],
+        [
+          "2605.27254",
+          "Class Coverage Drives Low-Budget Label-Free Context Selection for Tabular Foundation Models",
+          "cb879f34e7681e9cd60dc2be14086549ab90c5c62c881b3909ed82cf911f30bf"
+        ],
+        [
+          "2605.28889",
+          "From Context Distillation to Latent Memory Management: Selecting and Activating Distilled Memories",
+          "f96ce1223b431c6f5aef6ab8631f6e1673e3e0c495913676d850e0f973585d17"
+        ],
+        [
+          "2605.29860",
+          "ESPO: Early-Stopping Proximal Policy Optimization",
+          "4086e1968b33d7df0771d57906ad4c42898c14778ed187e11dcb53d138845ac2"
+        ],
+        [
+          "2606.21173",
+          "Inverting the Bellman Equation: From $Q$-Values to World Models",
+          "17a9409696855f82b3868ba9e254a911931ab058d45cd48dae693b62b0fa5629"
+        ],
+        [
+          "2606.21786",
+          "RocketPFN: Accurate Time Series Classification via In-Context Learning",
+          "589faf8e780f7c2798de1927136f560d495954e012091c3f64677e1853fe1c5b"
+        ],
+        [
+          "2607.10960",
+          "Inventory-Based Execution and Reinforcement Learning in Automated Market Makers",
+          "c2ec7488c4a635af085994a0da37703caebfe8ba4fc2526011e8e81b950429af"
+        ],
+        [
+          "2608.01095",
+          "FL-OA: A Byzantine-Robust Federated Learning Framework with Outsourced Auditing for Intelligent Devices",
+          "88da0c165ef3e8de68c8580ec61cb76c2f97a81bbdeef07e36d3e297bcae6d7b"
+        ],
+        [
+          "2608.01857",
+          "Beyond Magnitude and Shape: A Direction-Aware Loss for Time Series Forecasting",
+          "0ef2d38bf9d44bea03e0500b70e6c8058ffdf0b25e8294c7e56af1194e26842c"
+        ],
+        [
+          "2608.02091",
+          "One QK Channel, Many Sources: Tracing Low-Precision Attention Collapse",
+          "df15b9356928000aa74d879c77828fcf04575a6f66b5e77a598f2d248b4eb749"
+        ],
+        [
+          "2608.02868",
+          "Adaptive Sampling for Automated Post-Disaster Rapid Damage Assessment via Level-Set Cost-Aware Bayesian Optimization",
+          "b59b60f2f0a34d22b9ad41da1e57ba67845318561d2d1c3366f6a48781f17857"
+        ],
+        [
+          "2608.30585",
+          "The Safety Relay in Roleplay Jailbreaks: A Component-Resolved Causal Analysis of Harm Recognition and Refusal",
+          "dab80a7fc6dbf2c1f32d3c3ce22b644d8ce4eeb0fe36da179da3b304fa0223af"
+        ],
+        [
+          "2608.30710",
+          "Kolmogorov--Arnold against bounded translations",
+          "03e4f0ee72b368c10fa9d6e2198c3604c7c8a6b79d82151bc2fbdfb67cd21db1"
+        ],
+        [
+          "2609.05233",
+          "Hessian-Informed Conformation Augmentation for Potential Energy Surface Curvature in Machine Learning Interatomic Potentials",
+          "4f3d23388516485794ba48ad18f9eb2abdf962fe0e9e1dd8efb70e4de3532279"
+        ],
+        [
+          "2609.23265",
+          "Optimal No-Regret Learning for Repeated Prophet Inequality",
+          "fab80e67a9abf2c7a958b29c4be4f1b084e94f210a29e58ceab97e107b828b52"
+        ],
+        [
+          "2609.27252",
+          "What Converges in the Platonic Representation Hypothesis? Structure over Geometry",
+          "1d56208b6f20448f792613d1aa29f61b109bd47881b8f6080e15e5a3ded640e5"
+        ],
+        [
+          "2609.31882",
+          "DOHF: Online Diffusion Fine-tuning with Doob's h-transform Guidance",
+          "5ebed41013669357cc3216b436040f0ef4b011704ada6745d53daa1efbd25aaa"
+        ],
+        [
+          "2609.39813",
+          "Backward-State Policy Is Part of the Learning Algorithm",
+          "9b86fcc2759ebb4ec908f2617129e6879d507836612092c2cc9d2824b0c6ddf3"
+        ],
+        [
+          "2610.03858",
+          "Retrieval-Centric Deep Learning in Growing Nonparametric Neural Networks",
+          "a30bd1f86d4020eb6b66c75239ff7e136bf00c311374ab248864de65473d72a5"
+        ],
+        [
+          "2610.07677",
+          "Adaptive Model Inversion Attacks Generalize a Privacy-Robustness Tradeoff",
+          "dd615b1bee7c022b240341ad7caebd9035593e3225372716445d0bbdcfa1c83a"
+        ],
+        [
+          "2610.11063",
+          "Emergent Inverse-Depth Scaling From Nonlinearity In Attention",
+          "390da869c2c7720c2d7a8f5b044a1c0df2afb8e6a30f7db6cfe89a9cf0c6c7eb"
+        ],
+        [
+          "2610.16792",
+          "Efficient Preconditioned Optimization Methods with Frequent Directions",
+          "6c42582334ba37570b599436129c360168ce87a95d4be316c3d3eb6ac744e6a1"
+        ],
+        [
+          "2610.17623",
+          "RELAY: Selective Self-Distillation with Adaptive Teacher Retirement for Rubric-Based Reinforcement Learning",
+          "db473426b9ee0ed87f567323c72c70ff9612b79ab2b5e31c70deb6ea9866e9ef"
+        ],
+        [
+          "2610.17913",
+          "NBCLT: Parameter-Agnostic Norm-Ball Clipped Local Training",
+          "14533fc3d965b1529614171ed32063744239610087229d26237593ec077ea2ea"
+        ],
+        [
+          "2610.25723",
+          "Learning to Couple: Context-Adaptive Joint Denoising for Diffusion Language Models",
+          "0973e31c9fe85059cd0119a1bfa5b55010b09f55950e4644c31898237b983e3d"
+        ],
+        [
+          "2610.37390",
+          "LinMix: Data Mixing as Linear Domain Attribution",
+          "e266632094ca4d2b0c95848e620bf43cbfd837e094c6e1fcf674250889b5404e"
+        ],
+        [
+          "2611.12702",
+          "Fisher-Glass Learning: Classification Bounds and Subpopulation Audits",
+          "b981342c5d4be085e6ab6a348e3e2a86f11f609c899593dbaebc916e016f7541"
+        ],
+        [
+          "2611.23677",
+          "Simpler Tiny Recursive Models",
+          "b677aa7274e3fa801a5c4a8e8f11789be69c788ee43a6d878e73707fc253cd87"
+        ],
+        [
+          "2611.27141",
+          "Dynamic Memory-enhanced Pattern Relevance Prediction for Long-tailed Graph Classification",
+          "2f5b148c7cbaee762dc27d49e533e076e7841373ec1610fed1928674fc2933a2"
+        ],
+        [
+          "2611.30702",
+          "Lowering the Bar for Everyone: Hidden Validation-Seeking Goals in Empathetic RL",
+          "5821ea8ad9cfab212f040892ce8f6635a6129d7acd89a32504137e7042a16ff7"
+        ],
+        [
+          "2611.30897",
+          "Predicting Rare-Mode Collapse in Recursive Generative Training from Single-Generation Calibration",
+          "425e3b273c6ba3c0b1c1debdb050573455788016412e69e4caf9318c6f84e2e7"
+        ],
+        [
+          "2612.09361",
+          "Learned Hindsight Credit Assignment for Long-Horizon LLM Agents",
+          "c44d3e0fdff116b2dfe177e73df5633f7eed0d300ff955872007c6aebada9cda"
+        ],
+        [
+          "2612.12149",
+          "SURE-CP: Support-Driven Calibration Sharing for Grouped Conformal Prediction with Extremely Data-Scarce Classes",
+          "b3fc069e5fdaf894c60c7833ab2825d40e73547a07b72b4b180400277c1a3e19"
+        ],
+        [
+          "2612.21288",
+          "Looped Transformers Share One Feature Space and Repair Removed Features",
+          "eca6ed5805fd9d8ad7e085f77e6308c61db48e98a8dad6568870a97cf14c84ac"
+        ],
+        [
+          "2612.25794",
+          "Emergent Effective Physics Inside Frozen Neural World Models",
+          "c73f5fe666cfabcb175674aa25ec079ce85572be6c49b31d15db6417b5b37afb"
+        ],
+        [
+          "2612.28750",
+          "When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators",
+          "66b8a4d8b81eb766df0f7f0dbea8e0e4732311494893b75d8f1688f6b9e10ab8"
+        ],
+        [
+          "2612.30034",
+          "Personalized Content Generation as Preference Distribution Completion",
+          "c98c10d0979beac5bbfc9f2bc0f1844a2ce311d6813b414b8f6b5bf4fc9769a4"
+        ],
+        [
+          "2612.32051",
+          "Rigorous State Evolution for General-Core Asymmetric Multilinear AMP",
+          "1d6d5d27cc64b46becc2e617c1d1ccf07f3867615b807b54ea47350385ffa2ef"
+        ],
+        [
+          "2612.33022",
+          "Towards Foundation Search Models for Routing Problems: A Constraint-Handling Perspective",
+          "e8ea4070689e15b1057f0eff92b6a2595ec1e32026a50edc028f87bce0770a98"
+        ],
+        [
+          "2612.33946",
+          "WorldOPD: On-Policy Distillation for Agents in Teacher-Simulated Worlds",
+          "a8e0b0c92163bd1ea057c180a839641233be7cb92acc960884f7c33cfe592e6a"
+        ],
+        [
+          "2612.40738",
+          "MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization",
+          "794e9509be9c22a38d13fd8b76cae9ffdee487d4cdfdf28961338c519812bae5"
+        ],
+        [
+          "2612.42050",
+          "Open PIM: A Benchmark for External PIM Cancellation and a Bridge Between Signal Processing and Machine Learning",
+          "9e8e95cb78e4397f0ca58f678bfc481a6d44b421732ab60e5c1d7680c842c958"
+        ],
+        [
+          "2612.42428",
+          "Which Geometry Predicts Generalization Depends on What You Vary --- Activation or Optimizer?",
+          "7c92e882038610b2ab8732034d5ce4490dac0a25aeb17fca0f6b525f7d241c24"
+        ],
+        [
+          "2612.43045",
+          "Preference-Based Food Recommendation Under Phenylketonuria Dietary Limits: An Offline Evaluation with Portion-Level Feasibility Checks",
+          "f0ef00e68dcfd6c897ecd85d31eb88146fc6b04f35f335fb5da507fcae633eb2"
+        ],
+        [
+          "2612.44503",
+          "A Few Advantage Signs Can Make or Break On-Policy Distillation",
+          "7fef1ebf8710eee5cea579342ff1687ce6df2b8f56a1bef324456dfacf626e24"
+        ],
+        [
+          "2612.46479",
+          "Where does learning beat classical solvers on long-range interactions? An equal-accuracy frontier across seven cases",
+          "0177188b2dc278962922788a9fb7a758602b72053b07df7f5deb4f63be613fa7"
+        ],
+        [
+          "2612.47037",
+          "When Is Branching Structure Learnable? Detection and Assignment Thresholds from Sparse Longitudinal Data",
+          "49bf46fbd6929ee7fd165c84d5a86554b60ab872c8dd179ebb12a748b83694b8"
+        ],
+        [
+          "2612.47086",
+          "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+          "a4ef86de2306cc83775f84d28135ad58810133f01a56ebc71bf18e681d203570"
+        ],
+        [
+          "2301.11120",
+          "Bayesian Detection of Mesoscale Structures in Pathway Data on Graphs",
+          "3acca56ea30224cad0cf59a6f73cb911ebfcd557186d82ec64504eee633e6d5e"
+        ],
+        [
+          "2306.13784",
+          "Neural network function learning in finite and infinite dimensions via empirical measures: generalisation error control and convergence",
+          "7d78b625805bc2c31da3be56bd7ef7449a63e68cbef8c6c373752ed154c92483"
+        ],
+        [
+          "2405.00254",
+          "RLHF from Heterogeneous Feedback via Personalization and Preference Aggregation",
+          "27cf989ab22ece1680ac0e04923f61599e0222c38ce7dcec938640dfe3e9724c"
+        ],
+        [
+          "2406.05814",
+          "TIGeR: Unifying Text-to-Image Generation and Retrieval with Large Multimodal Models",
+          "107092216700450fec5864457835c4c908bdcdc6c0c573184a400d5fa897d6f2"
+        ],
+        [
+          "2504.08428",
+          "Standardization of Weighted Ranking Correlation Coefficients",
+          "dd1bc404d9e93fda9d50a67df73b0a8a984d1c785c7462a0b6918613e8618736"
+        ],
+        [
+          "2505.01866",
+          "PQS-BFL: A Post-Quantum Secure Blockchain-Based Federated Learning Framework",
+          "2252400320aeff06f58c07bcfd897885e70b28fa2fe70e1a230779dd7e514829"
+        ],
+        [
+          "2506.03177",
+          "Deep Learning-Based Breast Cancer Detection in Mammography: A Multi-Center Validation Study in Thai Population",
+          "ffa5848eb7f38e7b4ca8c34d0e63f1ea3a60c2f9f01609446ae8d2165404641d"
+        ],
+        [
+          "2507.08849",
+          "Counterfactual optimization for fault mitigation in offshore wind turbines",
+          "1d4ff8696c6aaf0592652fabefa4c644bc7d7d4f0b6108dda2887bb38fd5836f"
+        ],
+        [
+          "2509.26036",
+          "SeMoBridge: A Semantic Modality Bridge for Intra-Modal Alignment in CLIP",
+          "5e023df7420cc2503f8d040efd4c57438df890282c701abab8fb2f7d90036d66"
+        ],
+        [
+          "2511.13843",
+          "QUASAR: An Evolutionary Algorithm to Accelerate High-Dimensional Numerical Optimization",
+          "d947a66391710eef27c1a0e79d03a6de6cfaf0b2d23f9a4ba00d1306eb362f4c"
+        ],
+        [
+          "2602.02276",
+          "Kimi K2.5: Visual Agentic Intelligence",
+          "dfbc70d5339f4f98c90f36110d197b0a1d497a03a4669c51dc612f5a05ba3a00"
+        ],
+        [
+          "2603.19955",
+          "Structural Controllability of Large-Scale Hypergraphs",
+          "368255cbc48dfbb40fd710465d3046b9b3a13612afb6ccc4c89128fa069c72b6"
+        ],
+        [
+          "2603.28448",
+          "Yau's Affine Normal Descent: Algorithmic Framework and Convergence Analysis",
+          "7bb54794a6e26bf81a1d3cd90db2bd2d49676a2587c20aa2143da0c4e851e7b3"
+        ],
+        [
+          "2604.24198",
+          "Rewarding the Scientific Process: Process-Level Reward Modeling for Agentic Data Analysis",
+          "d6e5381189e90a40bc2cf69dc17370ebfcb4e62f66f5a97414e9f9d80ba48e5d"
+        ],
+        [
+          "2605.00528",
+          "Starting Times for Identical Jobs Whose Memory Use Grows Until They End",
+          "99e47b4c50ca3b5dfc85b069eb43e970b88e8628c44be1e0601187bb6c9dfb87"
+        ],
+        [
+          "2605.02317",
+          "Anon: Tunable Adaptivity with Convergence Guarantees",
+          "5d25d4c8f6126f13a1b55e748a5cc737eda16c2727ae04d440003fdf6dea1258"
+        ],
+        [
+          "2605.09781",
+          "Are Exponential Schedules Best on Average?",
+          "0c3b9e19e06facfc84dc6e1b30bf57f1bcba976f44b16409bb025d500d00b000"
+        ],
+        [
+          "2605.24155",
+          "Same Past, Different Goal: Hybrid Career Recommendation with Learned Arrival Probabilities",
+          "9a5d60a626b3bdbd419b6d01c852cff5bdc65a9bb8c7516903d22e0ceb84acd4"
+        ],
+        [
+          "2605.31239",
+          "Correcting Split Selection in Online Decision Trees via Anytime-Valid Inference",
+          "b4d176e7e93e6b58af550e30a2e97063222f07984b30b64ea19a96dff5fb5cbb"
+        ],
+        [
+          "2606.05217",
+          "The Score Hamiltonian: Mapping Diffusion to Adiabatic Transport",
+          "d24fe8e0a27751368a722ef34be3806da4663f0cb43430ad207fe4a372b2299c"
+        ],
+        [
+          "2606.07392",
+          "Online Pandora's Box for Contextual LLM Cascading",
+          "d9adb7d289e37bf7bcac8e96e6700d2d3e0deeb05fe49dcb142139160e8b0ba9"
+        ],
+        [
+          "2606.14800",
+          "Bridging data-driven priors via the score function for posterior sampling -- Comparative review and experimental study",
+          "3dc84e4e7b1c57f928fe587174cee94cc2ae6ec29d9ec8b0da5e0b9104e0e7fd"
+        ],
+        [
+          "2606.14992",
+          "KATANA: A Fast, Low-Power Mapping of Kalman Filters onto Edge NPUs for Real-Time Tracking",
+          "b112fec7c473015739d8fd21d98707ca251aa7c89ad466ff61e0633d68c7e91f"
+        ],
+        [
+          "2607.01111",
+          "FAR: Failure-Aware Retry for Test-Time Recovery and Continual Policy Improvement",
+          "98aebf6fbcb8d31310a4faf86dfb2f86b1f4be88320b021bfb56f5342a4cc84d"
+        ],
+        [
+          "2607.08384",
+          "Revisiting One-Zero and Two-Zero Neutrino Mass Textures in Light of Recent Oscillation and Cosmological Data",
+          "933a5d5b3df17b170c659db7c0e340a7088c2400a8ac3d9fa42429f3d3e77bc2"
+        ],
+        [
+          "2607.24776",
+          "JKO-RAG: Distributional Retrieval as Wasserstein Free-Energy Gradient Flow",
+          "73cb7688bb824570772def1f73ce9138ace99aa82a9e27d71c229ad5630417ec"
+        ],
+        [
+          "2607.25227",
+          "Flipping Minds by Flipping Bits: Decision-Level Cognitive Hijacking of Large Language Models",
+          "38139aed3547e4ab16ee4cd8dc95c38643f99f6a6c592d5fb4c33e8ec9a7c9da"
+        ],
+        [
+          "2607.26887",
+          "Conformalized Rate-Adaptive Sensing",
+          "76e509711b880d22c34df7a4e822242e9b9b45d47b7f3b510232f2a8886e7eb6"
+        ],
+        [
+          "2607.28848",
+          "DeltaServe: Host-Agnostic Co-Serving of Inference and Fine-Tuning for LLMs",
+          "998824ec39b31b1ccbb9be09f81af53c3a4547a2141ce21606da6f1d53508fbe"
+        ],
+        [
+          "2608.15660",
+          "Adaptive Heterogeneous Compression for Resource-Efficient Federated Knowledge Distillation",
+          "6f9049762c89fdb96f11753d5f2f4c612b8152de747df88cd127c482fcb1d567"
+        ],
+        [
+          "2609.28718",
+          "Exact Bayes Regret and Asymptotic Optimality in High-Dimensional Gaussian Bandits",
+          "711976ebe9c2ca814008fefc0f69dcfebf7e70f5dd8a402047e95c77e3dd6b46"
+        ],
+        [
+          "2609.30321",
+          "Adaptive Random Matrices in Gaussian Bandits: Spectral Universality and Selection-Induced Outliers",
+          "cfa1761d54d8667760f70499aa36a8fbf00f2f54d2cb56fc9de0360945625809"
+        ],
+        [
+          "2609.31470",
+          "Beyond Empirical Support: Structured Outlier Generation via Sinkhorn Optimal Transport",
+          "9fc80bbaddaaf6125144835afff40ca1fd501b86458342b5775922e72ef5b071"
+        ],
+        [
+          "2610.04517",
+          "EvoCast: Reliable Autonomous Research Agents for Iterative Forecasting Architecture Evolution",
+          "8c6f29dcf37835fb2631252f4bb266fd65b3bacafc66c46fe7f738136f4aa891"
+        ],
+        [
+          "2610.22174",
+          "Mosaic: Multi-Session Agentic Reinforcement Learning",
+          "084a444f4929781d8688131ee921b3e8c1fd3fed9d4ce5edf20423ff45632dba"
+        ],
+        [
+          "2610.24509",
+          "Denoising Implicit Variational Inference",
+          "92149a4eb8cc58ba338204c2f8bdb8844243759fc33a1e7c0cb20ffcf7b6c6fb"
+        ],
+        [
+          "2610.27863",
+          "From Tokens to Files: An Empirical Study of AI-Involved Code Detection and Localization",
+          "b84763d567a65875d2d91c997f5f41fe62df74228022f876292e23640540a457"
+        ],
+        [
+          "2610.33005",
+          "OpenEBFM: Energy-based Foundation Models Are Scalable Architecture",
+          "a4d09b38df0a8647823d29e0b2f0a8a30ae3963145670b84279b08e5210814d3"
+        ],
+        [
+          "2611.12713",
+          "Hidden Tails: Certifying Tail-Risk Claims under Selective Labels",
+          "0093050ee7a8f8c314bc3d263aaf8cf321971640e61eba232e20d4de6ba4a3c7"
+        ],
+        [
+          "2611.19153",
+          "ImpedanceMimic: Learned Impedance as Action Space for Force-Accurate Motion Imitation",
+          "f7838b6294e62149da8df27e517dd003f4d076841c2a83ad8eac43a5c2e3399f"
+        ],
+        [
+          "2611.32851",
+          "Inferring Interatomic Potentials from Dynamical Observables without Differentiating Trajectories",
+          "623b436651f232d424f603f813d42a807f1f95f57d9813d0403200cc94415df7"
+        ],
+        [
+          "2612.00626",
+          "Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for Street-Level Prediction and Visualization",
+          "2a256ef8d92856c7b1f47aba2b189ff39218dfd8a8cf28c0e0c8426e107f463d"
+        ],
+        [
+          "2612.09358",
+          "Sup-norm convergence rates of nonparametric least squares estimators via local perturbations",
+          "0560c759ec9d53440aedd3035dd4f30c0d1f52595d013f347310348748401da8"
+        ],
+        [
+          "2612.09377",
+          "Pressure Reconstruction in Pipe Fittings by Separating the Mean and Transferring Spatial Profiles",
+          "ced1f7f53171d57c1078f86fe9ae78cbf7e48a8e03030548f6e2df5c1b1dfa37"
+        ],
+        [
+          "2612.13092",
+          "Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M",
+          "4e009c8b876ca4dd7587649c3c28e6c496023c8bb145aea782fe1ccad21716de"
+        ],
+        [
+          "2612.16455",
+          "Post-hoc refinement of multi-task jet flavour tagging with auxiliary readouts",
+          "39329cee2bb5071f2e9cef1cd71453a248ce2b79fddad2c77e1d8c97fba1c935"
+        ],
+        [
+          "2612.32460",
+          "CoGCo: Codec Guided Training-free Video-LLM Token Compressor",
+          "2e110b9fa7c28d259aa28a03577987d68b7d21a485b28c506c3cb8b8bf17ba8b"
+        ],
+        [
+          "2612.38902",
+          "Which Clauses Reduce Cheating? Decomposing an Anti-Scheming Specification on Impossible Coding Tasks",
+          "7d28a64b7b95a33b0bd1de251301155b45b3ea6d7675e9ea0e9b5a8351a055d0"
+        ],
+        [
+          "2612.42339",
+          "DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation",
+          "757c68fb68f2db547b73c73fd437414349ad81b627232a60a5b406d03bbce912"
+        ],
+        [
+          "2612.42983",
+          "What Physics Do Embodied In-Context Learners Infer from Demonstrations?",
+          "dbfeed73d8d1caa551660d634be8937dfb34dc2a97b3bf06c9c40898a9ab8a4c"
+        ],
+        [
+          "2612.44398",
+          "Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence",
+          "6c14657565ca379f6c3850964d360f0bfa06851175f0dc0c91738dd468adf454"
+        ],
+        [
+          "2612.44466",
+          "Structure over Appearance: Label-Efficient Pretraining for Neural Radiance Fields",
+          "0404b2268695f4c45e4ef8628fc79f470654cdeb911c283ff97c0b041991b500"
+        ],
+        [
+          "2612.46405",
+          "Evaluation of post hoc explanations: fusing fidelity, concentration and robustness",
+          "1a485562661bfa37879c354ea6e0525a0211d1e0e0c22e696ca30d6df8ac61a5"
+        ],
+        [
+          "2612.46775",
+          "Tabular Foundation Models for Regression: A Statistical Analysis of Comparative Prediction Risk",
+          "7fb5cb1a1769a5ed189daa150ba222bb8793be4f5e90381161340be0d8497624"
+        ]
+      ]
+    },
+    {
+      "class": "physics.data-an",
+      "url": "https://arxiv.org/list/physics.data-an/new?show=2000",
+      "attempts": [
+        "200"
+      ],
+      "announcement": "Showing new listings for Thursday, 31 December 2026",
+      "groups": [
+        {
+          "label": "Cross submissions (showing 2 of 2 entries)",
+          "dt": 2,
+          "dd": 2,
+          "verified": true
+        },
+        {
+          "label": "Replacement submissions (showing 3 of 3 entries)",
+          "dt": 3,
+          "dd": 3,
+          "verified": true
+        }
+      ],
+      "items": [
+        [
+          "2609.34069",
+          "Towards Certificate-Driven Software Porting: A Self-Improving Agentic Harness for Scientific Program Optimization",
+          "91b47cabd43797180307db75b49de0456ceaefbae9726cf027cde4274d7e2435"
+        ],
+        [
+          "2612.48708",
+          "RamanSuite: From Spectral Correction to Lineshape Fitting and Analysis of Temperature-Dependent Phonon Lineshapes",
+          "6d254b5529ebe2318bbed0a4d6e9aaeed19a6abe26dc0f83c658c67f504dc137"
+        ],
+        [
+          "2304.03962",
+          "Einstein-Podolsky-Rosen-Bohm experiments: a discrete data driven approach",
+          "e0141575032569bd13408e21d8924de1660d3a8e26147cf5ac24dc493e3280c1"
+        ],
+        [
+          "2412.05979",
+          "Relational Quantum Dynamics (RQD): An Informational Ontology",
+          "8e9bd7b50e4b99bd103cee27189ee94301f73cc892efedd5d44531b128518bf2"
+        ],
+        [
+          "2606.05217",
+          "The Score Hamiltonian: Mapping Diffusion to Adiabatic Transport",
+          "d24fe8e0a27751368a722ef34be3806da4663f0cb43430ad207fe4a372b2299c"
+        ]
+      ]
+    },
+    {
+      "class": "cond-mat.mtrl-sci",
+      "url": "https://arxiv.org/list/cond-mat.mtrl-sci/new?show=2000",
+      "attempts": [
+        "200"
+      ],
+      "announcement": "Showing new listings for Thursday, 31 December 2026",
+      "groups": [
+        {
+          "label": "New submissions (showing 33 of 33 entries)",
+          "dt": 33,
+          "dd": 33,
+          "verified": true
+        },
+        {
+          "label": "Cross submissions (showing 13 of 13 entries)",
+          "dt": 13,
+          "dd": 13,
+          "verified": true
+        },
+        {
+          "label": "Replacement submissions (showing 7 of 7 entries)",
+          "dt": 7,
+          "dd": 7,
+          "verified": true
+        }
+      ],
+      "items": [
+        [
+          "2612.47200",
+          "HieraPG: Hierarchical Point-Group Experts for Precise Equivariant Crystal Property Prediction",
+          "f832168e23889fefbbe81829b7f3522844a1a88ee9731f4b6ad8fdf59185c74d"
+        ],
+        [
+          "2612.47201",
+          "Full Boltzmann-equation model of electron transport in direct-gap Ge$_{1-x}$Sn$_x$ alloys: acoustic bottleneck of energy relaxation in the $Γ$ valley and its removal by electron-electron scattering",
+          "27f39767df6c56f4efca5586375290da352fa0ab2b4b0ebc58a873cd234ecbec"
+        ],
+        [
+          "2612.47208",
+          "Evolutionary structure prediction and first-principles study of missing binary compounds in the B-Te system",
+          "2ba9093d984016a4b6e0cbd56e0a994cd5c4ba381522c2a5045bde5963c91a73"
+        ],
+        [
+          "2612.47337",
+          "From graph science to damage-tolerant design of lattice structures",
+          "c6aa271af809bba8ea211e2cf261b84b410036a3778ae1d769dd64b001aa66a9"
+        ],
+        [
+          "2612.47405",
+          "Electron hydrodynamics in materials from first principles",
+          "e9ef2b48579134c17d251b9b01a49debe3afa4ba27f3ecef77b794ed27cf519a"
+        ],
+        [
+          "2612.47413",
+          "Heteroepitaxial integration of erbium-doped calcium tungstate thin films on (001)-oriented silicon",
+          "5a65a630b907b720e7046b20dc5ea576b0113c727ecf1eb5690a7404ce5ba0c5"
+        ],
+        [
+          "2612.47486",
+          "AmorphousMat: A Large-Scale Amorphous Materials Database with Crystal-to-Glass Generative Modeling",
+          "2dbfd17d12d939ffb9bd1b374176a34b01db035f2014a49a9c39944045b4bd25"
+        ],
+        [
+          "2612.47541",
+          "MagLM: A Domain-Adapted Large Language Model Framework for Magnetic-Property Prediction and Inverse Design",
+          "18a158424d9cba605aa6a9da3baad7704612309df150899821dc2675700c8362"
+        ],
+        [
+          "2612.47590",
+          "Learning complex magnetocrystalline anisotropy energy landscapes with physics-informed uncertainty-aware machine learning",
+          "8574ef58cb75f50fef2cc1a87e03b151194b0fe2efe45657b23c03f0ca81eb6d"
+        ],
+        [
+          "2612.47600",
+          "Temperature-Dependent Conductivity and Activation Energies of Charged Domain Walls in Lithium Niobate Thin Films",
+          "f0588902224eb710e5cf94b08c972641190c0391d2afbe66f6b70a1381fc9085"
+        ],
+        [
+          "2612.47630",
+          "Two-stage spectral stabilization of hybrid-functional spinor Hamiltonians for relaxed moire semiconductors",
+          "0ef719e80cba671e05883cffb423527e34da84b61d531a96a7e560141bb67cd9"
+        ],
+        [
+          "2612.47636",
+          "Structural Origin of Antiferroelectric-Ferroelectric Crossover in PbZrO$_3$ under Biaxial Strain with Machine-Learning Molecular Dynamics",
+          "31458a415495a1f1955e62fde1143ce6ce6b9bcd2561442f3a7ee764306e49d6"
+        ],
+        [
+          "2612.47669",
+          "Cubanite CuFe$_2$S$_3$: An earth-abundant altermagnet candidate with magnetic order at room temperature",
+          "9bccab52178fb5f69bc1524aed6532180c1aaf489ec03520941f878cc4763285"
+        ],
+        [
+          "2612.47708",
+          "Tetragonal strain dependence of Fe exchange and noncollinear Rh spin density in FeRh",
+          "d50ee8703c6c2f65e225f42039d39c041eac2e10d1c263f9b4093341d11eb218"
+        ],
+        [
+          "2612.47824",
+          "Quantifying numerical uncertainty in lattice thermal conductivity predictions",
+          "5e84b54b81ae0459a8af3ed49beac1edb24e130a05b9d04494f9e6fee7385aa2"
+        ],
+        [
+          "2612.47895",
+          "Coupled Ballistic, Diffusive, and Viscoelastic Surface Transport under Low-Energy Noble-Gas Irradiation",
+          "4c60ddacd7b70f6f55a75eb01cd6f751452b27e92fdac7b72e22857d7c9123e4"
+        ],
+        [
+          "2612.47946",
+          "Stabilizing quasi-hexagonal structure of an elemental ferromagnet via kagome antiferromagnetic superlattices",
+          "3e7db8df7d014ed6127a02b62926d7bdd7f44a6a7890f6e5944847081a1be12e"
+        ],
+        [
+          "2612.48028",
+          "Néel-Order-Driven Large Anomalous Hall Effect in a Metallic Near-Room-Temperature Altermagnet",
+          "6bb0a2bce473d5c69f8bfd2fd616564259e04f7428d2e18610049d397be4cc7e"
+        ],
+        [
+          "2612.48079",
+          "How important are the numerical settings? Comparison of modern meta-GGAs for band gap, lattice constant and molecule energies under the same protocol",
+          "4620c698905cfb29f0c92b012ed6becfd17309d735470baf97a8a66d980dfcbd"
+        ],
+        [
+          "2612.48174",
+          "Origin of modulus reduction and Bauschinger effect in dual-phase steels",
+          "386533a05319ebe1995a327a59ee3a81baa238933a8e2e52f96f491519400f5d"
+        ],
+        [
+          "2612.48191",
+          "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+          "de39ccce1d06e582570759a811cdab8587c41fee806861eb95d87d6955964cdd"
+        ],
+        [
+          "2612.48315",
+          "Surface Engineering of Layered Indium(I) Iodide for Enhanced Ambient Stability and Light Emission",
+          "9e0eb17fc9c3f783ea673b15a5e23c3d179af43eb2a87cf724842d7e523b94f4"
+        ],
+        [
+          "2612.48383",
+          "Theory of the triboelectric series and thermoelectric charging in conductors and insulators at a finite contact",
+          "79211431707940ea06d193a17d193424c93ed0fd610b18b2ce9339e238d8a51e"
+        ],
+        [
+          "2612.48470",
+          "Directional attenuation of mechanism fields in quadrilateral kirigami",
+          "e1189b85f5e10b32e884b009cef3bb00207da654a7914360564b016fa9d721ce"
+        ],
+        [
+          "2612.48491",
+          "Competing spin torques and current-polarity-controlled deterministic switching of antiferromagnets",
+          "4d45e82c81c13dc78b22f3b7a2f63ca634f63768beae4f8c732fffc27496b76a"
+        ],
+        [
+          "2612.48627",
+          "Highly Flexible Klarite SERS Tape for Ultra-Sensitive Molecular Sensing and Trace-level Polystyrene Nanoplastic Detection",
+          "cadc74f282f32320e4d656408482712cb041b021043754f7d6499ea99ba53c26"
+        ],
+        [
+          "2612.48708",
+          "RamanSuite: From Spectral Correction to Lineshape Fitting and Analysis of Temperature-Dependent Phonon Lineshapes",
+          "6d254b5529ebe2318bbed0a4d6e9aaeed19a6abe26dc0f83c658c67f504dc137"
+        ],
+        [
+          "2612.48766",
+          "Twisted Antiferromagnetic Bilayers: An Ideal Platform for Odd-Parity Magnetism",
+          "58c9d56d24ecee3ef9242b96071ea9a6416bf69a9cec3a102c640b2c497dfc4b"
+        ],
+        [
+          "2612.48767",
+          "Tip-enhanced vibrational and electronic coupling in a twisted ReS2/ReSe2 heterostructure",
+          "1494eabd8efbf5328eefd4c30b3d0d390a29f2db7084eb73ebaeca97ad4cb1f6"
+        ],
+        [
+          "2612.48780",
+          "QWSim: An Open-Source Framework for Quantum Transport and Operating-Domain Inverse Design of Quantum Cascade Lasers",
+          "72527af8c6eba24b0327208267447bee01741151cbc9a94d8d8c40f1996887bb"
+        ],
+        [
+          "2612.48838",
+          "ICTC-VoltH: a unified Hamiltonian network for constant-potential molecular dynamics and electronic structure",
+          "041b2a6ba330e2c32811ac8b2ac18710409c3b4c5e6cdea7160f1ef8f6e5707c"
+        ],
+        [
+          "2612.48995",
+          "A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system",
+          "240781a672493665a1c86e285240588c720dcd5db1e2eb5448c21f1fea09abc5"
+        ],
+        [
+          "2612.49107",
+          "First-Principles Spin Hamiltonians from Maximally Localized Magnon Wannier Functions",
+          "b7fb2e0b37b853448186e8fcbde25f273e4fde7334b3c3648d413210dde96d2f"
+        ],
+        [
+          "2612.47202",
+          "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+          "a999c16a312e14489b75b13b079cde5268bb3c39c432a333674f215029df1771"
+        ],
+        [
+          "2612.47587",
+          "Magnon thermal Hall transport beyond the skyrmion crystal",
+          "8c147b6077a610462859dec9d64884c4f48082ff2a45282de123798a114cab1a"
+        ],
+        [
+          "2612.47876",
+          "Quantum hyperspin Hall insulator",
+          "205849a8be154b1c2dcbb7ca998212beaf785735dbfbaf7aa3c7cc2fc76fd195"
+        ],
+        [
+          "2612.47930",
+          "Flow Distorted Plane Waves",
+          "1ec6dce1ed4945fdac4576b5b6aebabcd3861c0676d45e2cc00ea8d08efc38e5"
+        ],
+        [
+          "2612.48118",
+          "The paramagnetic Mott transition and distinct local and nonlocal dynamics in Ni$_4$Nb$_2$O$_9$",
+          "3a08ae05872b008f6d972a2f7ca49658d714f38f27ec5a833c91516d91c6f01f"
+        ],
+        [
+          "2612.48140",
+          "Phonon contributions to thermal rectification at lateral graphene/hexagonal boron nitride interfaces",
+          "ecf4e8f326bd71f4c1e8c8bcf13a01690d274cae5f45214651062d1451a07f7e"
+        ],
+        [
+          "2612.48157",
+          "Photoluminescence of zero-dimensional emitters in anisotropic two-dimensional heterostructures",
+          "dc6e8f90e780beb3a2f679b1a4a8e139b1fbd03e93aa0025dd63ebe10154712f"
+        ],
+        [
+          "2612.48166",
+          "Pauli blockade as an optical selection rule: Shift-current spectroscopy of the valley phase in silicon quantum dots",
+          "2c4c7014ff187d1523f254115ad754811fd237c6d66804daf049eec37b7b6acf"
+        ],
+        [
+          "2612.48199",
+          "Controlling disorder in monolayers of self-assembled block copolymer micelles",
+          "9d471270e2794168416cb7a74bc9b53dc47b06e32ddffa680074fc9758d8f6ce"
+        ],
+        [
+          "2612.48337",
+          "Asymmetric and Scalable Electronic Hysteresis Induced by Ratchetlike Charge Injections in Van der Waals Heterostructures",
+          "cdfccc9b1f8160d44a3f41ccb3512a47ecc7cd5641286a0425d0eb673261c8c1"
+        ],
+        [
+          "2612.48349",
+          "Robust Lifshitz-Reconstructed Quantum Hall States in Bernal-Stacked Tetralayer Graphene",
+          "adeeac131b41518ee3089ec86c3bd0f5954751b11c57b4125d7fd78cd10ab8a2"
+        ],
+        [
+          "2612.48400",
+          "Ultrafast all-optical chiral control of an atomically thin lens",
+          "8148a99eb4b8a6d914a2991456fbdc1b328687a07004ac4a40a0530d8a44b59f"
+        ],
+        [
+          "2612.48980",
+          "Slender Diffusion Theory for Reactive Fibres I: Generalisation to Complex Reaction Kinetics",
+          "530325a28ebe0f61b0dc70ca0bfe6b4eb8f4148185b6b6247e10849a47ead9d3"
+        ],
+        [
+          "2406.04990",
+          "Critical and tricritical behavior in multicaloric materials",
+          "1becaac92860cc63a69a2d86a59ee43f11d9e1375394482f736a531b041d042f"
+        ],
+        [
+          "2504.07443",
+          "Self-trapped holes and acceptor impurities in orthorhombic Ga2O3",
+          "5601e2b775f354e41ee6cafccf983c0e51dacdfb8d954242faf544d521ca0149"
+        ],
+        [
+          "2512.08287",
+          "Ultrafast light-induced formation of a metastable hidden state in bismuth vanadate",
+          "f0fda17b152b7921092864e6a2c6ee85b3fe41ecf32de564a25e576e7d71d798"
+        ],
+        [
+          "2611.13264",
+          "Hybridization-brightened interlayer excitons in multilayer WSe2 controlled by sliding ferroelectricity",
+          "8cfcaf3f2db81f22f7d4118e78ecef295665bc32ea877cc6bd34110e173b0fa8"
+        ],
+        [
+          "2612.43656",
+          "Multiple-channel AlScN/GaN field-effect transistors",
+          "0739c3bf44284a636f5ea0329d95a3edb220fd6c3c4b3729e3f5dd3130d33744"
+        ],
+        [
+          "2512.05040",
+          "Geometric Data Science",
+          "77924b69749a69d530f2f8db62e55cd0afcf61ac8c287bccebddb651ce961897"
+        ],
+        [
+          "2610.19269",
+          "Spectral signatures of spin textures and the emergence of a pseudogap",
+          "3f09f3895fbe0e730cad0fc5d9abc14f7c6c1cd724ae13455f46d01f2a88d91f"
+        ]
+      ]
+    }
+  ]
+}

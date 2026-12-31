@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "output": "daily/2027-01-01/pdfs/saxs.pdf",
+  "source_url": "https://xfel.tind.io/record/5018/files/ret5007.pdf",
+  "mode": "env-proxy",
+  "attempts": [],
+  "retrieved_at": "2027-01-01T07:08:44.088470+08:00",
+  "iucr_attempts": [
+    "[env-proxy] https://journals.iucr.org/s/issues/2027/01/00/ret5007/ret5007.pdf -> HTTP 403",
+    "[direct] https://journals.iucr.org/s/issues/2027/01/00/ret5007/ret5007.pdf -> HTTP 403",
+    "[env-proxy] https://doi.org/10.1107/s1600577526011112 -> HTTP 403",
+    "[direct] https://doi.org/10.1107/s1600577526011112 -> HTTP 403"
+  ],
+  "repository": "https://xfel.tind.io/record/5018",
+  "sha256": "22d09e8b3a5da2650b7e999dc9273d0394e704137a994ac9cf44074a9f787380",
+  "second_sha256": "22d09e8b3a5da2650b7e999dc9273d0394e704137a994ac9cf44074a9f787380",
+  "differing_rendered_pages_144dpi": [],
+  "comparison": "Identical SHA-256"
+}

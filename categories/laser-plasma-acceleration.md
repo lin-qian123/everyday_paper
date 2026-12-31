@@ -2,11 +2,14 @@
 
 LWFA、PWFA、wakefield、电子束品质、注入、去相位、波导与高梯度加速。
 
-- 当前收录：219 篇
-- 索引更新时间：2026-12-31
+- 当前收录：222 篇
+- 索引更新时间：2027-01-01
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2027-01-01 | [Compact Self-Collimated Proton Sources from Double-Layer Plasma Driven by Multi-Petawatt Laser](../papers/arxiv-2612-47927/README.md) | arXiv:2612.47927v1 [physics.plasm-ph] | [笔记](../daily/2027-01-01/notes/qin-2026-sulf-protons.md) |
+| 2027-01-01 | [All-optical control of betatron radiation and electron dynamics with a weak Laguerre-Gaussian pulse in laser wakefield acceleration](../papers/arxiv-2612-48241/README.md) | arXiv:2612.48241v1 [physics.acc-ph] | [笔记](../daily/2027-01-01/notes/chen-2026-betatron.md) |
+| 2027-01-01 | [Optical Vortex Control of Spin Polarization in Laser Wakefield Acceleration](../papers/arxiv-2612-48346/README.md) | arXiv:2612.48346v1 [physics.plasm-ph] | [笔记](../daily/2027-01-01/notes/wang-2026-spin.md) |
 | 2026-12-31 | [Towards dose on demand production of 18F radiopharmaceuticals via high-rep rate laser-driven accelerators and microfluidic systems](../papers/arxiv-2612-46931/README.md) | arXiv:2612.46931v1 [physics.med-ph] | [笔记](../daily/2026-12-31/notes/salvadori-2026-fluorine18.md) |
 | 2026-12-31 | [Excimer lasers as drivers of many-stage laser-plasma accelerators](../papers/10-1103-78bn-rj6r/README.md) | Physical Review Research 8, 043288 (2026) | [笔记](../daily/2026-12-31/notes/gordon-2026-arf-staging.md) |
 | 2026-12-30 | [Efficient Generation of Neutrons Based on Ultrashort Laser-driven Direct Acceleration in Microwire-Array Targets](../papers/arxiv-2604-23913/README.md) | arXiv:2604.23913v3 [physics.plasm-ph] | [笔记](../daily/2026-12-30/notes/feng-2026-microwire-neutrons.md) |

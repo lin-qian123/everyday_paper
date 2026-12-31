@@ -2,11 +2,13 @@
 
 高功率激光平台、靶设计、光学元件、诊断、重复频率、束线与实验工程问题。
 
-- 当前收录：266 篇
-- 索引更新时间：2026-12-31
+- 当前收录：268 篇
+- 索引更新时间：2027-01-01
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2027-01-01 | [Removal of bremsstrahlung background in SAXS data using equivariant neural networks](../papers/10-1107-s1600577526011112/README.md) | Journal of Synchrotron Radiation 34(1) (2027) | [笔记](../daily/2027-01-01/notes/smid-2027-saxs.md) |
+| 2027-01-01 | [Compact Self-Collimated Proton Sources from Double-Layer Plasma Driven by Multi-Petawatt Laser](../papers/arxiv-2612-47927/README.md) | arXiv:2612.47927v1 [physics.plasm-ph] | [笔记](../daily/2027-01-01/notes/qin-2026-sulf-protons.md) |
 | 2026-12-31 | [Photoproduction of the 98mNb nucleus on 100Mo at bremsstrahlung endpoint energies up to 94 MeV](../papers/10-1103-l8lx-jr9h/README.md) | Physical Review C 114, 064621 (2026) | [笔记](../daily/2026-12-31/notes/timchenko-2026-mo-nb98m.md) |
 | 2026-12-31 | [Towards dose on demand production of 18F radiopharmaceuticals via high-rep rate laser-driven accelerators and microfluidic systems](../papers/arxiv-2612-46931/README.md) | arXiv:2612.46931v1 [physics.med-ph] | [笔记](../daily/2026-12-31/notes/salvadori-2026-fluorine18.md) |
 | 2026-12-31 | [Energy-spatial encoding and reconstruction of BNCT neutron beams using moderated neutrons in borated polyethylene](../papers/arxiv-2612-46214/README.md) | arXiv:2612.46214v1 [physics.ins-det] | [笔记](../daily/2026-12-31/notes/wang-2026-bnct-unfolding.md) |

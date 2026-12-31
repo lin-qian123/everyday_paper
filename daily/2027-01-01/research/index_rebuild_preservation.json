@@ -1,0 +1,74 @@
+{
+  "base": "91762f5d97b8d9ff0ade4e0ecce9b58826a03fd9",
+  "command": "python scripts/build_indexes.py",
+  "environment": "Temporary copy at identical master SHA with verified ledger and all indexed notes, only intended outputs copied back.",
+  "papers": 687,
+  "categories": 9,
+  "legacy_restored": [
+    "papers/10-1016-j-jcp-2026-115637/README.md",
+    "papers/10-1038-s41598-026-84884-3/README.md",
+    "papers/10-1063-5-0353467/README.md",
+    "papers/10-1063-5-0357156/README.md",
+    "papers/10-1088-1741-4326-aebda4/README.md",
+    "papers/10-1088-1741-4326-aec577/README.md",
+    "papers/10-1088-2058-6272-aec41f/README.md",
+    "papers/10-1103-33h4-lf1m/README.md",
+    "papers/10-1103-bvnj-1wmg/README.md",
+    "papers/10-1103-gg1s-rxrg/README.md",
+    "papers/10-1103-p838-2l32/README.md",
+    "papers/10-1103-wb14-xvj2/README.md",
+    "papers/10-1103-yp1k-gjh9/README.md",
+    "papers/10-1140-epjp-s13360-026-08498-4/README.md",
+    "papers/10-3390-plasma9040059/README.md",
+    "papers/arxiv-2607-07979/README.md",
+    "papers/arxiv-2607-11045/README.md",
+    "papers/arxiv-2612-39480/README.md"
+  ],
+  "category_rows": {
+    "ai-ml-plasma-physics": {
+      "retained": 116,
+      "reinstated": 0,
+      "added": 1
+    },
+    "experimental-platforms-diagnostics": {
+      "retained": 266,
+      "reinstated": 0,
+      "added": 2
+    },
+    "general-plasma-and-methods": {
+      "retained": 126,
+      "reinstated": 0,
+      "added": 0
+    },
+    "hedp-icf-laboratory-astrophysics": {
+      "retained": 162,
+      "reinstated": 0,
+      "added": 2
+    },
+    "laser-accelerated-beam-applications": {
+      "retained": 208,
+      "reinstated": 0,
+      "added": 3
+    },
+    "laser-plasma-acceleration": {
+      "retained": 219,
+      "reinstated": 0,
+      "added": 3
+    },
+    "magnetic-fusion-and-alpha-particles": {
+      "retained": 76,
+      "reinstated": 0,
+      "added": 0
+    },
+    "pic-and-plasma-simulation": {
+      "retained": 312,
+      "reinstated": 1,
+      "added": 4
+    },
+    "strong-field-qed-radiation": {
+      "retained": 89,
+      "reinstated": 0,
+      "added": 0
+    }
+  }
+}

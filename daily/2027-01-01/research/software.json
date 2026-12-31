@@ -1,0 +1,41 @@
+{
+  "saxs": {
+    "repo": "https://github.com/Helmholtz-AI-Matter/bremsstrahlung_denoising/tree/v0.1.0",
+    "inspection": "Static review only. SHA values are Git blob IDs. No checkpoints read or scripts executed.",
+    "files": [
+      {
+        "path": "README.md",
+        "sha": "827098e794eb523f98343abf626723ac1fd6290c"
+      },
+      {
+        "path": "src/scripts/01_data_preprocessing/patchwork.py",
+        "sha": "8d83aace06a31ee9e584655fa1c6de3a025319be"
+      },
+      {
+        "path": "src/scripts/02_model_training/run_train.sh",
+        "sha": "d3c8687084495933d4183c424848eb567497e83d"
+      },
+      {
+        "path": "src/scripts/03_inference/inference_demo.py",
+        "sha": "6367d8a43da0d64b3d8793136c9a6d888f079ef6"
+      },
+      {
+        "path": "src/bremsstrahlung_denoising/inference_patchwise.py",
+        "sha": "87b01114443be993158c2b9be4915875478d4647"
+      },
+      {
+        "path": "src/bremsstrahlung_denoising/mmmUtils.py",
+        "sha": "a7782240faf18c779c59a544bea8b243a6fe97ff"
+      }
+    ],
+    "weights_record": "https://doi.org/10.14278/rodare.4956",
+    "findings": [
+      "128 px tiles, train script equnet32 batch 16, 400 epochs, MAE, 1e-4, quantile flag enabled.",
+      "Inference qlow=0.01 qhigh=0.9995. Four grids. In addition to inverse-deviation weighting, boundary weights are capped at 30 and normalized. Test zero-mean handling before reuse."
+    ]
+  },
+  "g4": {
+    "repo": "https://github.com/cirrone/G4PLASMA_Paper",
+    "inspection": "GitHub README.md lookup HTTP 404. Visibility and release status not established. No execution."
+  }
+}

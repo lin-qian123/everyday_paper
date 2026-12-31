@@ -1,0 +1,136 @@
+{
+  "saxs": {
+    "title": "Removal of bremsstrahlung background in SAXS data using equivariant neural networks",
+    "doi": "10.1107/s1600577526011112",
+    "source": "https://journals.iucr.org/s/issues/2027/01/00/ret5007/",
+    "read": "https://xfel.tind.io/record/5018/files/ret5007.pdf",
+    "version": "Version of record via European XFEL, record 5018",
+    "date": "2027-01-01",
+    "crossref": "https://api.crossref.org/works/10.1107/s1600577526011112",
+    "publication_date_type": "Crossref online and journal issue date. Not necessarily first availability",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "publisher_pdf": "https://journals.iucr.org/s/issues/2027/01/00/ret5007/ret5007.pdf"
+  },
+  "w": {
+    "title": "New photoneutron reaction cross sections for 182,184,186W",
+    "doi": "10.1088/1674-1137/aed3ff",
+    "source": "https://iopscience.iop.org/article/10.1088/1674-1137/aed3ff",
+    "read": "https://iopscience.iop.org/article/10.1088/1674-1137/aed3ff/pdf",
+    "version": "IOP accepted manuscript CPC-2026-1085.R1",
+    "date": "2026-12-31",
+    "crossref": "https://api.crossref.org/works/10.1088/1674-1137/aed3ff",
+    "publication_date_type": "Accepted manuscript online, IOPscience",
+    "license_url": "https://publishingsupport.iopscience.iop.org/iop-standard/v1",
+    "publisher_pdf": "https://iopscience.iop.org/article/10.1088/1674-1137/aed3ff/pdf"
+  },
+  "p": {
+    "title": "Compact Self-Collimated Proton Sources from Double-Layer Plasma Driven by Multi-Petawatt Laser",
+    "doi": "10.48550/arXiv.2612.47927",
+    "source": "https://arxiv.org/abs/2612.47927v1",
+    "read": "https://arxiv.org/pdf/2612.47927v1",
+    "version": "arXiv v1",
+    "date": "2026-12-30",
+    "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "crossref_title_check": "https://api.crossref.org/works?query.title=Compact+Self-Collimated+Proton+Sources+from+Double-Layer+Plasma+Driven+by+Multi-Petawatt+Laser&filter=type%3Ajournal-article&rows=5",
+    "returned": [
+      {
+        "10.1038/nphys476": "Scaling of proton acceleration driven by petawatt-laser–plasma interactions"
+      },
+      {
+        "10.1016/j.hedp.2020.100844": "Laser-driven generation of collimated quasi-monoenergetic proton beam using double-layer target with modulated interface"
+      },
+      {
+        "10.1088/2058-6272/ad0c97": "Multi-layer phenomena in petawatt laser-driven acceleration of heavy ions"
+      },
+      {
+        "10.1364/ol.409749": "Highly efficient double plasma mirror producing ultrahigh-contrast multi-petawatt laser pulses"
+      },
+      {
+        "10.1155/2010/687496": "Applications of Compact Laser-Driven EUV/XUV Plasma Sources"
+      }
+    ]
+  },
+  "g4": {
+    "title": "G4PLASMA: A Modular Extension of Geant4 for Charged-Particle Transport in Plasmas",
+    "doi": "10.48550/arXiv.2612.47534",
+    "source": "https://arxiv.org/abs/2612.47534v1",
+    "read": "https://arxiv.org/pdf/2612.47534v1",
+    "version": "arXiv v1",
+    "date": "2026-12-30",
+    "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "crossref_title_check": "https://api.crossref.org/works?query.title=G4PLASMA%3A+A+Modular+Extension+of+Geant4+for+Charged-Particle+Transport+in+Plasmas&filter=type%3Ajournal-article&rows=5",
+    "returned": [
+      {
+        "10.1063/5.0239462": "Charged-particle transport in high energy density plasmas"
+      },
+      {
+        "10.1063/5.0285106": "A charged particle transport approximation for thick and thin plasmas"
+      },
+      {
+        "10.1063/5.0197128": "Charged particle transport coefficient challenges in high energy density plasmas"
+      },
+      {
+        "10.1088/0031-9155/58/4/n47": "Consistency evaluation between EGSnrc and Geant4 charged particle transport in an equilibrium magnetic field"
+      },
+      {
+        "10.1007/s41365-026-01999-y": "Transport properties of charged particles in plasmas based on Geant4 and the modified Li–Petrasso theory"
+      }
+    ],
+    "author_correction": "Six authors on PDF page 1. arXiv metadata conflates Cirrone and Hassan.",
+    "crossref_retry": "First response not valid JSON. Single subsequent query returned records."
+  },
+  "x": {
+    "title": "All-optical control of betatron radiation and electron dynamics with a weak Laguerre-Gaussian pulse in laser wakefield acceleration",
+    "doi": "10.48550/arXiv.2612.48241",
+    "source": "https://arxiv.org/abs/2612.48241v1",
+    "read": "https://arxiv.org/pdf/2612.48241v1",
+    "version": "arXiv v1",
+    "date": "2026-12-30",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "crossref_title_check": "https://api.crossref.org/works?query.title=All-optical+control+of+betatron+radiation+and+electron+dynamics+with+a+weak+Laguerre-Gaussian+pulse+in+laser+wakefield+acceleration&filter=type%3Ajournal-article&rows=5",
+    "returned": [
+      {
+        "10.1364/oe.593376": "Pulse-duration dependence of electron acceleration and betatron radiation in tightly focused laser wakefield acceleration"
+      },
+      {
+        "10.1016/j.cap.2019.01.018": "Enhanced betatron radiation by a modulating laser pulse in laser wakefield acceleration"
+      },
+      {
+        "10.1063/5.0295843": "Effects of shock on laser wakefield electron acceleration and betatron radiation"
+      },
+      {
+        "10.1088/1674-1056/26/11/115204": "Acceleration and radiation of externally injected electrons in laser plasma wakefield driven by a Laguerre–Gaussian pulse"
+      },
+      {
+        "10.1063/1.3187221": "Wakefield driven by Gaussian (1,0) mode laser pulse and laser-plasma electron acceleration"
+      }
+    ]
+  },
+  "spin": {
+    "title": "Optical Vortex Control of Spin Polarization in Laser Wakefield Acceleration",
+    "doi": "10.48550/arXiv.2612.48346",
+    "source": "https://arxiv.org/abs/2612.48346v1",
+    "read": "https://arxiv.org/pdf/2612.48346v1",
+    "version": "arXiv v1",
+    "date": "2026-12-30",
+    "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "crossref_title_check": "https://api.crossref.org/works?query.title=Optical+Vortex+Control+of+Spin+Polarization+in+Laser+Wakefield+Acceleration&filter=type%3Ajournal-article&rows=5",
+    "returned": [
+      {
+        "10.1017/hpl.2018.65": "All-optical  acceleration in the laser wakefield"
+      },
+      {
+        "10.1063/1.100300": "Laser wakefield acceleration and relativistic optical guiding"
+      },
+      {
+        "10.1063/1.4796314": "Laser wakefield acceleration"
+      },
+      {
+        "10.1103/physrevapplied.20.034026": "Laser Wakefield Electron Acceleration with Polarization-Dependent Ionization Injection"
+      },
+      {
+        "10.1088/1367-2630/ac8951": "Control of electron beam polarization in the bubble regime of laser-wakefield acceleration"
+      }
+    ]
+  }
+}

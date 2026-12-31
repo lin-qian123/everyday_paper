@@ -1,0 +1,38 @@
+{
+  "run_date": "2027-01-01",
+  "status": "ingested",
+  "completed_before": 681,
+  "completed_after": 687,
+  "retry_before": 107,
+  "retry_after": 107,
+  "queuewide_retry": false,
+  "new_retries": [],
+  "resolved_retries": [],
+  "added": [
+    "10.1107/s1600577526011112",
+    "10.1088/1674-1137/aed3ff",
+    "10.48550/arXiv.2612.47927",
+    "10.48550/arXiv.2612.47534",
+    "10.48550/arXiv.2612.48241",
+    "10.48550/arXiv.2612.48346"
+  ],
+  "by_full_text": {
+    "publisher_final": 1,
+    "publisher_accepted_manuscript": 1,
+    "arxiv_v1": 4
+  },
+  "new_main_pages": 79,
+  "pdf_count": 6,
+  "pdf_pages": 79,
+  "pdf_bytes": 55850945,
+  "source_excerpts": 9,
+  "crossref_unique_dois": 741,
+  "arxiv": {
+    "groups": 35,
+    "rows": 672,
+    "unique_ids": 606
+  },
+  "validation": "pdf_validation.json",
+  "checks": "research/verification.json",
+  "scope": "Bounded searches. No independent simulation, model training, or experimental reproduction."
+}

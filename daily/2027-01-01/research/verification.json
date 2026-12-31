@@ -1,0 +1,49 @@
+{
+  "base": "91762f5d97b8d9ff0ade4e0ecce9b58826a03fd9",
+  "indexed": 687,
+  "initial_records_unchanged": 681,
+  "unchanged_retry_records": 107,
+  "prior_retry_overlap_null_pdf": "10.1016/j.jcp.2026.114707",
+  "verified_main_pdfs": 6,
+  "rendered_pages": 79,
+  "selected_pages_reviewed": {
+    "w": [
+      11,
+      15,
+      18
+    ],
+    "saxs": [
+      2,
+      5,
+      6,
+      7
+    ],
+    "p": [
+      4,
+      7,
+      11
+    ],
+    "g4": [
+      8,
+      11
+    ],
+    "x": [
+      4,
+      5,
+      7
+    ],
+    "spin": [
+      2,
+      4
+    ]
+  },
+  "images_decoded_and_linked": 9,
+  "display_formulas": 8,
+  "checked_links": 4432,
+  "distinct_targets": 1803,
+  "link_scope": "Changed Markdown, repository tree and verified local PDFs. Internal anchors and remote URLs not counted.",
+  "recalculation": "check_numbers.py reproduced static_arithmetic.json byte for byte. No physics or ML reruns.",
+  "tests": "python -m unittest discover -s tests -p test_build_indexes.py (2 passed)",
+  "unchanged_legacy_paper_pages": 18,
+  "category_lines_preserved": 1574
+}

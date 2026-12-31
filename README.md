@@ -10,7 +10,7 @@
 - [仓库结构](#仓库结构)
 - [分类索引](#分类索引)
 - [专题综述](#专题综述)
-- [当前状态](#当前状态2026-12-31)
+- [当前状态](#当前状态2027-01-01)
 - [去重规则](#去重规则)
 - [PDF 下载稳健性](#pdf-下载稳健性)
 - [维护约定](#维护约定)
@@ -85,6 +85,12 @@
 - `INDEX.md`: 总索引
 - `state/processed_articles.json`: 已处理论文去重台账
 - `templates/daily-index-template.md`: 每日索引模板
+
+## 当前状态（2027-01-01）
+
+- [1 月 1 日索引](./daily/2027-01-01/index.md)新增 6 篇，含 1 篇期刊排版版、1 篇接收稿、4 篇预印本，共 79 页。台账 **681 → 687**，待取全文 **107** 条。
+- [钨的光中子分道](./daily/2027-01-01/notes/varlamov-2026-tungsten.md)附[三种同位素的积分表](./daily/2027-01-01/research/w-integrals.csv)。[SULF 双层靶质子](./daily/2027-01-01/notes/qin-2026-sulf-protons.md)区分单层 0.85° 半角和跨能段 2.2 nC。[SAXS 去背景](./daily/2027-01-01/notes/smid-2027-saxs.md)核对有效 q 范围与公开推理代码。
+- [G4PLASMA](./daily/2027-01-01/notes/cirrone-2026-g4plasma.md)对照连续能损的两种数值实现。两篇弱涡旋光预印本分别研究[尾波辐射](./daily/2027-01-01/notes/chen-2026-betatron.md)与[电子自旋](./daily/2027-01-01/notes/wang-2026-spin.md)。
 
 ## 当前状态（2026-12-31）
 
