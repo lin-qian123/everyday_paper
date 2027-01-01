@@ -2,13 +2,17 @@
 
 HEDP、惯性约束聚变、冲击、辐射输运、等离子体不稳定性与实验室天体物理。
 
-- 当前收录：164 篇
-- 索引更新时间：2027-01-01
+- 当前收录：168 篇
+- 索引更新时间：2027-01-02
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2027-01-02 | [Structural changes during the pressure-induced phase transition of MoO3 driven by laser shock compression](../papers/10-1063-5-0362547/README.md) | AIP Advances 16, 125213 (2026) | [笔记](../daily/2027-01-02/notes/kishimura-2026-moo3.md) |
+| 2027-01-02 | [Tracer Diffusion in Strongly Coupled Plasmas](../papers/arxiv-2612-49658/README.md) | arXiv:2612.49658v1 [physics.plasm-ph] | [笔记](../daily/2027-01-02/notes/caplan-2026-tracer.md) |
+| 2027-01-02 | [Stishovite formation from α-quartz under laser shock compression](../papers/10-1038-s43246-026-01322-7/README.md) | Communications Materials 7, 421 (2026) | [笔记](../daily/2027-01-02/notes/zhang-2026-quartz.md) |
+| 2027-01-02 | [High Throughput Light-Based Additive Manufacturing Platform for Inertial Fusion Energy Targets](../papers/10-1021-jacsau-6c01614/README.md) | JACS Au (2026), Perspective | [笔记](../daily/2027-01-02/notes/onffroy-2026-ife.md) |
 | 2027-01-01 | [Removal of bremsstrahlung background in SAXS data using equivariant neural networks](../papers/10-1107-s1600577526011112/README.md) | Journal of Synchrotron Radiation 34(1) (2027) | [笔记](../daily/2027-01-01/notes/smid-2027-saxs.md) |
-| 2027-01-01 | [G4PLASMA: A Modular Extension of Geant4 for Charged-Particle Transport in Plasmas](../papers/arxiv-2612-47534/README.md) | arXiv:2612.47534v1 [physics.plasm-ph] | [笔记](../daily/2027-01-01/notes/cirrone-2026-g4plasma.md) |
+| 2027-01-01 | [G4PLASMA: A Modular Extension of Geant4 for Charged-Particle Transport in Plasmas](../papers/arxiv-2612-47534/README.md) | arXiv:2612.47534v2 [physics.plasm-ph] | [笔记](../daily/2027-01-01/notes/cirrone-2026-g4plasma.md) |
 | 2026-12-30 | [Intense nanosecond laser-driven fast dynamics of a dual-structured graphite plasma](../papers/10-1088-1402-4896-aed05a/README.md) | Physica Scripta 102, 015602 (2027) | [笔记](../daily/2026-12-30/notes/nanda-2026-graphite-transmission.md) |
 | 2026-12-24 | [Fusion gamma-ray diagnosis with a gas Cherenkov detector on the 100-kJ laser facility](../papers/10-1088-2058-6272-aeae09/README.md) | Plasma Science and Technology 29 (2027) 015201 | [笔记](../daily/2026-12-24/notes/song-2026-fusion-gamma-cherenkov.md) |
 | 2026-12-22 | [Impact of profile effects on yield ratios from shock driven DT³He-gas-filled inertial confinement fusion implosions](../papers/arxiv-2612-30965/README.md) | arXiv:2612.30965v1 [physics.plasm-ph] | [笔记](../daily/2026-12-22/notes/gatu-johnson-2026-icf-yield-profiles.md) |

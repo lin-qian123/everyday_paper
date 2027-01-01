@@ -1,0 +1,120 @@
+{
+  "MoO3_A3": [
+    {
+      "ns": 0,
+      "reported": 50.824,
+      "calculated": 50.70611039108,
+      "calculated_minus_reported": -0.11788960891999523
+    },
+    {
+      "ns": 7,
+      "reported": 50.718,
+      "calculated": 50.718134912202004,
+      "calculated_minus_reported": 0.0001349122020002369
+    },
+    {
+      "ns": 10,
+      "reported": 50.748,
+      "calculated": 50.748139326851245,
+      "calculated_minus_reported": 0.00013932685124729005
+    },
+    {
+      "ns": 14,
+      "reported": 52.291,
+      "calculated": 52.29041786554088,
+      "calculated_minus_reported": -0.0005821344591154798
+    },
+    {
+      "ns": 17,
+      "reported": 51.693,
+      "calculated": 51.69194189985866,
+      "calculated_minus_reported": -0.0010581001413356717
+    },
+    {
+      "ns": 20,
+      "reported": 52.385,
+      "calculated": 52.385173685136536,
+      "calculated_minus_reported": 0.0001736851365379266
+    },
+    {
+      "ns": 25,
+      "reported": 51.193,
+      "calculated": 51.19304176634376,
+      "calculated_minus_reported": 4.17663437630722e-05
+    }
+  ],
+  "MoO3_25_vs_0_percent": {
+    "reported": 0.7260349441208902,
+    "calculated": 0.9603011777243653
+  },
+  "quartz_S3": {
+    "Z-cut": {
+      "n": 21,
+      "mean_abs_A": 0.005047619047619047,
+      "max_abs_A": 0.013,
+      "mean_abs_from_rounded_A": 0.0049523809523809885,
+      "differing_last_digits": 4
+    },
+    "quartzite": {
+      "n": 12,
+      "mean_abs_A": 0.011416666666666667,
+      "max_abs_A": 0.021,
+      "mean_abs_from_rounded_A": 0.01141666666666663,
+      "differing_last_digits": 2
+    },
+    "all": {
+      "n": 33,
+      "mean_abs_A": 0.007363636363636364,
+      "max_abs_A": 0.021,
+      "mean_abs_from_rounded_A": 0.007303030303030313,
+      "differing_last_digits": 6
+    }
+  },
+  "quartz_5.6_to_12_ns_volume_change_percent": -4.240920369952617,
+  "CLIP": {
+    "daily_need_at_10_Hz": 864000,
+    "2um_per_day": 1440.0,
+    "75um_per_day": 2643840.0,
+    "minimum_fraction_75um": 0.32679738562091504,
+    "cost_ratio_to_inspection": 11.227272727272728,
+    "relative_diameter_tolerance_percent": 0.03333333333333333
+  },
+  "Cao_unit_scales": {
+    "0.8": {
+      "B_T": 13387.182567445558,
+      "nc_cm3": 1.741959709963173e+21
+    },
+    "1": {
+      "B_T": 10709.746053956447,
+      "nc_cm3": 1.1148542143764305e+21
+    },
+    "10.6": {
+      "B_T": 1010.353401316646,
+      "nc_cm3": 9.922162819298953e+18
+    }
+  },
+  "Caplan_charge_ratio_cutoff": 9.938374999999999,
+  "Lin_argon": {
+    "cells": [
+      1024,
+      224,
+      73,
+      9,
+      1
+    ],
+    "remaining_bits": [
+      10.0,
+      7.807354922057604,
+      6.189824558880018,
+      3.169925001442312,
+      0.0
+    ],
+    "bits_supplied": [
+      2.192645077942396,
+      1.6175303631775868,
+      3.019899557437705,
+      3.169925001442312
+    ],
+    "10pct_density_error_bits": 1.584962500721156
+  }
+}

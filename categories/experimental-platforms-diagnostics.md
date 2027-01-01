@@ -2,11 +2,15 @@
 
 高功率激光平台、靶设计、光学元件、诊断、重复频率、束线与实验工程问题。
 
-- 当前收录：268 篇
-- 索引更新时间：2027-01-01
+- 当前收录：272 篇
+- 索引更新时间：2027-01-02
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2027-01-02 | [Structural changes during the pressure-induced phase transition of MoO3 driven by laser shock compression](../papers/10-1063-5-0362547/README.md) | AIP Advances 16, 125213 (2026) | [笔记](../daily/2027-01-02/notes/kishimura-2026-moo3.md) |
+| 2027-01-02 | [The balance equation of physics information: Can physics-informed machine learning and experimental observations give you a unique system state?](../papers/arxiv-2612-49922/README.md) | arXiv:2612.49922v1 [physics.plasm-ph] | [笔记](../daily/2027-01-02/notes/lin-2026-identifiability.md) |
+| 2027-01-02 | [Stishovite formation from α-quartz under laser shock compression](../papers/10-1038-s43246-026-01322-7/README.md) | Communications Materials 7, 421 (2026) | [笔记](../daily/2027-01-02/notes/zhang-2026-quartz.md) |
+| 2027-01-02 | [High Throughput Light-Based Additive Manufacturing Platform for Inertial Fusion Energy Targets](../papers/10-1021-jacsau-6c01614/README.md) | JACS Au (2026), Perspective | [笔记](../daily/2027-01-02/notes/onffroy-2026-ife.md) |
 | 2027-01-01 | [Removal of bremsstrahlung background in SAXS data using equivariant neural networks](../papers/10-1107-s1600577526011112/README.md) | Journal of Synchrotron Radiation 34(1) (2027) | [笔记](../daily/2027-01-01/notes/smid-2027-saxs.md) |
 | 2027-01-01 | [Compact Self-Collimated Proton Sources from Double-Layer Plasma Driven by Multi-Petawatt Laser](../papers/arxiv-2612-47927/README.md) | arXiv:2612.47927v1 [physics.plasm-ph] | [笔记](../daily/2027-01-01/notes/qin-2026-sulf-protons.md) |
 | 2026-12-31 | [Photoproduction of the 98mNb nucleus on 100Mo at bremsstrahlung endpoint energies up to 94 MeV](../papers/10-1103-l8lx-jr9h/README.md) | Physical Review C 114, 064621 (2026) | [笔记](../daily/2026-12-31/notes/timchenko-2026-mo-nb98m.md) |

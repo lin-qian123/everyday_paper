@@ -4,6 +4,10 @@
 
 G. A. P. Cirrone、A. Hassan、L. Pandola、A. Sciuto、S. Ali、J. P. Hansen，*G4PLASMA: A Modular Extension of Geant4 for Charged-Particle Transport in Plasmas*，[arXiv:2612.47534v1](https://arxiv.org/abs/2612.47534v1)，2026-12-30 提交，次日公告。[13 页作者稿](../pdfs/g4.pdf) · [复算](../research/static_arithmetic.json)。arXiv 元数据把前两位作者连成一项，台账采用 PDF 首页分列的六人。页脚为投稿模板，未确认期刊发表。
 
+## 2027-01-02 版本核对
+
+[arXiv v2](https://arxiv.org/abs/2612.47534v2) 于 2026-12-31 提交，2027-01-01 公告。[修订稿首页](../../2027-01-02/pdfs/g4v2.pdf)第五作者改为 **A. Saim**，另更新版本标识并删除 J. P. Hansen 的 ORCID 行。第 2–13 页逐页提取文字和 120 dpi 渲染均与 v1 一致。台账采用 v2 的六人署名，保留上方 v1 引文与原文件。下文仍据首次阅读的 v1，数值结论未变。
+
 ## 1. 接口和物理范围
 
 图 1（第 4 页）和表 1 把 Geant4 电磁过程、模型接口与数值计算分层。G4PlasmaPhysics 定位已有的 hIoni 或 ionIoni，在选定区域挂接 G4PSPModifiedLiPetrassoModel。它把粒子电荷、质量、动能及预设等离子体参数传给 G4PSPModifiedLiPetrassoKernel。几何仍使用 G4Material，温度、密度和组分另行给定。图中通用材料状态接口属于后续设计。

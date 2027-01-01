@@ -1,0 +1,220 @@
+{
+  "sources": [
+    {
+      "key": "mo",
+      "doi": "10.1063/5.0362547",
+      "crossref": "https://api.crossref.org/works/10.1063/5.0362547",
+      "metadata": {
+        "title": [
+          "Structural changes during the pressure-induced phase transition of MoO3 driven by laser shock compression"
+        ],
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              31
+            ]
+          ]
+        },
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              31
+            ]
+          ],
+          "date-time": "2026-12-31T13:09:37Z",
+          "timestamp": 1798722577000
+        },
+        "article-number": "125213",
+        "container-title": [
+          "AIP Advances"
+        ],
+        "volume": "16",
+        "issue": "12",
+        "resource": {
+          "primary": {
+            "URL": "https://pubs.aip.org/adv/article/16/12/125213/3411342/Structural-changes-during-the-pressure-induced"
+          }
+        }
+      },
+      "publisher": "https://pubs.aip.org/adv/article/16/12/125213/3411342/Structural-changes-during-the-pressure-induced"
+    },
+    {
+      "key": "quartz",
+      "doi": "10.1038/s43246-026-01322-7",
+      "crossref": "https://api.crossref.org/works/10.1038/s43246-026-01322-7",
+      "metadata": {
+        "title": [
+          "Stishovite formation from α-quartz under laser shock compression"
+        ],
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              30
+            ]
+          ]
+        },
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              12
+            ]
+          ],
+          "date-time": "2026-08-12T16:24:26Z",
+          "timestamp": 1786551866000
+        },
+        "article-number": "421",
+        "container-title": [
+          "Communications Materials"
+        ],
+        "resource": {
+          "primary": {
+            "URL": "https://link.springer.com/article/10.1038/s43246-026-01322-7"
+          }
+        }
+      },
+      "publisher": "https://link.springer.com/article/10.1038/s43246-026-01322-7"
+    },
+    {
+      "key": "ife",
+      "doi": "10.1021/jacsau.6c01614",
+      "crossref": "https://api.crossref.org/works/10.1021/jacsau.6c01614",
+      "metadata": {
+        "title": [
+          "High Throughput Light-Based Additive Manufacturing Platform for Inertial Fusion Energy Targets"
+        ],
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              28
+            ]
+          ]
+        },
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              28
+            ]
+          ],
+          "date-time": "2026-12-28T13:35:12Z",
+          "timestamp": 1798464912000
+        },
+        "container-title": [
+          "JACS Au"
+        ],
+        "resource": {
+          "primary": {
+            "URL": "https://pubs.acs.org/jaaucr/article/doi/10.1021/jacsau.6c01614/5501528/High-Throughput-Light-Based-Additive-Manufacturing"
+          }
+        }
+      },
+      "publisher": "https://pubs.acs.org/jaaucr/article/doi/10.1021/jacsau.6c01614/5501528/High-Throughput-Light-Based-Additive-Manufacturing"
+    },
+    {
+      "key": "hg",
+      "doi": "10.1103/6qnr-tm78",
+      "crossref": "https://api.crossref.org/works/10.1103/6qnr-tm78",
+      "metadata": {
+        "title": [
+          "Phase-matched harmonic generation in strongly magnetized plasma"
+        ],
+        "published-online": {
+          "date-parts": [
+            [
+              2025,
+              12,
+              26
+            ]
+          ]
+        },
+        "created": {
+          "date-parts": [
+            [
+              2025,
+              11,
+              26
+            ]
+          ],
+          "date-time": "2025-11-26T18:35:47Z",
+          "timestamp": 1764182147000
+        },
+        "article-number": "064066",
+        "container-title": [
+          "Physical Review Applied"
+        ],
+        "volume": "24",
+        "issue": "6",
+        "resource": {
+          "primary": {
+            "URL": "https://link.aps.org/doi/10.1103/6qnr-tm78"
+          }
+        }
+      },
+      "publisher": "https://journals.aps.org/prapplied/abstract/10.1103/6qnr-tm78"
+    },
+    {
+      "key": "tracer",
+      "arxiv": "https://arxiv.org/abs/2612.49658v1",
+      "title_author_check": [
+        "10.1117/12.2298443",
+        "10.1001/archneur.64.8.1080",
+        "10.1001/archpedi.1996.02170300041008",
+        "10.1103/physrevlett.133.135301",
+        "10.1016/j.jvolgeores.2005.01.011"
+      ],
+      "matching_journal_verified": false
+    },
+    {
+      "key": "lin",
+      "arxiv": "https://arxiv.org/abs/2612.49922v1",
+      "title_author_check": [
+        "10.21236/ada563468",
+        "10.1088/978-0-7503-5537-7ch1",
+        "10.1088/978-0-7503-5537-7ch6",
+        "10.1088/978-0-7503-5537-7ch10",
+        "10.2514/6.2016-5040"
+      ],
+      "matching_journal_verified": false
+    }
+  ],
+  "ife_supplement": {
+    "status": "Main text only. S001 PDF metadata vs DOCX link in article. S002 XLSX. No valid supplementary file. Figshare DOI lookups returned empty lists.",
+    "direct": [
+      {
+        "url": "https://pubs.acs.org/doi/suppl/10.1021/jacsau.6c01614/suppl_file/au6c01614_si_002.xlsx",
+        "status": 403,
+        "bytes": 93,
+        "content_type": "text/html",
+        "sha256": "0d3e98ca727fc1201b436170af5a63f23348aaf146a3ac6234f6c4da283e8b34"
+      },
+      {
+        "url": "https://pubs.acs.org/doi/suppl/10.1021/jacsau.6c01614/suppl_file/au6c01614_si_001.pdf",
+        "status": 403,
+        "bytes": 93,
+        "content_type": "text/html",
+        "sha256": "0d3e98ca727fc1201b436170af5a63f23348aaf146a3ac6234f6c4da283e8b34"
+      },
+      {
+        "url": "https://pubs.acs.org/doi/suppl/10.1021/jacsau.6c01614/suppl_file/au6c01614_si_001.docx",
+        "status": 403,
+        "bytes": 93,
+        "content_type": "text/html",
+        "sha256": "0d3e98ca727fc1201b436170af5a63f23348aaf146a3ac6234f6c4da283e8b34"
+      }
+    ]
+  },
+  "quartz_version": "online_date on Nature 12 Aug 2026, matches Crossref creation. Springer PDF 7:421, Crossref published-online 30 Dec 2026.",
+  "arxiv": "1 January 2027 replacements for 2504.04288 and 2612.47534. New submissions 2612.49658 and 2612.49922.",
+  "access": "APS DOI redirect HTTP 403. APS Harvest returned 401, so used arXiv v2 for Cao. See individual download records."
+}

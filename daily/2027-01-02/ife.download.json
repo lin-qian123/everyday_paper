@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "output": "daily/2027-01-02/pdfs/ife.pdf",
+  "source_url": "https://pubs.acs.org/jaaucr/article-pdf/doi/10.1021/jacsau.6c01614/69643977/au6c01614.pdf",
+  "mode": "direct",
+  "attempts": [
+    "[env-proxy] https://pubs.acs.org/jaaucr/article-pdf/doi/10.1021/jacsau.6c01614/69643977/au6c01614.pdf -> HTTP 403"
+  ],
+  "retrieved_at": "2027-01-02T07:05:48.938164+08:00",
+  "sha256": "0df2379144c1a491ea92ef40b493aa94b7dce4e58342a08679b94bd0b3581aef"
+}

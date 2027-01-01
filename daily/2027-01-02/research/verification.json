@@ -1,0 +1,52 @@
+{
+  "base": "0a28681f5598cec8aa5cae454711b9f39afb91e3",
+  "indexed": 693,
+  "unchanged_ledger_records": 686,
+  "revised_existing": 1,
+  "unique_nonempty_dois": 689,
+  "unique_normalized_titles": 693,
+  "unchanged_retry_records": 107,
+  "prior_retry_overlap_null_pdf": "10.1016/j.jcp.2026.114707",
+  "verified_pdfs": 9,
+  "rendered_pages": 162,
+  "selected_pages_reviewed": {
+    "quartz": [
+      4,
+      7
+    ],
+    "quartz-si": [
+      17
+    ],
+    "mo": [
+      4,
+      7
+    ],
+    "ife": [
+      2
+    ],
+    "hg": [
+      11,
+      13
+    ],
+    "lin": [
+      34,
+      37
+    ],
+    "tracer": [
+      3,
+      5
+    ],
+    "g4v2": [
+      1
+    ]
+  },
+  "g4_comparison": "Identical text and pixels at 120 dpi on pp.2-13, p.1 authorship checked.",
+  "checked_links": 4485,
+  "distinct_targets": 1813,
+  "link_scope": "Relative links in changed Markdown against repository tree, new paths and local files. No external targets or anchors.",
+  "display_formulas_in_notes": 11,
+  "checks": "check_numbers.py reproduced static_arithmetic.json. No simulation or training reruns.",
+  "tests": "python -m unittest discover -s tests -p test_build_indexes.py (2 passed)",
+  "legacy_pages_untouched": 18,
+  "preserved_category_rows_excluding_revision": 1586
+}

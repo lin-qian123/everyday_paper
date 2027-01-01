@@ -13210,29 +13210,48 @@
       "A. Hassan",
       "L. Pandola",
       "A. Sciuto",
-      "S. Ali",
+      "A. Saim",
       "J. P. Hansen"
     ],
-    "journal": "arXiv:2612.47534v1 [physics.plasm-ph]",
+    "journal": "arXiv:2612.47534v2 [physics.plasm-ph]",
     "publication_date": "2026-12-30",
     "publication_date_type": "Initial arXiv submission",
     "publication_status": "Preprint, journal publication not verified",
-    "fulltext_version": "arXiv v1",
+    "fulltext_version": "arXiv v2, 13 pages. Version comparison precedes original v1 note.",
     "categories": [
       "pic-and-plasma-simulation",
       "hedp-icf-laboratory-astrophysics",
       "laser-accelerated-beam-applications"
     ],
-    "source_url": "https://arxiv.org/abs/2612.47534v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.47534v1",
-    "pdf_path": "daily/2027-01-01/pdfs/g4.pdf",
+    "source_url": "https://arxiv.org/abs/2612.47534v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.47534v2",
+    "pdf_path": "daily/2027-01-02/pdfs/g4v2.pdf",
     "note_path": "daily/2027-01-01/notes/cirrone-2026-g4plasma.md",
-    "pdf_sha256": "c4d281dcda6bd03449a3a56f10d3f59a67c37f390528fe59c4306424346d22e9",
+    "pdf_sha256": "6c71201b1493e3755cb071c164b9fe5017036b7dce33e147448783b9d2e358b0",
     "processed_date": "2027-01-01",
     "normalized_title": "g4plasma a modular extension of geant4 for charged particle transport in plasmas",
     "arxiv_id": "2612.47534",
-    "arxiv_version": "2612.47534v1",
-    "announcement_date": "2026-12-31"
+    "arxiv_version": "2612.47534v2",
+    "announcement_date": "2027-01-01",
+    "prior_version": {
+      "arxiv_version": "2612.47534v1",
+      "authors": [
+        "G. A. P. Cirrone",
+        "A. Hassan",
+        "L. Pandola",
+        "A. Sciuto",
+        "S. Ali",
+        "J. P. Hansen"
+      ],
+      "source_url": "https://arxiv.org/abs/2612.47534v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47534v1",
+      "pdf_path": "daily/2027-01-01/pdfs/g4.pdf",
+      "pdf_sha256": "c4d281dcda6bd03449a3a56f10d3f59a67c37f390528fe59c4306424346d22e9",
+      "fulltext_version": "arXiv v1",
+      "announcement_date": "2026-12-31"
+    },
+    "arxiv_revision_date": "2026-12-31",
+    "version_checked_date": "2027-01-02"
   },
   {
     "title": "All-optical control of betatron radiation and electron dynamics with a weak Laguerre-Gaussian pulse in laser wakefield acceleration",
@@ -13303,5 +13322,201 @@
     "arxiv_id": "2612.48346",
     "arxiv_version": "2612.48346v1",
     "announcement_date": "2026-12-31"
+  },
+  {
+    "title": "Structural changes during the pressure-induced phase transition of MoO3 driven by laser shock compression",
+    "doi": "10.1063/5.0362547",
+    "authors": [
+      "Hiroaki Kishimura",
+      "Akihisa Aimi",
+      "Nobuaki Kawai",
+      "Kohei Miyanishi",
+      "Toshinori Yabuuchi",
+      "Hirotaka Nakamura",
+      "Alexis Amouretti",
+      "Kai Taketoshi",
+      "Norimasa Ozaki",
+      "Kouhei Ichiyanagi"
+    ],
+    "journal": "AIP Advances 16, 125213 (2026)",
+    "publication_date": "2026-12-31",
+    "publication_date_type": "Online publication",
+    "publication_status": "Published journal article",
+    "fulltext_version": "Publisher version of record, 9 PDF pages including cover",
+    "categories": [
+      "hedp-icf-laboratory-astrophysics",
+      "experimental-platforms-diagnostics"
+    ],
+    "source_url": "https://pubs.aip.org/adv/article/16/12/125213/3411342/Structural-changes-during-the-pressure-induced",
+    "pdf_url": "https://pubs.aip.org/aip/adv/article-pdf/doi/10.1063/5.0362547/21239944/125213_1_5.0362547.pdf",
+    "pdf_path": "daily/2027-01-02/pdfs/mo.pdf",
+    "note_path": "daily/2027-01-02/notes/kishimura-2026-moo3.md",
+    "pdf_sha256": "427d331313445cbd8f351e336cc44ff358caa38feef70a27edc2f6f2fea40f4e",
+    "processed_date": "2027-01-02",
+    "normalized_title": "structural changes during the pressure induced phase transition of moo3 driven by laser shock compression"
+  },
+  {
+    "title": "Stishovite formation from α-quartz under laser shock compression",
+    "doi": "10.1038/s43246-026-01322-7",
+    "authors": [
+      "Yanyao Zhang",
+      "Sulgiye Park",
+      "Shengcai Zhu",
+      "Dylan Rittman",
+      "Christopher Wehrenberg",
+      "Qingyang Hu",
+      "Oliver Tschauner",
+      "Nicholas J. Hartley",
+      "Cynthia Anne Bolme",
+      "Hae Ja Lee",
+      "Bob Nagler",
+      "Eric Galtier",
+      "Richard Kraus",
+      "Richard Sandberg",
+      "Rodney C. Ewing",
+      "Wendy L. Mao",
+      "Arianna E. Gleason"
+    ],
+    "journal": "Communications Materials 7, 421 (2026)",
+    "publication_date": "2026-12-30",
+    "publication_date_type": "Crossref online date for typeset record, earlier publisher date separately retained",
+    "publication_status": "Published journal article",
+    "fulltext_version": "Springer version of record, 10 pages. Nature early manuscript and supplementary information separately saved.",
+    "categories": [
+      "hedp-icf-laboratory-astrophysics",
+      "experimental-platforms-diagnostics"
+    ],
+    "source_url": "https://link.springer.com/article/10.1038/s43246-026-01322-7",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1038/s43246-026-01322-7.pdf",
+    "pdf_path": "daily/2027-01-02/pdfs/quartz.pdf",
+    "note_path": "daily/2027-01-02/notes/zhang-2026-quartz.md",
+    "pdf_sha256": "5e23e0041031252917926df33efab18ea669fba31ae8f035bbb1fe876d582022",
+    "processed_date": "2027-01-02",
+    "normalized_title": "stishovite formation from α quartz under laser shock compression",
+    "early_online_date": "2026-08-12",
+    "early_source_url": "https://www.nature.com/articles/s43246-026-01322-7",
+    "early_version": {
+      "pdf_path": "daily/2027-01-02/pdfs/quartz-early.pdf",
+      "pdf_url": "https://www.nature.com/articles/s43246-026-01322-7.pdf",
+      "pdf_sha256": "0e17a68f09f703bbf6d601042d353ead07f44456da4e53ea2fa55fed8abee950"
+    },
+    "supplement": {
+      "pdf_path": "daily/2027-01-02/pdfs/quartz-si.pdf",
+      "pdf_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs43246-026-01322-7/MediaObjects/43246_2026_1322_MOESM1_ESM.pdf",
+      "pdf_sha256": "82fe5528cdc4629c6ffd3ac00754726836f40b97b6428fc9e4adbe2d92ccc502"
+    }
+  },
+  {
+    "title": "High Throughput Light-Based Additive Manufacturing Platform for Inertial Fusion Energy Targets",
+    "doi": "10.1021/jacsau.6c01614",
+    "authors": [
+      "Philip R. Onffroy",
+      "Jacob A. Dobson",
+      "Fareen Mehnaz",
+      "Joseph M. DeSimone"
+    ],
+    "journal": "JACS Au (2026), Perspective",
+    "publication_date": "2026-12-28",
+    "publication_date_type": "Online publication",
+    "publication_status": "Published journal perspective, online ahead of issue",
+    "fulltext_version": "Publisher typeset online article, 14 pages, issue not yet specified",
+    "categories": [
+      "hedp-icf-laboratory-astrophysics",
+      "experimental-platforms-diagnostics"
+    ],
+    "source_url": "https://pubs.acs.org/jaaucr/article/doi/10.1021/jacsau.6c01614/5501528/High-Throughput-Light-Based-Additive-Manufacturing",
+    "pdf_url": "https://pubs.acs.org/jaaucr/article-pdf/doi/10.1021/jacsau.6c01614/69643977/au6c01614.pdf",
+    "pdf_path": "daily/2027-01-02/pdfs/ife.pdf",
+    "note_path": "daily/2027-01-02/notes/onffroy-2026-ife.md",
+    "pdf_sha256": "0df2379144c1a491ea92ef40b493aa94b7dce4e58342a08679b94bd0b3581aef",
+    "processed_date": "2027-01-02",
+    "normalized_title": "high throughput light based additive manufacturing platform for inertial fusion energy targets"
+  },
+  {
+    "title": "Phase-matched harmonic generation in strongly magnetized plasma",
+    "doi": "10.1103/6qnr-tm78",
+    "authors": [
+      "Sida Cao",
+      "Matthew R. Edwards"
+    ],
+    "journal": "Physical Review Applied 24, 064066 (2025)",
+    "publication_date": "2025-12-26",
+    "publication_date_type": "Online publication",
+    "publication_status": "Published journal article",
+    "fulltext_version": "arXiv v2 author manuscript, 16 pages. APS publication verified, APS PDF not retrieved.",
+    "categories": [
+      "pic-and-plasma-simulation",
+      "general-plasma-and-methods"
+    ],
+    "source_url": "https://journals.aps.org/prapplied/abstract/10.1103/6qnr-tm78",
+    "pdf_url": "https://arxiv.org/pdf/2504.04288v2",
+    "pdf_path": "daily/2027-01-02/pdfs/hg.pdf",
+    "note_path": "daily/2027-01-02/notes/cao-2025-harmonics.md",
+    "pdf_sha256": "1309e38b39e8bf59e0653e52934c504def35ae767a59073bf00984a8652b83ef",
+    "processed_date": "2027-01-02",
+    "normalized_title": "phase matched harmonic generation in strongly magnetized plasma",
+    "arxiv_id": "2504.04288",
+    "arxiv_version": "2504.04288v2",
+    "announcement_date": "2027-01-01",
+    "arxiv_first_submission_date": "2025-04-05",
+    "arxiv_revision_date": "2026-12-31",
+    "arxiv_url": "https://arxiv.org/abs/2504.04288v2",
+    "doi_aliases": [
+      "10.48550/arXiv.2504.04288"
+    ]
+  },
+  {
+    "title": "Tracer Diffusion in Strongly Coupled Plasmas",
+    "doi": "10.48550/arXiv.2612.49658",
+    "authors": [
+      "Matt E. Caplan",
+      "Nevin T. Smith"
+    ],
+    "journal": "arXiv:2612.49658v1 [physics.plasm-ph]",
+    "publication_date": "2026-12-31",
+    "publication_date_type": "Initial arXiv submission",
+    "publication_status": "Preprint, journal publication not verified",
+    "fulltext_version": "arXiv v1, 8 pages",
+    "categories": [
+      "hedp-icf-laboratory-astrophysics",
+      "pic-and-plasma-simulation"
+    ],
+    "source_url": "https://arxiv.org/abs/2612.49658v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.49658v1",
+    "pdf_path": "daily/2027-01-02/pdfs/tracer.pdf",
+    "note_path": "daily/2027-01-02/notes/caplan-2026-tracer.md",
+    "pdf_sha256": "3abdf42623ce10e8b476b233f1c397d5e8c145f73ad17a2cffb9a5757ed2b0b8",
+    "processed_date": "2027-01-02",
+    "normalized_title": "tracer diffusion in strongly coupled plasmas",
+    "arxiv_id": "2612.49658",
+    "arxiv_version": "2612.49658v1",
+    "announcement_date": "2027-01-01"
+  },
+  {
+    "title": "The balance equation of physics information: Can physics-informed machine learning and experimental observations give you a unique system state?",
+    "doi": "10.48550/arXiv.2612.49922",
+    "authors": [
+      "Li Lin",
+      "Michael Keidar"
+    ],
+    "journal": "arXiv:2612.49922v1 [physics.plasm-ph]",
+    "publication_date": "2026-12-31",
+    "publication_date_type": "Initial arXiv submission",
+    "publication_status": "Preprint, journal publication not verified",
+    "fulltext_version": "arXiv v1, 54 pages, review and numerical illustration",
+    "categories": [
+      "ai-ml-plasma-physics",
+      "experimental-platforms-diagnostics"
+    ],
+    "source_url": "https://arxiv.org/abs/2612.49922v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.49922v1",
+    "pdf_path": "daily/2027-01-02/pdfs/lin.pdf",
+    "note_path": "daily/2027-01-02/notes/lin-2026-identifiability.md",
+    "pdf_sha256": "aaf6dfd8ae9982732217db7f77c8ff0bec6603bc3e2df9ec85ea839d5d123494",
+    "processed_date": "2027-01-02",
+    "normalized_title": "the balance equation of physics information can physics informed machine learning and experimental observations give you a unique system state",
+    "arxiv_id": "2612.49922",
+    "arxiv_version": "2612.49922v1",
+    "announcement_date": "2027-01-01"
   }
 ]

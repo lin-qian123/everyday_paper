@@ -2,11 +2,12 @@
 
 代理模型、Bayesian optimization、神经算子、数据驱动诊断与物理约束机器学习。
 
-- 当前收录：117 篇
-- 索引更新时间：2027-01-01
+- 当前收录：118 篇
+- 索引更新时间：2027-01-02
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2027-01-02 | [The balance equation of physics information: Can physics-informed machine learning and experimental observations give you a unique system state?](../papers/arxiv-2612-49922/README.md) | arXiv:2612.49922v1 [physics.plasm-ph] | [笔记](../daily/2027-01-02/notes/lin-2026-identifiability.md) |
 | 2027-01-01 | [Removal of bremsstrahlung background in SAXS data using equivariant neural networks](../papers/10-1107-s1600577526011112/README.md) | Journal of Synchrotron Radiation 34(1) (2027) | [笔记](../daily/2027-01-01/notes/smid-2027-saxs.md) |
 | 2026-12-23 | [Deterministic Description of Shot-to-Shot Fluctuations and Drifts in a 1 Hz Laser-Driven Multi-Species Ion Source](../papers/arxiv-2612-34495/README.md) | arXiv:2612.34495v1 [physics.plasm-ph] | [笔记](../daily/2026-12-23/notes/bachhammer-2026-hz-ion-source-fluctuations.md) |
 | 2026-12-21 | [Optimization of direct-drive implosions for economically feasible IFE systems](../papers/arxiv-2612-28424/README.md) | arXiv:2612.28424v1 [physics.plasm-ph] | [笔记](../daily/2026-12-21/notes/morozov-2026-direct-drive-ife-optimization.md) |

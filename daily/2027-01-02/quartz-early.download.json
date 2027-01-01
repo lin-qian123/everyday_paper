@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "output": "daily/2027-01-02/pdfs/quartz-early.pdf",
+  "source_url": "https://www.nature.com/articles/s43246-026-01322-7.pdf",
+  "mode": "direct",
+  "attempts": [
+    "[env-proxy] https://www.nature.com/articles/s43246-026-01322-7.pdf -> not pdf (content-type=text/html; charset=utf-8)"
+  ],
+  "retrieved_at": "2027-01-02T07:09:33.805496+08:00",
+  "sha256": "0e17a68f09f703bbf6d601042d353ead07f44456da4e53ea2fa55fed8abee950"
+}

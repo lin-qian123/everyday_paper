@@ -1,14 +1,20 @@
 # 论文总索引
 
-- 当前入库论文：687 篇
-- 索引更新时间：2027-01-01
+- 当前入库论文：693 篇
+- 索引更新时间：2027-01-02
 
 | 入库日期 | 论文 | 期刊/平台 | DOI |
 | --- | --- | --- | --- |
+| 2027-01-02 | [Structural changes during the pressure-induced phase transition of MoO3 driven by laser shock compression](./10-1063-5-0362547/README.md) | AIP Advances 16, 125213 (2026) | [10.1063/5.0362547](https://doi.org/10.1063/5.0362547) |
+| 2027-01-02 | [Tracer Diffusion in Strongly Coupled Plasmas](./arxiv-2612-49658/README.md) | arXiv:2612.49658v1 [physics.plasm-ph] | [10.48550/arXiv.2612.49658](https://doi.org/10.48550/arXiv.2612.49658) |
+| 2027-01-02 | [The balance equation of physics information: Can physics-informed machine learning and experimental observations give you a unique system state?](./arxiv-2612-49922/README.md) | arXiv:2612.49922v1 [physics.plasm-ph] | [10.48550/arXiv.2612.49922](https://doi.org/10.48550/arXiv.2612.49922) |
+| 2027-01-02 | [Stishovite formation from α-quartz under laser shock compression](./10-1038-s43246-026-01322-7/README.md) | Communications Materials 7, 421 (2026) | [10.1038/s43246-026-01322-7](https://doi.org/10.1038/s43246-026-01322-7) |
+| 2027-01-02 | [High Throughput Light-Based Additive Manufacturing Platform for Inertial Fusion Energy Targets](./10-1021-jacsau-6c01614/README.md) | JACS Au (2026), Perspective | [10.1021/jacsau.6c01614](https://doi.org/10.1021/jacsau.6c01614) |
+| 2027-01-02 | [Phase-matched harmonic generation in strongly magnetized plasma](./10-1103-6qnr-tm78/README.md) | Physical Review Applied 24, 064066 (2025) | [10.1103/6qnr-tm78](https://doi.org/10.1103/6qnr-tm78) |
 | 2027-01-01 | [Removal of bremsstrahlung background in SAXS data using equivariant neural networks](./10-1107-s1600577526011112/README.md) | Journal of Synchrotron Radiation 34(1) (2027) | [10.1107/s1600577526011112](https://doi.org/10.1107/s1600577526011112) |
 | 2027-01-01 | [New photoneutron reaction cross sections for 182,184,186W](./10-1088-1674-1137-aed3ff/README.md) | Chinese Physics C (accepted manuscript) | [10.1088/1674-1137/aed3ff](https://doi.org/10.1088/1674-1137/aed3ff) |
 | 2027-01-01 | [Compact Self-Collimated Proton Sources from Double-Layer Plasma Driven by Multi-Petawatt Laser](./arxiv-2612-47927/README.md) | arXiv:2612.47927v1 [physics.plasm-ph] | [10.48550/arXiv.2612.47927](https://doi.org/10.48550/arXiv.2612.47927) |
-| 2027-01-01 | [G4PLASMA: A Modular Extension of Geant4 for Charged-Particle Transport in Plasmas](./arxiv-2612-47534/README.md) | arXiv:2612.47534v1 [physics.plasm-ph] | [10.48550/arXiv.2612.47534](https://doi.org/10.48550/arXiv.2612.47534) |
+| 2027-01-01 | [G4PLASMA: A Modular Extension of Geant4 for Charged-Particle Transport in Plasmas](./arxiv-2612-47534/README.md) | arXiv:2612.47534v2 [physics.plasm-ph] | [10.48550/arXiv.2612.47534](https://doi.org/10.48550/arXiv.2612.47534) |
 | 2027-01-01 | [All-optical control of betatron radiation and electron dynamics with a weak Laguerre-Gaussian pulse in laser wakefield acceleration](./arxiv-2612-48241/README.md) | arXiv:2612.48241v1 [physics.acc-ph] | [10.48550/arXiv.2612.48241](https://doi.org/10.48550/arXiv.2612.48241) |
 | 2027-01-01 | [Optical Vortex Control of Spin Polarization in Laser Wakefield Acceleration](./arxiv-2612-48346/README.md) | arXiv:2612.48346v1 [physics.plasm-ph] | [10.48550/arXiv.2612.48346](https://doi.org/10.48550/arXiv.2612.48346) |
 | 2026-12-31 | [Photoproduction of the 98mNb nucleus on 100Mo at bremsstrahlung endpoint energies up to 94 MeV](./10-1103-l8lx-jr9h/README.md) | Physical Review C 114, 064621 (2026) | [10.1103/l8lx-jr9h](https://doi.org/10.1103/l8lx-jr9h) |

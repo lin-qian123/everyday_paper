@@ -1,0 +1,89 @@
+{
+  "base": "0a28681f5598cec8aa5cae454711b9f39afb91e3",
+  "command": "python scripts/build_indexes.py",
+  "environment": "Temporary tree from HEAD blobs of generator, indexes, dates, notes and tests with identical updated ledger, G4PLASMA note and new inputs. Only intended outputs copied back.",
+  "papers": 693,
+  "categories": 9,
+  "untouched_legacy_pages": [
+    "papers/10-1016-j-jcp-2026-115637/README.md",
+    "papers/10-1038-s41598-026-84884-3/README.md",
+    "papers/10-1063-5-0353467/README.md",
+    "papers/10-1063-5-0357156/README.md",
+    "papers/10-1088-1741-4326-aebda4/README.md",
+    "papers/10-1088-1741-4326-aec577/README.md",
+    "papers/10-1088-2058-6272-aec41f/README.md",
+    "papers/10-1103-33h4-lf1m/README.md",
+    "papers/10-1103-bvnj-1wmg/README.md",
+    "papers/10-1103-gg1s-rxrg/README.md",
+    "papers/10-1103-p838-2l32/README.md",
+    "papers/10-1103-wb14-xvj2/README.md",
+    "papers/10-1103-yp1k-gjh9/README.md",
+    "papers/10-1140-epjp-s13360-026-08498-4/README.md",
+    "papers/10-3390-plasma9040059/README.md",
+    "papers/arxiv-2607-07979/README.md",
+    "papers/arxiv-2607-11045/README.md",
+    "papers/arxiv-2612-39480/README.md"
+  ],
+  "rows": {
+    "papers/README.md": {
+      "kept": 686,
+      "corrected_back": 0,
+      "g4v2": 1,
+      "added": 6
+    },
+    "categories/ai-ml-plasma-physics.md": {
+      "kept": 117,
+      "corrected_back": 0,
+      "g4v2": 0,
+      "added": 1
+    },
+    "categories/experimental-platforms-diagnostics.md": {
+      "kept": 268,
+      "corrected_back": 0,
+      "g4v2": 0,
+      "added": 4
+    },
+    "categories/general-plasma-and-methods.md": {
+      "kept": 126,
+      "corrected_back": 0,
+      "g4v2": 0,
+      "added": 1
+    },
+    "categories/hedp-icf-laboratory-astrophysics.md": {
+      "kept": 163,
+      "corrected_back": 0,
+      "g4v2": 1,
+      "added": 4
+    },
+    "categories/laser-accelerated-beam-applications.md": {
+      "kept": 210,
+      "corrected_back": 0,
+      "g4v2": 1,
+      "added": 0
+    },
+    "categories/laser-plasma-acceleration.md": {
+      "kept": 222,
+      "corrected_back": 0,
+      "g4v2": 0,
+      "added": 0
+    },
+    "categories/magnetic-fusion-and-alpha-particles.md": {
+      "kept": 76,
+      "corrected_back": 0,
+      "g4v2": 0,
+      "added": 0
+    },
+    "categories/pic-and-plasma-simulation.md": {
+      "kept": 315,
+      "corrected_back": 1,
+      "g4v2": 1,
+      "added": 2
+    },
+    "categories/strong-field-qed-radiation.md": {
+      "kept": 89,
+      "corrected_back": 0,
+      "g4v2": 0,
+      "added": 0
+    }
+  }
+}

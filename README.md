@@ -10,7 +10,7 @@
 - [仓库结构](#仓库结构)
 - [分类索引](#分类索引)
 - [专题综述](#专题综述)
-- [当前状态](#当前状态2027-01-01)
+- [当前状态](#当前状态2027-01-02)
 - [去重规则](#去重规则)
 - [PDF 下载稳健性](#pdf-下载稳健性)
 - [维护约定](#维护约定)
@@ -85,6 +85,12 @@
 - `INDEX.md`: 总索引
 - `state/processed_articles.json`: 已处理论文去重台账
 - `templates/daily-index-template.md`: 每日索引模板
+
+## 当前状态（2027-01-02）
+
+- [1 月 2 日索引](./daily/2027-01-02/index.md)新增 6 篇，另更新 [G4PLASMA v2](./daily/2027-01-01/notes/cirrone-2026-g4plasma.md) 署名。台账 **687 → 693**，待取全文 **107** 条。
+- 两项激光冲击实验附 [MoO₃ 晶格参数](./daily/2027-01-02/research/mo-cell.csv)与[石英衍射残差](./daily/2027-01-02/research/quartz-s3.csv)。[聚变靶制造](./daily/2027-01-02/notes/onffroy-2026-ife.md)区分打印上限、良率和成本假设。
+- [谐波相位匹配](./daily/2027-01-02/notes/cao-2025-harmonics.md)按 2025 年期刊 DOI 补录作者 v2。两篇新预印本研究[示踪扩散](./daily/2027-01-02/notes/caplan-2026-tracer.md)和[氩放电反演](./daily/2027-01-02/notes/lin-2026-identifiability.md)。
 
 ## 当前状态（2027-01-01）
 

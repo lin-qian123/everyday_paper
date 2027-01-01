@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "output": "daily/2027-01-02/pdfs/mo.pdf",
+  "source_url": "https://pubs.aip.org/aip/adv/article-pdf/doi/10.1063/5.0362547/21239944/125213_1_5.0362547.pdf",
+  "mode": "direct",
+  "attempts": [
+    "[env-proxy] https://pubs.aip.org/aip/adv/article-pdf/doi/10.1063/5.0362547/21239944/125213_1_5.0362547.pdf -> HTTP 403"
+  ],
+  "retrieved_at": "2027-01-02T07:05:49.474370+08:00",
+  "sha256": "427d331313445cbd8f351e336cc44ff358caa38feef70a27edc2f6f2fea40f4e"
+}

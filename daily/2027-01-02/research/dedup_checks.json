@@ -1,0 +1,148 @@
+{
+  "previous": 687,
+  "prior_retries": 107,
+  "decisions": [
+    {
+      "key": "mo",
+      "doi": "10.1063/5.0362547",
+      "matched_prior_id_title_url_sha256": false,
+      "nearest_title_checks": [
+        [
+          0.473,
+          "Recent advances in Betatron radiation sources driven by laser–plasma interactions"
+        ],
+        [
+          0.441,
+          "Terahertz Generation through Photon Deceleration of Long-Wavelength Infrared Laser Pulses in Plasma"
+        ],
+        [
+          0.427,
+          "Effect of nonuniform density structure on burn-up ratio of multi-shock-compressed DT fuel in fast ignition"
+        ]
+      ],
+      "decision": "SACLA MoO3, 44 GPa inferred, time-dependent Le Bail fits. Distinct material, facility and observable from quartz and the prior Mo activation record."
+    },
+    {
+      "key": "quartz",
+      "doi": "10.1038/s43246-026-01322-7",
+      "matched_prior_id_title_url_sha256": false,
+      "nearest_title_checks": [
+        [
+          0.496,
+          "Operator Formalism for Laser–Plasma Mode Coupling"
+        ],
+        [
+          0.493,
+          "Optimization of room-temperature targets for laser direct-drive fusion"
+        ],
+        [
+          0.48,
+          "Proton acceleration from tilted thin-foil targets under ultraintense laser irradiation"
+        ]
+      ],
+      "decision": "LCLS SiO2, 14/32 J VISAR and XFEL. Nature early version, Springer typeset article and supplementary tables share DOI/title/author list. Single work."
+    },
+    {
+      "key": "ife",
+      "doi": "10.1021/jacsau.6c01614",
+      "matched_prior_id_title_url_sha256": false,
+      "nearest_title_checks": [
+        [
+          0.489,
+          "On the Mass-Production of Inertial Fusion Energy Targets for Athena at a 0.25-Hz Shot Rate"
+        ],
+        [
+          0.473,
+          "Resolution-Robust Machine Learning Heat Flux Closure for Inertial Confinement Fusion Plasmas"
+        ],
+        [
+          0.469,
+          "A proton spectrometer for high-repetition-rate inertial fusion energy experiments"
+        ]
+      ],
+      "decision": "Throughput and cost of CLIP versus 2PP for IFE capsules. Perspective and process projections. Separate from experiments cited in its review."
+    },
+    {
+      "key": "hg",
+      "doi": "10.1103/6qnr-tm78",
+      "matched_prior_id_title_url_sha256": false,
+      "nearest_title_checks": [
+        [
+          0.75,
+          "Laser Amplification in Strongly Magnetized Plasma"
+        ],
+        [
+          0.58,
+          "Relativistic Harmonic Generation in Spatiotemporal Plasma Photonic Crystals"
+        ],
+        [
+          0.569,
+          "Measurement of ion acceleration and diffusion in a laser-driven magnetized plasma"
+        ]
+      ],
+      "decision": "Same authors, title, plasma dispersion model, PIC efficiency results and arXiv journal DOI match APS. Single 2025 journal record with v2 as full text."
+    },
+    {
+      "key": "tracer",
+      "doi": "10.48550/arXiv.2612.49658",
+      "matched_prior_id_title_url_sha256": false,
+      "nearest_title_checks": [
+        [
+          0.667,
+          "Laser Amplification in Strongly Magnetized Plasma"
+        ],
+        [
+          0.523,
+          "Phase-matched harmonic generation in strongly magnetized plasma"
+        ],
+        [
+          0.5,
+          "Laser-Driven Electron Stripping from Nanoparticles in Plasma"
+        ]
+      ],
+      "decision": "Dilute Yukawa impurities, molecular dynamics and charge-ratio diffusion law. Distinct from earlier lattice self-diffusion or ion acceleration studies."
+    },
+    {
+      "key": "lin",
+      "doi": "10.48550/arXiv.2612.49922",
+      "matched_prior_id_title_url_sha256": false,
+      "nearest_title_checks": [
+        [
+          0.429,
+          "Fast prediction of electron-beam parameters using transfer maps and machine learning in a digital model of a MeV γγ collider"
+        ],
+        [
+          0.403,
+          "Reinforcement-learning control of turbulence transition in the modified Hasegawa-Wakatani system"
+        ],
+        [
+          0.403,
+          "Photomultiplier Tube Pulse Discrimination using Machine Learning Methods in ITER Hard X-Ray Monitor System"
+        ]
+      ],
+      "decision": "Review and synthetic zero-dimensional argon inversion, rank and information accounting. Different from discharge transport, self-consistent equilibrium and instrument reconstruction papers."
+    }
+  ],
+  "revised": {
+    "doi": "10.48550/arXiv.2612.47534",
+    "v1": {
+      "arxiv_version": "2612.47534v1",
+      "authors": [
+        "G. A. P. Cirrone",
+        "A. Hassan",
+        "L. Pandola",
+        "A. Sciuto",
+        "S. Ali",
+        "J. P. Hansen"
+      ],
+      "source_url": "https://arxiv.org/abs/2612.47534v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47534v1",
+      "pdf_path": "daily/2027-01-01/pdfs/g4.pdf",
+      "pdf_sha256": "c4d281dcda6bd03449a3a56f10d3f59a67c37f390528fe59c4306424346d22e9",
+      "fulltext_version": "arXiv v1",
+      "announcement_date": "2026-12-31"
+    },
+    "v2": "https://arxiv.org/abs/2612.47534v2",
+    "change": "Fifth author S. Ali to A. Saim, ORCID line and version stamp on p.1. Identical PyMuPDF text and 120 dpi render on pp.2–13. Keep original processing date and note."
+  }
+}

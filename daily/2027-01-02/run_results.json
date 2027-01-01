@@ -1,0 +1,44 @@
+{
+  "run_date": "2027-01-02",
+  "status": "ingested",
+  "completed_before": 687,
+  "completed_after": 693,
+  "retry_before": 107,
+  "retry_after": 107,
+  "queuewide_retry": false,
+  "new_retries": [],
+  "resolved_retries": [],
+  "added": [
+    "10.1063/5.0362547",
+    "10.1038/s43246-026-01322-7",
+    "10.1021/jacsau.6c01614",
+    "10.1103/6qnr-tm78",
+    "10.48550/arXiv.2612.49658",
+    "10.48550/arXiv.2612.49922"
+  ],
+  "revised": [
+    "10.48550/arXiv.2612.47534"
+  ],
+  "by_full_text": {
+    "publisher_typeset": 3,
+    "published_with_arxiv_v2": 1,
+    "preprint_v1": 2
+  },
+  "new_main_pages": 111,
+  "revision_pages": 13,
+  "early_version_pages": 19,
+  "supplement_pages": 19,
+  "pdf_count": 9,
+  "pdf_pages": 162,
+  "pdf_bytes": 38053610,
+  "crossref_unique_dois": 748,
+  "arxiv": {
+    "classes": 13,
+    "groups": 35,
+    "rows": 687,
+    "unique_ids": 637
+  },
+  "validation": "pdf_validation.json",
+  "checks": "research/verification.json",
+  "scope": "Bounded discovery. Static numerical checks only. No simulation, training or experimental reproduction."
+}

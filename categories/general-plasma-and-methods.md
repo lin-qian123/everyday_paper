@@ -2,11 +2,12 @@
 
 未被关键词强匹配到单一主题、但仍属于本仓库关注范围的论文。
 
-- 当前收录：126 篇
-- 索引更新时间：2027-01-01
+- 当前收录：127 篇
+- 索引更新时间：2027-01-02
 
 | 入库日期 | 论文 | 期刊/平台 | 笔记 |
 | --- | --- | --- | --- |
+| 2027-01-02 | [Phase-matched harmonic generation in strongly magnetized plasma](../papers/10-1103-6qnr-tm78/README.md) | Physical Review Applied 24, 064066 (2025) | [笔记](../daily/2027-01-02/notes/cao-2025-harmonics.md) |
 | 2026-12-24 | [Conservative Time Dependent Bases for Legendre representation of the Vlasov-Poisson system](../papers/arxiv-2612-36148/README.md) | arXiv:2612.36148v1 [math.NA] | [笔记](../daily/2026-12-24/notes/toh-2026-conservative-time-dependent-bases.md) |
 | 2026-12-07 | [Exact collision-invariant reduction and semi-analytical propagation of the full linearized Fokker-Planck operator](../papers/arxiv-2612-04933/README.md) | arXiv preprint (not peer reviewed) | [笔记](../daily/2026-12-07/notes/wang-2026-collision-invariant.md) |
 | 2026-11-20 | [High-fidelity spectral shaping via hardware-compensated waveform optimization for stimulated Brillouin scattering suppression in high-power fiber lasers](../papers/10-1017-hpl-2026-10195/README.md) | High Power Laser Science and Engineering | [笔记](../daily/2026-11-20/notes/xin-2026-sbs.md) |

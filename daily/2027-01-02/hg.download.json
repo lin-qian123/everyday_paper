@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "output": "daily/2027-01-02/pdfs/hg.pdf",
+  "source_url": "https://arxiv.org/pdf/2504.04288v2",
+  "mode": "env-proxy",
+  "attempts": [
+    "[env-proxy] https://harvest.aps.org/v2/journals/articles/10.1103/6qnr-tm78/fulltext -> HTTP 401",
+    "[direct] https://harvest.aps.org/v2/journals/articles/10.1103/6qnr-tm78/fulltext -> HTTP 401"
+  ],
+  "retrieved_at": "2027-01-02T07:07:06.263731+08:00",
+  "sha256": "1309e38b39e8bf59e0653e52934c504def35ae767a59073bf00984a8652b83ef"
+}
